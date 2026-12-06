@@ -2,6 +2,12 @@
 
 A reference identifies an object in a document. To read a button, change its appearance or call one of its methods, create a reference to that button and wire it to the reference input. Two buttons with the same label retain separate identities. The reference output lets the next node act on the same object.
 
+**Reference Class** sets the type accepted by a reference constant, control or
+indicator. **Link To** selects an instance. A typed reference control can have
+an empty default. When you wire a compatible object from a caller, the sub-FROG
+uses the object carried by that call. Save and reopen preserve the reference
+type and, for a linked literal, its symbolic target.
+
 ## Find the member you need
 
 1. Wire the reference and open **Select Property** or the method menu. The class of the target determines the choices. For a Property Node with a bound target the reference input is absent.

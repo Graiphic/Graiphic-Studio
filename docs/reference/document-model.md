@@ -24,6 +24,12 @@ revision required by the document. For the current revision numbers, reader
 compatibility and migration rules, consult the [FROG version matrix](https://github.com/Graiphic/FROG/blob/main/Versioning/Matrix.md).
 Use the Studio application version to identify the editor used for a test.
 
+Studio supports authoring revisions through **14** at the 6 December 2026
+source checkpoint. Portable Source still declares `spec_version: "0.1"`.
+An editable document can be saved with unresolved execution diagnostics. Studio
+reports those problems in the diagram. Recovery is for damage to the stored
+document. Opening a recovery view leaves the original bytes intact.
+
 The [FROG source guide](https://github.com/Graiphic/FROG/blob/main/Expression/Frog%20source%20guide.md)
 and [compatibility reference](https://github.com/Graiphic/FROG/blob/main/Expression/Source%20compatibility%20and%20profiles.md)
 define the public source boundary. See [current capabilities](development-checkpoint.md)
