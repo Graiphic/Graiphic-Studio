@@ -48,6 +48,22 @@ Diagram. `Ctrl+Shift+E` opens or raises the Source view.
 This distinction protects a user-arranged desktop. A carefully positioned
 Front Panel remains unchanged when the user briefly checks the Diagram.
 
+## Menus in Project Explorer
+
+From Studio 0.0.10.864, the Project Explorer, Front Panel and Block Diagram
+share the same top-level menu order: **File**, **Edit**, **View**, **Project**,
+**Operate**, **Tools**, **Window**, **Help**.
+
+- **File → Save** saves the active project from Project Explorer or the active
+  FROG from a document window. **Project → Add to Project** adds files from the
+  Explorer or the current document where applicable.
+- **View** in Project Explorer still switches between **Items** and **Files**
+  and gives access to **Details**. **Operate** greys out **Run** and **Build
+  native application…** in Project Explorer. Bring the FROG you intend to run
+  or build to the foreground.
+- **Tools → Options**, **Help → Find Examples** and **Window → All Windows**
+  are available with only a project open.
+
 ## Coordinated Changes
 
 The views update from one Program Model rather than from delayed file reloads:
