@@ -81,6 +81,14 @@ The views update from one Program Model rather than from delayed file reloads:
 uses one short, high-contrast fade so the relationship is visible without
 leaving persistent decoration.
 
+## Select, open and rename project items
+
+From Studio 0.0.11.021, clicking a name in Project Explorer **Items** or
+**Files** selects it. A later click still selects the same row. Use **F2**
+or **Rename** in the context menu to edit a name. Double-click a FROG to
+open it. Use the chevron or the left and right arrow keys to collapse and
+expand folders.
+
 ## Focus-Scoped Navigators
 
 Pinned Widget Navigators belong to the Front Panel workspace. They hide when

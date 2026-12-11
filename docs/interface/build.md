@@ -19,6 +19,20 @@ LLVM/clang is bundled with the Studio distribution. The Microsoft link
 components remain a separately detected prerequisite. A toolchain failure is
 different from an invalid graph; read the Build diagnostic for the missing step.
 
+## Front Panel launch settings
+
+From Studio 0.0.11.020, a Windows executable with a Front Panel uses the
+settings applied to the input FROG when Build starts. Open **FROG
+Properties → Launch Window** to change its startup mode, initial position,
+window size, window controls or scrollbars. **Apply** makes changes available
+to the next Build even before you save the FROG to disk.
+
+Build shows a read-only summary of these settings, and the build report records
+the settings used for that executable. An automatic launch starts the program
+once after its Front Panel is ready. A manual launch waits for Run. These
+settings apply when opening the executable from Windows File Explorer as well
+as when launching it from Build. The Windows Console target starts directly.
+
 ## Follow the build
 
 The progress bar follows eight actual stages. It reports work completed, not a
