@@ -82,7 +82,7 @@ Authoring support is not an execution capability.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Horodater deux relevés](../../../examples/array.other_constants.timestamp.worked.md) — Examiner les instants 0 et 1,5 seconde. (`persistence`, `studio-draft`).
+- [Edit only — Compare two timestamps](../../../examples/array.other_constants.timestamp.worked.md) — Compare the instants at 0 and 1.5 seconds. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

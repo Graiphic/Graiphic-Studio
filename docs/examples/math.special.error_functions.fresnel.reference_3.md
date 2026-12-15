@@ -7,9 +7,8 @@ Evaluates normalized C(q)=integral(0,q,cos(pi*t*t/2),dt) and S(q)=integral(0,q,s
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = -0.5.
-Résultats attendus : cosine_integral (f64) = 0.4923442258714464; sine_integral (f64) = 0.06473243285999927.
+Run the example with the saved inputs.
+Check output-cosine_integral = 0.4923442258714464
 
 ## Open the actual document
 

@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Notifier History : revenir à A sans relire son ancien signal](../../../examples/sync.notifier.history_a_b_a.md) — Notifier History : revenir à A sans relire son ancien signal (`execution`, `studio-draft`).
+- [Avoid replaying an old notification](../../../examples/sync.notifier.history_a_b_a.md) — Visit A, B and A again. The last wait must skip the signal already observed. (`execution`, `studio-draft`).
 
 ## Identity and references
 

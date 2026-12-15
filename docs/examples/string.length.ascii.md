@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Length counts bytes, including NUL. UTF-8 é occupies two bytes; this example does not count Unicode characters.
+Length counts bytes, including NUL. UTF-8 é occupies two bytes. This example does not count Unicode characters.
 
 ## What this example demonstrates
 
-Length counts bytes, including NUL. UTF-8 é occupies two bytes; this example does not count Unicode characters.
+Run the example with the saved inputs.
+Check result = 4
 
 ## Open the actual document
 

@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Hex String To Number](../../../examples/numeric.conversion.hex_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '2A' to 42. (`execution`, `studio-draft`).
+- [Hex String To Number — Numeric](../../../examples/numeric.conversion.hex_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '2A' to 42. (`execution`, `studio-draft`).
 
 ## Identity and references
 

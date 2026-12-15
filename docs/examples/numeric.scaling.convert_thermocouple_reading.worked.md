@@ -7,7 +7,8 @@ Convert 0.001 V from a type B thermocouple using the independent calibration vec
 
 ## What this example demonstrates
 
-Convert 0.001 V from a type B thermocouple using the independent calibration vector.
+Run the example with the saved inputs.
+Check temperature = 449.557675
 
 ## Open the actual document
 

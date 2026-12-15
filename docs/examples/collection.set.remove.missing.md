@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Set removal preserves every other element and reports a missing element separately; no fabricated replacement is inserted.
+Set removal preserves every other element and reports a missing element separately. No fabricated replacement is inserted.
 
 ## What this example demonstrates
 
-Set removal preserves every other element and reports a missing element separately; no fabricated replacement is inserted.
+Run the example with the saved inputs.
+Check result = {"elements":\[1,2,3\]}, missing = true
 
 ## Open the actual document
 

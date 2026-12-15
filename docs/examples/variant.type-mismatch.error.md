@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-A boxed String cannot be extracted as I32. The result is the I32 intrinsic default and an error status; no numeric parsing or reinterpretation is attempted. Native and historical Simulation currently have distinct error codes, so this example compares the shared status and data behavior.
+A boxed String cannot be extracted as I32. The result is the I32 intrinsic default and an error status. No numeric parsing or reinterpretation is attempted. Native and historical Simulation currently have distinct error codes, so this example compares the shared status and data behavior.
 
 ## What this example demonstrates
 
-A boxed String cannot be extracted as I32. The result is the I32 intrinsic default and an error status; no numeric parsing or reinterpretation is attempted. Native and historical Simulation currently have distinct error codes, so this example compares the shared status and data behavior.
+Run the example with the saved inputs.
+Check result = 0, error-status = true
 
 ## Open the actual document
 

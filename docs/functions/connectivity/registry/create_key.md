@@ -16,10 +16,10 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
 | machine `machine` | `string` | Recommended; NI flag unverified | `local computer` | Name of the networked computer containing the registry key; the default selects the local computer. |
-| options `options` | `unknown` | Recommended; NI flag unverified | Not specified | Registry key creation options for persistence, volatility or backup/restore access. |
-| root key `root_key` | `unknown` | Recommended; NI flag unverified | `HKEY_LOCAL_MACHINE` | Registry root under which the named subkey is opened or created. |
+| options `options` | `enum<"labview.enum.1d90ab47c8667b6389d1f410",u32>` | Recommended; NI flag unverified | Not specified | Registry key creation options for persistence, volatility or backup/restore access. |
+| root key `root_key` | `enum<"labview.enum.2774b284b7b84bada90bc661",u32>` | Recommended; NI flag unverified | `HKEY_LOCAL_MACHINE` | Registry root under which the named subkey is opened or created. |
 | subkey `subkey` | `string` | Recommended; NI flag unverified | Not specified | Name of the child registry key relative to the chosen root or key reference. |
-| security access mask `security_access_mask` | `unknown` | Recommended; NI flag unverified | `KEY_READ \| KEY_WRITE` | Requested access rights for the opened or created registry key. |
+| security access mask `security_access_mask` | `enum<"labview.enum.fcad8439b181c2a280bdf985",u32>` | Recommended; NI flag unverified | `KEY_READ \| KEY_WRITE` | Requested access rights for the opened or created registry key. |
 | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
 | class `class` | `string` | Recommended; NI flag unverified | Not specified | Class string associated with the Windows registry key. |
 | registry view `registry_view` | `u16` | Recommended; NI flag unverified | Not specified | Selects the default, 32-bit or 64-bit registry view on a 64-bit operating system. |
@@ -31,7 +31,7 @@ A default is shown only for an input with an explicitly documented value. Previe
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
 | refnum out `refnum_out` | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | — | The open registry key refnum forwarded by this operation. |
-| action taken `action_taken` | `unknown` | Recommended; NI flag unverified | — | Reports whether creation produced a new key or opened an existing key. |
+| action taken `action_taken` | `enum<"labview.enum.16ab255880cb074b2fe574d2",u32>` | Recommended; NI flag unverified | — | Reports whether creation produced a new key or opened an existing key. |
 | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | — | Error information from this node using the shared status, code and source cluster. |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
@@ -68,15 +68,15 @@ Authoring only; no new function runtime is implemented.
 | Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
 | --- | --- | --- | --- | --- | --- |
 | INPUT | `machine` | `string` | `exact` | `single` | — |
-| INPUT | `options` | `unknown` | `exact` | `single` | — |
-| INPUT | `root_key` | `unknown` | `exact` | `single` | — |
+| INPUT | `options` | `enum<"labview.enum.1d90ab47c8667b6389d1f410",u32>` | `exact` | `single` | — |
+| INPUT | `root_key` | `enum<"labview.enum.2774b284b7b84bada90bc661",u32>` | `exact` | `single` | — |
 | INPUT | `subkey` | `string` | `exact` | `single` | — |
-| INPUT | `security_access_mask` | `unknown` | `exact` | `single` | — |
+| INPUT | `security_access_mask` | `enum<"labview.enum.fcad8439b181c2a280bdf985",u32>` | `exact` | `single` | — |
 | INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 | INPUT | `class` | `string` | `exact` | `single` | — |
 | INPUT | `registry_view` | `u16` | `exact` | `single` | — |
 | OUTPUT | `refnum_out` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
-| OUTPUT | `action_taken` | `unknown` | `exact` | `single` | — |
+| OUTPUT | `action_taken` | `enum<"labview.enum.16ab255880cb074b2fe574d2",u32>` | `exact` | `single` | — |
 | OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
@@ -85,7 +85,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Écrire une valeur](../../../examples/connectivity.registry.write_value_simple.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
+- [Edit only — Write a registry value](../../../examples/connectivity.registry.write_value_simple.editable.md) — Identify the target key, value name and sample payload. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

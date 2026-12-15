@@ -88,7 +88,7 @@ Bounded native Windows File service on complete immutable SDK carriers and per-R
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [File Exists : le chemin vide désigne la liste des lecteurs Windows](../../examples/file.exists.empty_drive_list.md) — File Exists : le chemin vide désigne la liste des lecteurs Windows (`execution`, `studio-draft`).
+- [Check an empty Windows path](../../examples/file.exists.empty_drive_list.md) — File Exists interprets the empty path as the Windows drive list. (`execution`, `studio-draft`).
 
 ## Identity and references
 

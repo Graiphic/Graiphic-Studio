@@ -7,7 +7,7 @@ With x = 1.0, y = 2.0, z = 3.0, direction_cosines = 3 x 3 array, Run displays x_
 
 ## What this example demonstrates
 
-With x = 1.0, y = 2.0, z = 3.0, direction_cosines = 3 x 3 array, Run displays x_out = 2.0, y_out = -1.0, z_out = 3.0, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

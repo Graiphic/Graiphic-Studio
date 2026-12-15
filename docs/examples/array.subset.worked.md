@@ -7,7 +7,7 @@ With array = \[2, 4, 6, 8\], index = 3, length = 20, Run displays result = \[8\]
 
 ## What this example demonstrates
 
-With array = \[2, 4, 6, 8\], index = 3, length = 20, Run displays result = \[8\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

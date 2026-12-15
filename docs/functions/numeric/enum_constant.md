@@ -101,7 +101,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Case enum : sélection exacte et tunnels](../../examples/structure.case.enum.exact.md) — Case enum : sélection exacte et tunnels (`execution`, `studio-draft`).
+- [Select a case by enum value](../../examples/structure.case.enum.exact.md) — Match the enum item to the branch that supplies the exit tunnel. (`execution`, `studio-draft`).
 
 ## Identity and references
 

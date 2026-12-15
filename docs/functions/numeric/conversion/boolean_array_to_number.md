@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Boolean Array To Number](../../../examples/numeric.conversion.boolean_array_to_number.worked.md) — Convert the bits true, false, true into the unsigned integer 5. The first element is bit zero. (`execution`, `studio-draft`).
+- [Boolean Array To Number — Numeric](../../../examples/numeric.conversion.boolean_array_to_number.worked.md) — Convert the bits true, false, true into the unsigned integer 5. The first element is bit zero. (`execution`, `studio-draft`).
 
 ## Identity and references
 

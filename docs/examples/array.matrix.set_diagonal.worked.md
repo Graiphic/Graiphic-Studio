@@ -7,7 +7,8 @@ Replace the entire main diagonal of a 3 by 3 matrix with zero.
 
 ## What this example demonstrates
 
-Replace the entire main diagonal of a 3 by 3 matrix with zero.
+Run the example with the saved inputs.
+Check result = {"elements":\[0,2,3,4,0,6,7,8,0\],"shape":\[3,3\]}
 
 ## Open the actual document
 

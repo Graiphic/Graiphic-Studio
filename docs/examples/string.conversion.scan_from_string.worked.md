@@ -7,7 +7,7 @@ With value = "N:3;tail", format_string = "%.;N:%d;", default_value = 1, error_in
 
 ## What this example demonstrates
 
-With value = "N:3;tail", format_string = "%.;N:%d;", default_value = 1, error_in = {"status": false, "code": 0, "source": ""}, Run displays result = 3, remaining_string = "tail", offset_past_scan = 4, error_out = {"status": false, "code": 0, "source": ""}.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

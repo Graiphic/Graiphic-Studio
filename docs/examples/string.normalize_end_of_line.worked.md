@@ -7,7 +7,7 @@ With value = "A\rB\nC\r\n", Run displays result = "A\r\nB\r\nC\r\n".
 
 ## What this example demonstrates
 
-With value = "A\rB\nC\r\n", Run displays result = "A\r\nB\r\nC\r\n".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -80,7 +80,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Sérialiser puis relire une tension en XML](../../examples/file.flatten_to_xml.worked.md) — Observer le XML produit puis relire la tension avec un témoin DBL. La valeur relue doit être 12,5. (`execution`, `studio-draft`).
+- [Round-trip a voltage through XML](../../examples/file.flatten_to_xml.worked.md) — Inspect the XML and verify that decoding it as a double returns 12.5. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -7,7 +7,7 @@ With code = 101, error_in = {"status": true, "code": 41, "source": "&lt;3&gt;{\"
 
 ## What this example demonstrates
 
-With code = 101, error_in = {"status": true, "code": 41, "source": "&lt;3&gt;{\"desc\":\"sensor unplugged\",\"loc\":\"read-sensor\"}"}, Run displays error_out = {"status": true, "code": 101, "source": "&lt;3&gt;{\"desc\":\"sensor unplugged\",\"loc\":\"read-sensor\"}"}.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

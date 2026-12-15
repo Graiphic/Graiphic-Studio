@@ -95,7 +95,7 @@ Local Studio context-path@1 service; the actual native backend and explicit host
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Default Directory uses the Studio installation](../../examples/path.default_directory.context.md) — Studio provides its actual executable context. The default directory is that executable's containing directory, independently from the process working directory or the source document's directory. (`execution`, `studio-draft`).
+- [Default Directory uses the Studio installation](../../examples/path.default_directory.context.md) — Compare the directory with the Studio installation on this computer. (`execution`, `studio-draft`).
 
 ## Identity and references
 

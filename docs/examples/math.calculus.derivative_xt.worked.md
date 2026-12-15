@@ -7,7 +7,8 @@ Differentiate the sampled values \[1,4,9\] at a half-unit interval with the supp
 
 ## What this example demonstrates
 
-Differentiate the sampled values \[1,4,9\] at a half-unit interval with the supplied boundary conditions. The derivative is \[6,8,12\].
+Run the example with the saved inputs.
+Check dx_dt = \[6,8,12\]
 
 ## Open the actual document
 

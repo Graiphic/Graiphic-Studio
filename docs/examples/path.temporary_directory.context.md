@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-The existing native Path service obtains the current system temporary directory. The expected path is computed at execution time, so this example remains portable between users and machines.
+Compare the returned path with the current system temporary directory.
 
 ## What this example demonstrates
 
-The existing native Path service obtains the current system temporary directory. The expected path is computed at execution time, so this example remains portable between users and machines.
+Run the example with the saved inputs.
+Check result = temporary directory
 
 ## Open the actual document
 

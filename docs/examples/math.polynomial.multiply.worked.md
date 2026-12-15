@@ -7,7 +7,7 @@ With p = \[1, 2\], q = \[3, 4\], Run displays result = \[3, 10, 8\], error = 0.
 
 ## What this example demonstrates
 
-With p = \[1, 2\], q = \[3, 4\], Run displays result = \[3, 10, 8\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

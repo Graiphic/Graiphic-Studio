@@ -7,7 +7,7 @@ With value = "abc", regular_expression = "(Z)", error_in = {"status": false, "co
 
 ## What this example demonstrates
 
-With value = "abc", regular_expression = "(Z)", error_in = {"status": false, "code": 0, "source": ""}, Run displays before_match = "abc", whole_match = "", after_match = "", offset_past_match = -1, error_out = {"status": false, "code": 0, "source": ""}, submatch = "".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

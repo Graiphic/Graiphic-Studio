@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-The configured three fields receive the first three I32 elements in index order. The fourth input element is ignored; no default provider is needed.
+The configured three fields receive the first three I32 elements in index order. The fourth input element is ignored. No default provider is needed.
 
 ## What this example demonstrates
 
-The configured three fields receive the first three I32 elements in index order. The fourth input element is ignored; no default provider is needed.
+Run the example with the saved inputs.
+Check result = {"element1":1,"element2":2,"element3":3}
 
 ## Open the actual document
 

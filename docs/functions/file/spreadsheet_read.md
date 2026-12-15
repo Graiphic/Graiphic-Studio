@@ -24,14 +24,14 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
-| path `path` | `path` | Optional | Not specified | — |
-| delimiter `delimiter` | `string` | Optional | `	` | — |
-| format `format` | `string` | Optional | `%.3f` | — |
-| count `count` | `i32` | Optional | `-1` | — |
-| offset (bytes) `offset` | `i32` | Optional | `0` | — |
-| max characters per row `max_chars` | `i32` | Optional | `0` | — |
-| transpose `transpose` | `bool` | Optional | `false` | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
+| path `path` | `path` | Recommended (help); Optional (binding) | Not specified | — |
+| delimiter `delimiter` | `string` | Optional | Not specified | — |
+| format `format` | `string` | Recommended (help); Optional (binding) | Not specified | — |
+| count `count` | `i32` | Recommended (help); Optional (binding) | Not specified | — |
+| offset (bytes) `offset` | `i32` | Optional | Not specified | — |
+| max characters per row `max_chars` | `i32` | Optional | Not specified | — |
+| transpose `transpose` | `bool` | Recommended (help); Optional (binding) | Not specified | — |
+| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Optional (binding) | Not specified | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
 
@@ -66,13 +66,17 @@ Port order: `path` → `delimiter` → `format` → `count` → `offset` → `ma
 
 **Public FROG / target Runtime:** not declared available by this authoring contract.
 
-A real Studio host File provider executes Highlight activations; this is separate from target compilation/runtime availability.
+Scope: `requires_explicit_target_capability`.
+
+Implementation: `frog.studio.file.spreadsheet_read.windows.v1`.
+
+Required provider: `frog.studio.file.windows@1`.
+
+The selected Source/FIR/native target uses the Windows File provider and the typed Array conversion. The legacy Highlight provider remains available. An empty path needs a dialog host.
 
 **Authoring/target contract limits:**
 
-- No public FROG lowering or target Runtime provider is declared.
-- LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
-- The Studio profile uses one rank-1/rank-2 data connector and explicit DBL/I64/String instance settings instead of separate NI rank-specific connectors. Format support is a bounded subset; unsupported format codes report errors.
+- Requires the Windows File provider and a dialog-capable host when the path is empty.
 
 <details>
 <summary>Connector type defaults and persistence aliases</summary>
@@ -100,7 +104,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [CSV — write and read a spreadsheet](../../examples/file.csv.write-read.md) — Choose an absolute base filename in a writable folder (for example, readings.csv), then run in Simulation. Create Incrementing reserves a new file. Write two rows separated by semicolons, read the four numbers back, then delete the file that this example created. An existing file with the chosen name is preserved. (`interactive`, `studio-draft`).
+- [CSV — write and read a spreadsheet](../../examples/file.csv.write-read.md) — Write two rows to a new CSV file, read them back and compare the four measurements. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

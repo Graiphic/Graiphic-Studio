@@ -7,7 +7,8 @@ Count the five values 0 through 4 in two explicit bins, observing their boundary
 
 ## What this example demonstrates
 
-Count the five values 0 through 4 in two explicit bins, observing their boundary-inclusion rules. The counts are 2 and 3.
+Run the example with the saved inputs.
+Check counts = \[2,3\], centers = \[1,3\]
 
 ## Open the actual document
 

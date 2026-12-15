@@ -7,7 +7,7 @@ With array = \[-3, 1, -1, 5\], Run displays max = 5, max_index = 3, min = -3, mi
 
 ## What this example demonstrates
 
-With array = \[-3, 1, -1, 5\], Run displays max = 5, max_index = 3, min = -3, min_index = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

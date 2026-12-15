@@ -7,7 +7,7 @@ With file = "notes.TXT", error_in = {"status": false, "code": 0, "source": ""}, 
 
 ## What this example demonstrates
 
-With file = "notes.TXT", error_in = {"status": false, "code": 0, "source": ""}, Run displays lowercase_extension = "txt", unmodified_extension = "TXT", error_out = {"status": false, "code": 0, "source": ""}.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

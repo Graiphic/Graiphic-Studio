@@ -7,7 +7,7 @@ With integrand = "2", upper_limit = 3, lower_limit = 1, Run displays result = 4,
 
 ## What this example demonstrates
 
-With integrand = "2", upper_limit = 3, lower_limit = 1, Run displays result = 4, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

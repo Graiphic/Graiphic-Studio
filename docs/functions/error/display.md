@@ -118,7 +118,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Display Error : inspecter un record sans erreur](../../examples/error.display.clean_record.md) — Display Error : inspecter un record sans erreur (`execution`, `studio-draft`).
+- [Inspect a clear error cluster](../../examples/error.display.clean_record.md) — Check the display path when the incoming record contains no error. (`execution`, `studio-draft`).
 
 ## Identity and references
 

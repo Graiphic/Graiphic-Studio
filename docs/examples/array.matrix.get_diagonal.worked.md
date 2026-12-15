@@ -7,7 +7,8 @@ Read the main diagonal of a 3 by 3 matrix as a column containing 1, 5 and 9.
 
 ## What this example demonstrates
 
-Read the main diagonal of a 3 by 3 matrix as a column containing 1, 5 and 9.
+Run the example with the saved inputs.
+Check diagonal_values = {"elements":\[1,5,9\],"shape":\[3,1\]}
 
 ## Open the actual document
 

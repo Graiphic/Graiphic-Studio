@@ -7,7 +7,7 @@ With x = \[0, 1, 2\], y = \[1, 2, 5\], x_value = 0.5, Run displays interpolation
 
 ## What this example demonstrates
 
-With x = \[0, 1, 2\], y = \[1, 2, 5\], x_value = 0.5, Run displays interpolation_value = 1.4, interpolation_error = 0.06666666666666667, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -111,7 +111,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Résoudre deux décroissances symboliquement](../../../examples/math.ode.linear_system_symbolic.worked.md) — Les deux états décroissent indépendamment aux taux 1 et 2. (`execution`, `studio-draft`).
+- [Solve two independent decays](../../../examples/math.ode.linear_system_symbolic.worked.md) — Compare the two rates of decay, 1 and 2. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -7,7 +7,8 @@ Inspect the confidence bounds when the sample follows the supplied exponential m
 
 ## What this example demonstrates
 
-Inspect the confidence bounds when the sample follows the supplied exponential model exactly. The zero residual makes both bounds coincide with its fitted values.
+Run the example with the saved inputs.
+Compare the result with the values in Readme.md.
 
 ## Open the actual document
 

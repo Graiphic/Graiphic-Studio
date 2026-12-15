@@ -112,7 +112,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Inverse Tangent (2 Input) — ordered y x](../../../examples/math.trigonometric.atan2.ordered_y_x.md) — atan2(y,x). (`execution`, `studio-draft`).
+- [Inverse Tangent (2 Input) — ordered y x](../../../examples/math.trigonometric.atan2.ordered_y_x.md) — Evaluate atan2(y,x) using radians for angles. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -7,7 +7,8 @@ Membership compares the complete typed value. It does not consume or mutate the 
 
 ## What this example demonstrates
 
-Membership compares the complete typed value. It does not consume or mutate the Set.
+Run the example with the saved inputs.
+Check result = true
 
 ## Open the actual document
 

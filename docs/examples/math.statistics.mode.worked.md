@@ -7,7 +7,7 @@ With x = \[4, 4, 4\], intervals = 100, Run displays mode = 4, error = 0.
 
 ## What this example demonstrates
 
-With x = \[4, 4, 4\], intervals = 100, Run displays mode = 4, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

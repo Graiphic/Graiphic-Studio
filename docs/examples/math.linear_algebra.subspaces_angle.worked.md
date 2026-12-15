@@ -7,7 +7,7 @@ With a = 2 x 1 array, b = 2 x 1 array, Run displays result = 0.7853981633974483.
 
 ## What this example demonstrates
 
-With a = 2 x 1 array, b = 2 x 1 array, Run displays result = 0.7853981633974483.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,7 @@ With x = \[3, 4\], Run displays result = 5.
 
 ## What this example demonstrates
 
-With x = \[3, 4\], Run displays result = 5.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

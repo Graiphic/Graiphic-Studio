@@ -100,8 +100,8 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [In Place : modifier une donnée par la paire entrée/sortie](../../examples/structure.ipe.generic_modify.md) — In Place : modifier une donnée par la paire entrée/sortie (`execution`, `studio-draft`).
-- [In Place : indexer et remplacer un élément du tableau](../../examples/structure.ipe.array_index_replace.md) — In Place : indexer et remplacer un élément du tableau (`execution`, `studio-draft`).
+- [Update a value in place](../../examples/structure.ipe.generic_modify.md) — Follow the paired input and output terminals around the update. (`execution`, `studio-draft`).
+- [Replace an array element in place](../../examples/structure.ipe.array_index_replace.md) — Find the selected index and compare it with the same position in the result. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -7,7 +7,8 @@ Radius 2 over angles \[0,pi/4,pi/2\] gives x=\[2,sqrt(2),0\],y=\[0,sqrt(2),2\]. 
 
 ## What this example demonstrates
 
-Radius 2 over angles \[0,pi/4,pi/2\] gives x=\[2,sqrt(2),0\],y=\[0,sqrt(2),2\]. The oracle uses analytic constants with absolute/relative tolerance 1e-12.
+Run the example with the saved inputs.
+Check output-x_values = \[2,1.4142135623730951,0\], output-error = 0
 
 ## Open the actual document
 

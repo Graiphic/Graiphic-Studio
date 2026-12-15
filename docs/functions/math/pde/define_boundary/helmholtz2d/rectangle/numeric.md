@@ -118,7 +118,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Calculer le potentiel sur une plaque carrée](../../../../../../examples/math.pde.define_equation.helmholtz2d.numeric.worked.md) — La grille a trois points par axe. Le potentiel imposé vaut 0 à gauche et 2 à droite. Sur les deux autres bords, il passe par 1 au milieu. En l’absence de source, chaque ligne de la solution contient 0, 1 et 2. (`execution`, `studio-draft`).
+- [Compute the potential on a square plate](../../../../../../examples/math.pde.define_equation.helmholtz2d.numeric.worked.md) — Inspect the center of the 3 × 3 grid between boundaries at 0 and 2. (`execution`, `studio-draft`).
 
 ## Identity and references
 

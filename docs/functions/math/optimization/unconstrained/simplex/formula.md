@@ -104,7 +104,7 @@ Exact owned native service; target admission and end-to-end qualification remain
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Unconstr NLP](../../../../../examples/math.optimization.unconstrained.simplex.formula.worked.md) — With start = \[-4, 3\], variables = \["u", "v"\], formula = "(u-1)^2+4*(v+2)^2+3", error_in = {"status": false, "code": 0, "source": ""}, Run displays minimum = \[1, -2\], cost = 3. (`execution`, `studio-draft`).
+- [Unconstr NLP — simplex](../../../../../examples/math.optimization.unconstrained.simplex.formula.worked.md) — With start = \[-4, 3\], variables = \["u", "v"\], formula = "(u-1)^2+4*(v+2)^2+3", error_in = {"status": false, "code": 0, "source": ""}, Run displays minimum = \[1, -2\], cost = 3. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -7,7 +7,7 @@ With p = 0.3, probability = 0.7, Run displays error = 0, quantile = 0.
 
 ## What this example demonstrates
 
-With p = 0.3, probability = 0.7, Run displays error = 0, quantile = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

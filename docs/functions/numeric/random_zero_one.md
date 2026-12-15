@@ -107,7 +107,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Vérifier l’intervalle d’un tirage aléatoire](../../examples/numeric.random_zero_one.interval.md) — Lire un tirage DBL. Sa valeur est supérieure ou égale à zéro et strictement inférieure à un. Les deux comparaisons utilisent le même tirage. (`execution`, `studio-draft`).
+- [Check a random value against two bounds](../../examples/numeric.random_zero_one.interval.md) — Both comparisons use the same draw. It must be at least 0 and less than 1. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -2,7 +2,7 @@
 
 [All functions](../index.md)
 
-23 operations or editor elements; 1 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+25 operations or editor elements; 1 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
 
 ## Operations and editor elements
 
@@ -12,6 +12,7 @@
 | [Disconnect G Types](data_type_analysis/disconnect_g_types.md) | Typed Data Type Analysis connector. Inputs: variant in: variant; error in: cluster&lt;status:bool,code:i32,source:string&gt;. Outputs: variant out: variant; error out: cluster&lt;status:bool,code:i32,source:string&gt;. Metadata describes the contained type, not a conversion of the payload. Native execution requires the declared Variant Analysis v2 target capability and stays within its admitted type profile. |
 | [Find Contained Data Types](data_type_analysis/find_contained_data_types.md) | Typed Data Type Analysis connector. Inputs: variant: variant; data type to find: enum&lt;variant.analysis.data_type,u8&gt;; check inside refnums?: bool; error in: cluster&lt;status:bool,code:i32,source:string&gt;; class qualified name: string. Outputs: contains data type to find?: bool; error out: cluster&lt;status:bool,code:i32,source:string&gt;. Metadata describes the contained type, not a conversion of the payload. Native execution requires the declared Variant Analysis v2 target capability and stays within its admitted type profile. |
 | [Flattened Bytes To Variant](from_flattened_bytes.md) | Diagram node for Flattened Bytes To Variant. Ports are available for authoring; execution requires target support. |
+| [Flattened String To Variant](labview/from_flattened_string.md) | Uses the I16 type descriptor to decode a binary String into a Variant and reports malformed inputs on error out. |
 | [Get Array Information](data_type_analysis/get_array_info.md) | Typed Data Type Analysis connector. Inputs: variant: variant; error in: cluster&lt;status:bool,code:i32,source:string&gt;. Outputs: number of dimensions: i32; array lengths: array&lt;cluster&lt;Type:enum&lt;variant.analysis.memory_type,u16&gt;,Size:i32&gt;&gt;; array element data type: variant; error out: cluster&lt;status:bool,code:i32,source:string&gt;. Metadata describes the contained type, not a conversion of the payload. Native execution requires the declared Variant Analysis v2 target capability and stays within its admitted type profile. |
 | [Get Cluster Information](data_type_analysis/get_cluster_info.md) | Typed Data Type Analysis connector. Inputs: variant: variant; error in: cluster&lt;status:bool,code:i32,source:string&gt;. Outputs: cluster elements: array&lt;variant&gt;; error out: cluster&lt;status:bool,code:i32,source:string&gt;. Metadata describes the contained type, not a conversion of the payload. Native execution requires the declared Variant Analysis v2 target capability and stays within its admitted type profile. |
 | [Get Fixed-Point Information](data_type_analysis/get_fixed_point_info.md) | Typed Data Type Analysis connector. Inputs: variant: variant; error in: cluster&lt;status:bool,code:i32,source:string&gt;. Outputs: FXP representation: cluster&lt;Signed:bool,"Word Length":u32,"Integer Word Length":i32&gt;; FXP range: cluster&lt;"Range Min":f64,"Range Max":f64,Delta:f64&gt;; include overflow status?: bool; error out: cluster&lt;status:bool,code:i32,source:string&gt;. Metadata describes the contained type, not a conversion of the payload. Native execution requires the declared Variant Analysis v2 target capability and stays within its admitted type profile. |
@@ -31,6 +32,7 @@
 | [Variant Terminal](terminal.md) | Diagram node for Variant Terminal. Ports are available for authoring; execution requires target support. |
 | [Variant To Data](to_data.md) | Local Studio Play/Highlight removes exactly one immutable Variant envelope when its child type exactly matches both the actual wired type specimen and the compiled data output. No implicit numeric conversion: exact integer lexical payloads, array rank/dimensions, ordered cluster fields and immutable ownership survive. The specimen is a type, not an arbitrary fallback value. A neutral or historical text Variant remains opaque: return the requested typed default and error 8051 VARIANT_NO_CONCRETE_PAYLOAD. A wrong payload type/rank gives 8051 VARIANT_TYPE_MISMATCH. Incoming active error is preserved with a typed default. Double boxing requires unboxing Variant first, then its child. Public FROG/LLVM target support is not declared. |
 | [Variant To Flattened Bytes](to_flattened_bytes.md) | Diagram node for Variant To Flattened Bytes. Ports are available for authoring; execution requires target support. |
+| [Variant To Flattened String](labview/to_flattened_string.md) | Encodes the payload of an imported LabVIEW Variant as a binary String and an I16 type descriptor. |
 
 ## Palette folders
 

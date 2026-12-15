@@ -7,7 +7,8 @@ A one-dimensional String Array contributes its elements in index order. The trai
 
 ## What this example demonstrates
 
-A one-dimensional String Array contributes its elements in index order. The trailing scalar is then appended.
+Run the example with the saved inputs.
+Check result = "abc!"
 
 ## Open the actual document
 

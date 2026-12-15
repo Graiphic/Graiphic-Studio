@@ -7,7 +7,7 @@ With angle_units = 2, angle_range = 1, coerce_angle = false, angle = 5, start = 
 
 ## What this example demonstrates
 
-With angle_units = 2, angle_range = 1, coerce_angle = false, angle = 5, start = 350, end = 10, Run displays angle_out = 5, included = true, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,7 @@ With numerator = \[1\], denominator = \[1, 1\], x = \[-1\], Run displays error =
 
 ## What this example demonstrates
 
-With numerator = \[1\], denominator = \[1, 1\], x = \[-1\], Run displays error = -9602.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

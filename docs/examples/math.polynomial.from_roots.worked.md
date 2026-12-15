@@ -7,7 +7,7 @@ With roots = \[1, 1, -2\], Run displays result = \[2, -3, 0, 1\], error = 0.
 
 ## What this example demonstrates
 
-With roots = \[1, 1, -2\], Run displays result = \[2, -3, 0, 1\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

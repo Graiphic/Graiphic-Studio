@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Replace the value 6 at row 1 and column 2 with 42; the other eight cells are unchanged.
+Replace the value 6 at row 1 and column 2 with 42. The other eight cells are unchanged.
 
 ## What this example demonstrates
 
-Replace the value 6 at row 1 and column 2 with 42; the other eight cells are unchanged.
+Run the example with the saved inputs.
+Check result = {"elements":\[1,2,3,4,5,42,7,8,9\],"shape":\[3,3\]}
 
 ## Open the actual document
 

@@ -7,7 +7,8 @@ Expression precedence is explicit: 2 + 3 * 4 = 14. This actual compiled Formula 
 
 ## What this example demonstrates
 
-Expression precedence is explicit: 2 + 3 * 4 = 14. This actual compiled Formula service has no free variable.
+Run the example with the saved inputs.
+Check output-result = 14, output-error = {"status":false,"code":0,"source":""}
 
 ## Open the actual document
 

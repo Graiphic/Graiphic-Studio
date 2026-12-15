@@ -120,11 +120,11 @@ Local arithmetic includes F32/F64 and supported integer leaves, scalar lifting a
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Multiply — scalar i32](../../examples/numeric.multiply.scalar_i32.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion. (`execution`, `studio-draft`).
-- [Multiply — scalar u32](../../examples/numeric.multiply.scalar_u32.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion. (`execution`, `studio-draft`).
-- [Multiply — scalar i64](../../examples/numeric.multiply.scalar_i64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion. (`execution`, `studio-draft`).
-- [Multiply — scalar u64](../../examples/numeric.multiply.scalar_u64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion. (`execution`, `studio-draft`).
-- [Multiply — scalar f64](../../examples/numeric.multiply.scalar_f64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion. (`execution`, `studio-draft`).
+- [Multiply — scalar i32](../../examples/numeric.multiply.scalar_i32.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
+- [Multiply — scalar u32](../../examples/numeric.multiply.scalar_u32.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
+- [Multiply — scalar i64](../../examples/numeric.multiply.scalar_i64.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
+- [Multiply — scalar u64](../../examples/numeric.multiply.scalar_u64.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
+- [Multiply — scalar f64](../../examples/numeric.multiply.scalar_f64.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
 
 ## Identity and references
 

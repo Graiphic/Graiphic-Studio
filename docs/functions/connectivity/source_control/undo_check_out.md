@@ -96,7 +96,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Annuler une réservation](../../../examples/connectivity.source_control.undo_check_out.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources. (`persistence`, `studio-draft`).
+- [Edit only — Undo a checkout](../../../examples/connectivity.source_control.undo_check_out.editable.md) — Follow the selected file into the operation that releases its reservation. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

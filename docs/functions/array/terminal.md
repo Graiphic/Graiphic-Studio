@@ -104,7 +104,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Mesures en face avant](../../examples/array.terminal.worked.md) — La commande contient les mesures 12, 14 et 18. Son terminal alimente Array Size. Ajouter une quatrième mesure en face avant fait passer le compte de 3 à 4. (`execution`, `studio-draft`).
+- [Count front panel measurements](../../examples/array.terminal.worked.md) — Add a fourth value to \[12, 14, 18\] and watch the array size change. (`execution`, `studio-draft`).
 
 ## Identity and references
 

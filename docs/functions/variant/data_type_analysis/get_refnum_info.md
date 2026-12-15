@@ -108,7 +108,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Distinguer un DBL d’une référence](../../../examples/variant.data_type_analysis.get_refnum_info.worked.md) — Examiner la donnée typée et son diagnostic. (`execution`, `studio-draft`).
+- [Distinguish a double from a reference](../../../examples/variant.data_type_analysis.get_refnum_info.worked.md) — Follow the input type to the reference inspection diagnostic. (`execution`, `studio-draft`).
 
 ## Identity and references
 

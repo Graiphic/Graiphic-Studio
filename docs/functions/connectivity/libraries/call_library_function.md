@@ -84,15 +84,15 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Appel C : scalaire exact i32](../../../examples/native_call.i32.minimum.md) — Appel C : scalaire exact i32 (`execution`, `studio-draft`).
-- [Appel C : scalaire exact u32](../../../examples/native_call.u32.maximum.md) — Appel C : scalaire exact u32 (`execution`, `studio-draft`).
-- [Appel C : scalaire exact i64](../../../examples/native_call.i64.exact_above_2pow53.md) — Appel C : scalaire exact i64 (`execution`, `studio-draft`).
-- [Appel C : scalaire exact u64](../../../examples/native_call.u64.maximum.md) — Appel C : scalaire exact u64 (`execution`, `studio-draft`).
-- [Appel C : scalaire exact f64](../../../examples/native_call.f64.exact.md) — Appel C : scalaire exact f64 (`execution`, `studio-draft`).
-- [Appel C : ordre visuel différent de l'ordre ABI](../../../examples/native_call.visual_order_independent.md) — Appel C : ordre visuel différent de l'ordre ABI (`execution`, `studio-draft`).
-- [Appel C : bibliothèque absente](../../../examples/native_call.missing_library.md) — Appel C : bibliothèque absente (`execution`, `studio-draft`).
-- [Appel C : erreur amont, aucun effet externe](../../../examples/native_call.upstream_error.md) — Appel C : erreur amont, aucun effet externe (`execution`, `studio-draft`).
-- [Appel C : signature pointeur non admise par scalar5](../../../examples/native_call.pointer_refused_scalar5.md) — Appel C : signature pointeur non admise par scalar5 (`expected-diagnostic`, `studio-draft`).
+- [Pass an i32 to C](../../../examples/native_call.i32.minimum.md) — Pass a signed 32-bit integer by value to the sample library. (`execution`, `studio-draft`).
+- [Pass a u32 to C](../../../examples/native_call.u32.maximum.md) — Check that the call preserves the unsigned 32-bit value. (`execution`, `studio-draft`).
+- [Pass an i64 to C](../../../examples/native_call.i64.exact_above_2pow53.md) — Trace the signed 64-bit argument and the return value. (`execution`, `studio-draft`).
+- [Pass a u64 to C](../../../examples/native_call.u64.maximum.md) — Check that both sides of the call use the unsigned 64-bit type. (`execution`, `studio-draft`).
+- [Pass an f64 to C](../../../examples/native_call.f64.exact.md) — Pass a double by value and inspect the floating-point return. (`execution`, `studio-draft`).
+- [Map visible ports to C arguments](../../../examples/native_call.visual_order_independent.md) — Follow the parameter identifiers when the display order differs from the ABI. (`execution`, `studio-draft`).
+- [Handle a missing native library](../../../examples/native_call.missing_library.md) — Inspect the error returned when the specified library cannot load. (`execution`, `studio-draft`).
+- [Skip a native call on error](../../../examples/native_call.upstream_error.md) — Check that the incoming error prevents the external call. (`execution`, `studio-draft`).
+- [Diagnostic — Reject a pointer in a scalar call](../../../examples/native_call.pointer_refused_scalar5.md) — I16 pointers are outside scalar5. Check the signature diagnostic. (`expected-diagnostic`, `studio-draft`).
 
 ## Identity and references
 

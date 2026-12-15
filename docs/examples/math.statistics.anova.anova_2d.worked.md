@@ -7,7 +7,7 @@ With x = \[6.5, 8.5, 9.5, ...\] (8 elements), observations_per_cell = 2, index_a
 
 ## What this example demonstrates
 
-With x = \[6.5, 8.5, 9.5, ...\] (8 elements), observations_per_cell = 2, index_a = \[0, 0, 0, ...\] (8 elements), index_b = \[0, 0, 1, ...\] (8 elements), levels_a = 2, levels_b = 2, Run displays sig_a = 0.1161165235168156, sig_b = 0.01613008990009255.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

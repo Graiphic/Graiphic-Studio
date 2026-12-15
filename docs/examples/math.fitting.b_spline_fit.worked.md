@@ -7,7 +7,8 @@ Fit the line y = 1 + 2x with four spline control points. The sampled fitted ordi
 
 ## What this example demonstrates
 
-Fit the line y = 1 + 2x with four spline control points. The sampled fitted ordinates reproduce the line.
+Run the example with the saved inputs.
+Check best_fit_y = \[3,5,7,9,11,13\]
 
 ## Open the actual document
 

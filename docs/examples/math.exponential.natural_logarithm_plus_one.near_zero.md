@@ -7,9 +7,8 @@ Computes the natural logarithm of one plus x, retaining accuracy near zero.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 1e-12.
-Résultats attendus : result (f64) = 9.999999999995e-13.
+Run the example with the saved inputs.
+Check output-result = 9.999999999995e-13
 
 ## Open the actual document
 

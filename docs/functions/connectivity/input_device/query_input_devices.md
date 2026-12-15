@@ -72,8 +72,8 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Identifier le clavier](../../../examples/connectivity.input_device.initialize_keyboard.editable.md) — Compter les périphériques du type choisi dans l’inventaire, puis examiner la référence device_id de l’initialisation. (`persistence`, `studio-draft`).
-- [Édition uniquement — Identifier la souris](../../../examples/connectivity.input_device.initialize_mouse.editable.md) — Compter les périphériques du type choisi dans l’inventaire, puis examiner la référence device_id de l’initialisation. (`persistence`, `studio-draft`).
+- [Edit only — Identify a keyboard](../../../examples/connectivity.input_device.initialize_keyboard.editable.md) — Compare the keyboard count with the device identifier from initialization. (`persistence`, `studio-draft`).
+- [Edit only — Identify a mouse](../../../examples/connectivity.input_device.initialize_mouse.editable.md) — Find the pointing device identifier and its reference output. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

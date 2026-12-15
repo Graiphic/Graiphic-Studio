@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44">
+  <title>Cursor</title>
+  <path d="M3 37V9l2-2h10l4 5h18l4 4v21l-3 3H6Z" fill="#24272a" stroke="#626a73" stroke-width="1.65" stroke-linejoin="round"/>
+  <g transform="translate(9 17) scale(0.62)">
+    <path d="M1 1h16M1 21h16" fill="none" stroke="#ffcc84" stroke-width="2.2"/>
+    <path d="M3 2l1 5 5 4 5-4 1-5M3 20l1-5 5-4 5 4 1 5" fill="none" stroke="#ffcc84" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M4 19l5-4 5 4Z" fill="#ffcc84"/>
+  </g>
+  <path d="M0 0v23l6.1-5.9 4.1 7.9 4.4-2.3-4.2-7.5H19Z" fill="#86d5fa" transform="translate(22.5 16) scale(0.76)"/>
+</svg>

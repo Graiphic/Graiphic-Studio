@@ -82,7 +82,7 @@ Provider identity is retained from Studio. Executability must be established by 
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Examiner la pile des appels](../../examples/structures.call_chain.worked.md) — Compter les documents présents dans la pile lorsque le programme est lancé. (`persistence`, `studio-draft`).
+- [Edit only — Inspect the call stack](../../examples/structures.call_chain.worked.md) — Locate the output that counts the documents in the call stack. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

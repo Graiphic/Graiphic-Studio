@@ -7,7 +7,7 @@ With x = 65538, Run displays hi = 1, lo = 2.
 
 ## What this example demonstrates
 
-With x = 65538, Run displays hi = 1, lo = 2.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
+Multiply the input by itself and compare the square with the indicator.
 
 ## What this example demonstrates
 
-Square possède une seule entrée canonique in (anciens alias a/value conservés). Avec 3, la sortie result vaut 9. Ce n'est pas la fenêtre math.gating.square.
-Entrées : in (u64) = 3.
-Résultats attendus : result (u64) = 9.
+Run the example with the saved inputs.
+Check output-result = 9
 
 ## Open the actual document
 

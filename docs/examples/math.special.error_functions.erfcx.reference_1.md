@@ -7,9 +7,8 @@ Evaluates erfcx(q)=exp(q*q)*erfc(q) with a dedicated stable algorithm, avoiding 
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = -2.0.
-Résultats attendus : result (f64) = 0.25539567631050575.
+Run the example with the saved inputs.
+Check output-result = 0.25539567631050575
 
 ## Open the actual document
 

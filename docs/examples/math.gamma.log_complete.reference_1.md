@@ -7,9 +7,8 @@ Natural logGamma(abs(x)) for required finite x!=0, directly evaluated.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 0.1.
-Résultats attendus : value (f64) = 2.252712651734206.
+Run the example with the saved inputs.
+Check output-value = 2.252712651734206
 
 ## Open the actual document
 

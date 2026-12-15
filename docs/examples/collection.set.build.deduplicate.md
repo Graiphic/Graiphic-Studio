@@ -7,7 +7,8 @@ A Set stores each exact element once. The logical Build rows 3, 1, 3, 2 produce 
 
 ## What this example demonstrates
 
-A Set stores each exact element once. The logical Build rows 3, 1, 3, 2 produce the ordered set 1, 2, 3.
+Run the example with the saved inputs.
+Check result = {"elements":\[1,2,3\]}
 
 ## Open the actual document
 

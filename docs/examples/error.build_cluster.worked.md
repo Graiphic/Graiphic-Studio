@@ -7,7 +7,8 @@ Start with an incoming error 17 from Input sensor, then request creation of erro
 
 ## What this example demonstrates
 
-Start with an incoming error 17 from Input sensor, then request creation of error 42. The original error passes through intact.
+Run the example with the saved inputs.
+Check error_out = {"code":17,"source":"Input sensor","status":true}
 
 ## Open the actual document
 

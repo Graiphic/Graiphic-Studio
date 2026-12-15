@@ -7,7 +7,7 @@ With x = \[1, 2, 3, 4, 5\], mean0 = 0.0, alpha = 0.1, Run displays reject = true
 
 ## What this example demonstrates
 
-With x = \[1, 2, 3, 4, 5\], mean0 = 0.0, alpha = 0.1, Run displays reject = true, p_value = 0.0625, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

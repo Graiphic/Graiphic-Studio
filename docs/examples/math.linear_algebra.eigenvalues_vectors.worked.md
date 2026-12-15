@@ -7,7 +7,8 @@ For the one-by-one matrix \[3\] the unique eigenvalue is 3. Inspect the complex-
 
 ## What this example demonstrates
 
-For the one-by-one matrix \[3\] the unique eigenvalue is 3. Inspect the complex-valued eigenvalue array.
+Run the example with the saved inputs.
+Check eigenvalues = \[{"imaginary":0,"real":3}\]
 
 ## Open the actual document
 

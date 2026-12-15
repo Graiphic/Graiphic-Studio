@@ -7,7 +7,7 @@ With array = \[-3, 1, -1, 5\], index = 1, subset = -3, Run displays result = \[-
 
 ## What this example demonstrates
 
-With array = \[-3, 1, -1, 5\], index = 1, subset = -3, Run displays result = \[-3, -3, 1, -1, 5\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

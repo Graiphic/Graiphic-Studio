@@ -7,7 +7,7 @@ With p = \[2, -3, 1\], start = 3, end = 1, Run displays error = -9603.
 
 ## What this example demonstrates
 
-With p = \[2, -3, 1\], start = 3, end = 1, Run displays error = -9603.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

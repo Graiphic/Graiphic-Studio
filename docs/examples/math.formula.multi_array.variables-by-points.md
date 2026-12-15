@@ -7,7 +7,8 @@ The FROG profile stores one row per variable and one column per point. 10*a+b ov
 
 ## What this example demonstrates
 
-The FROG profile stores one row per variable and one column per point. 10*a+b over rows \[1,2,3\] and \[4,5,6\] gives \[14,25,36\].
+Run the example with the saved inputs.
+Check output-y_values = \[14,25,36\]
 
 ## Open the actual document
 

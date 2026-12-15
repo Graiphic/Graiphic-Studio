@@ -108,8 +108,8 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Rendezvous : seuil par défaut et variation nulle](../../../examples/sync.rendezvous.defaults.md) — Rendezvous : seuil par défaut et variation nulle (`execution`, `studio-draft`).
-- [Rendezvous : erreur standard et exception de destruction](../../../examples/sync.rendezvous.upstream_error.md) — Rendezvous : erreur standard et exception de destruction (`execution`, `studio-draft`).
+- [Default rendezvous threshold](../../../examples/sync.rendezvous.defaults.md) — One participant times out. A change of zero leaves the threshold at two. (`execution`, `studio-draft`).
+- [Destroy a rendezvous after an error](../../../examples/sync.rendezvous.upstream_error.md) — Error 77 prevents waiting and resizing. Destroy still releases the resource. (`execution`, `studio-draft`).
 
 ## Identity and references
 

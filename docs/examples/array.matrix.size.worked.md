@@ -7,7 +7,7 @@ With matrix = 2 x 3 array, Run displays rows = 2, columns = 3.
 
 ## What this example demonstrates
 
-With matrix = 2 x 3 array, Run displays rows = 2, columns = 3.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

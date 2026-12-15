@@ -22,6 +22,7 @@ This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
+| [Coerce To Type](conversion/coerce_to_type.md) | Converts the numeric value to the representation of the wired type model. |
 | [To I8](conversion/to_i8.md) | Converts the input to an 8-bit signed integer. |
 | [To I16](conversion/to_i16.md) | Converts the input to a 16-bit signed integer. |
 | [To I32](conversion/to_i32.md) | Converts the input to a 32-bit signed integer. |

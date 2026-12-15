@@ -7,7 +7,8 @@ A real diagonal matrix is already in Schur form. Inspect the factor and the orth
 
 ## What this example demonstrates
 
-A real diagonal matrix is already in Schur form. Inspect the factor and the orthogonal basis.
+Run the example with the saved inputs.
+Check result = {"elements":\[2,0,0,3\],"shape":\[2,2\]}
 
 ## Open the actual document
 

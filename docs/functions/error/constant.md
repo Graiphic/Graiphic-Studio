@@ -101,11 +101,11 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Search And Replace String — incoming-error](../../examples/string.search-replace.incoming-error.md) — The existing UTF-8 literal-search target reports replacement count and the offset in the resulting String. Omitted replacement deletes a match. This version rejects empty searches and invalid UTF-8 offsets with ordinary error 1; Unicode case-folding is an explicit unavailable-provider diagnostic. (`execution`, `studio-draft`).
-- [Retain First Error : une erreur prime sur un warning](../../examples/error.retain_first.error_before_warning.md) — Retain First Error : une erreur prime sur un warning (`execution`, `studio-draft`).
-- [Clear Error : réinitialiser les trois champs du cluster](../../examples/error.clear.complete_record.md) — Clear Error : réinitialiser les trois champs du cluster (`execution`, `studio-draft`).
-- [Retain First : conserver le premier avertissement en l'absence d'erreur](../../examples/error.retain_first.warning_priority.md) — Retain First : conserver le premier avertissement en l'absence d'erreur (`execution`, `studio-draft`).
-- [Display Error : inspecter un record sans erreur](../../examples/error.display.clean_record.md) — Display Error : inspecter un record sans erreur (`execution`, `studio-draft`).
+- [Search And Replace String — incoming-error](../../examples/string.search-replace.incoming-error.md) — Check the replacement count and the byte offset in the result. A missing replacement deletes the match. (`execution`, `studio-draft`).
+- [Prefer an error to a warning](../../examples/error.retain_first.error_before_warning.md) — Error 77 takes precedence over the earlier warning 41. (`execution`, `studio-draft`).
+- [Clear all three error fields](../../examples/error.clear.complete_record.md) — Check the status, code and source after clearing the error cluster. (`execution`, `studio-draft`).
+- [Keep the first warning](../../examples/error.retain_first.warning_priority.md) — With no errors present, the first warning should reach the output. (`execution`, `studio-draft`).
+- [Inspect a clear error cluster](../../examples/error.display.clean_record.md) — Check the display path when the incoming record contains no error. (`execution`, `studio-draft`).
 
 ## Identity and references
 

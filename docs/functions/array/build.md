@@ -115,9 +115,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Notifier : Multiple retourne les notifications disponibles](../../examples/sync.notifier.multiple_available.md) — Notifier : Multiple retourne les notifications disponibles (`execution`, `studio-draft`).
-- [Notifier : Multiple History conserve les identités de source](../../examples/sync.notifier.multiple_history_available.md) — Notifier : Multiple History conserve les identités de source (`execution`, `studio-draft`).
-- [Notifier History : revenir à A sans relire son ancien signal](../../examples/sync.notifier.history_a_b_a.md) — Notifier History : revenir à A sans relire son ancien signal (`execution`, `studio-draft`).
+- [Wait for multiple notifications](../../examples/sync.notifier.multiple_available.md) — A and B send 10 and 20. The list includes A twice. Check the returned sources. (`execution`, `studio-draft`).
+- [Keep source identities in notification history](../../examples/sync.notifier.multiple_history_available.md) — Compare the returned references with the input order A, B, A. (`execution`, `studio-draft`).
+- [Avoid replaying an old notification](../../examples/sync.notifier.history_a_b_a.md) — Visit A, B and A again. The last wait must skip the signal already observed. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -7,7 +7,8 @@ Map extrema compare keys rather than values. The empty Map yields the intrinsic 
 
 ## What this example demonstrates
 
-Map extrema compare keys rather than values. The empty Map yields the intrinsic default of its exact key type.
+Run the example with the saved inputs.
+Check maximum = "", minimum = ""
 
 ## Open the actual document
 

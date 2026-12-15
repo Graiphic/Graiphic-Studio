@@ -7,9 +7,8 @@ Explicit Regularized Incomplete instance: P(shape=x,limit=a), x&gt;0 and a&gt;=0
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 0.1; a (f64) = 0.1.
-Résultats attendus : value (f64) = 0.8275517595858506.
+Run the example with the saved inputs.
+Check output-value = 0.8275517595858506
 
 ## Open the actual document
 

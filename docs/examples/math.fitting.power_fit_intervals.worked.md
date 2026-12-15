@@ -7,7 +7,8 @@ Inspect the confidence bounds when the sample follows the supplied power model e
 
 ## What this example demonstrates
 
-Inspect the confidence bounds when the sample follows the supplied power model exactly. The zero residual makes both bounds coincide with its fitted values.
+Run the example with the saved inputs.
+Check lower_bound = \[3,12,27,48,75,108\], upper_bound = \[3,12,27,48,75,108\]
 
 ## Open the actual document
 

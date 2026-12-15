@@ -105,7 +105,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Pi / 2 — value and persistence](../../../examples/numeric.other_constants.pi_over_two.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio. (`execution`, `studio-draft`).
+- [Pi / 2 — value and persistence](../../../examples/numeric.other_constants.pi_over_two.value_and_persistence.md) — Read the constant as a double and check its stored precision. (`execution`, `studio-draft`).
 
 ## Identity and references
 

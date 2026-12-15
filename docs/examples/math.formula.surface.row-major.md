@@ -7,7 +7,8 @@ For 100*x1+x2, rows follow x2 and columns follow x1 in the explicit FROG v1 layo
 
 ## What this example demonstrates
 
-For 100*x1+x2, rows follow x2 and columns follow x1 in the explicit FROG v1 layout. The output is a rank-two Array, distinct from a Matrix.
+Run the example with the saved inputs.
+Check output-x1_values = \[0,1,2\], output-x2_values = \[10,20,30\], output-error = 0
 
 ## Open the actual document
 

@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-The incoming Cluster fixes its field order and types. Only the wired first field is replaced; the String and Boolean values remain unchanged.
+The incoming Cluster fixes its field order and types. Only the wired first field is replaced. The String and Boolean values remain unchanged.
 
 ## What this example demonstrates
 
-The incoming Cluster fixes its field order and types. Only the wired first field is replaced; the String and Boolean values remain unchanged.
+Run the example with the saved inputs.
+Check number = -7, text = "FROG", flag = true
 
 ## Open the actual document
 

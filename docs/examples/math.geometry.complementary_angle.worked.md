@@ -7,7 +7,7 @@ With angle_units = 2, angle_range = 1, angle = 30, Run displays angle_out = 60, 
 
 ## What this example demonstrates
 
-With angle_units = 2, angle_range = 1, angle = 30, Run displays angle_out = 60, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

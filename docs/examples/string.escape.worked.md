@@ -7,7 +7,7 @@ With value = "A+B", escapes = 2 array, Run displays result = "1+22".
 
 ## What this example demonstrates
 
-With value = "A+B", escapes = 2 array, Run displays result = "1+22".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

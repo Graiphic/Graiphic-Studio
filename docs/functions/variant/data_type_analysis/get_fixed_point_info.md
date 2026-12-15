@@ -108,7 +108,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Présenter un DBL à l’inspection de virgule fixe](../../../examples/variant.data_type_analysis.get_fixed_point_info.worked.md) — Examiner la donnée typée et son diagnostic. (`execution`, `studio-draft`).
+- [Inspect a double as fixed-point data](../../../examples/variant.data_type_analysis.get_fixed_point_info.worked.md) — Check the diagnostic when the input is a double. (`execution`, `studio-draft`).
 
 ## Identity and references
 

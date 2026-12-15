@@ -76,9 +76,9 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Inspecter une clé](../../../examples/connectivity.registry.query_key_info.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
-- [Édition uniquement — Énumérer les sous-clés](../../../examples/connectivity.registry.enum_keys.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
-- [Édition uniquement — Énumérer les valeurs](../../../examples/connectivity.registry.enum_values_simple.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
+- [Edit only — Inspect a registry key](../../../examples/connectivity.registry.query_key_info.editable.md) — Find the sample key path and trace its reference to Close Key. (`persistence`, `studio-draft`).
+- [Edit only — List registry subkeys](../../../examples/connectivity.registry.enum_keys.editable.md) — Follow the key reference to the list of child names. (`persistence`, `studio-draft`).
+- [Edit only — List registry values](../../../examples/connectivity.registry.enum_values_simple.editable.md) — Locate the names associated with the selected key. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

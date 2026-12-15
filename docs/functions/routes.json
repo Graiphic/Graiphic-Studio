@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "base_url": "https://graiphic.github.io/Graiphic-Studio/",
-  "source_snapshot_sha256": "e812b4fe88f7661f554fb88001bada76eee68d1bc3670ab299776733fde100e6",
+  "source_snapshot_sha256": "43e2928cfd244b5bcef29bb60c933491a1ea373d3b9a09e4e1cabb5a33b26d8a",
   "routes": [
     {
       "catalog_id": "application_control.close_reference",
@@ -214,6 +214,33 @@
         "array.interpolate_1d",
         "frog.studio.array.interpolate_1d",
         "function.array.interpolate_1d"
+      ]
+    },
+    {
+      "catalog_id": "array.labview_remove_duplicates_1d",
+      "route": "docs/functions/array/labview_remove_duplicates_1d.md",
+      "keys": [
+        "array.labview_remove_duplicates_1d",
+        "frog.studio.array.labview_remove_duplicates_1d",
+        "function.array.labview_remove_duplicates_1d"
+      ]
+    },
+    {
+      "catalog_id": "array.labview_shuffle",
+      "route": "docs/functions/array/labview_shuffle.md",
+      "keys": [
+        "array.labview_shuffle",
+        "frog.studio.array.labview_shuffle",
+        "function.array.labview_shuffle"
+      ]
+    },
+    {
+      "catalog_id": "array.labview_sort_2d",
+      "route": "docs/functions/array/labview_sort_2d.md",
+      "keys": [
+        "array.labview_sort_2d",
+        "frog.studio.array.labview_sort_2d",
+        "function.array.labview_sort_2d"
       ]
     },
     {
@@ -583,6 +610,2216 @@
         "array.subset",
         "frog.studio.array.subset",
         "function.array.subset"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.abs",
+      "route": "docs/functions/array/tensor/abs.md",
+      "keys": [
+        "array.tensor.abs",
+        "frog.core.tensor.abs.v1",
+        "frog.studio.array.tensor.abs",
+        "function.array.tensor.abs"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.acos",
+      "route": "docs/functions/array/tensor/acos.md",
+      "keys": [
+        "array.tensor.acos",
+        "frog.core.tensor.acos.v1",
+        "frog.studio.array.tensor.acos",
+        "function.array.tensor.acos"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.acosh",
+      "route": "docs/functions/array/tensor/acosh.md",
+      "keys": [
+        "array.tensor.acosh",
+        "frog.core.tensor.acosh.v1",
+        "frog.studio.array.tensor.acosh",
+        "function.array.tensor.acosh"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.affine-grid",
+      "route": "docs/functions/array/tensor/affine-grid.md",
+      "keys": [
+        "array.tensor.affine-grid",
+        "frog.core.tensor.affine-grid.v1",
+        "frog.studio.array.tensor.affine-grid",
+        "function.array.tensor.affine-grid"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.arg-max",
+      "route": "docs/functions/array/tensor/arg-max.md",
+      "keys": [
+        "array.tensor.arg-max",
+        "frog.core.tensor.arg-max.v1",
+        "frog.studio.array.tensor.arg-max",
+        "function.array.tensor.arg-max"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.arg-min",
+      "route": "docs/functions/array/tensor/arg-min.md",
+      "keys": [
+        "array.tensor.arg-min",
+        "frog.core.tensor.arg-min.v1",
+        "frog.studio.array.tensor.arg-min",
+        "function.array.tensor.arg-min"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.asin",
+      "route": "docs/functions/array/tensor/asin.md",
+      "keys": [
+        "array.tensor.asin",
+        "frog.core.tensor.asin.v1",
+        "frog.studio.array.tensor.asin",
+        "function.array.tensor.asin"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.asinh",
+      "route": "docs/functions/array/tensor/asinh.md",
+      "keys": [
+        "array.tensor.asinh",
+        "frog.core.tensor.asinh.v1",
+        "frog.studio.array.tensor.asinh",
+        "function.array.tensor.asinh"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.atan",
+      "route": "docs/functions/array/tensor/atan.md",
+      "keys": [
+        "array.tensor.atan",
+        "frog.core.tensor.atan.v1",
+        "frog.studio.array.tensor.atan",
+        "function.array.tensor.atan"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.atanh",
+      "route": "docs/functions/array/tensor/atanh.md",
+      "keys": [
+        "array.tensor.atanh",
+        "frog.core.tensor.atanh.v1",
+        "frog.studio.array.tensor.atanh",
+        "function.array.tensor.atanh"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.attention",
+      "route": "docs/functions/array/tensor/attention.md",
+      "keys": [
+        "array.tensor.attention",
+        "frog.core.tensor.attention.v1",
+        "frog.studio.array.tensor.attention",
+        "function.array.tensor.attention"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.average-pool",
+      "route": "docs/functions/array/tensor/average-pool.md",
+      "keys": [
+        "array.tensor.average-pool",
+        "frog.core.tensor.average-pool.v1",
+        "frog.studio.array.tensor.average-pool",
+        "function.array.tensor.average-pool"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.batch-normalization",
+      "route": "docs/functions/array/tensor/batch-normalization.md",
+      "keys": [
+        "array.tensor.batch-normalization",
+        "frog.core.tensor.batch-normalization.v1",
+        "frog.studio.array.tensor.batch-normalization",
+        "function.array.tensor.batch-normalization"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.bernoulli",
+      "route": "docs/functions/array/tensor/bernoulli.md",
+      "keys": [
+        "array.tensor.bernoulli",
+        "frog.core.tensor.bernoulli.v1",
+        "frog.studio.array.tensor.bernoulli",
+        "function.array.tensor.bernoulli"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.bit-cast",
+      "route": "docs/functions/array/tensor/bit-cast.md",
+      "keys": [
+        "array.tensor.bit-cast",
+        "frog.core.tensor.bit-cast.v1",
+        "frog.studio.array.tensor.bit-cast",
+        "function.array.tensor.bit-cast"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.bit-shift",
+      "route": "docs/functions/array/tensor/bit-shift.md",
+      "keys": [
+        "array.tensor.bit-shift",
+        "frog.core.tensor.bit-shift.v1",
+        "frog.studio.array.tensor.bit-shift",
+        "function.array.tensor.bit-shift"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.bitwise-and",
+      "route": "docs/functions/array/tensor/bitwise-and.md",
+      "keys": [
+        "array.tensor.bitwise-and",
+        "frog.core.tensor.bitwise-and.v1",
+        "frog.studio.array.tensor.bitwise-and",
+        "function.array.tensor.bitwise-and"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.bitwise-not",
+      "route": "docs/functions/array/tensor/bitwise-not.md",
+      "keys": [
+        "array.tensor.bitwise-not",
+        "frog.core.tensor.bitwise-not.v1",
+        "frog.studio.array.tensor.bitwise-not",
+        "function.array.tensor.bitwise-not"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.bitwise-or",
+      "route": "docs/functions/array/tensor/bitwise-or.md",
+      "keys": [
+        "array.tensor.bitwise-or",
+        "frog.core.tensor.bitwise-or.v1",
+        "frog.studio.array.tensor.bitwise-or",
+        "function.array.tensor.bitwise-or"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.bitwise-xor",
+      "route": "docs/functions/array/tensor/bitwise-xor.md",
+      "keys": [
+        "array.tensor.bitwise-xor",
+        "frog.core.tensor.bitwise-xor.v1",
+        "frog.studio.array.tensor.bitwise-xor",
+        "function.array.tensor.bitwise-xor"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.blackman-window",
+      "route": "docs/functions/array/tensor/blackman-window.md",
+      "keys": [
+        "array.tensor.blackman-window",
+        "frog.core.tensor.blackman-window.v1",
+        "frog.studio.array.tensor.blackman-window",
+        "function.array.tensor.blackman-window"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.cast",
+      "route": "docs/functions/array/tensor/cast.md",
+      "keys": [
+        "array.tensor.cast",
+        "frog.core.tensor.cast.v1",
+        "frog.studio.array.tensor.cast",
+        "function.array.tensor.cast"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.cast-like",
+      "route": "docs/functions/array/tensor/cast-like.md",
+      "keys": [
+        "array.tensor.cast-like",
+        "frog.core.tensor.cast-like.v1",
+        "frog.studio.array.tensor.cast-like",
+        "function.array.tensor.cast-like"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.causal-conv-with-state",
+      "route": "docs/functions/array/tensor/causal-conv-with-state.md",
+      "keys": [
+        "array.tensor.causal-conv-with-state",
+        "frog.core.tensor.causal-conv-with-state.v1",
+        "frog.studio.array.tensor.causal-conv-with-state",
+        "function.array.tensor.causal-conv-with-state"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ceil",
+      "route": "docs/functions/array/tensor/ceil.md",
+      "keys": [
+        "array.tensor.ceil",
+        "frog.core.tensor.ceil.v1",
+        "frog.studio.array.tensor.ceil",
+        "function.array.tensor.ceil"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.celu",
+      "route": "docs/functions/array/tensor/celu.md",
+      "keys": [
+        "array.tensor.celu",
+        "frog.core.tensor.celu.v1",
+        "frog.studio.array.tensor.celu",
+        "function.array.tensor.celu"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.center-crop-pad",
+      "route": "docs/functions/array/tensor/center-crop-pad.md",
+      "keys": [
+        "array.tensor.center-crop-pad",
+        "frog.core.tensor.center-crop-pad.v1",
+        "frog.studio.array.tensor.center-crop-pad",
+        "function.array.tensor.center-crop-pad"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.clip",
+      "route": "docs/functions/array/tensor/clip.md",
+      "keys": [
+        "array.tensor.clip",
+        "frog.core.tensor.clip.v1",
+        "frog.studio.array.tensor.clip",
+        "function.array.tensor.clip"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.col2im",
+      "route": "docs/functions/array/tensor/col2im.md",
+      "keys": [
+        "array.tensor.col2im",
+        "frog.core.tensor.col2im.v1",
+        "frog.studio.array.tensor.col2im",
+        "function.array.tensor.col2im"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.compress",
+      "route": "docs/functions/array/tensor/compress.md",
+      "keys": [
+        "array.tensor.compress",
+        "frog.core.tensor.compress.v1",
+        "frog.studio.array.tensor.compress",
+        "function.array.tensor.compress"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.concat",
+      "route": "docs/functions/array/tensor/concat.md",
+      "keys": [
+        "array.tensor.concat",
+        "frog.core.tensor.concat.v1",
+        "frog.studio.array.tensor.concat",
+        "function.array.tensor.concat"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.constant-of-shape",
+      "route": "docs/functions/array/tensor/constant-of-shape.md",
+      "keys": [
+        "array.tensor.constant-of-shape",
+        "frog.core.tensor.constant-of-shape.v1",
+        "frog.studio.array.tensor.constant-of-shape",
+        "function.array.tensor.constant-of-shape"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.conv",
+      "route": "docs/functions/array/tensor/conv.md",
+      "keys": [
+        "array.tensor.conv",
+        "frog.core.tensor.conv.v1",
+        "frog.studio.array.tensor.conv",
+        "function.array.tensor.conv"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.conv-integer",
+      "route": "docs/functions/array/tensor/conv-integer.md",
+      "keys": [
+        "array.tensor.conv-integer",
+        "frog.core.tensor.conv-integer.v1",
+        "frog.studio.array.tensor.conv-integer",
+        "function.array.tensor.conv-integer"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.conv-transpose",
+      "route": "docs/functions/array/tensor/conv-transpose.md",
+      "keys": [
+        "array.tensor.conv-transpose",
+        "frog.core.tensor.conv-transpose.v1",
+        "frog.studio.array.tensor.conv-transpose",
+        "function.array.tensor.conv-transpose"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.cos",
+      "route": "docs/functions/array/tensor/cos.md",
+      "keys": [
+        "array.tensor.cos",
+        "frog.core.tensor.cos.v1",
+        "frog.studio.array.tensor.cos",
+        "function.array.tensor.cos"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.cosh",
+      "route": "docs/functions/array/tensor/cosh.md",
+      "keys": [
+        "array.tensor.cosh",
+        "frog.core.tensor.cosh.v1",
+        "frog.studio.array.tensor.cosh",
+        "function.array.tensor.cosh"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.cum-prod",
+      "route": "docs/functions/array/tensor/cum-prod.md",
+      "keys": [
+        "array.tensor.cum-prod",
+        "frog.core.tensor.cum-prod.v1",
+        "frog.studio.array.tensor.cum-prod",
+        "function.array.tensor.cum-prod"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.cum-sum",
+      "route": "docs/functions/array/tensor/cum-sum.md",
+      "keys": [
+        "array.tensor.cum-sum",
+        "frog.core.tensor.cum-sum.v1",
+        "frog.studio.array.tensor.cum-sum",
+        "function.array.tensor.cum-sum"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.deform-conv",
+      "route": "docs/functions/array/tensor/deform-conv.md",
+      "keys": [
+        "array.tensor.deform-conv",
+        "frog.core.tensor.deform-conv.v1",
+        "frog.studio.array.tensor.deform-conv",
+        "function.array.tensor.deform-conv"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.depth-to-space",
+      "route": "docs/functions/array/tensor/depth-to-space.md",
+      "keys": [
+        "array.tensor.depth-to-space",
+        "frog.core.tensor.depth-to-space.v1",
+        "frog.studio.array.tensor.depth-to-space",
+        "function.array.tensor.depth-to-space"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.dequantize-linear",
+      "route": "docs/functions/array/tensor/dequantize-linear.md",
+      "keys": [
+        "array.tensor.dequantize-linear",
+        "frog.core.tensor.dequantize-linear.v1",
+        "frog.studio.array.tensor.dequantize-linear",
+        "function.array.tensor.dequantize-linear"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.dequantize-packed",
+      "route": "docs/functions/array/tensor/dequantize-packed.md",
+      "keys": [
+        "array.tensor.dequantize-packed",
+        "frog.core.tensor.dequantize-packed.v1",
+        "frog.studio.array.tensor.dequantize-packed",
+        "function.array.tensor.dequantize-packed"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.det",
+      "route": "docs/functions/array/tensor/det.md",
+      "keys": [
+        "array.tensor.det",
+        "frog.core.tensor.det.v1",
+        "frog.studio.array.tensor.det",
+        "function.array.tensor.det"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.dft",
+      "route": "docs/functions/array/tensor/dft.md",
+      "keys": [
+        "array.tensor.dft",
+        "frog.core.tensor.dft.v1",
+        "frog.studio.array.tensor.dft",
+        "function.array.tensor.dft"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.div",
+      "route": "docs/functions/array/tensor/div.md",
+      "keys": [
+        "array.tensor.div",
+        "frog.core.tensor.div.v1",
+        "frog.studio.array.tensor.div",
+        "function.array.tensor.div"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.dropout",
+      "route": "docs/functions/array/tensor/dropout.md",
+      "keys": [
+        "array.tensor.dropout",
+        "frog.core.tensor.dropout.v1",
+        "frog.studio.array.tensor.dropout",
+        "function.array.tensor.dropout"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.dynamic-quantize-linear",
+      "route": "docs/functions/array/tensor/dynamic-quantize-linear.md",
+      "keys": [
+        "array.tensor.dynamic-quantize-linear",
+        "frog.core.tensor.dynamic-quantize-linear.v1",
+        "frog.studio.array.tensor.dynamic-quantize-linear",
+        "function.array.tensor.dynamic-quantize-linear"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.einsum",
+      "route": "docs/functions/array/tensor/einsum.md",
+      "keys": [
+        "array.tensor.einsum",
+        "frog.core.tensor.einsum.v1",
+        "frog.studio.array.tensor.einsum",
+        "function.array.tensor.einsum"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.elu",
+      "route": "docs/functions/array/tensor/elu.md",
+      "keys": [
+        "array.tensor.elu",
+        "frog.core.tensor.elu.v1",
+        "frog.studio.array.tensor.elu",
+        "function.array.tensor.elu"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.equal",
+      "route": "docs/functions/array/tensor/equal.md",
+      "keys": [
+        "array.tensor.equal",
+        "frog.core.tensor.equal.v1",
+        "frog.studio.array.tensor.equal",
+        "function.array.tensor.equal"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.erf",
+      "route": "docs/functions/array/tensor/erf.md",
+      "keys": [
+        "array.tensor.erf",
+        "frog.core.tensor.erf.v1",
+        "frog.studio.array.tensor.erf",
+        "function.array.tensor.erf"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.exp",
+      "route": "docs/functions/array/tensor/exp.md",
+      "keys": [
+        "array.tensor.exp",
+        "frog.core.tensor.exp.v1",
+        "frog.studio.array.tensor.exp",
+        "function.array.tensor.exp"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.expand",
+      "route": "docs/functions/array/tensor/expand.md",
+      "keys": [
+        "array.tensor.expand",
+        "frog.core.tensor.expand.v1",
+        "frog.studio.array.tensor.expand",
+        "function.array.tensor.expand"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.expm1",
+      "route": "docs/functions/array/tensor/expm1.md",
+      "keys": [
+        "array.tensor.expm1",
+        "frog.core.tensor.expm1.v1",
+        "frog.studio.array.tensor.expm1",
+        "function.array.tensor.expm1"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.eye-like",
+      "route": "docs/functions/array/tensor/eye-like.md",
+      "keys": [
+        "array.tensor.eye-like",
+        "frog.core.tensor.eye-like.v1",
+        "frog.studio.array.tensor.eye-like",
+        "function.array.tensor.eye-like"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.flatten",
+      "route": "docs/functions/array/tensor/flatten.md",
+      "keys": [
+        "array.tensor.flatten",
+        "frog.core.tensor.flatten.v1",
+        "frog.studio.array.tensor.flatten",
+        "function.array.tensor.flatten"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.floor",
+      "route": "docs/functions/array/tensor/floor.md",
+      "keys": [
+        "array.tensor.floor",
+        "frog.core.tensor.floor.v1",
+        "frog.studio.array.tensor.floor",
+        "function.array.tensor.floor"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.gather",
+      "route": "docs/functions/array/tensor/gather.md",
+      "keys": [
+        "array.tensor.gather",
+        "frog.core.tensor.gather.v1",
+        "frog.studio.array.tensor.gather",
+        "function.array.tensor.gather"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.gather-elements",
+      "route": "docs/functions/array/tensor/gather-elements.md",
+      "keys": [
+        "array.tensor.gather-elements",
+        "frog.core.tensor.gather-elements.v1",
+        "frog.studio.array.tensor.gather-elements",
+        "function.array.tensor.gather-elements"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.gather-nd",
+      "route": "docs/functions/array/tensor/gather-nd.md",
+      "keys": [
+        "array.tensor.gather-nd",
+        "frog.core.tensor.gather-nd.v1",
+        "frog.studio.array.tensor.gather-nd",
+        "function.array.tensor.gather-nd"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.geglu",
+      "route": "docs/functions/array/tensor/geglu.md",
+      "keys": [
+        "array.tensor.geglu",
+        "frog.core.tensor.geglu.v1",
+        "frog.studio.array.tensor.geglu",
+        "function.array.tensor.geglu"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.gelu",
+      "route": "docs/functions/array/tensor/gelu.md",
+      "keys": [
+        "array.tensor.gelu",
+        "frog.core.tensor.gelu.v1",
+        "frog.studio.array.tensor.gelu",
+        "function.array.tensor.gelu"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.gemm",
+      "route": "docs/functions/array/tensor/gemm.md",
+      "keys": [
+        "array.tensor.gemm",
+        "frog.core.tensor.gemm.v1",
+        "frog.studio.array.tensor.gemm",
+        "function.array.tensor.gemm"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.global-average-pool",
+      "route": "docs/functions/array/tensor/global-average-pool.md",
+      "keys": [
+        "array.tensor.global-average-pool",
+        "frog.core.tensor.global-average-pool.v1",
+        "frog.studio.array.tensor.global-average-pool",
+        "function.array.tensor.global-average-pool"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.global-lp-pool",
+      "route": "docs/functions/array/tensor/global-lp-pool.md",
+      "keys": [
+        "array.tensor.global-lp-pool",
+        "frog.core.tensor.global-lp-pool.v1",
+        "frog.studio.array.tensor.global-lp-pool",
+        "function.array.tensor.global-lp-pool"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.global-max-pool",
+      "route": "docs/functions/array/tensor/global-max-pool.md",
+      "keys": [
+        "array.tensor.global-max-pool",
+        "frog.core.tensor.global-max-pool.v1",
+        "frog.studio.array.tensor.global-max-pool",
+        "function.array.tensor.global-max-pool"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.greater",
+      "route": "docs/functions/array/tensor/greater.md",
+      "keys": [
+        "array.tensor.greater",
+        "frog.core.tensor.greater.v1",
+        "frog.studio.array.tensor.greater",
+        "function.array.tensor.greater"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.greater-or-equal",
+      "route": "docs/functions/array/tensor/greater-or-equal.md",
+      "keys": [
+        "array.tensor.greater-or-equal",
+        "frog.core.tensor.greater-or-equal.v1",
+        "frog.studio.array.tensor.greater-or-equal",
+        "function.array.tensor.greater-or-equal"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.grid-sample",
+      "route": "docs/functions/array/tensor/grid-sample.md",
+      "keys": [
+        "array.tensor.grid-sample",
+        "frog.core.tensor.grid-sample.v1",
+        "frog.studio.array.tensor.grid-sample",
+        "function.array.tensor.grid-sample"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.group-normalization",
+      "route": "docs/functions/array/tensor/group-normalization.md",
+      "keys": [
+        "array.tensor.group-normalization",
+        "frog.core.tensor.group-normalization.v1",
+        "frog.studio.array.tensor.group-normalization",
+        "function.array.tensor.group-normalization"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.grouped-mat-mul",
+      "route": "docs/functions/array/tensor/grouped-mat-mul.md",
+      "keys": [
+        "array.tensor.grouped-mat-mul",
+        "frog.core.tensor.grouped-mat-mul.v1",
+        "frog.studio.array.tensor.grouped-mat-mul",
+        "function.array.tensor.grouped-mat-mul"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.gru",
+      "route": "docs/functions/array/tensor/gru.md",
+      "keys": [
+        "array.tensor.gru",
+        "frog.core.tensor.gru.v1",
+        "frog.studio.array.tensor.gru",
+        "function.array.tensor.gru"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.hamming-window",
+      "route": "docs/functions/array/tensor/hamming-window.md",
+      "keys": [
+        "array.tensor.hamming-window",
+        "frog.core.tensor.hamming-window.v1",
+        "frog.studio.array.tensor.hamming-window",
+        "function.array.tensor.hamming-window"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.hann-window",
+      "route": "docs/functions/array/tensor/hann-window.md",
+      "keys": [
+        "array.tensor.hann-window",
+        "frog.core.tensor.hann-window.v1",
+        "frog.studio.array.tensor.hann-window",
+        "function.array.tensor.hann-window"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.hard-sigmoid",
+      "route": "docs/functions/array/tensor/hard-sigmoid.md",
+      "keys": [
+        "array.tensor.hard-sigmoid",
+        "frog.core.tensor.hard-sigmoid.v1",
+        "frog.studio.array.tensor.hard-sigmoid",
+        "function.array.tensor.hard-sigmoid"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.hard-swish",
+      "route": "docs/functions/array/tensor/hard-swish.md",
+      "keys": [
+        "array.tensor.hard-swish",
+        "frog.core.tensor.hard-swish.v1",
+        "frog.studio.array.tensor.hard-swish",
+        "function.array.tensor.hard-swish"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.hardmax",
+      "route": "docs/functions/array/tensor/hardmax.md",
+      "keys": [
+        "array.tensor.hardmax",
+        "frog.core.tensor.hardmax.v1",
+        "frog.studio.array.tensor.hardmax",
+        "function.array.tensor.hardmax"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.identity",
+      "route": "docs/functions/array/tensor/identity.md",
+      "keys": [
+        "array.tensor.identity",
+        "frog.core.tensor.identity.v1",
+        "frog.studio.array.tensor.identity",
+        "function.array.tensor.identity"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.image-decoder",
+      "route": "docs/functions/array/tensor/image-decoder.md",
+      "keys": [
+        "array.tensor.image-decoder",
+        "frog.core.tensor.image-decoder.v1",
+        "frog.studio.array.tensor.image-decoder",
+        "function.array.tensor.image-decoder"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.instance-normalization",
+      "route": "docs/functions/array/tensor/instance-normalization.md",
+      "keys": [
+        "array.tensor.instance-normalization",
+        "frog.core.tensor.instance-normalization.v1",
+        "frog.studio.array.tensor.instance-normalization",
+        "function.array.tensor.instance-normalization"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.is-inf",
+      "route": "docs/functions/array/tensor/is-inf.md",
+      "keys": [
+        "array.tensor.is-inf",
+        "frog.core.tensor.is-inf.v1",
+        "frog.studio.array.tensor.is-inf",
+        "function.array.tensor.is-inf"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.is-nan",
+      "route": "docs/functions/array/tensor/is-nan.md",
+      "keys": [
+        "array.tensor.is-nan",
+        "frog.core.tensor.is-nan.v1",
+        "frog.studio.array.tensor.is-nan",
+        "function.array.tensor.is-nan"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.layer-normalization",
+      "route": "docs/functions/array/tensor/layer-normalization.md",
+      "keys": [
+        "array.tensor.layer-normalization",
+        "frog.core.tensor.layer-normalization.v1",
+        "frog.studio.array.tensor.layer-normalization",
+        "function.array.tensor.layer-normalization"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.less",
+      "route": "docs/functions/array/tensor/less.md",
+      "keys": [
+        "array.tensor.less",
+        "frog.core.tensor.less.v1",
+        "frog.studio.array.tensor.less",
+        "function.array.tensor.less"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.less-or-equal",
+      "route": "docs/functions/array/tensor/less-or-equal.md",
+      "keys": [
+        "array.tensor.less-or-equal",
+        "frog.core.tensor.less-or-equal.v1",
+        "frog.studio.array.tensor.less-or-equal",
+        "function.array.tensor.less-or-equal"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.linear-attention",
+      "route": "docs/functions/array/tensor/linear-attention.md",
+      "keys": [
+        "array.tensor.linear-attention",
+        "frog.core.tensor.linear-attention.v1",
+        "frog.studio.array.tensor.linear-attention",
+        "function.array.tensor.linear-attention"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.log",
+      "route": "docs/functions/array/tensor/log.md",
+      "keys": [
+        "array.tensor.log",
+        "frog.core.tensor.log.v1",
+        "frog.studio.array.tensor.log",
+        "function.array.tensor.log"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.log-cum-sum-exp",
+      "route": "docs/functions/array/tensor/log-cum-sum-exp.md",
+      "keys": [
+        "array.tensor.log-cum-sum-exp",
+        "frog.core.tensor.log-cum-sum-exp.v1",
+        "frog.studio.array.tensor.log-cum-sum-exp",
+        "function.array.tensor.log-cum-sum-exp"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.log-softmax",
+      "route": "docs/functions/array/tensor/log-softmax.md",
+      "keys": [
+        "array.tensor.log-softmax",
+        "frog.core.tensor.log-softmax.v1",
+        "frog.studio.array.tensor.log-softmax",
+        "function.array.tensor.log-softmax"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.log1p",
+      "route": "docs/functions/array/tensor/log1p.md",
+      "keys": [
+        "array.tensor.log1p",
+        "frog.core.tensor.log1p.v1",
+        "frog.studio.array.tensor.log1p",
+        "function.array.tensor.log1p"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.logical-and",
+      "route": "docs/functions/array/tensor/logical-and.md",
+      "keys": [
+        "array.tensor.logical-and",
+        "frog.core.tensor.logical-and.v1",
+        "frog.studio.array.tensor.logical-and",
+        "function.array.tensor.logical-and"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.logical-not",
+      "route": "docs/functions/array/tensor/logical-not.md",
+      "keys": [
+        "array.tensor.logical-not",
+        "frog.core.tensor.logical-not.v1",
+        "frog.studio.array.tensor.logical-not",
+        "function.array.tensor.logical-not"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.logical-or",
+      "route": "docs/functions/array/tensor/logical-or.md",
+      "keys": [
+        "array.tensor.logical-or",
+        "frog.core.tensor.logical-or.v1",
+        "frog.studio.array.tensor.logical-or",
+        "function.array.tensor.logical-or"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.logical-xor",
+      "route": "docs/functions/array/tensor/logical-xor.md",
+      "keys": [
+        "array.tensor.logical-xor",
+        "frog.core.tensor.logical-xor.v1",
+        "frog.studio.array.tensor.logical-xor",
+        "function.array.tensor.logical-xor"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.lp-normalization",
+      "route": "docs/functions/array/tensor/lp-normalization.md",
+      "keys": [
+        "array.tensor.lp-normalization",
+        "frog.core.tensor.lp-normalization.v1",
+        "frog.studio.array.tensor.lp-normalization",
+        "function.array.tensor.lp-normalization"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.lp-pool",
+      "route": "docs/functions/array/tensor/lp-pool.md",
+      "keys": [
+        "array.tensor.lp-pool",
+        "frog.core.tensor.lp-pool.v1",
+        "frog.studio.array.tensor.lp-pool",
+        "function.array.tensor.lp-pool"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.lrn",
+      "route": "docs/functions/array/tensor/lrn.md",
+      "keys": [
+        "array.tensor.lrn",
+        "frog.core.tensor.lrn.v1",
+        "frog.studio.array.tensor.lrn",
+        "function.array.tensor.lrn"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.lstm",
+      "route": "docs/functions/array/tensor/lstm.md",
+      "keys": [
+        "array.tensor.lstm",
+        "frog.core.tensor.lstm.v1",
+        "frog.studio.array.tensor.lstm",
+        "function.array.tensor.lstm"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.matmul",
+      "route": "docs/functions/array/tensor/matmul.md",
+      "keys": [
+        "array.tensor.matmul",
+        "frog.core.tensor.matmul.v1",
+        "frog.studio.array.tensor.matmul",
+        "function.array.tensor.matmul"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.matmul-integer",
+      "route": "docs/functions/array/tensor/matmul-integer.md",
+      "keys": [
+        "array.tensor.matmul-integer",
+        "frog.core.tensor.matmul-integer.v1",
+        "frog.studio.array.tensor.matmul-integer",
+        "function.array.tensor.matmul-integer"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.max",
+      "route": "docs/functions/array/tensor/max.md",
+      "keys": [
+        "array.tensor.max",
+        "frog.core.tensor.max.v1",
+        "frog.studio.array.tensor.max",
+        "function.array.tensor.max"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.max-pool",
+      "route": "docs/functions/array/tensor/max-pool.md",
+      "keys": [
+        "array.tensor.max-pool",
+        "frog.core.tensor.max-pool.v1",
+        "frog.studio.array.tensor.max-pool",
+        "function.array.tensor.max-pool"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.max-roi-pool",
+      "route": "docs/functions/array/tensor/max-roi-pool.md",
+      "keys": [
+        "array.tensor.max-roi-pool",
+        "frog.core.tensor.max-roi-pool.v1",
+        "frog.studio.array.tensor.max-roi-pool",
+        "function.array.tensor.max-roi-pool"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.max-unpool",
+      "route": "docs/functions/array/tensor/max-unpool.md",
+      "keys": [
+        "array.tensor.max-unpool",
+        "frog.core.tensor.max-unpool.v1",
+        "frog.studio.array.tensor.max-unpool",
+        "function.array.tensor.max-unpool"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.mean",
+      "route": "docs/functions/array/tensor/mean.md",
+      "keys": [
+        "array.tensor.mean",
+        "frog.core.tensor.mean.v1",
+        "frog.studio.array.tensor.mean",
+        "function.array.tensor.mean"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.mean-variance-normalization",
+      "route": "docs/functions/array/tensor/mean-variance-normalization.md",
+      "keys": [
+        "array.tensor.mean-variance-normalization",
+        "frog.core.tensor.mean-variance-normalization.v1",
+        "frog.studio.array.tensor.mean-variance-normalization",
+        "function.array.tensor.mean-variance-normalization"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.mel-weight-matrix",
+      "route": "docs/functions/array/tensor/mel-weight-matrix.md",
+      "keys": [
+        "array.tensor.mel-weight-matrix",
+        "frog.core.tensor.mel-weight-matrix.v1",
+        "frog.studio.array.tensor.mel-weight-matrix",
+        "function.array.tensor.mel-weight-matrix"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.min",
+      "route": "docs/functions/array/tensor/min.md",
+      "keys": [
+        "array.tensor.min",
+        "frog.core.tensor.min.v1",
+        "frog.studio.array.tensor.min",
+        "function.array.tensor.min"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.mish",
+      "route": "docs/functions/array/tensor/mish.md",
+      "keys": [
+        "array.tensor.mish",
+        "frog.core.tensor.mish.v1",
+        "frog.studio.array.tensor.mish",
+        "function.array.tensor.mish"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-array-feature-extractor",
+      "route": "docs/functions/array/tensor/ml-array-feature-extractor.md",
+      "keys": [
+        "array.tensor.ml-array-feature-extractor",
+        "frog.core.tensor.ml-array-feature-extractor.v1",
+        "frog.studio.array.tensor.ml-array-feature-extractor",
+        "function.array.tensor.ml-array-feature-extractor"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-binarizer",
+      "route": "docs/functions/array/tensor/ml-binarizer.md",
+      "keys": [
+        "array.tensor.ml-binarizer",
+        "frog.core.tensor.ml-binarizer.v1",
+        "frog.studio.array.tensor.ml-binarizer",
+        "function.array.tensor.ml-binarizer"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-category-mapper",
+      "route": "docs/functions/array/tensor/ml-category-mapper.md",
+      "keys": [
+        "array.tensor.ml-category-mapper",
+        "frog.core.tensor.ml-category-mapper.v1",
+        "frog.studio.array.tensor.ml-category-mapper",
+        "function.array.tensor.ml-category-mapper"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-feature-vectorizer",
+      "route": "docs/functions/array/tensor/ml-feature-vectorizer.md",
+      "keys": [
+        "array.tensor.ml-feature-vectorizer",
+        "frog.core.tensor.ml-feature-vectorizer.v1",
+        "frog.studio.array.tensor.ml-feature-vectorizer",
+        "function.array.tensor.ml-feature-vectorizer"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-imputer",
+      "route": "docs/functions/array/tensor/ml-imputer.md",
+      "keys": [
+        "array.tensor.ml-imputer",
+        "frog.core.tensor.ml-imputer.v1",
+        "frog.studio.array.tensor.ml-imputer",
+        "function.array.tensor.ml-imputer"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-label-encoder",
+      "route": "docs/functions/array/tensor/ml-label-encoder.md",
+      "keys": [
+        "array.tensor.ml-label-encoder",
+        "frog.core.tensor.ml-label-encoder.v1",
+        "frog.studio.array.tensor.ml-label-encoder",
+        "function.array.tensor.ml-label-encoder"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-linear-classifier",
+      "route": "docs/functions/array/tensor/ml-linear-classifier.md",
+      "keys": [
+        "array.tensor.ml-linear-classifier",
+        "frog.core.tensor.ml-linear-classifier.v1",
+        "frog.studio.array.tensor.ml-linear-classifier",
+        "function.array.tensor.ml-linear-classifier"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-linear-regressor",
+      "route": "docs/functions/array/tensor/ml-linear-regressor.md",
+      "keys": [
+        "array.tensor.ml-linear-regressor",
+        "frog.core.tensor.ml-linear-regressor.v1",
+        "frog.studio.array.tensor.ml-linear-regressor",
+        "function.array.tensor.ml-linear-regressor"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-normalizer",
+      "route": "docs/functions/array/tensor/ml-normalizer.md",
+      "keys": [
+        "array.tensor.ml-normalizer",
+        "frog.core.tensor.ml-normalizer.v1",
+        "frog.studio.array.tensor.ml-normalizer",
+        "function.array.tensor.ml-normalizer"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-one-hot-encoder",
+      "route": "docs/functions/array/tensor/ml-one-hot-encoder.md",
+      "keys": [
+        "array.tensor.ml-one-hot-encoder",
+        "frog.core.tensor.ml-one-hot-encoder.v1",
+        "frog.studio.array.tensor.ml-one-hot-encoder",
+        "function.array.tensor.ml-one-hot-encoder"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-scaler",
+      "route": "docs/functions/array/tensor/ml-scaler.md",
+      "keys": [
+        "array.tensor.ml-scaler",
+        "frog.core.tensor.ml-scaler.v1",
+        "frog.studio.array.tensor.ml-scaler",
+        "function.array.tensor.ml-scaler"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-svm-classifier",
+      "route": "docs/functions/array/tensor/ml-svm-classifier.md",
+      "keys": [
+        "array.tensor.ml-svm-classifier",
+        "frog.core.tensor.ml-svm-classifier.v1",
+        "frog.studio.array.tensor.ml-svm-classifier",
+        "function.array.tensor.ml-svm-classifier"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-svm-regressor",
+      "route": "docs/functions/array/tensor/ml-svm-regressor.md",
+      "keys": [
+        "array.tensor.ml-svm-regressor",
+        "frog.core.tensor.ml-svm-regressor.v1",
+        "frog.studio.array.tensor.ml-svm-regressor",
+        "function.array.tensor.ml-svm-regressor"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-tree-ensemble",
+      "route": "docs/functions/array/tensor/ml-tree-ensemble.md",
+      "keys": [
+        "array.tensor.ml-tree-ensemble",
+        "frog.core.tensor.ml-tree-ensemble.v1",
+        "frog.studio.array.tensor.ml-tree-ensemble",
+        "function.array.tensor.ml-tree-ensemble"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-tree-ensemble-classifier",
+      "route": "docs/functions/array/tensor/ml-tree-ensemble-classifier.md",
+      "keys": [
+        "array.tensor.ml-tree-ensemble-classifier",
+        "frog.core.tensor.ml-tree-ensemble-classifier.v1",
+        "frog.studio.array.tensor.ml-tree-ensemble-classifier",
+        "function.array.tensor.ml-tree-ensemble-classifier"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.ml-tree-ensemble-regressor",
+      "route": "docs/functions/array/tensor/ml-tree-ensemble-regressor.md",
+      "keys": [
+        "array.tensor.ml-tree-ensemble-regressor",
+        "frog.core.tensor.ml-tree-ensemble-regressor.v1",
+        "frog.studio.array.tensor.ml-tree-ensemble-regressor",
+        "function.array.tensor.ml-tree-ensemble-regressor"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.mod",
+      "route": "docs/functions/array/tensor/mod.md",
+      "keys": [
+        "array.tensor.mod",
+        "frog.core.tensor.mod.v1",
+        "frog.studio.array.tensor.mod",
+        "function.array.tensor.mod"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.multinomial",
+      "route": "docs/functions/array/tensor/multinomial.md",
+      "keys": [
+        "array.tensor.multinomial",
+        "frog.core.tensor.multinomial.v1",
+        "frog.studio.array.tensor.multinomial",
+        "function.array.tensor.multinomial"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.neg",
+      "route": "docs/functions/array/tensor/neg.md",
+      "keys": [
+        "array.tensor.neg",
+        "frog.core.tensor.neg.v1",
+        "frog.studio.array.tensor.neg",
+        "function.array.tensor.neg"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.negative-log-likelihood-loss",
+      "route": "docs/functions/array/tensor/negative-log-likelihood-loss.md",
+      "keys": [
+        "array.tensor.negative-log-likelihood-loss",
+        "frog.core.tensor.negative-log-likelihood-loss.v1",
+        "frog.studio.array.tensor.negative-log-likelihood-loss",
+        "function.array.tensor.negative-log-likelihood-loss"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.non-max-suppression",
+      "route": "docs/functions/array/tensor/non-max-suppression.md",
+      "keys": [
+        "array.tensor.non-max-suppression",
+        "frog.core.tensor.non-max-suppression.v1",
+        "frog.studio.array.tensor.non-max-suppression",
+        "function.array.tensor.non-max-suppression"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.nonzero",
+      "route": "docs/functions/array/tensor/nonzero.md",
+      "keys": [
+        "array.tensor.nonzero",
+        "frog.core.tensor.nonzero.v1",
+        "frog.studio.array.tensor.nonzero",
+        "function.array.tensor.nonzero"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.one-hot",
+      "route": "docs/functions/array/tensor/one-hot.md",
+      "keys": [
+        "array.tensor.one-hot",
+        "frog.core.tensor.one-hot.v1",
+        "frog.studio.array.tensor.one-hot",
+        "function.array.tensor.one-hot"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.optional-get",
+      "route": "docs/functions/array/tensor/optional-get.md",
+      "keys": [
+        "array.tensor.optional-get",
+        "frog.core.tensor.optional-get.v1",
+        "frog.studio.array.tensor.optional-get",
+        "function.array.tensor.optional-get"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.optional-has",
+      "route": "docs/functions/array/tensor/optional-has.md",
+      "keys": [
+        "array.tensor.optional-has",
+        "frog.core.tensor.optional-has.v1",
+        "frog.studio.array.tensor.optional-has",
+        "function.array.tensor.optional-has"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.pack",
+      "route": "docs/functions/array/tensor/pack.md",
+      "keys": [
+        "array.tensor.pack",
+        "frog.core.tensor.pack.v1",
+        "frog.studio.array.tensor.pack",
+        "function.array.tensor.pack"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.pad",
+      "route": "docs/functions/array/tensor/pad.md",
+      "keys": [
+        "array.tensor.pad",
+        "frog.core.tensor.pad.v1",
+        "frog.studio.array.tensor.pad",
+        "function.array.tensor.pad"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.pow",
+      "route": "docs/functions/array/tensor/pow.md",
+      "keys": [
+        "array.tensor.pow",
+        "frog.core.tensor.pow.v1",
+        "frog.studio.array.tensor.pow",
+        "function.array.tensor.pow"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.prelu",
+      "route": "docs/functions/array/tensor/prelu.md",
+      "keys": [
+        "array.tensor.prelu",
+        "frog.core.tensor.prelu.v1",
+        "frog.studio.array.tensor.prelu",
+        "function.array.tensor.prelu"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.qlinear-conv",
+      "route": "docs/functions/array/tensor/qlinear-conv.md",
+      "keys": [
+        "array.tensor.qlinear-conv",
+        "frog.core.tensor.qlinear-conv.v1",
+        "frog.studio.array.tensor.qlinear-conv",
+        "function.array.tensor.qlinear-conv"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.qlinear-matmul",
+      "route": "docs/functions/array/tensor/qlinear-matmul.md",
+      "keys": [
+        "array.tensor.qlinear-matmul",
+        "frog.core.tensor.qlinear-matmul.v1",
+        "frog.studio.array.tensor.qlinear-matmul",
+        "function.array.tensor.qlinear-matmul"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.quantize-linear",
+      "route": "docs/functions/array/tensor/quantize-linear.md",
+      "keys": [
+        "array.tensor.quantize-linear",
+        "frog.core.tensor.quantize-linear.v1",
+        "frog.studio.array.tensor.quantize-linear",
+        "function.array.tensor.quantize-linear"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.random-normal",
+      "route": "docs/functions/array/tensor/random-normal.md",
+      "keys": [
+        "array.tensor.random-normal",
+        "frog.core.tensor.random-normal.v1",
+        "frog.studio.array.tensor.random-normal",
+        "function.array.tensor.random-normal"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.random-normal-like",
+      "route": "docs/functions/array/tensor/random-normal-like.md",
+      "keys": [
+        "array.tensor.random-normal-like",
+        "frog.core.tensor.random-normal-like.v1",
+        "frog.studio.array.tensor.random-normal-like",
+        "function.array.tensor.random-normal-like"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.random-uniform",
+      "route": "docs/functions/array/tensor/random-uniform.md",
+      "keys": [
+        "array.tensor.random-uniform",
+        "frog.core.tensor.random-uniform.v1",
+        "frog.studio.array.tensor.random-uniform",
+        "function.array.tensor.random-uniform"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.random-uniform-like",
+      "route": "docs/functions/array/tensor/random-uniform-like.md",
+      "keys": [
+        "array.tensor.random-uniform-like",
+        "frog.core.tensor.random-uniform-like.v1",
+        "frog.studio.array.tensor.random-uniform-like",
+        "function.array.tensor.random-uniform-like"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.range",
+      "route": "docs/functions/array/tensor/range.md",
+      "keys": [
+        "array.tensor.range",
+        "frog.core.tensor.range.v1",
+        "frog.studio.array.tensor.range",
+        "function.array.tensor.range"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reciprocal",
+      "route": "docs/functions/array/tensor/reciprocal.md",
+      "keys": [
+        "array.tensor.reciprocal",
+        "frog.core.tensor.reciprocal.v1",
+        "frog.studio.array.tensor.reciprocal",
+        "function.array.tensor.reciprocal"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reducel1",
+      "route": "docs/functions/array/tensor/reducel1.md",
+      "keys": [
+        "array.tensor.reducel1",
+        "frog.core.tensor.reducel1.v1",
+        "frog.studio.array.tensor.reducel1",
+        "function.array.tensor.reducel1"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reducel2",
+      "route": "docs/functions/array/tensor/reducel2.md",
+      "keys": [
+        "array.tensor.reducel2",
+        "frog.core.tensor.reducel2.v1",
+        "frog.studio.array.tensor.reducel2",
+        "function.array.tensor.reducel2"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reducelogsum",
+      "route": "docs/functions/array/tensor/reducelogsum.md",
+      "keys": [
+        "array.tensor.reducelogsum",
+        "frog.core.tensor.reducelogsum.v1",
+        "frog.studio.array.tensor.reducelogsum",
+        "function.array.tensor.reducelogsum"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reducelogsumexp",
+      "route": "docs/functions/array/tensor/reducelogsumexp.md",
+      "keys": [
+        "array.tensor.reducelogsumexp",
+        "frog.core.tensor.reducelogsumexp.v1",
+        "frog.studio.array.tensor.reducelogsumexp",
+        "function.array.tensor.reducelogsumexp"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reducemax",
+      "route": "docs/functions/array/tensor/reducemax.md",
+      "keys": [
+        "array.tensor.reducemax",
+        "frog.core.tensor.reducemax.v1",
+        "frog.studio.array.tensor.reducemax",
+        "function.array.tensor.reducemax"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reducemean",
+      "route": "docs/functions/array/tensor/reducemean.md",
+      "keys": [
+        "array.tensor.reducemean",
+        "frog.core.tensor.reducemean.v1",
+        "frog.studio.array.tensor.reducemean",
+        "function.array.tensor.reducemean"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reducemin",
+      "route": "docs/functions/array/tensor/reducemin.md",
+      "keys": [
+        "array.tensor.reducemin",
+        "frog.core.tensor.reducemin.v1",
+        "frog.studio.array.tensor.reducemin",
+        "function.array.tensor.reducemin"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reduceprod",
+      "route": "docs/functions/array/tensor/reduceprod.md",
+      "keys": [
+        "array.tensor.reduceprod",
+        "frog.core.tensor.reduceprod.v1",
+        "frog.studio.array.tensor.reduceprod",
+        "function.array.tensor.reduceprod"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reducesum",
+      "route": "docs/functions/array/tensor/reducesum.md",
+      "keys": [
+        "array.tensor.reducesum",
+        "frog.core.tensor.reducesum.v1",
+        "frog.studio.array.tensor.reducesum",
+        "function.array.tensor.reducesum"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reducesumsquare",
+      "route": "docs/functions/array/tensor/reducesumsquare.md",
+      "keys": [
+        "array.tensor.reducesumsquare",
+        "frog.core.tensor.reducesumsquare.v1",
+        "frog.studio.array.tensor.reducesumsquare",
+        "function.array.tensor.reducesumsquare"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.regex-full-match",
+      "route": "docs/functions/array/tensor/regex-full-match.md",
+      "keys": [
+        "array.tensor.regex-full-match",
+        "frog.core.tensor.regex-full-match.v1",
+        "frog.studio.array.tensor.regex-full-match",
+        "function.array.tensor.regex-full-match"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.relu",
+      "route": "docs/functions/array/tensor/relu.md",
+      "keys": [
+        "array.tensor.relu",
+        "frog.core.tensor.relu.v1",
+        "frog.studio.array.tensor.relu",
+        "function.array.tensor.relu"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reshape",
+      "route": "docs/functions/array/tensor/reshape.md",
+      "keys": [
+        "array.tensor.reshape",
+        "frog.core.tensor.reshape.v1",
+        "frog.studio.array.tensor.reshape",
+        "function.array.tensor.reshape"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reshape-literal-zero",
+      "route": "docs/functions/array/tensor/reshape-literal-zero.md",
+      "keys": [
+        "array.tensor.reshape-literal-zero",
+        "frog.core.tensor.reshape-literal-zero.v1",
+        "frog.studio.array.tensor.reshape-literal-zero",
+        "function.array.tensor.reshape-literal-zero"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.resize",
+      "route": "docs/functions/array/tensor/resize.md",
+      "keys": [
+        "array.tensor.resize",
+        "frog.core.tensor.resize.v1",
+        "frog.studio.array.tensor.resize",
+        "function.array.tensor.resize"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.reverse-sequence",
+      "route": "docs/functions/array/tensor/reverse-sequence.md",
+      "keys": [
+        "array.tensor.reverse-sequence",
+        "frog.core.tensor.reverse-sequence.v1",
+        "frog.studio.array.tensor.reverse-sequence",
+        "function.array.tensor.reverse-sequence"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.rms-normalization",
+      "route": "docs/functions/array/tensor/rms-normalization.md",
+      "keys": [
+        "array.tensor.rms-normalization",
+        "frog.core.tensor.rms-normalization.v1",
+        "frog.studio.array.tensor.rms-normalization",
+        "function.array.tensor.rms-normalization"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.rnn",
+      "route": "docs/functions/array/tensor/rnn.md",
+      "keys": [
+        "array.tensor.rnn",
+        "frog.core.tensor.rnn.v1",
+        "frog.studio.array.tensor.rnn",
+        "function.array.tensor.rnn"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.roi-align",
+      "route": "docs/functions/array/tensor/roi-align.md",
+      "keys": [
+        "array.tensor.roi-align",
+        "frog.core.tensor.roi-align.v1",
+        "frog.studio.array.tensor.roi-align",
+        "function.array.tensor.roi-align"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.rotary-embedding",
+      "route": "docs/functions/array/tensor/rotary-embedding.md",
+      "keys": [
+        "array.tensor.rotary-embedding",
+        "frog.core.tensor.rotary-embedding.v1",
+        "frog.studio.array.tensor.rotary-embedding",
+        "function.array.tensor.rotary-embedding"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.round",
+      "route": "docs/functions/array/tensor/round.md",
+      "keys": [
+        "array.tensor.round",
+        "frog.core.tensor.round.v1",
+        "frog.studio.array.tensor.round",
+        "function.array.tensor.round"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.scatter",
+      "route": "docs/functions/array/tensor/scatter.md",
+      "keys": [
+        "array.tensor.scatter",
+        "frog.core.tensor.scatter.v1",
+        "frog.studio.array.tensor.scatter",
+        "function.array.tensor.scatter"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.scatter-elements",
+      "route": "docs/functions/array/tensor/scatter-elements.md",
+      "keys": [
+        "array.tensor.scatter-elements",
+        "frog.core.tensor.scatter-elements.v1",
+        "frog.studio.array.tensor.scatter-elements",
+        "function.array.tensor.scatter-elements"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.scatter-nd",
+      "route": "docs/functions/array/tensor/scatter-nd.md",
+      "keys": [
+        "array.tensor.scatter-nd",
+        "frog.core.tensor.scatter-nd.v1",
+        "frog.studio.array.tensor.scatter-nd",
+        "function.array.tensor.scatter-nd"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.selu",
+      "route": "docs/functions/array/tensor/selu.md",
+      "keys": [
+        "array.tensor.selu",
+        "frog.core.tensor.selu.v1",
+        "frog.studio.array.tensor.selu",
+        "function.array.tensor.selu"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sequence-at",
+      "route": "docs/functions/array/tensor/sequence-at.md",
+      "keys": [
+        "array.tensor.sequence-at",
+        "frog.core.tensor.sequence-at.v1",
+        "frog.studio.array.tensor.sequence-at",
+        "function.array.tensor.sequence-at"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sequence-concat",
+      "route": "docs/functions/array/tensor/sequence-concat.md",
+      "keys": [
+        "array.tensor.sequence-concat",
+        "frog.core.tensor.sequence-concat.v1",
+        "frog.studio.array.tensor.sequence-concat",
+        "function.array.tensor.sequence-concat"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sequence-construct",
+      "route": "docs/functions/array/tensor/sequence-construct.md",
+      "keys": [
+        "array.tensor.sequence-construct",
+        "frog.core.tensor.sequence-construct.v1",
+        "frog.studio.array.tensor.sequence-construct",
+        "function.array.tensor.sequence-construct"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sequence-empty",
+      "route": "docs/functions/array/tensor/sequence-empty.md",
+      "keys": [
+        "array.tensor.sequence-empty",
+        "frog.core.tensor.sequence-empty.v1",
+        "frog.studio.array.tensor.sequence-empty",
+        "function.array.tensor.sequence-empty"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sequence-erase",
+      "route": "docs/functions/array/tensor/sequence-erase.md",
+      "keys": [
+        "array.tensor.sequence-erase",
+        "frog.core.tensor.sequence-erase.v1",
+        "frog.studio.array.tensor.sequence-erase",
+        "function.array.tensor.sequence-erase"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sequence-insert",
+      "route": "docs/functions/array/tensor/sequence-insert.md",
+      "keys": [
+        "array.tensor.sequence-insert",
+        "frog.core.tensor.sequence-insert.v1",
+        "frog.studio.array.tensor.sequence-insert",
+        "function.array.tensor.sequence-insert"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sequence-length",
+      "route": "docs/functions/array/tensor/sequence-length.md",
+      "keys": [
+        "array.tensor.sequence-length",
+        "frog.core.tensor.sequence-length.v1",
+        "frog.studio.array.tensor.sequence-length",
+        "function.array.tensor.sequence-length"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sequence-split",
+      "route": "docs/functions/array/tensor/sequence-split.md",
+      "keys": [
+        "array.tensor.sequence-split",
+        "frog.core.tensor.sequence-split.v1",
+        "frog.studio.array.tensor.sequence-split",
+        "function.array.tensor.sequence-split"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.shape-of",
+      "route": "docs/functions/array/tensor/shape-of.md",
+      "keys": [
+        "array.tensor.shape-of",
+        "frog.core.tensor.shape-of.v1",
+        "frog.studio.array.tensor.shape-of",
+        "function.array.tensor.shape-of"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.shrink",
+      "route": "docs/functions/array/tensor/shrink.md",
+      "keys": [
+        "array.tensor.shrink",
+        "frog.core.tensor.shrink.v1",
+        "frog.studio.array.tensor.shrink",
+        "function.array.tensor.shrink"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sigmoid",
+      "route": "docs/functions/array/tensor/sigmoid.md",
+      "keys": [
+        "array.tensor.sigmoid",
+        "frog.core.tensor.sigmoid.v1",
+        "frog.studio.array.tensor.sigmoid",
+        "function.array.tensor.sigmoid"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sign",
+      "route": "docs/functions/array/tensor/sign.md",
+      "keys": [
+        "array.tensor.sign",
+        "frog.core.tensor.sign.v1",
+        "frog.studio.array.tensor.sign",
+        "function.array.tensor.sign"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sin",
+      "route": "docs/functions/array/tensor/sin.md",
+      "keys": [
+        "array.tensor.sin",
+        "frog.core.tensor.sin.v1",
+        "frog.studio.array.tensor.sin",
+        "function.array.tensor.sin"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sinh",
+      "route": "docs/functions/array/tensor/sinh.md",
+      "keys": [
+        "array.tensor.sinh",
+        "frog.core.tensor.sinh.v1",
+        "frog.studio.array.tensor.sinh",
+        "function.array.tensor.sinh"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.size-of",
+      "route": "docs/functions/array/tensor/size-of.md",
+      "keys": [
+        "array.tensor.size-of",
+        "frog.core.tensor.size-of.v1",
+        "frog.studio.array.tensor.size-of",
+        "function.array.tensor.size-of"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.slice",
+      "route": "docs/functions/array/tensor/slice.md",
+      "keys": [
+        "array.tensor.slice",
+        "frog.core.tensor.slice.v1",
+        "frog.studio.array.tensor.slice",
+        "function.array.tensor.slice"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.softmax",
+      "route": "docs/functions/array/tensor/softmax.md",
+      "keys": [
+        "array.tensor.softmax",
+        "frog.core.tensor.softmax.v1",
+        "frog.studio.array.tensor.softmax",
+        "function.array.tensor.softmax"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.softmax-cross-entropy-loss",
+      "route": "docs/functions/array/tensor/softmax-cross-entropy-loss.md",
+      "keys": [
+        "array.tensor.softmax-cross-entropy-loss",
+        "frog.core.tensor.softmax-cross-entropy-loss.v1",
+        "frog.studio.array.tensor.softmax-cross-entropy-loss",
+        "function.array.tensor.softmax-cross-entropy-loss"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.softplus",
+      "route": "docs/functions/array/tensor/softplus.md",
+      "keys": [
+        "array.tensor.softplus",
+        "frog.core.tensor.softplus.v1",
+        "frog.studio.array.tensor.softplus",
+        "function.array.tensor.softplus"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.softsign",
+      "route": "docs/functions/array/tensor/softsign.md",
+      "keys": [
+        "array.tensor.softsign",
+        "frog.core.tensor.softsign.v1",
+        "frog.studio.array.tensor.softsign",
+        "function.array.tensor.softsign"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.space-to-depth",
+      "route": "docs/functions/array/tensor/space-to-depth.md",
+      "keys": [
+        "array.tensor.space-to-depth",
+        "frog.core.tensor.space-to-depth.v1",
+        "frog.studio.array.tensor.space-to-depth",
+        "function.array.tensor.space-to-depth"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.split",
+      "route": "docs/functions/array/tensor/split.md",
+      "keys": [
+        "array.tensor.split",
+        "frog.core.tensor.split.v1",
+        "frog.studio.array.tensor.split",
+        "function.array.tensor.split"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sqrt",
+      "route": "docs/functions/array/tensor/sqrt.md",
+      "keys": [
+        "array.tensor.sqrt",
+        "frog.core.tensor.sqrt.v1",
+        "frog.studio.array.tensor.sqrt",
+        "function.array.tensor.sqrt"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.squeeze",
+      "route": "docs/functions/array/tensor/squeeze.md",
+      "keys": [
+        "array.tensor.squeeze",
+        "frog.core.tensor.squeeze.v1",
+        "frog.studio.array.tensor.squeeze",
+        "function.array.tensor.squeeze"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.stft",
+      "route": "docs/functions/array/tensor/stft.md",
+      "keys": [
+        "array.tensor.stft",
+        "frog.core.tensor.stft.v1",
+        "frog.studio.array.tensor.stft",
+        "function.array.tensor.stft"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.string-concat",
+      "route": "docs/functions/array/tensor/string-concat.md",
+      "keys": [
+        "array.tensor.string-concat",
+        "frog.core.tensor.string-concat.v1",
+        "frog.studio.array.tensor.string-concat",
+        "function.array.tensor.string-concat"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.string-normalize",
+      "route": "docs/functions/array/tensor/string-normalize.md",
+      "keys": [
+        "array.tensor.string-normalize",
+        "frog.core.tensor.string-normalize.v1",
+        "frog.studio.array.tensor.string-normalize",
+        "function.array.tensor.string-normalize"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.string-split",
+      "route": "docs/functions/array/tensor/string-split.md",
+      "keys": [
+        "array.tensor.string-split",
+        "frog.core.tensor.string-split.v1",
+        "frog.studio.array.tensor.string-split",
+        "function.array.tensor.string-split"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.sum",
+      "route": "docs/functions/array/tensor/sum.md",
+      "keys": [
+        "array.tensor.sum",
+        "frog.core.tensor.sum.v1",
+        "frog.studio.array.tensor.sum",
+        "function.array.tensor.sum"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.swiglu",
+      "route": "docs/functions/array/tensor/swiglu.md",
+      "keys": [
+        "array.tensor.swiglu",
+        "frog.core.tensor.swiglu.v1",
+        "frog.studio.array.tensor.swiglu",
+        "function.array.tensor.swiglu"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.swish",
+      "route": "docs/functions/array/tensor/swish.md",
+      "keys": [
+        "array.tensor.swish",
+        "frog.core.tensor.swish.v1",
+        "frog.studio.array.tensor.swish",
+        "function.array.tensor.swish"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.tan",
+      "route": "docs/functions/array/tensor/tan.md",
+      "keys": [
+        "array.tensor.tan",
+        "frog.core.tensor.tan.v1",
+        "frog.studio.array.tensor.tan",
+        "function.array.tensor.tan"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.tanh",
+      "route": "docs/functions/array/tensor/tanh.md",
+      "keys": [
+        "array.tensor.tanh",
+        "frog.core.tensor.tanh.v1",
+        "frog.studio.array.tensor.tanh",
+        "function.array.tensor.tanh"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.tensor-scatter",
+      "route": "docs/functions/array/tensor/tensor-scatter.md",
+      "keys": [
+        "array.tensor.tensor-scatter",
+        "frog.core.tensor.tensor-scatter.v1",
+        "frog.studio.array.tensor.tensor-scatter",
+        "function.array.tensor.tensor-scatter"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.tf-idf-vectorizer",
+      "route": "docs/functions/array/tensor/tf-idf-vectorizer.md",
+      "keys": [
+        "array.tensor.tf-idf-vectorizer",
+        "frog.core.tensor.tf-idf-vectorizer.v1",
+        "frog.studio.array.tensor.tf-idf-vectorizer",
+        "function.array.tensor.tf-idf-vectorizer"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.thresholdedrelu",
+      "route": "docs/functions/array/tensor/thresholdedrelu.md",
+      "keys": [
+        "array.tensor.thresholdedrelu",
+        "frog.core.tensor.thresholdedrelu.v1",
+        "frog.studio.array.tensor.thresholdedrelu",
+        "function.array.tensor.thresholdedrelu"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.tile",
+      "route": "docs/functions/array/tensor/tile.md",
+      "keys": [
+        "array.tensor.tile",
+        "frog.core.tensor.tile.v1",
+        "frog.studio.array.tensor.tile",
+        "function.array.tensor.tile"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.top-k",
+      "route": "docs/functions/array/tensor/top-k.md",
+      "keys": [
+        "array.tensor.top-k",
+        "frog.core.tensor.top-k.v1",
+        "frog.studio.array.tensor.top-k",
+        "function.array.tensor.top-k"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.training-adagrad",
+      "route": "docs/functions/array/tensor/training-adagrad.md",
+      "keys": [
+        "array.tensor.training-adagrad",
+        "frog.core.tensor.training-adagrad.v1",
+        "frog.studio.array.tensor.training-adagrad",
+        "function.array.tensor.training-adagrad"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.training-adam",
+      "route": "docs/functions/array/tensor/training-adam.md",
+      "keys": [
+        "array.tensor.training-adam",
+        "frog.core.tensor.training-adam.v1",
+        "frog.studio.array.tensor.training-adam",
+        "function.array.tensor.training-adam"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.training-momentum",
+      "route": "docs/functions/array/tensor/training-momentum.md",
+      "keys": [
+        "array.tensor.training-momentum",
+        "frog.core.tensor.training-momentum.v1",
+        "frog.studio.array.tensor.training-momentum",
+        "function.array.tensor.training-momentum"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.transpose",
+      "route": "docs/functions/array/tensor/transpose.md",
+      "keys": [
+        "array.tensor.transpose",
+        "frog.core.tensor.transpose.v1",
+        "frog.studio.array.tensor.transpose",
+        "function.array.tensor.transpose"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.trilu",
+      "route": "docs/functions/array/tensor/trilu.md",
+      "keys": [
+        "array.tensor.trilu",
+        "frog.core.tensor.trilu.v1",
+        "frog.studio.array.tensor.trilu",
+        "function.array.tensor.trilu"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.unique",
+      "route": "docs/functions/array/tensor/unique.md",
+      "keys": [
+        "array.tensor.unique",
+        "frog.core.tensor.unique.v1",
+        "frog.studio.array.tensor.unique",
+        "function.array.tensor.unique"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.unpack",
+      "route": "docs/functions/array/tensor/unpack.md",
+      "keys": [
+        "array.tensor.unpack",
+        "frog.core.tensor.unpack.v1",
+        "frog.studio.array.tensor.unpack",
+        "function.array.tensor.unpack"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.unsqueeze",
+      "route": "docs/functions/array/tensor/unsqueeze.md",
+      "keys": [
+        "array.tensor.unsqueeze",
+        "frog.core.tensor.unsqueeze.v1",
+        "frog.studio.array.tensor.unsqueeze",
+        "function.array.tensor.unsqueeze"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.upsample",
+      "route": "docs/functions/array/tensor/upsample.md",
+      "keys": [
+        "array.tensor.upsample",
+        "frog.core.tensor.upsample.v1",
+        "frog.studio.array.tensor.upsample",
+        "function.array.tensor.upsample"
+      ]
+    },
+    {
+      "catalog_id": "array.tensor.where",
+      "route": "docs/functions/array/tensor/where.md",
+      "keys": [
+        "array.tensor.where",
+        "frog.core.tensor.where.v1",
+        "frog.studio.array.tensor.where",
+        "function.array.tensor.where"
       ]
     },
     {
@@ -956,6 +3193,33 @@
         "collection.map.to_array",
         "frog.studio.collection.map.to_array",
         "function.collection.map.to_array"
+      ]
+    },
+    {
+      "catalog_id": "collection.onnx.cast_map",
+      "route": "docs/functions/collection/onnx/cast_map.md",
+      "keys": [
+        "collection.onnx.cast_map",
+        "frog.studio.collection.onnx.cast_map",
+        "function.collection.onnx.cast_map"
+      ]
+    },
+    {
+      "catalog_id": "collection.onnx.dict_vectorizer",
+      "route": "docs/functions/collection/onnx/dict_vectorizer.md",
+      "keys": [
+        "collection.onnx.dict_vectorizer",
+        "frog.studio.collection.onnx.dict_vectorizer",
+        "function.collection.onnx.dict_vectorizer"
+      ]
+    },
+    {
+      "catalog_id": "collection.onnx.zip_map",
+      "route": "docs/functions/collection/onnx/zip_map.md",
+      "keys": [
+        "collection.onnx.zip_map",
+        "frog.studio.collection.onnx.zip_map",
+        "function.collection.onnx.zip_map"
       ]
     },
     {
@@ -1651,6 +3915,60 @@
       ]
     },
     {
+      "catalog_id": "dialog.cursor",
+      "route": "docs/functions/dialog/cursor.md",
+      "keys": [
+        "dialog.cursor",
+        "frog.studio.dialog.cursor",
+        "function.dialog.cursor"
+      ]
+    },
+    {
+      "catalog_id": "dialog.cursor.create_cursor_from_file",
+      "route": "docs/functions/dialog/cursor/create_cursor_from_file.md",
+      "keys": [
+        "dialog.cursor.create_cursor_from_file",
+        "frog.studio.dialog.cursor.create_cursor_from_file",
+        "function.dialog.cursor.create_cursor_from_file"
+      ]
+    },
+    {
+      "catalog_id": "dialog.cursor.destroy_cursor",
+      "route": "docs/functions/dialog/cursor/destroy_cursor.md",
+      "keys": [
+        "dialog.cursor.destroy_cursor",
+        "frog.studio.dialog.cursor.destroy_cursor",
+        "function.dialog.cursor.destroy_cursor"
+      ]
+    },
+    {
+      "catalog_id": "dialog.cursor.set_busy",
+      "route": "docs/functions/dialog/cursor/set_busy.md",
+      "keys": [
+        "dialog.cursor.set_busy",
+        "frog.studio.dialog.cursor.set_busy",
+        "function.dialog.cursor.set_busy"
+      ]
+    },
+    {
+      "catalog_id": "dialog.cursor.set_cursor",
+      "route": "docs/functions/dialog/cursor/set_cursor.md",
+      "keys": [
+        "dialog.cursor.set_cursor",
+        "frog.studio.dialog.cursor.set_cursor",
+        "function.dialog.cursor.set_cursor"
+      ]
+    },
+    {
+      "catalog_id": "dialog.cursor.unset_busy",
+      "route": "docs/functions/dialog/cursor/unset_busy.md",
+      "keys": [
+        "dialog.cursor.unset_busy",
+        "frog.studio.dialog.cursor.unset_busy",
+        "function.dialog.cursor.unset_busy"
+      ]
+    },
+    {
       "catalog_id": "dialog.events",
       "route": "docs/functions/dialog/events.md",
       "keys": [
@@ -1711,6 +4029,87 @@
         "dialog.events.unregister_for_events",
         "frog.studio.dialog.events.unregister_for_events",
         "function.dialog.events.unregister_for_events"
+      ]
+    },
+    {
+      "catalog_id": "dialog.menu",
+      "route": "docs/functions/dialog/menu.md",
+      "keys": [
+        "dialog.menu",
+        "frog.studio.dialog.menu",
+        "function.dialog.menu"
+      ]
+    },
+    {
+      "catalog_id": "dialog.menu.current_frog_menubar",
+      "route": "docs/functions/dialog/menu/current_frog_menubar.md",
+      "keys": [
+        "dialog.menu.current_frog_menubar",
+        "frog.studio.dialog.menu.current_frog_menubar",
+        "function.dialog.menu.current_frog_menubar"
+      ]
+    },
+    {
+      "catalog_id": "dialog.menu.delete_menu_items",
+      "route": "docs/functions/dialog/menu/delete_menu_items.md",
+      "keys": [
+        "dialog.menu.delete_menu_items",
+        "frog.studio.dialog.menu.delete_menu_items",
+        "function.dialog.menu.delete_menu_items"
+      ]
+    },
+    {
+      "catalog_id": "dialog.menu.enable_menu_tracking",
+      "route": "docs/functions/dialog/menu/enable_menu_tracking.md",
+      "keys": [
+        "dialog.menu.enable_menu_tracking",
+        "frog.studio.dialog.menu.enable_menu_tracking",
+        "function.dialog.menu.enable_menu_tracking"
+      ]
+    },
+    {
+      "catalog_id": "dialog.menu.get_menu_item_info",
+      "route": "docs/functions/dialog/menu/get_menu_item_info.md",
+      "keys": [
+        "dialog.menu.get_menu_item_info",
+        "frog.studio.dialog.menu.get_menu_item_info",
+        "function.dialog.menu.get_menu_item_info"
+      ]
+    },
+    {
+      "catalog_id": "dialog.menu.get_menu_selection",
+      "route": "docs/functions/dialog/menu/get_menu_selection.md",
+      "keys": [
+        "dialog.menu.get_menu_selection",
+        "frog.studio.dialog.menu.get_menu_selection",
+        "function.dialog.menu.get_menu_selection"
+      ]
+    },
+    {
+      "catalog_id": "dialog.menu.get_menu_shortcut_info",
+      "route": "docs/functions/dialog/menu/get_menu_shortcut_info.md",
+      "keys": [
+        "dialog.menu.get_menu_shortcut_info",
+        "frog.studio.dialog.menu.get_menu_shortcut_info",
+        "function.dialog.menu.get_menu_shortcut_info"
+      ]
+    },
+    {
+      "catalog_id": "dialog.menu.insert_menu_items",
+      "route": "docs/functions/dialog/menu/insert_menu_items.md",
+      "keys": [
+        "dialog.menu.insert_menu_items",
+        "frog.studio.dialog.menu.insert_menu_items",
+        "function.dialog.menu.insert_menu_items"
+      ]
+    },
+    {
+      "catalog_id": "dialog.menu.set_menu_item_info",
+      "route": "docs/functions/dialog/menu/set_menu_item_info.md",
+      "keys": [
+        "dialog.menu.set_menu_item_info",
+        "frog.studio.dialog.menu.set_menu_item_info",
+        "function.dialog.menu.set_menu_item_info"
       ]
     },
     {
@@ -1819,6 +4218,15 @@
         "error.is_warning",
         "frog.studio.error.is_warning",
         "function.error.is_warning"
+      ]
+    },
+    {
+      "catalog_id": "error.labview_simple_handler",
+      "route": "docs/functions/error/labview_simple_handler.md",
+      "keys": [
+        "error.labview_simple_handler",
+        "frog.studio.error.labview_simple_handler",
+        "function.error.labview_simple_handler"
       ]
     },
     {
@@ -2092,6 +4500,51 @@
       ]
     },
     {
+      "catalog_id": "file.labview_recursive_list",
+      "route": "docs/functions/file/labview_recursive_list.md",
+      "keys": [
+        "file.labview_recursive_list",
+        "frog.studio.file.labview_recursive_list",
+        "function.file.labview_recursive_list"
+      ]
+    },
+    {
+      "catalog_id": "file.labview_show_in_file_system",
+      "route": "docs/functions/file/labview_show_in_file_system.md",
+      "keys": [
+        "file.labview_show_in_file_system",
+        "frog.studio.file.labview_show_in_file_system",
+        "function.file.labview_show_in_file_system"
+      ]
+    },
+    {
+      "catalog_id": "file.labview_spreadsheet_write",
+      "route": "docs/functions/file/labview_spreadsheet_write.md",
+      "keys": [
+        "file.labview_spreadsheet_write",
+        "frog.studio.file.labview_spreadsheet_write",
+        "function.file.labview_spreadsheet_write"
+      ]
+    },
+    {
+      "catalog_id": "file.labview_xml_read",
+      "route": "docs/functions/file/labview_xml_read.md",
+      "keys": [
+        "file.labview_xml_read",
+        "frog.studio.file.labview_xml_read",
+        "function.file.labview_xml_read"
+      ]
+    },
+    {
+      "catalog_id": "file.labview_xml_write",
+      "route": "docs/functions/file/labview_xml_write.md",
+      "keys": [
+        "file.labview_xml_write",
+        "frog.studio.file.labview_xml_write",
+        "function.file.labview_xml_write"
+      ]
+    },
+    {
       "catalog_id": "file.list_folder",
       "route": "docs/functions/file/list_folder.md",
       "keys": [
@@ -2278,6 +4731,249 @@
         "file.xml",
         "frog.studio.file.xml",
         "function.file.xml"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi",
+      "route": "docs/functions/hardware/raspberry_pi.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi",
+        "function.hardware.raspberry_pi",
+        "hardware.raspberry_pi"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.alerts",
+      "route": "docs/functions/hardware/raspberry_pi/board/alerts.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.alerts",
+        "function.hardware.raspberry_pi.board.alerts",
+        "hardware.raspberry_pi.board.alerts"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.battery",
+      "route": "docs/functions/hardware/raspberry_pi/board/battery.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.battery",
+        "function.hardware.raspberry_pi.board.battery",
+        "hardware.raspberry_pi.board.battery"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.clock",
+      "route": "docs/functions/hardware/raspberry_pi/board/clock.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.clock",
+        "function.hardware.raspberry_pi.board.clock",
+        "hardware.raspberry_pi.board.clock"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.fan",
+      "route": "docs/functions/hardware/raspberry_pi/board/fan.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.fan",
+        "function.hardware.raspberry_pi.board.fan",
+        "hardware.raspberry_pi.board.fan"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.info",
+      "route": "docs/functions/hardware/raspberry_pi/board/info.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.info",
+        "function.hardware.raspberry_pi.board.info",
+        "hardware.raspberry_pi.board.info"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.pmic",
+      "route": "docs/functions/hardware/raspberry_pi/board/pmic.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.pmic",
+        "function.hardware.raspberry_pi.board.pmic",
+        "hardware.raspberry_pi.board.pmic"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.power_limit",
+      "route": "docs/functions/hardware/raspberry_pi/board/power_limit.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.power_limit",
+        "function.hardware.raspberry_pi.board.power_limit",
+        "hardware.raspberry_pi.board.power_limit"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.rail",
+      "route": "docs/functions/hardware/raspberry_pi/board/rail.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.rail",
+        "function.hardware.raspberry_pi.board.rail",
+        "hardware.raspberry_pi.board.rail"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.reset",
+      "route": "docs/functions/hardware/raspberry_pi/board/reset.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.reset",
+        "function.hardware.raspberry_pi.board.reset",
+        "hardware.raspberry_pi.board.reset"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.rtc",
+      "route": "docs/functions/hardware/raspberry_pi/board/rtc.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.rtc",
+        "function.hardware.raspberry_pi.board.rtc",
+        "hardware.raspberry_pi.board.rtc"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.soc",
+      "route": "docs/functions/hardware/raspberry_pi/board/soc.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.soc",
+        "function.hardware.raspberry_pi.board.soc",
+        "hardware.raspberry_pi.board.soc"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.supply",
+      "route": "docs/functions/hardware/raspberry_pi/board/supply.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.supply",
+        "function.hardware.raspberry_pi.board.supply",
+        "hardware.raspberry_pi.board.supply"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.system",
+      "route": "docs/functions/hardware/raspberry_pi/board/system.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.system",
+        "function.hardware.raspberry_pi.board.system",
+        "hardware.raspberry_pi.board.system"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.board.usb_power",
+      "route": "docs/functions/hardware/raspberry_pi/board/usb_power.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.board.usb_power",
+        "function.hardware.raspberry_pi.board.usb_power",
+        "hardware.raspberry_pi.board.usb_power"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.gpio.close",
+      "route": "docs/functions/hardware/raspberry_pi/gpio/close.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.gpio.close",
+        "function.hardware.raspberry_pi.gpio.close",
+        "hardware.raspberry_pi.gpio.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.gpio.open",
+      "route": "docs/functions/hardware/raspberry_pi/gpio/open.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.gpio.open",
+        "function.hardware.raspberry_pi.gpio.open",
+        "hardware.raspberry_pi.gpio.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.gpio.poll_edge",
+      "route": "docs/functions/hardware/raspberry_pi/gpio/poll_edge.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.gpio.poll_edge",
+        "function.hardware.raspberry_pi.gpio.poll_edge",
+        "hardware.raspberry_pi.gpio.poll_edge"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.gpio.read",
+      "route": "docs/functions/hardware/raspberry_pi/gpio/read.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.gpio.read",
+        "function.hardware.raspberry_pi.gpio.read",
+        "hardware.raspberry_pi.gpio.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.gpio.write",
+      "route": "docs/functions/hardware/raspberry_pi/gpio/write.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.gpio.write",
+        "function.hardware.raspberry_pi.gpio.write",
+        "hardware.raspberry_pi.gpio.write"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.stream.configure",
+      "route": "docs/functions/hardware/raspberry_pi/stream/configure.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.stream.configure",
+        "function.hardware.raspberry_pi.stream.configure",
+        "hardware.raspberry_pi.stream.configure"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.stream.read",
+      "route": "docs/functions/hardware/raspberry_pi/stream/read.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.stream.read",
+        "function.hardware.raspberry_pi.stream.read",
+        "hardware.raspberry_pi.stream.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.stream.release",
+      "route": "docs/functions/hardware/raspberry_pi/stream/release.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.stream.release",
+        "function.hardware.raspberry_pi.stream.release",
+        "hardware.raspberry_pi.stream.release"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.stream.start",
+      "route": "docs/functions/hardware/raspberry_pi/stream/start.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.stream.start",
+        "function.hardware.raspberry_pi.stream.start",
+        "hardware.raspberry_pi.stream.start"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.stream.status",
+      "route": "docs/functions/hardware/raspberry_pi/stream/status.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.stream.status",
+        "function.hardware.raspberry_pi.stream.status",
+        "hardware.raspberry_pi.stream.status"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.stream.stop",
+      "route": "docs/functions/hardware/raspberry_pi/stream/stop.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.stream.stop",
+        "function.hardware.raspberry_pi.stream.stop",
+        "hardware.raspberry_pi.stream.stop"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.stream.write",
+      "route": "docs/functions/hardware/raspberry_pi/stream/write.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.stream.write",
+        "function.hardware.raspberry_pi.stream.write",
+        "hardware.raspberry_pi.stream.write"
       ]
     },
     {
@@ -6373,6 +9069,16 @@
       ]
     },
     {
+      "catalog_id": "numeric.add.onnx-multidirectional",
+      "route": "docs/functions/numeric/add/onnx-multidirectional.md",
+      "keys": [
+        "frog.core.add.onnx-multidirectional.v1",
+        "frog.studio.numeric.add.onnx-multidirectional",
+        "function.numeric.add.onnx-multidirectional",
+        "numeric.add.onnx-multidirectional"
+      ]
+    },
+    {
       "catalog_id": "numeric.add_array_elements",
       "route": "docs/functions/numeric/add_array_elements.md",
       "keys": [
@@ -6388,6 +9094,15 @@
         "frog.studio.numeric.color_box_constant",
         "function.numeric.color_box_constant",
         "numeric.color_box_constant"
+      ]
+    },
+    {
+      "catalog_id": "numeric.color_to_rgb",
+      "route": "docs/functions/numeric/color_to_rgb.md",
+      "keys": [
+        "frog.studio.numeric.color_to_rgb",
+        "function.numeric.color_to_rgb",
+        "numeric.color_to_rgb"
       ]
     },
     {
@@ -6496,6 +9211,15 @@
         "frog.studio.numeric.conversion.byte_array_to_string",
         "function.numeric.conversion.byte_array_to_string",
         "numeric.conversion.byte_array_to_string"
+      ]
+    },
+    {
+      "catalog_id": "numeric.conversion.coerce_to_type",
+      "route": "docs/functions/numeric/conversion/coerce_to_type.md",
+      "keys": [
+        "frog.studio.numeric.conversion.coerce_to_type",
+        "function.numeric.conversion.coerce_to_type",
+        "numeric.conversion.coerce_to_type"
       ]
     },
     {
@@ -6652,6 +9376,15 @@
       ]
     },
     {
+      "catalog_id": "numeric.conversion.to_ext",
+      "route": "docs/functions/numeric/conversion/to_ext.md",
+      "keys": [
+        "frog.studio.numeric.conversion.to_ext",
+        "function.numeric.conversion.to_ext",
+        "numeric.conversion.to_ext"
+      ]
+    },
+    {
       "catalog_id": "numeric.conversion.to_fxp",
       "route": "docs/functions/numeric/conversion/to_fxp.md",
       "keys": [
@@ -6757,6 +9490,15 @@
         "frog.studio.numeric.data_manipulation.adapt_to_type",
         "function.numeric.data_manipulation.adapt_to_type",
         "numeric.data_manipulation.adapt_to_type"
+      ]
+    },
+    {
+      "catalog_id": "numeric.data_manipulation.byte_array_checksum",
+      "route": "docs/functions/numeric/data_manipulation/byte_array_checksum.md",
+      "keys": [
+        "frog.studio.numeric.data_manipulation.byte_array_checksum",
+        "function.numeric.data_manipulation.byte_array_checksum",
+        "numeric.data_manipulation.byte_array_checksum"
       ]
     },
     {
@@ -6896,6 +9638,60 @@
       ]
     },
     {
+      "catalog_id": "numeric.fixed_point.cast_from_i8",
+      "route": "docs/functions/numeric/fixed_point/cast_from_i8.md",
+      "keys": [
+        "frog.studio.numeric.fixed_point.cast_from_i8",
+        "function.numeric.fixed_point.cast_from_i8",
+        "numeric.fixed_point.cast_from_i8"
+      ]
+    },
+    {
+      "catalog_id": "numeric.fixed_point.cast_to_i8",
+      "route": "docs/functions/numeric/fixed_point/cast_to_i8.md",
+      "keys": [
+        "frog.studio.numeric.fixed_point.cast_to_i8",
+        "function.numeric.fixed_point.cast_to_i8",
+        "numeric.fixed_point.cast_to_i8"
+      ]
+    },
+    {
+      "catalog_id": "numeric.fixed_point.clear_overflow",
+      "route": "docs/functions/numeric/fixed_point/clear_overflow.md",
+      "keys": [
+        "frog.studio.numeric.fixed_point.clear_overflow",
+        "function.numeric.fixed_point.clear_overflow",
+        "numeric.fixed_point.clear_overflow"
+      ]
+    },
+    {
+      "catalog_id": "numeric.fixed_point.from_number",
+      "route": "docs/functions/numeric/fixed_point/from_number.md",
+      "keys": [
+        "frog.studio.numeric.fixed_point.from_number",
+        "function.numeric.fixed_point.from_number",
+        "numeric.fixed_point.from_number"
+      ]
+    },
+    {
+      "catalog_id": "numeric.fixed_point.include_overflow",
+      "route": "docs/functions/numeric/fixed_point/include_overflow.md",
+      "keys": [
+        "frog.studio.numeric.fixed_point.include_overflow",
+        "function.numeric.fixed_point.include_overflow",
+        "numeric.fixed_point.include_overflow"
+      ]
+    },
+    {
+      "catalog_id": "numeric.fixed_point.remove_overflow",
+      "route": "docs/functions/numeric/fixed_point/remove_overflow.md",
+      "keys": [
+        "frog.studio.numeric.fixed_point.remove_overflow",
+        "function.numeric.fixed_point.remove_overflow",
+        "numeric.fixed_point.remove_overflow"
+      ]
+    },
+    {
       "catalog_id": "numeric.in_range",
       "route": "docs/functions/numeric/in_range.md",
       "keys": [
@@ -6938,6 +9734,16 @@
         "frog.studio.numeric.max_min",
         "function.numeric.max_min",
         "numeric.max_min"
+      ]
+    },
+    {
+      "catalog_id": "numeric.mul.onnx-multidirectional",
+      "route": "docs/functions/numeric/mul/onnx-multidirectional.md",
+      "keys": [
+        "frog.core.mul.onnx-multidirectional.v1",
+        "frog.studio.numeric.mul.onnx-multidirectional",
+        "function.numeric.mul.onnx-multidirectional",
+        "numeric.mul.onnx-multidirectional"
       ]
     },
     {
@@ -7365,6 +10171,16 @@
         "frog.studio.numeric.square_root",
         "function.numeric.square_root",
         "numeric.square_root"
+      ]
+    },
+    {
+      "catalog_id": "numeric.sub.onnx-multidirectional",
+      "route": "docs/functions/numeric/sub/onnx-multidirectional.md",
+      "keys": [
+        "frog.core.sub.onnx-multidirectional.v1",
+        "frog.studio.numeric.sub.onnx-multidirectional",
+        "function.numeric.sub.onnx-multidirectional",
+        "numeric.sub.onnx-multidirectional"
       ]
     },
     {
@@ -8905,6 +11721,24 @@
         "frog.studio.variant.get_attribute",
         "function.variant.get_attribute",
         "variant.get_attribute"
+      ]
+    },
+    {
+      "catalog_id": "variant.labview.from_flattened_string",
+      "route": "docs/functions/variant/labview/from_flattened_string.md",
+      "keys": [
+        "frog.studio.variant.labview.from_flattened_string",
+        "function.variant.labview.from_flattened_string",
+        "variant.labview.from_flattened_string"
+      ]
+    },
+    {
+      "catalog_id": "variant.labview.to_flattened_string",
+      "route": "docs/functions/variant/labview/to_flattened_string.md",
+      "keys": [
+        "frog.studio.variant.labview.to_flattened_string",
+        "function.variant.labview.to_flattened_string",
+        "variant.labview.to_flattened_string"
       ]
     },
     {

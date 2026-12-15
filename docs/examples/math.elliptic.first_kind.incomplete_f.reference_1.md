@@ -7,9 +7,8 @@ Incomplete elliptic integral of the first kind.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : k (f64) = 0.0; a (f64) = -7.0.
-Résultats attendus : value (f64) = -7.0.
+Run the example with the saved inputs.
+Check output-value = -7.0
 
 ## Open the actual document
 

@@ -86,7 +86,7 @@ The private Studio event service executes these operators; this authoring contra
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [User Events : inscription, émission, Flush et nettoyage](../../../examples/events.user_event.register_generate_flush_cleanup.md) — User Events : inscription, émission, Flush et nettoyage (`execution`, `studio-draft`).
+- [Register, send and flush a user event](../../../examples/events.user_event.register_generate_flush_cleanup.md) — Register before sending. Flush removes one event before cleanup. (`execution`, `studio-draft`).
 
 ## Identity and references
 

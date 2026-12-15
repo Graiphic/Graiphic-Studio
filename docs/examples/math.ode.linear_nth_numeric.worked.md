@@ -7,7 +7,8 @@ Solve x″ = 0 from x(0) = 1 and x′(0) = 2. Three samples of the line x(t) = 1
 
 ## What this example demonstrates
 
-Solve x″ = 0 from x(0) = 1 and x′(0) = 2. Three samples of the line x(t) = 1 + 2t show how the coefficients and initial derivatives are ordered.
+Run the example with the saved inputs.
+Check times = \[0,0.5,1\], values = \[1,2,3\]
 
 ## Open the actual document
 

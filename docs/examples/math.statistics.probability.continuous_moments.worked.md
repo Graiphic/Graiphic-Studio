@@ -7,7 +7,7 @@ With a = 2, b = 3, Run displays error = 0, mean = 0.4, variance = 0.04.
 
 ## What this example demonstrates
 
-With a = 2, b = 3, Run displays error = 0, mean = 0.4, variance = 0.04.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

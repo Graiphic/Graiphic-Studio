@@ -95,8 +95,8 @@ Local Studio profile only. A catalog contract is not a target capability or a pu
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Remove From Set — present element](../../../examples/collection.set.remove.found.md) — Set removal preserves every other element and reports a missing element separately; no fabricated replacement is inserted. (`execution`, `studio-draft`).
-- [Remove From Set — missing element](../../../examples/collection.set.remove.missing.md) — Set removal preserves every other element and reports a missing element separately; no fabricated replacement is inserted. (`execution`, `studio-draft`).
+- [Remove From Set — present element](../../../examples/collection.set.remove.found.md) — Set removal preserves every other element and reports a missing element separately. No fabricated replacement is inserted. (`execution`, `studio-draft`).
+- [Remove From Set — missing element](../../../examples/collection.set.remove.missing.md) — Set removal preserves every other element and reports a missing element separately. No fabricated replacement is inserted. (`execution`, `studio-draft`).
 
 ## Identity and references
 

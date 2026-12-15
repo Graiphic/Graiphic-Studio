@@ -110,10 +110,10 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Spike — piecewise 0](../../../examples/math.gating.spike.piecewise_0.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere; a nonperiodic unit rectangular pulse. (`execution`, `studio-draft`).
-- [Spike — piecewise 1](../../../examples/math.gating.spike.piecewise_1.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere; a nonperiodic unit rectangular pulse. (`execution`, `studio-draft`).
-- [Spike — piecewise 2](../../../examples/math.gating.spike.piecewise_2.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere; a nonperiodic unit rectangular pulse. (`execution`, `studio-draft`).
-- [Spike — piecewise 3](../../../examples/math.gating.spike.piecewise_3.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere; a nonperiodic unit rectangular pulse. (`execution`, `studio-draft`).
+- [Spike — piecewise 0](../../../examples/math.gating.spike.piecewise_0.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere. A nonperiodic unit rectangular pulse. (`execution`, `studio-draft`).
+- [Spike — piecewise 1](../../../examples/math.gating.spike.piecewise_1.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere. A nonperiodic unit rectangular pulse. (`execution`, `studio-draft`).
+- [Spike — piecewise 2](../../../examples/math.gating.spike.piecewise_2.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere. A nonperiodic unit rectangular pulse. (`execution`, `studio-draft`).
+- [Spike — piecewise 3](../../../examples/math.gating.spike.piecewise_3.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere. A nonperiodic unit rectangular pulse. (`execution`, `studio-draft`).
 
 ## Identity and references
 

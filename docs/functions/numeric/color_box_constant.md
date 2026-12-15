@@ -101,7 +101,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Lire la valeur RVB d’une couleur](../../examples/numeric.color_box_constant.worked.md) — Suivre la valeur sélectionnée jusqu’à l’indicateur. (`execution`, `studio-draft`).
+- [Read an RGB color](../../examples/numeric.color_box_constant.worked.md) — Compare the selected color with its numeric representation. (`execution`, `studio-draft`).
 
 ## Identity and references
 

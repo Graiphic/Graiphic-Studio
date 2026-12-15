@@ -119,7 +119,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Échantillonner une décroissance avec Runge–Kutta](../../../examples/math.ode.solve.worked.md) — Discrétiser la décroissance de x sur une seconde. Sa solution analytique est exp(−t). (`execution`, `studio-draft`).
+- [Sample a decay with Runge–Kutta](../../../examples/math.ode.solve.worked.md) — Compare one second of simulated decay with exp(−t). (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -7,7 +7,7 @@ With x = \[1, 2, 3, ...\] (9 elements), index_a = \[0, 0, 0, ...\] (9 elements),
 
 ## What this example demonstrates
 
-With x = \[1, 2, 3, ...\] (9 elements), index_a = \[0, 0, 0, ...\] (9 elements), levels_a = 3, Run displays f = 27.0, sig_a = 0.001.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

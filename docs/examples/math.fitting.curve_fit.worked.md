@@ -7,7 +7,7 @@ With x = \[0, 1, 2, ...\] (6 elements), y = \[1, 3, 5, ...\] (6 elements), Run d
 
 ## What this example demonstrates
 
-With x = \[0, 1, 2, ...\] (6 elements), y = \[1, 3, 5, ...\] (6 elements), Run displays best_fit = \[1, 3, 5, ...\] (6 elements).
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -106,11 +106,11 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Rendezvous : seuil par défaut et variation nulle](../../../examples/sync.rendezvous.defaults.md) — Rendezvous : seuil par défaut et variation nulle (`execution`, `studio-draft`).
-- [Rendezvous : erreur standard et exception de destruction](../../../examples/sync.rendezvous.upstream_error.md) — Rendezvous : erreur standard et exception de destruction (`execution`, `studio-draft`).
-- [rendezvous : référence nulle correctement typée](../../../examples/sync.rendezvous.typed_null.md) — rendezvous : référence nulle correctement typée (`execution`, `studio-draft`).
-- [Rendezvous : trois préparations indépendantes](../../../examples/sync.rendezvous.three_participants.md) — Rendezvous : trois préparations indépendantes (`execution`, `studio-draft`).
-- [Rendezvous : trois participants, deux générations](../../../examples/sync.rendezvous.two_generations.md) — Rendezvous : trois participants, deux générations (`execution`, `studio-draft`).
+- [Default rendezvous threshold](../../../examples/sync.rendezvous.defaults.md) — One participant times out. A change of zero leaves the threshold at two. (`execution`, `studio-draft`).
+- [Destroy a rendezvous after an error](../../../examples/sync.rendezvous.upstream_error.md) — Error 77 prevents waiting and resizing. Destroy still releases the resource. (`execution`, `studio-draft`).
+- [Invalid rendezvous reference](../../../examples/sync.rendezvous.typed_null.md) — Check the type of the empty handle before attempting a wait. (`execution`, `studio-draft`).
+- [Prepare three independent participants](../../../examples/sync.rendezvous.three_participants.md) — Each branch increments its initial value until it reaches −1. (`execution`, `studio-draft`).
+- [Three participants and two rounds](../../../examples/sync.rendezvous.two_generations.md) — All three branches must finish both rounds before the rendezvous closes. (`execution`, `studio-draft`).
 
 ## Identity and references
 

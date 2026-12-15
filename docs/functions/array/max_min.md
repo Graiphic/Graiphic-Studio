@@ -114,8 +114,8 @@ These declarations belong to the binding snapshot. Compare them with the separat
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
 - [Array Max &amp; Min](../../examples/array.max_min.worked.md) — With array = \[-3, 1, -1, 5\], Run displays max = 5, max_index = 3, min = -3, min_index = 0. (`execution`, `studio-draft`).
-- [Échantillonner une décroissance avec Runge–Kutta](../../examples/math.ode.solve.worked.md) — Discrétiser la décroissance de x sur une seconde. Sa solution analytique est exp(−t). (`execution`, `studio-draft`).
-- [Résoudre une équation implicite avec Radau](../../examples/math.dae.radau_iia5.worked.md) — Relier le résidu dx + x, la condition x(0) = 1 et la dérivée initiale −1. (`execution`, `studio-draft`).
+- [Sample a decay with Runge–Kutta](../../examples/math.ode.solve.worked.md) — Compare one second of simulated decay with exp(−t). (`execution`, `studio-draft`).
+- [Solve an implicit equation with Radau](../../examples/math.dae.radau_iia5.worked.md) — Use the residual dx + x with x(0) = 1 and an initial derivative of −1. (`execution`, `studio-draft`).
 
 ## Identity and references
 

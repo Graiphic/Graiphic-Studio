@@ -7,7 +7,7 @@ With p = 0.3, Run displays error = 0, mean = 0.3, variance = 0.21.
 
 ## What this example demonstrates
 
-With p = 0.3, Run displays error = 0, mean = 0.3, variance = 0.21.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

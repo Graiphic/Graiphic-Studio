@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38"><g fill="none" stroke="#56bdd9" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="7" width="28" height="24" rx="3"/><path d="M10 14h18M10 20h10M10 26h18"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38">
+  <title>Libraries &amp; Executables</title>
+  <path d="M5.3 13.15l9.1-5.05 9.15 5.05v11.2l-9.15 5.1-9.1-5.1zM5.7 13.35l8.7 4.9 8.75-4.9M14.4 18.5v10.45" fill="none" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27.8 13.3c0-.64.69-1.05 1.25-.72l5.35 3.2 2.5 1.55a.85.85 0 0 1 0 1.44l-7.85 4.75c-.56.34-1.25-.08-1.25-.73Z" fill="#f8fafc"/>
+</svg>

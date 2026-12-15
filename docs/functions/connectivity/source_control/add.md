@@ -102,7 +102,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Ajouter un fichier au projet](../../../examples/connectivity.source_control.add.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources. (`persistence`, `studio-draft`).
+- [Edit only — Add a project file](../../../examples/connectivity.source_control.add.editable.md) — Find the local file that the operation would add to source control. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

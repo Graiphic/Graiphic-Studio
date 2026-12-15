@@ -104,7 +104,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Présenter un DBL à l’inspection de référence matérielle](../../../examples/variant.data_type_analysis.get_hardware_reference_info.worked.md) — Examiner la donnée typée et son diagnostic. (`execution`, `studio-draft`).
+- [Inspect a double as a hardware reference](../../../examples/variant.data_type_analysis.get_hardware_reference_info.worked.md) — Compare the given numeric type with the required hardware reference. (`execution`, `studio-draft`).
 
 ## Identity and references
 

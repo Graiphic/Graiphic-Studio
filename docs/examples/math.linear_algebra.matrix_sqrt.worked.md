@@ -7,7 +7,8 @@ Take the principal square root of a positive diagonal matrix with diagonal 4 and
 
 ## What this example demonstrates
 
-Take the principal square root of a positive diagonal matrix with diagonal 4 and 9. The diagonal of the result is 2 and 3.
+Run the example with the saved inputs.
+Compare the result with the values in Readme.md.
 
 ## Open the actual document
 

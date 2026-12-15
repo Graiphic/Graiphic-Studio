@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <title>Current FROG’s Menubar</title>
+  <rect x="1" y="1" width="38" height="38" rx="4.5" fill="#465261" stroke="#AAB6C4" stroke-width="1.4"/>
+  <g fill="none" stroke="#F2F6FB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9h24v18H8zM8 14h24M12 18h6v5h-6m9-5h7m-7 5h4" /><path d="M24 28h9m-3-3 3 3-3 3" stroke="#76D2E8"/></g>
+</svg>

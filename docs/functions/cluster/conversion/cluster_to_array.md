@@ -103,7 +103,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Cluster To Array promotes numeric fields](../../../examples/cluster.to-array.promotion.md) — I16 and I32 fields promote to the resolver's common I32 element type. Field order determines array order; stable field IDs remain in the original Cluster. (`execution`, `studio-draft`).
+- [Cluster To Array promotes numeric fields](../../../examples/cluster.to-array.promotion.md) — I16 and I32 fields promote to the resolver's common I32 element type. Field order determines array order. Stable field IDs remain in the original Cluster. (`execution`, `studio-draft`).
 - [Cluster To Array preserves homogeneous I64](../../../examples/cluster.to-array.exact-i64.md) — Homogeneous fields retain their exact integer carrier. An integer above 2^53 remains unchanged, and stable Cluster field order determines Array order. (`execution`, `studio-draft`).
 - [Cluster To Array preserves homogeneous I64 — alternate palette entry](../../../examples/array.cluster-to-array.alias.md) — Homogeneous fields retain their exact integer carrier. An integer above 2^53 remains unchanged, and stable Cluster field order determines Array order. (`execution`, `studio-draft`).
 

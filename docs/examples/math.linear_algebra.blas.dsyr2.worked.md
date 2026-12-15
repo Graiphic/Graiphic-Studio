@@ -7,7 +7,8 @@ Update the identity with xy transpose plus yx transpose for x = \[0,2\] and y = 
 
 ## What this example demonstrates
 
-Update the identity with xy transpose plus yx transpose for x = \[0,2\] and y = \[0,3\]. The second diagonal entry becomes 13.
+Run the example with the saved inputs.
+Check result = {"elements":\[1,0,0,13\],"shape":\[2,2\]}
 
 ## Open the actual document
 

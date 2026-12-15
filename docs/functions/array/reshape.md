@@ -116,7 +116,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Reshape Array](../../examples/array.reshape.worked.md) — Resize a one-dimensional I32 array from four values to two; the prefix \[4, 8\] remains. (`execution`, `studio-draft`).
+- [Reshape Array](../../examples/array.reshape.worked.md) — Resize a one-dimensional I32 array from four values to two. The prefix \[4, 8\] remains. (`execution`, `studio-draft`).
 
 ## Identity and references
 

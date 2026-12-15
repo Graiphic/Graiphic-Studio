@@ -7,7 +7,8 @@ Determine whether an ordinary DBL value contains a G type. Read the Boolean resu
 
 ## What this example demonstrates
 
-Determine whether an ordinary DBL value contains a G type. Read the Boolean result and the error output.
+Run the example with the saved inputs.
+Check is_or_contains_g_type = false, error_out = no error
 
 ## Open the actual document
 

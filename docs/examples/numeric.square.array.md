@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
+Apply the operation to each numeric value. Compare the input and result shapes.
 
 ## What this example demonstrates
 
-Square est unaire et élève chaque élément au carré en conservant rang, forme et représentation I32. La variante agrégée utilise explicitement la Simulation privée.
-Entrées : in (array&lt;i32&gt;) = \[-3, 0, 4\].
-Résultats attendus : result (array&lt;i32&gt;) = \[9, 0, 16\].
+Run the example with the simulation runner.
+Check output-result = \[9, 0, 16\]
 
 ## Open the actual document
 

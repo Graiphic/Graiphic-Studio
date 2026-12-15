@@ -7,7 +7,7 @@ With x = \[1, 2\], y = \[3, 4\], a = 2 x 2 array, alpha = 1, Run displays result
 
 ## What this example demonstrates
 
-With x = \[1, 2\], y = \[3, 4\], a = 2 x 2 array, alpha = 1, Run displays result = 2 x 2 array.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

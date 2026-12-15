@@ -7,7 +7,8 @@ Locate 25 halfway between 20 and 30 in a zero-based ordered table. The fractiona
 
 ## What this example demonstrates
 
-Locate 25 halfway between 20 and 30 in a zero-based ordered table. The fractional index is 1.5.
+Run the example with the saved inputs.
+Check fractional_index = 1.5
 
 ## Open the actual document
 

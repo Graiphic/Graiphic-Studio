@@ -7,7 +7,8 @@ Fit intercept and slope using the two columns of the design matrix for y = 1 + 2
 
 ## What this example demonstrates
 
-Fit intercept and slope using the two columns of the design matrix for y = 1 + 2x. The coefficient vector is \[1,2\].
+Run the example with the saved inputs.
+Check coefficients = \[1,2\]
 
 ## Open the actual document
 

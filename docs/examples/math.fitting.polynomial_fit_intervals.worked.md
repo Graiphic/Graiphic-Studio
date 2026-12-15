@@ -7,7 +7,8 @@ Inspect the confidence bounds when the sample follows the supplied polynomial mo
 
 ## What this example demonstrates
 
-Inspect the confidence bounds when the sample follows the supplied polynomial model exactly. The zero residual makes both bounds coincide with its fitted values.
+Run the example with the saved inputs.
+Check lower_bound = \[6,17,34,57,86,121\], upper_bound = \[6,17,34,57,86,121\]
 
 ## Open the actual document
 

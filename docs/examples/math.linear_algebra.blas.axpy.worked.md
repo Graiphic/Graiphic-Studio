@@ -7,7 +7,7 @@ With x = \[2, 3\], y = \[4, 5\], alpha = 2, Run displays result = \[8, 11\].
 
 ## What this example demonstrates
 
-With x = \[2, 3\], y = \[4, 5\], alpha = 2, Run displays result = \[8, 11\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

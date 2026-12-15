@@ -84,9 +84,9 @@ Provider identity is retained from Studio. Executability must be established by 
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [File Exists : le chemin vide désigne la liste des lecteurs Windows](../../examples/file.exists.empty_drive_list.md) — File Exists : le chemin vide désigne la liste des lecteurs Windows (`execution`, `studio-draft`).
-- [Read Text : refuser un chemin relatif sans base explicite](../../examples/file.read.relative_path_rejected.md) — Read Text : refuser un chemin relatif sans base explicite (`execution`, `studio-draft`).
-- [Read Text : conserver l'erreur amont sans accès disque](../../examples/file.read.upstream_error.md) — Read Text : conserver l'erreur amont sans accès disque (`execution`, `studio-draft`).
+- [Check an empty Windows path](../../examples/file.exists.empty_drive_list.md) — File Exists interprets the empty path as the Windows drive list. (`execution`, `studio-draft`).
+- [Reject a relative path without a base](../../examples/file.read.relative_path_rejected.md) — Read Text reports a path error before reading any file. (`execution`, `studio-draft`).
+- [Skip a read after an upstream error](../../examples/file.read.upstream_error.md) — Error 77 propagates through Read Text without opening a file. (`execution`, `studio-draft`).
 
 ## Identity and references
 

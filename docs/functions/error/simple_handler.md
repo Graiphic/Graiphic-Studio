@@ -7,10 +7,16 @@
 
 Returns the complete error message and waits for Continue when the input contains an error. A warning returns No Error in this mode.
 
+## Product execution profiles
+
+The shared index declares native examples for this object; see [the examples below](simple_handler.md#examples) and [document profiles and evidence boundaries](../../reference/studio-draft-examples.md). Older binding/help statements retained below can lag those product profiles. They do not establish or deny the separately measured native profiles. An example declaration alone is not an execution result or admission of every overload.
+
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
 **Gestionnaire d’erreur simple**
+
+Texte historique de l’aide conservé ci-dessous. Des exemples natifs distincts sont déclarés pour cet objet ; consultez les profils et preuves datés, sans déduire une compatibilité universelle de ce texte.
 
 Fournit le message complet et attend Continuer si l’entrée contient une erreur. Dans ce mode, un avertissement renvoie No Error.
 
@@ -20,7 +26,14 @@ Fournit le message complet et attend Continuer si l’entrée contient une erreu
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
+<details>
+<summary>Retained binding and help description</summary>
+
+This is the source declaration, not the current measured product-execution assessment.
+
 Handles the qualified imported LabVIEW connector with the default one-button mode. Produces the complete message and waits for acknowledgement on an error.
+
+</details>
 
 ## IN — inputs
 
@@ -60,10 +73,17 @@ Required provider: `frog.studio.composed-program@1`.
 
 Local compiled Error value/service realization on complete immutable SDK carriers. The selected Source/FIR/native target must explicitly admit this exact operation and full typed signature; this metadata neither enables every backend nor claims that partial variants have been qualified.
 
+<details>
+<summary>Retained authoring-contract limitations</summary>
+
+These declarations belong to the binding snapshot. Compare them with the separately admitted native profiles and dated measurements linked above; they are not a current denial of those product profiles.
+
 **Authoring/target contract limits:**
 
 - Only the qualified LabVIEW cluster input and message output with the dialog, standalone code and source inputs unwired are admitted by the importer.
 - An active error requires the real interactive error presentation host. The NI code-description database is not shipped.
+
+</details>
 
 <details>
 <summary>Connector type defaults and persistence aliases</summary>
@@ -77,7 +97,9 @@ Local compiled Error value/service realization on complete immutable SDK carrier
 
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../examples/index.md).
+These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
+
+- [Read the error handler message](../../examples/error.simple_handler.worked.md) — Leave error in clear. Check that the message reads "No Error". (`execution`, `studio-draft`).
 
 ## Identity and references
 

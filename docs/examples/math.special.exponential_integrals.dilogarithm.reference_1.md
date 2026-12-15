@@ -7,9 +7,8 @@ Evaluates D(q)=-Li2(1-q)=integral(1,q,ln(t)/(t-1),dt), q=abs(x), following the N
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = -2.
-Résultats attendus : result (f64) = 0.8224670334241132.
+Run the example with the saved inputs.
+Check output-result = 0.8224670334241132
 
 ## Open the actual document
 

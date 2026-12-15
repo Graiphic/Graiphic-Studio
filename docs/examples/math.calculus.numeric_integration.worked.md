@@ -7,7 +7,7 @@ With input_array = \[2, 2, 2\], dt = 1, Run displays result = 4, error = 0.
 
 ## What this example demonstrates
 
-With input_array = \[2, 2, 2\], dt = 1, Run displays result = 4, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

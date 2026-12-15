@@ -7,7 +7,8 @@ The parameter t is sampled at \[0,1,2\]. Formulas \[2*t,t^2\] give the independe
 
 ## What this example demonstrates
 
-The parameter t is sampled at \[0,1,2\]. Formulas \[2*t,t^2\] give the independent point pairs (0,0),(2,1),(4,4).
+Run the example with the saved inputs.
+Check output-x_values = \[0,2,4\], output-y_values = \[0,1,4\], output-error = 0
 
 ## Open the actual document
 

@@ -93,7 +93,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Acquisition active en face avant](../../examples/boolean.terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme. (`execution`, `studio-draft`).
+- [Display acquisition status](../../examples/boolean.terminal.worked.md) — Toggle the Boolean control and follow its value to the indicator. (`execution`, `studio-draft`).
 
 ## Identity and references
 

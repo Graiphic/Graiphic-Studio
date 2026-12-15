@@ -112,17 +112,17 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Square — unary i8](../../examples/numeric.square.unary_i8.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Square — unary u8](../../examples/numeric.square.unary_u8.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Square — unary i16](../../examples/numeric.square.unary_i16.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Square — unary u16](../../examples/numeric.square.unary_u16.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Square — unary i32](../../examples/numeric.square.unary_i32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Square — unary u32](../../examples/numeric.square.unary_u32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Square — unary i64](../../examples/numeric.square.unary_i64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Square — unary u64](../../examples/numeric.square.unary_u64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Square — unary f32](../../examples/numeric.square.unary_f32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Square — unary f64](../../examples/numeric.square.unary_f64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Square — array](../../examples/numeric.square.array.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
+- [Square — unary i8](../../examples/numeric.square.unary_i8.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
+- [Square — unary u8](../../examples/numeric.square.unary_u8.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
+- [Square — unary i16](../../examples/numeric.square.unary_i16.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
+- [Square — unary u16](../../examples/numeric.square.unary_u16.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
+- [Square — unary i32](../../examples/numeric.square.unary_i32.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
+- [Square — unary u32](../../examples/numeric.square.unary_u32.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
+- [Square — unary i64](../../examples/numeric.square.unary_i64.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
+- [Square — unary u64](../../examples/numeric.square.unary_u64.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
+- [Square — unary f32](../../examples/numeric.square.unary_f32.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
+- [Square — unary f64](../../examples/numeric.square.unary_f64.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
+- [Square — array](../../examples/numeric.square.array.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
 
 ## Identity and references
 

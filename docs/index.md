@@ -1,5 +1,7 @@
 # Graiphic Studio documentation
 
+The [December 15 guide](reference/studio-update-2026-12-15.md) covers class accessors, feedback, run-time menus and connector bindings. Browse [1,171 downloadable examples](examples/index.md) or look up a [function and its terminals](functions/index.md).
+
 The [26 October documentation reconciliation](reference/documentation-refresh-2026-10-26.md) brings forward Run/Highlight, standalone Build, standard Type Def, Tabs and attached-comment guides. The example results below remain a dated measurement.
 
 Build an interface, connect a dataflow, and inspect one `.frog` document from

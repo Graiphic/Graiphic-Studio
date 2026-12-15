@@ -7,7 +7,8 @@ Named a=2,b=3,c=5 scale and offset three coordinate formulas. The points remain 
 
 ## What this example demonstrates
 
-Named a=2,b=3,c=5 scale and offset three coordinate formulas. The points remain in t1-fastest order, with no conversion to nominal Matrix.
+Run the example with the saved inputs.
+Check output-x_values = \[0,2,0,2\], output-y_values = \[30,30,60,60\], output-error = 0
 
 ## Open the actual document
 

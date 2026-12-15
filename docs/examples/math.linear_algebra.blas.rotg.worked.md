@@ -7,7 +7,8 @@ Construct the real Givens rotation for 3 and 4. The radius is 5, cosine is 0.6 a
 
 ## What this example demonstrates
 
-Construct the real Givens rotation for 3 and 4. The radius is 5, cosine is 0.6 and sine is 0.8.
+Run the example with the saved inputs.
+Check r = 5, c = 0.6, s = 0.8
 
 ## Open the actual document
 

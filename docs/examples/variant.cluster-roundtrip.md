@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-The typed Variant retains the Cluster field identities and values. The same Cluster is used only as a schema witness for unboxing; it is not substituted for the payload.
+The typed Variant retains the Cluster field identities and values. The same Cluster is used only as a schema witness for unboxing. It is not substituted for the payload.
 
 ## What this example demonstrates
 
-The typed Variant retains the Cluster field identities and values. The same Cluster is used only as a schema witness for unboxing; it is not substituted for the payload.
+Run the example with the saved inputs.
+Check number = 9007199254740993, text = "kept"
 
 ## Open the actual document
 

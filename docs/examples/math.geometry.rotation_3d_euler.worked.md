@@ -7,7 +7,8 @@ A zero Euler rotation preserves the vector (1, 2, 3).
 
 ## What this example demonstrates
 
-A zero Euler rotation preserves the vector (1, 2, 3).
+Run the example with the saved inputs.
+Check x_out = 1, y_out = 2, z_out = 3
 
 ## Open the actual document
 

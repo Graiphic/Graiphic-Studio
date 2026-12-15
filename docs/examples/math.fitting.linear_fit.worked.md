@@ -7,7 +7,7 @@ With x = \[0, 1, 2, ...\] (6 elements), y = \[1, 3, 5, ...\] (6 elements), toler
 
 ## What this example demonstrates
 
-With x = \[0, 1, 2, ...\] (6 elements), y = \[1, 3, 5, ...\] (6 elements), tolerance = 1e-10, Run displays slope = 2, intercept = 1.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

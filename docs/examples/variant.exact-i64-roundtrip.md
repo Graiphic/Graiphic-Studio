@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Boxing owns an immutable typed value. Variant To Data extracts one envelope only when its type specimen matches exactly; it must not route I64 through F64.
+Boxing owns an immutable typed value. Variant To Data extracts one envelope only when its type specimen matches exactly. It must not route I64 through F64.
 
 ## What this example demonstrates
 
-Boxing owns an immutable typed value. Variant To Data extracts one envelope only when its type specimen matches exactly; it must not route I64 through F64.
+Run the example with the saved inputs.
+Check result = 9007199254740993
 
 ## Open the actual document
 

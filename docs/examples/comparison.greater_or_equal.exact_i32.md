@@ -7,9 +7,8 @@ Tests whether x is greater than or equal to y.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (i32) = 3; y (i32) = 2.
-Résultats attendus : result (bool) = true.
+Run the example with the saved inputs.
+Check output-result = true
 
 ## Open the actual document
 

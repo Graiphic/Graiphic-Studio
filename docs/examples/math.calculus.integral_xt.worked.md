@@ -7,7 +7,8 @@ Integrate samples \[1,4,9\] at an interval of 0.5 using the displayed method and
 
 ## What this example demonstrates
 
-Integrate samples \[1,4,9\] at an interval of 0.5 using the displayed method and boundary values.
+Run the example with the saved inputs.
+Check integral_x = \[-0.25,1,4.25\]
 
 ## Open the actual document
 

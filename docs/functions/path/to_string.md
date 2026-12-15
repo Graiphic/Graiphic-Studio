@@ -103,7 +103,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Path To String](../../examples/path.to_string.worked.md) — With value = ".", Run displays result = ".". (`execution`, `studio-draft`).
+- [Path To String — Path](../../examples/path.to_string.worked.md) — With value = ".", Run displays result = ".". (`execution`, `studio-draft`).
 
 ## Identity and references
 

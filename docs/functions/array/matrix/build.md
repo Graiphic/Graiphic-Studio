@@ -113,7 +113,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Build Matrix](../../../examples/array.matrix.build.worked.md) — Former une matrice de trois lignes et deux colonnes. Le premier vecteur remplit la colonne gauche, le second la droite. Lire successivement les lignes \[2,1\], \[4,3\] et \[6,5\]. (`execution`, `studio-draft`).
+- [Build a matrix from two columns](../../../examples/array.matrix.build.worked.md) — Combine \[2, 4, 6\] with \[1, 3, 5\]. The middle row should be \[4, 3\]. (`execution`, `studio-draft`).
 
 ## Identity and references
 

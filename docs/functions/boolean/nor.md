@@ -121,10 +121,10 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [NOR — truth 00](../../examples/boolean.nor.truth_00.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
-- [NOR — truth 01](../../examples/boolean.nor.truth_01.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
-- [NOR — truth 10](../../examples/boolean.nor.truth_10.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
-- [NOR — truth 11](../../examples/boolean.nor.truth_11.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
+- [NOR — truth 00](../../examples/boolean.nor.truth_00.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [NOR — truth 01](../../examples/boolean.nor.truth_01.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [NOR — truth 10](../../examples/boolean.nor.truth_10.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [NOR — truth 11](../../examples/boolean.nor.truth_11.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
 
 ## Identity and references
 

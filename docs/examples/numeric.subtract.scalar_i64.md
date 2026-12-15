@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
+Check each pair of elements after promotion to the common result type.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : a (i64) = 9; b (i64) = 4.
-Résultats attendus : result (i64) = 5.
+Run the example with the saved inputs.
+Check output-result = 5
 
 ## Open the actual document
 

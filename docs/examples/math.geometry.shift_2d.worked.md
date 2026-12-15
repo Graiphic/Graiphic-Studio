@@ -7,7 +7,7 @@ With dx = 2.0, dy = -3.0, x = 1.0, y = 2.0, Run displays x_out = 3.0, y_out = -1
 
 ## What this example demonstrates
 
-With dx = 2.0, dy = -3.0, x = 1.0, y = 2.0, Run displays x_out = 3.0, y_out = -1.0, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

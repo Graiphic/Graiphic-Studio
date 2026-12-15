@@ -7,7 +7,7 @@ With data_in = 1.0000000000000002, Run displays data_out = 1.0000000000000002.
 
 ## What this example demonstrates
 
-With data_in = 1.0000000000000002, Run displays data_out = 1.0000000000000002.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

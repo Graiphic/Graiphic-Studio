@@ -7,7 +7,8 @@ Reduce the three flags \[true, false, true\] to a single Boolean result.
 
 ## What this example demonstrates
 
-Reduce the three flags \[true, false, true\] to a single Boolean result.
+Run the example with the saved inputs.
+Check result = true
 
 ## Open the actual document
 

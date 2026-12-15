@@ -7,7 +7,7 @@ With value = "A::B\|C", delimiter = "::", Run displays result = \["A", "B\|C"\].
 
 ## What this example demonstrates
 
-With value = "A::B\|C", delimiter = "::", Run displays result = \["A", "B\|C"\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

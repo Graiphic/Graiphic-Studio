@@ -95,7 +95,7 @@ Local Studio profile only. A catalog contract is not a target capability or a pu
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Build Map — last repeated key wins](../../../examples/collection.map.build.duplicate-key.md) — Rows are evaluated in their persisted logical order. The last value supplied for key A replaces the first; the displayed Map is ordered by its declared key comparator. (`execution`, `studio-draft`).
+- [Build Map — last repeated key wins](../../../examples/collection.map.build.duplicate-key.md) — Rows are evaluated in their persisted logical order. The last value supplied for key A replaces the first. The displayed Map is ordered by its declared key comparator. (`execution`, `studio-draft`).
 
 ## Identity and references
 

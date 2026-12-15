@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-sin(x), cos(x).
+Evaluate sin(x), cos(x) using radians for angles.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 0.
-Résultats attendus : sin (f64) = 0; cos (f64) = 1.
+Run the example with the saved inputs.
+Check output-sin = 0, output-cos = 1
 
 ## Open the actual document
 

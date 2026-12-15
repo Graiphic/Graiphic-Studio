@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
+Add the two inputs and check the sum in the same numeric type.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : a (f32) = 2; b (f32) = 3.
-Résultats attendus : result (f32) = 5.
+Run the example with the simulation runner.
+Check output-result = 5
 
 ## Open the actual document
 

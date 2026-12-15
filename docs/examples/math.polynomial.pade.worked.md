@@ -7,7 +7,7 @@ With derivatives = \[0, 0, 1\], m = 1, n = 1, Run displays error = -9602.
 
 ## What this example demonstrates
 
-With derivatives = \[0, 0, 1\], m = 1, n = 1, Run displays error = -9602.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

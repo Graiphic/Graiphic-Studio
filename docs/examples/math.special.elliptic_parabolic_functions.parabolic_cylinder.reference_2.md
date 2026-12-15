@@ -7,9 +7,8 @@ Evaluates the normalized parabolic cylinder function Dv(x), the Weber solution w
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : argument (f64) = 0.5; order (f64) = -3.0.
-Résultats attendus : value (f64) = 0.27968937065789984.
+Run the example with the saved inputs.
+Check output-value = 0.27968937065789984
 
 ## Open the actual document
 

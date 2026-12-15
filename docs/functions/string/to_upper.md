@@ -108,7 +108,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
 - [string.to_upper — bytes](../../examples/string.to_upper.ascii.md) — The operation transforms ASCII bytes and leaves non-ASCII bytes unchanged for case conversion. Rotate moves exactly the first byte to the end. (`execution`, `studio-draft`).
-- [Convert ASCII codes without rounding I64](../../examples/string.to-upper.exact-i64-array.md) — The numeric overload preserves the exact I64 Array schema and order. ASCII codes 97 and 122 become 65 and 90; the unrelated exact integer 9007199254740993 remains unchanged. (`execution`, `studio-draft`).
+- [Convert ASCII codes without rounding I64](../../examples/string.to-upper.exact-i64-array.md) — The numeric overload preserves the exact I64 Array schema and order. ASCII codes 97 and 122 become 65 and 90. The unrelated exact integer 9007199254740993 remains unchanged. (`execution`, `studio-draft`).
 
 ## Identity and references
 

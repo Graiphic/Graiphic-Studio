@@ -7,7 +7,7 @@ With path = "file.txt", Run displays stripped_path = ".", name = "file.txt".
 
 ## What this example demonstrates
 
-With path = "file.txt", Run displays stripped_path = ".", name = "file.txt".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

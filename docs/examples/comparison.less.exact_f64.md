@@ -7,9 +7,8 @@ Tests whether x is less than y.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 3; y (f64) = 2.
-Résultats attendus : result (bool) = false.
+Run the example with the saved inputs.
+Check output-result = false
 
 ## Open the actual document
 

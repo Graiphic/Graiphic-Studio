@@ -7,7 +7,8 @@ Interleave two three-element I32 arrays to obtain 1 through 6 in order.
 
 ## What this example demonstrates
 
-Interleave two three-element I32 arrays to obtain 1 through 6 in order.
+Run the example with the saved inputs.
+Check result = \[1,2,3,4,5,6\]
 
 ## Open the actual document
 

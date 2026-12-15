@@ -7,7 +7,7 @@ With x = \[0, 2, 0\], y = \[0, 0, 2\], Run displays triangles = 1 x 3 array, err
 
 ## What this example demonstrates
 
-With x = \[0, 2, 0\], y = \[0, 0, 2\], Run displays triangles = 1 x 3 array, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

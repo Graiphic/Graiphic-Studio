@@ -123,7 +123,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Décoder une mesure dans une trame](../../../examples/numeric.data_manipulation.unflatten_from_byte_array.worked.md) — Les huit premiers octets codent le DBL 12,5 en ordre réseau. Le dernier octet, 165, appartient au prochain champ. (`execution`, `studio-draft`).
+- [Decode a measurement from a frame](../../../examples/numeric.data_manipulation.unflatten_from_byte_array.worked.md) — The first eight bytes encode 12.5 in network order. Byte 165 belongs to the next field. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -26,6 +26,8 @@ This entry opens a palette folder; it is not an executable dataflow function.
 | [Unflatten From XML](unflatten_from_xml.md) | Parses a supported LabVIEW XML value against the complete connected type specimen. Invalid XML or mismatched schemas report an error. |
 | [Write to XML File](write_xml.md) | Wraps supplied XML fragment(s) in a LabVIEW XML document and writes an .xml file. UTF-8 encoding is the supported Studio adaptation; standalone defaults to true. |
 | [Read From XML File](read_xml.md) | Reads a LabVIEW XML document and returns its content fragment or top-level fragments; it does not deserialize the final typed data. |
+| [Read From XML File (LabVIEW)](labview_xml_read.md) | Reads the original byte fragments after the LabVIEW XML envelope header and returns a String array. |
+| [Write to XML File (LabVIEW)](labview_xml_write.md) | Wraps the String in the LabVIEW XML envelope and writes the resulting bytes to the chosen path. |
 
 ## Examples
 

@@ -7,7 +7,8 @@ Box the I32 value 42. Carry its type descriptor alongside the bytes through the 
 
 ## What this example demonstrates
 
-Box the I32 value 42. Carry its type descriptor alongside the bytes through the decoder. An I32 specimen of zero selects the output type and the recovered value is 42.
+Run the example with the saved inputs.
+Check recovered = 42
 
 ## Open the actual document
 

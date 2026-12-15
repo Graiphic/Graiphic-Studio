@@ -107,7 +107,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Number To Boolean Array](../../../examples/array.conversion.number_to_boolean_array.worked.md) — The U8 value 5 produces eight bits, with bits 0 and 2 set. (`execution`, `studio-draft`).
+- [Number To Boolean Array — Array](../../../examples/array.conversion.number_to_boolean_array.worked.md) — The U8 value 5 produces eight bits, with bits 0 and 2 set. (`execution`, `studio-draft`).
 
 ## Identity and references
 

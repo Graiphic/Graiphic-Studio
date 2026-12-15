@@ -7,7 +7,7 @@ With value = -2.5, format_string = "%.;%f", initial_string = "prefix:", Run disp
 
 ## What this example demonstrates
 
-With value = -2.5, format_string = "%.;%f", initial_string = "prefix:", Run displays result = "prefix:-2.500000".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

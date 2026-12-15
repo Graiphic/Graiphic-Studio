@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-The result is the actual saved file of this executing FROG, including its file name. The runner computes the expected value independently from its real working document path; no author-machine path is stored.
+Compare the full path with the saved document, including its file name.
 
 ## What this example demonstrates
 
-The result is the actual saved file of this executing FROG, including its file name. The runner computes the expected value independently from its real working document path; no author-machine path is stored.
+Run the example with the saved inputs.
+Check result = path of this document
 
 ## Open the actual document
 

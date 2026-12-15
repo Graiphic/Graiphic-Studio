@@ -7,7 +7,7 @@ Run displays the built-in value value = \[{"name": "A", "level": 1}, {"name": "B
 
 ## What this example demonstrates
 
-Run displays the built-in value value = \[{"name": "A", "level": 1}, {"name": "B", "level": 2}\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

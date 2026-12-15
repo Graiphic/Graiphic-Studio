@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-In Studio, a saved root FROG without a loaded project uses its containing directory as the application directory. The runner computes this exact expected path independently from the actual saved example file; it must not substitute the Studio installation or current working directory.
+Find the containing directory of the saved root document.
 
 ## What this example demonstrates
 
-In Studio, a saved root FROG without a loaded project uses its containing directory as the application directory. The runner computes this exact expected path independently from the actual saved example file; it must not substitute the Studio installation or current working directory.
+Run the example with the saved inputs.
+Check result = directory of this document
 
 ## Open the actual document
 

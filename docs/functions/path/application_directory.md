@@ -95,7 +95,7 @@ Local Studio context-path@1 service; the actual native backend and explicit host
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Application Directory uses the saved root document directory](../../examples/path.application_directory.context.md) — In Studio, a saved root FROG without a loaded project uses its containing directory as the application directory. The runner computes this exact expected path independently from the actual saved example file; it must not substitute the Studio installation or current working directory. (`execution`, `studio-draft`).
+- [Application Directory uses the saved root document directory](../../examples/path.application_directory.context.md) — Find the containing directory of the saved root document. (`execution`, `studio-draft`).
 
 ## Identity and references
 

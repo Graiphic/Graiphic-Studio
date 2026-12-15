@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-The configured Cluster has three fields. Two array elements fill its first fields and the missing final field receives its intrinsic I32 default; excess array elements would be ignored.
+The configured Cluster has three fields. Two array elements fill its first fields and the missing final field receives its intrinsic I32 default. Excess array elements would be ignored.
 
 ## What this example demonstrates
 
-The configured Cluster has three fields. Two array elements fill its first fields and the missing final field receives its intrinsic I32 default; excess array elements would be ignored.
+Run the example with the saved inputs.
+Check result = {"element1":7,"element2":8,"element3":0}
 
 ## Open the actual document
 

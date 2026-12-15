@@ -40,8 +40,8 @@ This is the source declaration, not the current measured product-execution asses
 | accuracy `accuracy` | `f64` | Optional | Not specified | — |
 | step type `step_type` | `i32` | Optional | Not specified | — |
 | algorithm `algorithm` | `i32` | Optional | Not specified | — |
-| start `start` | `f64` | Required | Not specified | — |
-| end `end` | `f64` | Required | Not specified | — |
+| start `start` | `f64` | Optional | Not specified | — |
+| end `end` | `f64` | Optional | Not specified | — |
 | formula `formula` | `string` | Required | Not specified | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
@@ -106,7 +106,7 @@ Exact owned native service; target admission and end-to-end qualification remain
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Localiser le creux d’une parabole](../../../examples/math.optimization.minima_1d.worked.md) — Pour vérifier le problème à la main, annuler chaque carré de la formule. Lire la position et le coût sur deux indicateurs distincts. (`execution`, `studio-draft`).
+- [Locate the minimum of a parabola](../../../examples/math.optimization.minima_1d.worked.md) — Set the squared term to zero. Compare the minimizing point with its cost. (`execution`, `studio-draft`).
 
 ## Identity and references
 

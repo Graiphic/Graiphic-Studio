@@ -7,7 +7,8 @@ Test the sample \[1,2,3,4,5\] against mean 2 using the displayed one-sided alter
 
 ## What this example demonstrates
 
-Test the sample \[1,2,3,4,5\] against mean 2 using the displayed one-sided alternative. The p-value is about 0.885 and the null hypothesis is retained at 5%.
+Run the example with the saved inputs.
+Check p_value = 0.8849001794597506, reject = false
 
 ## Open the actual document
 

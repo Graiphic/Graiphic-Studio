@@ -7,7 +7,7 @@ With array = \[0, 4, 8, 12\], index = 0.5, Run displays result = 2.0.
 
 ## What this example demonstrates
 
-With array = \[0, 4, 8, 12\], index = 0.5, Run displays result = 2.0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

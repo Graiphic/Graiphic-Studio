@@ -7,7 +7,7 @@ With value = "abc", offset = 3, Run displays string_out = "abc", offset_past_tok
 
 ## What this example demonstrates
 
-With value = "abc", offset = 3, Run displays string_out = "abc", offset_past_token = -1, result = "", token_index = -2.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -44,6 +44,7 @@ A default is shown only for an input with an explicitly documented value. Previe
 | value `value` | `same(default_value)` | Recommended (help); Required (binding) | — | — |
 | found `found` | `bool` | Recommended (help); Required (binding) | — | — |
 | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Required (binding) | — | — |
+| duplicate variant `duplicate_variant` | `variant` | Recommended (help); Optional (binding) | — | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
 
@@ -114,6 +115,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 | OUTPUT | `value` | `variant` | `exact` | `single` | — |
 | OUTPUT | `found` | `bool` | `exact` | `single` | — |
 | OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `duplicate_variant` | `variant` | `exact` | `single` | — |
 
 </details>
 

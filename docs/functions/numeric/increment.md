@@ -117,23 +117,23 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [Increment — scalar i64](../../examples/numeric.increment.scalar_i64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
 - [Increment — scalar u64](../../examples/numeric.increment.scalar_u64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
 - [Increment — scalar f64](../../examples/numeric.increment.scalar_f64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
-- [Flat Sequence : entrée et passages entre trois frames](../../examples/structure.sequence.three_frames.md) — Flat Sequence : entrée et passages entre trois frames (`execution`, `studio-draft`).
-- [For : un registre initialisé accumule quatre incréments](../../examples/structure.for.initialized_shift_register.md) — For : un registre initialisé accumule quatre incréments (`execution`, `studio-draft`).
-- [For : zéro itération conserve l'initialisation](../../examples/structure.for.zero_iterations.md) — For : zéro itération conserve l'initialisation (`execution`, `studio-draft`).
-- [While : Stop if True exécute au moins une itération](../../examples/structure.while.stop_true_one_iteration.md) — While : Stop if True exécute au moins une itération (`execution`, `studio-draft`).
-- [While : Continue if True s'arrête sur False](../../examples/structure.while.continue_false_one_iteration.md) — While : Continue if True s'arrête sur False (`execution`, `studio-draft`).
-- [While : arrêter au troisième incrément](../../examples/structure.while.three_iterations.md) — While : arrêter au troisième incrément (`execution`, `studio-draft`).
-- [Case bool : sélection exacte et tunnels](../../examples/structure.case.bool.true.md) — Case bool : sélection exacte et tunnels (`execution`, `studio-draft`).
-- [Case bool : branche alternative](../../examples/structure.case.bool.false.md) — Case bool : branche alternative (`execution`, `studio-draft`).
-- [Case i64 : sélection exacte et tunnels](../../examples/structure.case.i64.exact.md) — Case i64 : sélection exacte et tunnels (`execution`, `studio-draft`).
-- [Case u64 : sélection exacte et tunnels](../../examples/structure.case.u64.exact.md) — Case u64 : sélection exacte et tunnels (`execution`, `studio-draft`).
-- [Case string : sélection exacte et tunnels](../../examples/structure.case.string.exact.md) — Case string : sélection exacte et tunnels (`execution`, `studio-draft`).
-- [Case string : branche alternative](../../examples/structure.case.string.default.md) — Case string : branche alternative (`execution`, `studio-draft`).
-- [Case enum : sélection exacte et tunnels](../../examples/structure.case.enum.exact.md) — Case enum : sélection exacte et tunnels (`execution`, `studio-draft`).
-- [Flat Sequence : traverser trois frames et une frame vide](../../examples/structure.sequence.native.flat_passages.md) — Flat Sequence : traverser trois frames et une frame vide (`execution`, `studio-draft`).
-- [Stacked Sequence : conserver et exécuter toutes les frames](../../examples/structure.sequence.native.stacked_passages.md) — Stacked Sequence : conserver et exécuter toutes les frames (`execution`, `studio-draft`).
-- [Flat Sequence : une sortie précoce alimente une entrée tardive](../../examples/structure.sequence.native.flat_late_input.md) — Flat Sequence : une sortie précoce alimente une entrée tardive (`execution`, `studio-draft`).
-- [Stacked Sequence : diagnostiquer une dépendance circulaire](../../examples/structure.sequence.native.stacked_late_cycle.md) — Stacked Sequence : diagnostiquer une dépendance circulaire (`expected-diagnostic`, `studio-draft`).
+- [Pass a value through three frames](../../examples/structure.sequence.three_frames.md) — The value 7 crosses the empty frame. The final increment produces 8. (`execution`, `studio-draft`).
+- [Accumulate four increments](../../examples/structure.for.initialized_shift_register.md) — Each iteration adds one to the value in the shift register. (`execution`, `studio-draft`).
+- [Keep the initial value with zero iterations](../../examples/structure.for.zero_iterations.md) — Set the loop count to zero and inspect the initialized register at the exit. (`execution`, `studio-draft`).
+- [Stop a While Loop on true](../../examples/structure.while.stop_true_one_iteration.md) — The stop condition is tested after the first iteration. (`execution`, `studio-draft`).
+- [Continue a While Loop on true](../../examples/structure.while.continue_false_one_iteration.md) — The loop terminates when the continuation condition becomes false. (`execution`, `studio-draft`).
+- [Stop after the third increment](../../examples/structure.while.three_iterations.md) — Follow the accumulated value into the loop condition. (`execution`, `studio-draft`).
+- [Select a Boolean case](../../examples/structure.case.bool.true.md) — Follow the matching Boolean branch from its input tunnel to the shared exit. (`execution`, `studio-draft`).
+- [Select the other Boolean case](../../examples/structure.case.bool.false.md) — Trace the alternative branch and compare its output with the selected input. (`execution`, `studio-draft`).
+- [Match a signed 64-bit case](../../examples/structure.case.i64.exact.md) — Check that the signed selector chooses the exact integer branch. (`execution`, `studio-draft`).
+- [Match an unsigned 64-bit case](../../examples/structure.case.u64.exact.md) — Read the selector as an unsigned integer and follow its matching tunnel. (`execution`, `studio-draft`).
+- [Match a string case](../../examples/structure.case.string.exact.md) — Compare the input string with the selected branch label. (`execution`, `studio-draft`).
+- [Select the alternate string case](../../examples/structure.case.string.default.md) — Follow the alternative string branch to the common output. (`execution`, `studio-draft`).
+- [Select a case by enum value](../../examples/structure.case.enum.exact.md) — Match the enum item to the branch that supplies the exit tunnel. (`execution`, `studio-draft`).
+- [Carry data across an empty frame](../../examples/structure.sequence.native.flat_passages.md) — Trace the sequence tunnels through the frame that performs no operation. (`execution`, `studio-draft`).
+- [Run a stacked sequence](../../examples/structure.sequence.native.stacked_passages.md) — Inspect each frame in order and follow the values passed to the last frame. (`execution`, `studio-draft`).
+- [Feed a later frame from an early output](../../examples/structure.sequence.native.flat_late_input.md) — Frame 0 sends 7 to the external +1. Frame 2 receives 8 and adds 1. (`execution`, `studio-draft`).
+- [Diagnostic — Detect a cycle in a stacked sequence](../../examples/structure.sequence.native.stacked_late_cycle.md) — A stacked sequence holds all outputs until its last frame finishes. (`expected-diagnostic`, `studio-draft`).
 
 ## Identity and references
 

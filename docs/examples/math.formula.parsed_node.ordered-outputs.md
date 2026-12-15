@@ -7,7 +7,8 @@ The real authoring producer stores named inputs \[x,z,q\] and outputs \[p,y\] wi
 
 ## What this example demonstrates
 
-The real authoring producer stores named inputs \[x,z,q\] and outputs \[p,y\] with its AST. Values \[3,4,5\] produce \[25,10\] without reparsing the original source text at execution.
+Run the example with the saved inputs.
+Check output-output_values = \[25,10\]
 
 ## Open the actual document
 

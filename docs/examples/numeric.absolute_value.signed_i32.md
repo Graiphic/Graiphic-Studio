@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
+Apply the operation to each numeric value. Compare the input and result shapes.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : in (i32) = -3.
-Résultats attendus : result (i32) = 3.
+Run the example with the saved inputs.
+Check output-result = 3
 
 ## Open the actual document
 

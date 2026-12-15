@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Integrate dx/dt = 2 from x(0) = 1. Two explicit Euler steps of 0.5 s give x = 1, 2, 3; the rows of X Values correspond in order to the three Times.
+Integrate dx/dt = 2 from x(0) = 1. Two explicit Euler steps of 0.5 s give x = 1, 2, 3. The rows of X Values correspond in order to the three Times.
 
 ## What this example demonstrates
 
-Integrate dx/dt = 2 from x(0) = 1. Two explicit Euler steps of 0.5 s give x = 1, 2, 3; the rows of X Values correspond in order to the three Times.
+Run the example with the saved inputs.
+Check times = \[0,0.5,1\], values = {"elements":\[1,2,3\],"shape":\[3,1\]}
 
 ## Open the actual document
 

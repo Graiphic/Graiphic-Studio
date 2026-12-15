@@ -79,7 +79,7 @@ Provider identity is retained from Studio. Executability must be established by 
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Dropdown String Constant](../../examples/string.dropdown_constant.worked.md) — Select Manual in the dropdown and Run in Simulation to read its length (6). Select Auto and Run again to read 4. (`execution`, `studio-draft`).
+- [Dropdown String Constant](../../examples/string.dropdown_constant.worked.md) — Manual has six characters. Auto has four. The saved selection is Manual. (`execution`, `studio-draft`).
 
 ## Identity and references
 

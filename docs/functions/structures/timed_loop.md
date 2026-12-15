@@ -79,7 +79,7 @@ Provider identity is retained from Studio. Executability must be established by 
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Timed Loop : configuration des nœuds de temporisation](../../examples/structure.timed_loop.saved_schedule.md) — Timed Loop : configuration des nœuds de temporisation (`persistence`, `studio-draft`).
+- [Edit only — Inspect a Timed Loop schedule](../../examples/structure.timed_loop.saved_schedule.md) — Check that the timing terminals retain their configuration after reopening. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

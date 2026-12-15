@@ -7,7 +7,8 @@ Convert a calibrated sensor voltage using the displayed excitation and calibrati
 
 ## What this example demonstrates
 
-Convert a calibrated sensor voltage using the displayed excitation and calibration parameters. Compare the output to the independent decimal calibration reference.
+Run the example with the saved inputs.
+Check strain = 0.001
 
 ## Open the actual document
 

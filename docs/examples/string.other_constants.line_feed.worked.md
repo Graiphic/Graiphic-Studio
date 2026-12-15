@@ -7,7 +7,7 @@ Run displays the built-in value value = "\n".
 
 ## What this example demonstrates
 
-Run displays the built-in value value = "\n".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

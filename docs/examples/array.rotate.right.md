@@ -7,7 +7,8 @@ Positive offset moves the last elements to the front. Negative offset rotates le
 
 ## What this example demonstrates
 
-Positive offset moves the last elements to the front. Negative offset rotates left. Complete cycles preserve values and order.
+Run the example with the saved inputs.
+Check result = \[4,1,2,3\]
 
 ## Open the actual document
 

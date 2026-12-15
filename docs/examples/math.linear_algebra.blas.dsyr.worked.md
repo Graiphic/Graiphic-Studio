@@ -7,7 +7,8 @@ Add the outer product of \[0, 3\] with itself to the identity. The second diagon
 
 ## What this example demonstrates
 
-Add the outer product of \[0, 3\] with itself to the identity. The second diagonal entry becomes 10.
+Run the example with the saved inputs.
+Check result = {"elements":\[1,0,0,10\],"shape":\[2,2\]}
 
 ## Open the actual document
 

@@ -7,9 +7,8 @@ Returns both Airy functions on independent real F64 outputs ai and bi.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 3.0.
-Résultats attendus : ai (f64) = 0.006591139357460719; bi (f64) = 14.037328963730232.
+Run the example with the saved inputs.
+Check output-ai = 0.006591139357460719, output-bi = 14.037328963730232
 
 ## Open the actual document
 

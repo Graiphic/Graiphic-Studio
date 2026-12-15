@@ -7,7 +7,8 @@ Add a complex matrix product to its Hermitian transpose using one-by-one matrice
 
 ## What this example demonstrates
 
-Add a complex matrix product to its Hermitian transpose using one-by-one matrices with real entries 2 and 3. The stored result is 12.
+Run the example with the saved inputs.
+Check result = {"elements":\[{"imaginary":0,"real":12}\],"shape":\[1,1\]}
 
 ## Open the actual document
 

@@ -7,9 +7,8 @@ Natural logarithm of factorial for required exact i32 n&gt;=0.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : n (i32) = 3.
-Résultats attendus : value (f64) = 1.791759469228055.
+Run the example with the saved inputs.
+Check output-value = 1.791759469228055
 
 ## Open the actual document
 

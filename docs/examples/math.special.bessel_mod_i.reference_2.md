@@ -7,9 +7,8 @@ Modified Bessel function of the first kind, real order v.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 1.0; v (f64) = -0.5.
-Résultats attendus : value (f64) = 1.2312002145929675.
+Run the example with the saved inputs.
+Check output-value = 1.2312002145929675
 
 ## Open the actual document
 

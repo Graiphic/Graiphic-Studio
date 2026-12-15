@@ -7,7 +7,7 @@ With value = "prefix:", true_string = "YES", false_string = "NO", selector = tru
 
 ## What this example demonstrates
 
-With value = "prefix:", true_string = "YES", false_string = "NO", selector = true, Run displays result = "prefix:YES".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

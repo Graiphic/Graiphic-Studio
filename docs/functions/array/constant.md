@@ -104,8 +104,8 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [For : l'entrée auto-indexée limite N](../../examples/structure.for.indexed_input_limits_count.md) — For : l'entrée auto-indexée limite N (`execution`, `studio-draft`).
-- [For : collecter les trois éléments par auto-indexation](../../examples/structure.for.indexed_output.md) — For : collecter les trois éléments par auto-indexation (`execution`, `studio-draft`).
+- [Limit a For Loop with an indexed input](../../examples/structure.for.indexed_input_limits_count.md) — Compare the requested count with the number of available array elements. (`execution`, `studio-draft`).
+- [Collect three loop results](../../examples/structure.for.indexed_output.md) — The indexed exit adds one element to the output array per iteration. (`execution`, `studio-draft`).
 
 ## Identity and references
 

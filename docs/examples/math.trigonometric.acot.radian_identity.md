@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-atan(1/x).
+Evaluate atan(1/x) using radians for angles.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 1.
-Résultats attendus : result (f64) = 0.7853981633974483.
+Run the example with the saved inputs.
+Check output-result = 0.7853981633974483
 
 ## Open the actual document
 

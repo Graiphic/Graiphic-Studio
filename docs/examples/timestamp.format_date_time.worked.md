@@ -7,7 +7,8 @@ Format a fixed time of 90,061 seconds from the FROG Timestamp epoch (January 1, 
 
 ## What this example demonstrates
 
-Format a fixed time of 90,061 seconds from the FROG Timestamp epoch (January 1, 1904). UTC formatting gives 1904-01-02 01:01:01 on every computer without reading the clock.
+Run the example with the saved inputs.
+Check date_time_string = "1904-01-02 01:01:01"
 
 ## Open the actual document
 

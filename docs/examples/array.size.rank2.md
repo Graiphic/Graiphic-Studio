@@ -7,7 +7,8 @@ Array Size returns one dimension per axis for rank two, independently from its t
 
 ## What this example demonstrates
 
-Array Size returns one dimension per axis for rank two, independently from its total element count.
+Run the example with the saved inputs.
+Check result = \[2,3\]
 
 ## Open the actual document
 

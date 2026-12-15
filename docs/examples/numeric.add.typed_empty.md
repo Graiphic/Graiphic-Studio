@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
+After conversion to the result type, add the inputs in their wired order.
 
 ## What this example demonstrates
 
-Un tableau vide conserve son type I32 et sa forme \[0\]. La levée scalaire n'invente aucun élément.
-Entrées : a (i32) = 10; b (array&lt;i32&gt;) = \[\].
-Résultats attendus : result (array&lt;i32&gt;) = \[\].
+Run the example with the simulation runner.
+Check output-result = \[\]
 
 ## Open the actual document
 

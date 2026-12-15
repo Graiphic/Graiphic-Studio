@@ -117,10 +117,10 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Numeric byte Array to String](../../../examples/numeric.conversion.byte_array_to_string.ascii.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs. (`execution`, `studio-draft`).
-- [Numeric byte Array to String](../../../examples/numeric.conversion.byte_array_to_string.empty.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs. (`execution`, `studio-draft`).
-- [Numeric byte Array to String](../../../examples/numeric.conversion.byte_array_to_string.utf8-nul.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs. (`execution`, `studio-draft`).
-- [Preserve all bytes through both Numeric aliases](../../../examples/numeric.conversion.byte_array_to_string.binary-roundtrip.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs. (`execution`, `studio-draft`).
+- [Numeric byte Array to String — ascii](../../../examples/numeric.conversion.byte_array_to_string.ascii.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length. (`execution`, `studio-draft`).
+- [Numeric byte Array to String — empty](../../../examples/numeric.conversion.byte_array_to_string.empty.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length. (`execution`, `studio-draft`).
+- [Numeric byte Array to String — utf8 nul](../../../examples/numeric.conversion.byte_array_to_string.utf8-nul.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length. (`execution`, `studio-draft`).
+- [Preserve all bytes through both Numeric aliases](../../../examples/numeric.conversion.byte_array_to_string.binary-roundtrip.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length. (`execution`, `studio-draft`).
 
 ## Identity and references
 

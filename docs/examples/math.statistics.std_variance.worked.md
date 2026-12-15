@@ -7,7 +7,7 @@ With x = \[7\], weighting = 1, Run displays mean = 7, std_deviation = 0, varianc
 
 ## What this example demonstrates
 
-With x = \[7\], weighting = 1, Run displays mean = 7, std_deviation = 0, variance = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

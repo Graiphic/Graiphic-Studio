@@ -109,9 +109,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [While : Stop if True exécute au moins une itération](../../examples/structure.while.stop_true_one_iteration.md) — While : Stop if True exécute au moins une itération (`execution`, `studio-draft`).
-- [While : Continue if True s'arrête sur False](../../examples/structure.while.continue_false_one_iteration.md) — While : Continue if True s'arrête sur False (`execution`, `studio-draft`).
-- [While : arrêter au troisième incrément](../../examples/structure.while.three_iterations.md) — While : arrêter au troisième incrément (`execution`, `studio-draft`).
+- [Stop a While Loop on true](../../examples/structure.while.stop_true_one_iteration.md) — The stop condition is tested after the first iteration. (`execution`, `studio-draft`).
+- [Continue a While Loop on true](../../examples/structure.while.continue_false_one_iteration.md) — The loop terminates when the continuation condition becomes false. (`execution`, `studio-draft`).
+- [Stop after the third increment](../../examples/structure.while.three_iterations.md) — Follow the accumulated value into the loop condition. (`execution`, `studio-draft`).
 
 ## Identity and references
 

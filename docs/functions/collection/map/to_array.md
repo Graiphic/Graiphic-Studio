@@ -79,7 +79,7 @@ Local Studio profile only. A catalog contract is not a target capability or a pu
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Parcourir les deux entrées d’une Map](../../../examples/collection.map.to_array.worked.md) — Lire le nombre d’éléments après le passage dans la structure. (`execution`, `studio-draft`).
+- [Visit two map entries](../../../examples/collection.map.to_array.worked.md) — Count the entries after the loop has visited both keys. (`execution`, `studio-draft`).
 
 ## Identity and references
 

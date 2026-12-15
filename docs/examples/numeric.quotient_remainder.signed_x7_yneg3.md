@@ -7,9 +7,8 @@ Floor quotient q=floor(x/y), remainder r=x-y*q in the promoted numeric structure
 
 ## What this example demonstrates
 
-q=floor(x/y), r=x-y*q. Les identifiants persistés historiques sont conservés: quotient est la sortie R (reste), remainder est la sortie IQ (quotient entier). Les libellés expliquent ce décalage sans casser les fils existants.
-Entrées : x (i32) = 7; y (i32) = -3.
-Résultats attendus : quotient (i32) = -2; remainder (i32) = -3.
+Run the example with the simulation runner.
+Check output-quotient = -2, output-remainder = -3
 
 ## Open the actual document
 

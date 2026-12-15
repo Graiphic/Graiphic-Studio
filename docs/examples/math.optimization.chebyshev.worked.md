@@ -7,7 +7,7 @@ With start = -1, end = 1, order = 2, points = 3, formula = "x*x", Run displays c
 
 ## What this example demonstrates
 
-With start = -1, end = 1, order = 2, points = 3, formula = "x*x", Run displays coefficients = \[0.5, 0, 0.5\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

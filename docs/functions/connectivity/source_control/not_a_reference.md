@@ -69,7 +69,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Examiner la référence de projet](../../../examples/connectivity.source_control.not_a_reference.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources. (`persistence`, `studio-draft`).
+- [Edit only — Inspect a project reference](../../../examples/connectivity.source_control.not_a_reference.editable.md) — Follow the project reference from acquisition through cleanup. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

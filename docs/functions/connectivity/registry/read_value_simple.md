@@ -27,7 +27,7 @@ A default is shown only for an input with an explicitly documented value. Previe
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
 | refnum out `refnum_out` | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | — | The open registry key refnum forwarded by this operation. |
-| simple data type `simple_data_type` | `unknown` | Recommended; NI flag unverified | — | Simplified Windows registry type associated with the value being read or written. |
+| simple data type `simple_data_type` | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | Recommended; NI flag unverified | — | Simplified Windows registry type associated with the value being read or written. |
 | String/Binary data `string_binary_data` | `string` | Recommended; NI flag unverified | — | String or binary registry data represented as a LabVIEW string for this instance. |
 | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | — | Error information from this node using the shared status, code and source cluster. |
 
@@ -58,7 +58,7 @@ Instance: `str`.
 | INPUT | default data `default_data` | `string` | unverified | Not specified |
 | INPUT | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | unverified | `no error` |
 | OUTPUT | refnum out `refnum_out` | `ref<connectivity.registry.key>` | unverified | Not specified |
-| OUTPUT | simple data type `simple_data_type` | `unresolved:NI enum terminal icon establishes enum identity, but its integer representation is not exposed` | unverified | Not specified |
+| OUTPUT | simple data type `simple_data_type` | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | unverified | Not specified |
 | OUTPUT | String/Binary data `string_binary_data` | `string` | unverified | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | unverified | Not specified |
 
@@ -73,7 +73,7 @@ Instance: `u32`.
 | INPUT | default data `default_data` | `u32` | unverified | Not specified |
 | INPUT | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | unverified | `no error` |
 | OUTPUT | refnum out `refnum_out` | `ref<connectivity.registry.key>` | unverified | Not specified |
-| OUTPUT | simple data type `simple_data_type` | `unresolved:NI enum terminal icon establishes enum identity, but its integer representation is not exposed` | unverified | Not specified |
+| OUTPUT | simple data type `simple_data_type` | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | unverified | Not specified |
 | OUTPUT | DWORD data `dword_data` | `u32` | unverified | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | unverified | Not specified |
 
@@ -103,7 +103,7 @@ Authoring only; no new function runtime is implemented.
 | INPUT | `default_data` | `string` | `exact` | `single` | — |
 | INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 | OUTPUT | `refnum_out` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
-| OUTPUT | `simple_data_type` | `unknown` | `exact` | `single` | — |
+| OUTPUT | `simple_data_type` | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | `exact` | `single` | — |
 | OUTPUT | `string_binary_data` | `string` | `exact` | `single` | — |
 | OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
@@ -113,7 +113,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Lire une valeur](../../../examples/connectivity.registry.read_value_simple.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
+- [Edit only — Read a registry value](../../../examples/connectivity.registry.read_value_simple.editable.md) — Follow the sample name from the key to its value output. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

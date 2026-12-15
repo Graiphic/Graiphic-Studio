@@ -7,7 +7,8 @@ Attach a DBL gain of 2.5 to a Variant containing 12. Read gain, remove it, then 
 
 ## What this example demonstrates
 
-Attach a DBL gain of 2.5 to a Variant containing 12. Read gain, remove it, then look it up again with a default of -1. The second lookup reports that the name is missing.
+Run the example with the saved inputs.
+Check stored-gain = 2.5, after-removal = -1, still-present = false
 
 ## Open the actual document
 

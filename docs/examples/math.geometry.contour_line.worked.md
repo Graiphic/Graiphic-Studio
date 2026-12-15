@@ -7,7 +7,8 @@ Trace the level supplied to the sampled matrix. The matrix of contour vertices a
 
 ## What this example demonstrates
 
-Trace the level supplied to the sampled matrix. The matrix of contour vertices and the curve offsets expose the path.
+Run the example with the saved inputs.
+Check points = {"elements":\[0.5,1,1,0.5,1.5,0\],"shape":\[3,2\]}, curve_offsets = \[0,3\]
 
 ## Open the actual document
 

@@ -95,8 +95,8 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Occurrence : un signal réveille trois attentes](../../../examples/sync.occurrence.broadcast.md) — Occurrence : un signal réveille trois attentes (`execution`, `studio-draft`).
-- [Occurrence : deux nœuds Generate distincts](../../../examples/sync.occurrence.distinct_nodes.md) — Occurrence : deux nœuds Generate distincts (`execution`, `studio-draft`).
+- [Wake three waiters with one occurrence](../../../examples/sync.occurrence.broadcast.md) — Each wait can observe the same signal even if it arrives early. (`execution`, `studio-draft`).
+- [Keep two occurrences independent](../../../examples/sync.occurrence.distinct_nodes.md) — Signal A and poll B. Only the wait on B should time out. (`execution`, `studio-draft`).
 
 ## Identity and references
 

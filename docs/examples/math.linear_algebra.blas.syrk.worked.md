@@ -7,7 +7,8 @@ Multiply a diagonal matrix by its transpose. Its diagonal entries 2 and 3 produc
 
 ## What this example demonstrates
 
-Multiply a diagonal matrix by its transpose. Its diagonal entries 2 and 3 produce 4 and 9.
+Run the example with the saved inputs.
+Check result = {"elements":\[4,0,0,9\],"shape":\[2,2\]}
 
 ## Open the actual document
 

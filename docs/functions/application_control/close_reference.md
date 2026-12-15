@@ -80,7 +80,7 @@ This authoring envelope does not declare unconditional runtime support. The priv
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Fermer une référence de document](../../examples/application_control.close_reference.worked.md) — La référence du diagramme entre dans la fermeture. Suivre le fil d’erreur. (`persistence`, `studio-draft`).
+- [Edit only — Close a document reference](../../examples/application_control.close_reference.worked.md) — Trace the document reference to the close operation and follow the error wire. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

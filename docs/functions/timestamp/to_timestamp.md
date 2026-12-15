@@ -98,7 +98,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
 - [To Timestamp](../../examples/timestamp.to_timestamp.worked.md) — Convert one and a half seconds after the FROG timestamp epoch. Inspect the integer second and exact half-second fraction. (`execution`, `studio-draft`).
-- [Édition uniquement — Formater une date et son heure](../../examples/timestamp.get_date_time_string.worked.md) — Convertir un instant fixe en deux textes selon les réglages régionaux du poste. (`persistence`, `studio-draft`).
+- [Edit only — Format a date and time](../../examples/timestamp.get_date_time_string.worked.md) — Inspect both strings and the locale settings used to format the fixed instant. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

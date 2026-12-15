@@ -119,11 +119,11 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [AND — truth 00](../../examples/boolean.and.truth_00.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
-- [AND — truth 01](../../examples/boolean.and.truth_01.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
-- [AND — truth 10](../../examples/boolean.and.truth_10.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
-- [AND — truth 11](../../examples/boolean.and.truth_11.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
-- [Vérifier l’intervalle d’un tirage aléatoire](../../examples/numeric.random_zero_one.interval.md) — Lire un tirage DBL. Sa valeur est supérieure ou égale à zéro et strictement inférieure à un. Les deux comparaisons utilisent le même tirage. (`execution`, `studio-draft`).
+- [AND — truth 00](../../examples/boolean.and.truth_00.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [AND — truth 01](../../examples/boolean.and.truth_01.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [AND — truth 10](../../examples/boolean.and.truth_10.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [AND — truth 11](../../examples/boolean.and.truth_11.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [Check a random value against two bounds](../../examples/numeric.random_zero_one.interval.md) — Both comparisons use the same draw. It must be at least 0 and less than 1. (`execution`, `studio-draft`).
 
 ## Identity and references
 

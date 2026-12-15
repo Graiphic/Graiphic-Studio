@@ -7,7 +7,7 @@ With x = \[2, 2, 2\], t = \[0, 1, 3\], Run displays result = 6, error = 0.
 
 ## What this example demonstrates
 
-With x = \[2, 2, 2\], t = \[0, 1, 3\], Run displays result = 6, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -88,7 +88,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Écrire un relevé XML](../../examples/file.write_xml.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. Choisir un nouveau nom de fichier .xml. (`interactive`, `studio-draft`).
+- [Write an XML measurement](../../examples/file.write_xml.worked.md) — Choose a new .xml path and inspect the measurement written to it. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

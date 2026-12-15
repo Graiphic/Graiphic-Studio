@@ -7,7 +7,8 @@ Use two fixed histogram bins and reset the express histogram for this observatio
 
 ## What this example demonstrates
 
-Use two fixed histogram bins and reset the express histogram for this observation. Inspect the centers and their counts.
+Run the example with the saved inputs.
+Check histogram = {"x":\[-1.5,1.5\],"y":\[2.0,2.0\]}
 
 ## Open the actual document
 

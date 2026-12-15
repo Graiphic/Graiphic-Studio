@@ -107,7 +107,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Convert bytes including NUL to String](../../../examples/array.bytes.to-string.md) — Byte Array To String preserves all bytes, including NUL; no C-string termination is used. (`execution`, `studio-draft`).
+- [Convert bytes including NUL to String](../../../examples/array.bytes.to-string.md) — Byte Array To String preserves all bytes, including NUL. No C-string termination is used. (`execution`, `studio-draft`).
 
 ## Identity and references
 

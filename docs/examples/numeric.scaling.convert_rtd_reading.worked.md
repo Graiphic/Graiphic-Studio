@@ -7,7 +7,7 @@ With voltage = 0.1, Ro = 100, Iex = 0.001, A = 0.0039083, B = -5.775e-07, Run di
 
 ## What this example demonstrates
 
-With voltage = 0.1, Ro = 100, Iex = 0.001, A = 0.0039083, B = -5.775e-07, Run displays temperature = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

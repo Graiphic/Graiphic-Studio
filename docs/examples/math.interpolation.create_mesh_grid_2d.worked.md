@@ -7,7 +7,7 @@ With x_domain = \[10, 20, 30\], y_domain = \[1, 2\], Run displays x = 2 x 3 arra
 
 ## What this example demonstrates
 
-With x_domain = \[10, 20, 30\], y_domain = \[1, 2\], Run displays x = 2 x 3 array, y = 2 x 3 array, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -27,6 +27,7 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 | source `source` | `path` | Required | Not specified | — |
 | destination `destination` | `path` | Optional | Not specified | — |
 | overwrite `overwrite` | `bool` | Optional | `false` | — |
+| prompt `prompt` | `string` | Optional | Not specified | — |
 | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
@@ -51,19 +52,25 @@ Copies a file or recursive folder and preserves its source; overwrite defaults t
 
 Arrays are accepted only by the function-specific data connector; file paths and references are never lifted.
 
-**Input count:** 4; this contract does not enable variadic inputs.
+**Input count:** 5; this contract does not enable variadic inputs.
 
-Port order: `source` → `destination` → `overwrite` → `error_in`.
+Port order: `source` → `destination` → `overwrite` → `prompt` → `error_in`.
 
 ## Execution and limits
 
 **Public FROG / target Runtime:** not declared available by this authoring contract.
 
-A real Studio host File provider executes Highlight activations; this is separate from target compilation/runtime availability.
+Scope: `requires_explicit_target_capability`.
+
+Implementation: `frog.studio.file.copy.windows.v1`.
+
+Required provider: `frog.studio.file.windows@1`.
+
+Copies an explicitly supplied source on Windows.
 
 **Authoring/target contract limits:**
 
-- No public FROG lowering or target Runtime provider is declared.
+- The native provider is Windows-only. Selecting a path or confirming deletion requires explicit host services.
 - LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
 
 <details>
@@ -74,6 +81,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 | INPUT | `source` | `path` | `exact` | `single` | — |
 | INPUT | `destination` | `path` | `exact` | `single` | — |
 | INPUT | `overwrite` | `bool` | `exact` | `single` | — |
+| INPUT | `prompt` | `string` | `exact` | `single` | — |
 | INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 | OUTPUT | `path_out` | `path` | `exact` | `single` | — |
 | OUTPUT | `cancelled` | `bool` | `exact` | `single` | — |
@@ -85,7 +93,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Copier une mesure](../../examples/file.copy.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. (`interactive`, `studio-draft`).
+- [Copy a measurement file](../../examples/file.copy.worked.md) — Use a disposable source file and a new destination. Compare both copies. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

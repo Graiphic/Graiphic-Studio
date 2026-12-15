@@ -7,7 +7,8 @@ Factor the positive integer 84 into 2, 2, 3 and 7.
 
 ## What this example demonstrates
 
-Factor the positive integer 84 into 2, 2, 3 and 7.
+Run the example with the saved inputs.
+Check factors = \[2,2,3,7\]
 
 ## Open the actual document
 

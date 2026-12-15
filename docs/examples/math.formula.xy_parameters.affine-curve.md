@@ -7,7 +7,8 @@ With a=2,b=1 and t=\[0,1,2\], \[a*t,b+t\] gives x=\[0,2,4\],y=\[1,2,3\]. The par
 
 ## What this example demonstrates
 
-With a=2,b=1 and t=\[0,1,2\], \[a*t,b+t\] gives x=\[0,2,4\],y=\[1,2,3\]. The parameter Array contains genuine named Cluster values.
+Run the example with the saved inputs.
+Check output-x_values = \[0,2,4\], output-y_values = \[1,2,3\], output-error = 0
 
 ## Open the actual document
 

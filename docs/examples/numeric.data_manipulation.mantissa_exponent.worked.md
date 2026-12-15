@@ -7,7 +7,8 @@ Normalize 12 as 1.5 times 2 cubed. The mantissa indicator reads 1.5 and the expo
 
 ## What this example demonstrates
 
-Normalize 12 as 1.5 times 2 cubed. The mantissa indicator reads 1.5 and the exponent indicator reads 3.
+Run the example with the saved inputs.
+Check mantissa = 1.5, exponent = 3
 
 ## Open the actual document
 

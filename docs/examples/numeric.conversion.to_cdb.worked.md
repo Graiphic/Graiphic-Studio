@@ -7,7 +7,8 @@ Convert the real I32 value 7 into a complex value with zero imaginary part.
 
 ## What this example demonstrates
 
-Convert the real I32 value 7 into a complex value with zero imaginary part.
+Run the example with the saved inputs.
+Check result = {"imaginary":0,"real":7}
 
 ## Open the actual document
 

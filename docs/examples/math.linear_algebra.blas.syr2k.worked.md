@@ -7,7 +7,8 @@ Form A times the identity plus its transpose. The two diagonal entries become 4 
 
 ## What this example demonstrates
 
-Form A times the identity plus its transpose. The two diagonal entries become 4 and 6.
+Run the example with the saved inputs.
+Check result = {"elements":\[4,0,0,6\],"shape":\[2,2\]}
 
 ## Open the actual document
 

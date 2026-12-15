@@ -7,9 +7,8 @@ Computes the nonnegative greatest common divisor of two I32 integers.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (i32) = 48; y (i32) = 18.
-Résultats attendus : gcd (i32) = 6.
+Run the example with the saved inputs.
+Check output-gcd = 6
 
 ## Open the actual document
 

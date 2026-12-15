@@ -7,9 +7,8 @@ Evaluates Shi(abs(x))=integral(0,abs(x),sinh(t)/t,dt).
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = -1.
-Résultats attendus : result (f64) = 1.0572508753757286.
+Run the example with the saved inputs.
+Check output-result = 1.0572508753757286
 
 ## Open the actual document
 

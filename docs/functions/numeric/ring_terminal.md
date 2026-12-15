@@ -101,7 +101,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Mode en face avant](../../examples/numeric.ring_terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme. (`execution`, `studio-draft`).
+- [Choose an operating mode](../../examples/numeric.ring_terminal.worked.md) — Select another item and compare its value with the terminal on the diagram. (`execution`, `studio-draft`).
 
 ## Identity and references
 

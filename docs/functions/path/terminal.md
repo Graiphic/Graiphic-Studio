@@ -98,7 +98,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Fichier de mesure en face avant](../../examples/path.terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme. (`execution`, `studio-draft`).
+- [Choose a measurement file](../../examples/path.terminal.worked.md) — Follow the path from the front panel control to the diagram. (`execution`, `studio-draft`).
 
 ## Identity and references
 

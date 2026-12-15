@@ -7,7 +7,8 @@ The saved node still records one historical row, while its actual incoming Clust
 
 ## What this example demonstrates
 
-The saved node still records one historical row, while its actual incoming Cluster has three fields. Loading and compilation must expose all three outputs without changing that authored count or losing hidden fields.
+Run the example with the saved inputs.
+Check number-result = 9007199254740993, text-result = "kept", flag-result = true
 
 ## Open the actual document
 

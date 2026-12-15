@@ -7,7 +7,8 @@ The two operands share one invariant exact Set&lt;T&gt; model. The result uses m
 
 ## What this example demonstrates
 
-The two operands share one invariant exact Set&lt;T&gt; model. The result uses mathematical membership, retaining each value once in the declared order.
+Run the example with the saved inputs.
+Check result = {"elements":\[1,2,3,4\]}
 
 ## Open the actual document
 

@@ -7,7 +7,8 @@ variables and x_values have a one-to-one relation. 2*a-b+c^2 with a=4,b=3,c=2 eq
 
 ## What this example demonstrates
 
-variables and x_values have a one-to-one relation. 2*a-b+c^2 with a=4,b=3,c=2 equals 9.
+Run the example with the saved inputs.
+Check output-result = 9, output-error = {"status":false,"code":0,"source":""}
 
 ## Open the actual document
 

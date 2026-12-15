@@ -102,9 +102,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Référence de contrôle : lire sa vraie valeur](../../examples/application_control.read_value.md) — Référence de contrôle : lire sa vraie valeur (`execution`, `studio-draft`).
-- [Property Node : écrire la valeur sans événement](../../examples/application_control.silent_write.md) — Property Node : écrire la valeur sans événement (`execution`, `studio-draft`).
-- [Invoke Node : réinitialiser la valeur par défaut](../../examples/application_control.reinitialize.md) — Invoke Node : réinitialiser la valeur par défaut (`execution`, `studio-draft`).
+- [Read a control by reference](../../examples/application_control.read_value.md) — Follow the reference in the cluster to the current value of control B. (`execution`, `studio-draft`).
+- [Write a value without raising an event](../../examples/application_control.silent_write.md) — Use the Value property on control B and inspect its new state. (`execution`, `studio-draft`).
+- [Restore a control default](../../examples/application_control.reinitialize.md) — Invoke the reset method on B and compare its value with the saved default. (`execution`, `studio-draft`).
 
 ## Identity and references
 

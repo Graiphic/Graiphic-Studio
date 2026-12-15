@@ -7,7 +7,7 @@ With x = \[1, 2\], y = \[3, 4\], c = 0, s = 1, Run displays x_out = \[3, 4\], y_
 
 ## What this example demonstrates
 
-With x = \[1, 2\], y = \[3, 4\], c = 0, s = 1, Run displays x_out = \[3, 4\], y_out = \[-1, -2\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

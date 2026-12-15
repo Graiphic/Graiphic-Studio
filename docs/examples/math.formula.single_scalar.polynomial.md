@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-The one named variable is bound to scalar x. x^2 + 2*x + 1 at 3 equals 16; the standard Error Cluster is also observed.
+The one named variable is bound to scalar x. x^2 + 2*x + 1 at 3 equals 16. The standard Error Cluster is also observed.
 
 ## What this example demonstrates
 
-The one named variable is bound to scalar x. x^2 + 2*x + 1 at 3 equals 16; the standard Error Cluster is also observed.
+Run the example with the saved inputs.
+Check output-result = 16, output-error = {"status":false,"code":0,"source":""}
 
 ## Open the actual document
 

@@ -77,7 +77,7 @@ Local Studio profile only. A catalog contract is not a target capability or a pu
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Accéder à la mesure B en place](../../../examples/collection.map.in_place_access.worked.md) — Lire le nombre d’éléments après le passage dans la structure. (`execution`, `studio-draft`).
+- [Read measurement B in place](../../../examples/collection.map.in_place_access.worked.md) — Locate key B and follow the measurement through the paired terminals. (`execution`, `studio-draft`).
 
 ## Identity and references
 

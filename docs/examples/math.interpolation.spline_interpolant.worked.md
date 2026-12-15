@@ -7,7 +7,7 @@ With x = \[0, 1, 2\], y = \[0, 1, 8\], initial_boundary = 0, final_boundary = 12
 
 ## What this example demonstrates
 
-With x = \[0, 1, 2\], y = \[0, 1, 8\], initial_boundary = 0, final_boundary = 12, Run displays interpolant = \[0, 6, 12\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

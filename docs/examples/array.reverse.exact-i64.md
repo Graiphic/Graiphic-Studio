@@ -7,7 +7,8 @@ The operation reverses immutable elements without a floating-point conversion. T
 
 ## What this example demonstrates
 
-The operation reverses immutable elements without a floating-point conversion. The value 9007199254740993 remains exact.
+Run the example with the saved inputs.
+Check result = \[7,-2,9007199254740993\]
 
 ## Open the actual document
 

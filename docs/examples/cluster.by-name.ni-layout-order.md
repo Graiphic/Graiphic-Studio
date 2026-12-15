@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-The selected row order is second, text, first, deliberately different from the Cluster declaration. Replacing only second must preserve first and text; every output is verified before and after replacement.
+The selected row order is second, text, first, deliberately different from the Cluster declaration. Replacing only second must preserve first and text. Every output is verified before and after replacement.
 
 ## What this example demonstrates
 
-The selected row order is second, text, first, deliberately different from the Cluster declaration. Replacing only second must preserve first and text; every output is verified before and after replacement.
+Run the example with the saved inputs.
+Check before-second = 22, before-text = "kept", before-first = 11, after-second = 99
 
 ## Open the actual document
 

@@ -7,7 +7,7 @@ With x = \[1, 2, 3\], y = \[12, 8, 4\], Run displays r = -1, r_squared = 1.
 
 ## What this example demonstrates
 
-With x = \[1, 2, 3\], y = \[12, 8, 4\], Run displays r = -1, r_squared = 1.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

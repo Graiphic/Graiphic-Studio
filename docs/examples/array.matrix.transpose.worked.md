@@ -7,7 +7,7 @@ With matrix = 2 x 3 array, Run displays result = 3 x 2 array.
 
 ## What this example demonstrates
 
-With matrix = 2 x 3 array, Run displays result = 3 x 2 array.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

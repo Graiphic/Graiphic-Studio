@@ -7,7 +7,8 @@ Extract three zero Euler angles from the identity direction-cosine matrix with t
 
 ## What this example demonstrates
 
-Extract three zero Euler angles from the identity direction-cosine matrix with the displayed rotation order.
+Run the example with the saved inputs.
+Check euler_angles = {"phi":0,"psi":0,"theta":0}
 
 ## Open the actual document
 

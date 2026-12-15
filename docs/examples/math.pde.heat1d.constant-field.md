@@ -7,7 +7,8 @@ Sample x and t from 0 to 1 at three points each. With zero source and temperatur
 
 ## What this example demonstrates
 
-Sample x and t from 0 to 1 at three points each. With zero source and temperature 2 at both boundaries and at t=0, the solver and renderer both return a 3 by 3 Array filled with 2.
+Run the example with the saved inputs.
+Check temperature = {"shape":\[3,3\],"elements":\[2,2,2,2,2,2,2,2,2\]}
 
 ## Open the actual document
 

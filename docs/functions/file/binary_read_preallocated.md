@@ -60,13 +60,18 @@ Port order: `file_ref` → `data` → `byte_order` → `error_in`.
 
 **Public FROG / target Runtime:** not declared available by this authoring contract.
 
-A real Studio host File provider executes Highlight activations; this is separate from target compilation/runtime availability.
+Scope: `requires_explicit_target_capability`.
+
+Implementation: `frog.studio.file.binary_read_preallocated.windows.v1`.
+
+Required provider: `frog.studio.file.windows@1`.
+
+Preserves the shape and unread elements, with explicit big-endian, native and little-endian reads.
 
 **Authoring/target contract limits:**
 
-- No public FROG lowering or target Runtime provider is declared.
-- LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
-- The host supports fixed-width 8/16/32/64-bit integers, Boolean, SGL/DBL and CSG/CDB scalar or flat arrays with preserved rank. Extended/fixed-point and nested-array element representations are unavailable. Host endian decoding is an explicit FROG adaptation and immutable values do not guarantee zero-copy allocation.
+- The native provider is Windows-only.
+- The provider requires an instance-owned file reference and fixed-width numeric or Boolean data.
 
 <details>
 <summary>Connector type defaults and persistence aliases</summary>
@@ -88,7 +93,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Lire trois octets dans un tampon](../../examples/file.binary_read_preallocated.worked.md) — Choisir une copie de travail. Ouvrir en lecture seule, suivre la référence jusqu’à la fermeture et examiner le diagnostic. Le fichier de démonstration contient les trois caractères ASCII 123. (`interactive`, `studio-draft`).
+- [Read three bytes into a buffer](../../examples/file.binary_read_preallocated.worked.md) — Use a copy containing the three ASCII digits 123. Inspect the buffer and count. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

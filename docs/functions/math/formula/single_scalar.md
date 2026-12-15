@@ -107,7 +107,7 @@ Local typed Studio formula service; actual native backend admission is required.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Evaluate a polynomial at x=3](../../../examples/math.formula.single_scalar.polynomial.md) — The one named variable is bound to scalar x. x^2 + 2*x + 1 at 3 equals 16; the standard Error Cluster is also observed. (`execution`, `studio-draft`).
+- [Evaluate a polynomial at x=3](../../../examples/math.formula.single_scalar.polynomial.md) — The one named variable is bound to scalar x. x^2 + 2*x + 1 at 3 equals 16. The standard Error Cluster is also observed. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -108,10 +108,10 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Semaphore : capacité, acquisition, restitution et fermeture](../../../examples/sync.semaphore.capacity_and_cleanup.md) — Semaphore : capacité, acquisition, restitution et fermeture (`execution`, `studio-draft`).
-- [Semaphore : timeout zéro sur une capacité épuisée](../../../examples/sync.semaphore.poll_saturated.md) — Semaphore : timeout zéro sur une capacité épuisée (`execution`, `studio-draft`).
-- [Semaphore : acquérir et nettoyer malgré une erreur](../../../examples/sync.semaphore.upstream_cleanup.md) — Semaphore : acquérir et nettoyer malgré une erreur (`execution`, `studio-draft`).
-- [Édition uniquement — Vérifier une référence de sémaphore](../../../examples/synchronization.semaphore.not_a_semaphore.worked.md) — Obtenir un sémaphore de capacité deux. Suivre la référence jusqu’au prédicat. (`persistence`, `studio-draft`).
+- [Semaphore capacity and release](../../../examples/sync.semaphore.capacity_and_cleanup.md) — Acquire one of two permits. Check the remaining count before and after release. (`execution`, `studio-draft`).
+- [Poll a full semaphore](../../../examples/sync.semaphore.poll_saturated.md) — The first call takes the only permit. The second call must time out immediately. (`execution`, `studio-draft`).
+- [Release a semaphore after an error](../../../examples/sync.semaphore.upstream_cleanup.md) — Track error 77 through acquisition, release and reference cleanup. (`execution`, `studio-draft`).
+- [Edit only — Check a semaphore reference](../../../examples/synchronization.semaphore.not_a_semaphore.worked.md) — Trace the handle of a semaphore with two permits to the validity check. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

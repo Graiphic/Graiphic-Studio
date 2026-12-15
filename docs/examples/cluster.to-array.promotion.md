@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-I16 and I32 fields promote to the resolver's common I32 element type. Field order determines array order; stable field IDs remain in the original Cluster.
+I16 and I32 fields promote to the resolver's common I32 element type. Field order determines array order. Stable field IDs remain in the original Cluster.
 
 ## What this example demonstrates
 
-I16 and I32 fields promote to the resolver's common I32 element type. Field order determines array order; stable field IDs remain in the original Cluster.
+Run the example with the saved inputs.
+Check result = \[-3,70000\]
 
 ## Open the actual document
 

@@ -93,13 +93,13 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [semaphore : référence nulle correctement typée](../../examples/sync.semaphore.typed_null.md) — semaphore : référence nulle correctement typée (`execution`, `studio-draft`).
-- [rendezvous : référence nulle correctement typée](../../examples/sync.rendezvous.typed_null.md) — rendezvous : référence nulle correctement typée (`execution`, `studio-draft`).
-- [occurrence : référence nulle correctement typée](../../examples/sync.occurrence.typed_null.md) — occurrence : référence nulle correctement typée (`execution`, `studio-draft`).
-- [Référence de contrôle : lire sa vraie valeur](../../examples/application_control.read_value.md) — Référence de contrôle : lire sa vraie valeur (`execution`, `studio-draft`).
-- [Property Node : écrire la valeur sans événement](../../examples/application_control.silent_write.md) — Property Node : écrire la valeur sans événement (`execution`, `studio-draft`).
-- [Invoke Node : réinitialiser la valeur par défaut](../../examples/application_control.reinitialize.md) — Invoke Node : réinitialiser la valeur par défaut (`execution`, `studio-draft`).
-- [Édition uniquement — Fermer une référence de document](../../examples/application_control.close_reference.worked.md) — La référence du diagramme entre dans la fermeture. Suivre le fil d’erreur. (`persistence`, `studio-draft`).
+- [Invalid semaphore reference](../../examples/sync.semaphore.typed_null.md) — Check the invalid handle without creating a live semaphore. (`execution`, `studio-draft`).
+- [Invalid rendezvous reference](../../examples/sync.rendezvous.typed_null.md) — Check the type of the empty handle before attempting a wait. (`execution`, `studio-draft`).
+- [Invalid occurrence reference](../../examples/sync.occurrence.typed_null.md) — Check the empty reference without creating an occurrence. (`execution`, `studio-draft`).
+- [Read a control by reference](../../examples/application_control.read_value.md) — Follow the reference in the cluster to the current value of control B. (`execution`, `studio-draft`).
+- [Write a value without raising an event](../../examples/application_control.silent_write.md) — Use the Value property on control B and inspect its new state. (`execution`, `studio-draft`).
+- [Restore a control default](../../examples/application_control.reinitialize.md) — Invoke the reset method on B and compare its value with the saved default. (`execution`, `studio-draft`).
+- [Edit only — Close a document reference](../../examples/application_control.close_reference.worked.md) — Trace the document reference to the close operation and follow the error wire. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

@@ -108,7 +108,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Reconnaître une référence personnalisée incompatible](../../../examples/variant.data_type_analysis.get_user_defined_refnum_info.worked.md) — Examiner la donnée typée et son diagnostic. (`execution`, `studio-draft`).
+- [Detect an incompatible custom reference](../../../examples/variant.data_type_analysis.get_user_defined_refnum_info.worked.md) — Check the returned diagnostic for a mismatched reference type. (`execution`, `studio-draft`).
 
 ## Identity and references
 

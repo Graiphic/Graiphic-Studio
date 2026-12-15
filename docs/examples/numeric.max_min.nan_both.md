@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Compatible comparable x,y -&gt; max/min of the common type.
+At X = 0, X / X feeds NaN to both inputs. Y is unused.
 
 ## What this example demonstrates
 
-Le diagramme produit réellement NaN avec Divide 0/0, puis le transmet à both. Ce n'est pas un littéral JSON non fini ni une valeur d'indicateur préfabriquée. Un seul NaN donne 5 sur les deux sorties; deux NaN donnent NaN.
-Entrées : x (f64) = 0; y (f64) = 0.
-Résultats attendus : max (f64) = NaN; min (f64) = NaN.
+Run the example with the saved inputs.
+Check output-max = NaN, output-min = NaN
 
 ## Open the actual document
 

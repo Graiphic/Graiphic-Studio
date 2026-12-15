@@ -22,6 +22,8 @@ This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
+| [Recursive File List (LabVIEW)](labview_recursive_list.md) | Lists complete typed paths in LabVIEW traversal order, including the root folder and any partial result before a filesystem error. |
+| [Show in File System (LabVIEW)](labview_show_in_file_system.md) | Selects the specified file or directory in its parent folder in Windows Explorer. |
 | [Get File Position](get_position.md) | Returns a live file reference's current byte position without moving it. |
 | [Get File Size](get_size.md) | Returns file length in bytes, independently of its current position. A path and an open file reference are distinct input variants. |
 | [Get Permissions](get_permissions.md) | Returns the NI-style permission mask. On Windows owner and group are empty; this is not an NTFS ACL query. |

@@ -125,7 +125,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Euler Method](../../../examples/math.ode.euler.worked.md) — Integrate dx/dt = 2 from x(0) = 1. Two explicit Euler steps of 0.5 s give x = 1, 2, 3; the rows of X Values correspond in order to the three Times. (`execution`, `studio-draft`).
+- [Euler Method](../../../examples/math.ode.euler.worked.md) — Integrate dx/dt = 2 from x(0) = 1. Two explicit Euler steps of 0.5 s give x = 1, 2, 3. The rows of X Values correspond in order to the three Times. (`execution`, `studio-draft`).
 
 ## Identity and references
 

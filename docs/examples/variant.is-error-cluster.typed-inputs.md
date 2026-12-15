@@ -7,7 +7,8 @@ Box I32 17 and a Cluster with status, code and source fields. Is Error Cluster r
 
 ## What this example demonstrates
 
-Box I32 17 and a Cluster with status, code and source fields. Is Error Cluster reports false for the number and true for the error record.
+Run the example with the saved inputs.
+Check number-is-error = false, record-is-error = true
 
 ## Open the actual document
 

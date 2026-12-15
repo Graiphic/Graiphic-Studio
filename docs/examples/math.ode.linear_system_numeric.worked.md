@@ -7,7 +7,8 @@ Integrate a two-state linear system with x′ = v, v′ = 0, x(0) = 1 and v(0) =
 
 ## What this example demonstrates
 
-Integrate a two-state linear system with x′ = v, v′ = 0, x(0) = 1 and v(0) = 2. Each output row contains position and velocity at its sample time.
+Run the example with the saved inputs.
+Check times = \[0,0.5,1\], values = {"elements":\[1,2,2,2,3,2\],"shape":\[3,2\]}
 
 ## Open the actual document
 

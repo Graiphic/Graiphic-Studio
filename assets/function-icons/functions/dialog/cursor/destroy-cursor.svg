@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44">
+  <title>Destroy Cursor</title>
+  <rect x="2.5" y="3.8" width="39" height="38.2" rx="4.3" fill="#303842"/>
+  <rect x="2.5" y="2.5" width="39" height="39" rx="4.3" fill="#45515f" stroke="#a4b2c2" stroke-width="1.65"/>
+  <path d="M0 0v23l6.1-5.9 4.1 7.9 4.4-2.3-4.2-7.5H19Z" fill="#f4f7fb" transform="translate(11 10) scale(1)"/>
+  <path d="m27.7 25.7 6.6 6.6m-6.6 0 6.6-6.6" stroke="#ff9d9a" stroke-width="2.4"/>
+</svg>

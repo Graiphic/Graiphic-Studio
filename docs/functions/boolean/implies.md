@@ -115,10 +115,10 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Implies — truth 00](../../examples/boolean.implies.truth_00.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
-- [Implies — truth 01](../../examples/boolean.implies.truth_01.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
-- [Implies — truth 10](../../examples/boolean.implies.truth_10.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
-- [Implies — truth 11](../../examples/boolean.implies.truth_11.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted. (`execution`, `studio-draft`).
+- [Implies — truth 00](../../examples/boolean.implies.truth_00.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [Implies — truth 01](../../examples/boolean.implies.truth_01.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [Implies — truth 10](../../examples/boolean.implies.truth_10.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [Implies — truth 11](../../examples/boolean.implies.truth_11.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
 
 ## Identity and references
 

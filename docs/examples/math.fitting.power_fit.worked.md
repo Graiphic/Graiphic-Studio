@@ -7,7 +7,7 @@ With x = \[1, 2, 3, ...\] (6 elements), y = \[3, 12, 27, ...\] (6 elements), tol
 
 ## What this example demonstrates
 
-With x = \[1, 2, 3, ...\] (6 elements), y = \[3, 12, 27, ...\] (6 elements), tolerance = 1e-10, Run displays amplitude = 3, power = 2.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

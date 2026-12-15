@@ -7,7 +7,7 @@ With value_in = 2147483649, carry = true, Run displays value_out = 3, carry_out 
 
 ## What this example demonstrates
 
-With value_in = 2147483649, carry = true, Run displays value_out = 3, carry_out = true.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

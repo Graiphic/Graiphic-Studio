@@ -105,7 +105,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Path To String Array](../../../examples/string.conversion.path_to_string_array.worked.md) — With value = "C:\\dir\\file.txt", Run displays result = \["C", "dir", "file.txt"\], relative = false. (`execution`, `studio-draft`).
+- [Path To String Array — String](../../../examples/string.conversion.path_to_string_array.worked.md) — With value = "C:\\dir\\file.txt", Run displays result = \["C", "dir", "file.txt"\], relative = false. (`execution`, `studio-draft`).
 
 ## Identity and references
 

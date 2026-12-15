@@ -7,9 +7,8 @@ Explicit Regularized Incomplete instance: I_a(x,y), strictly positive real shape
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 1.0; y (f64) = 1.0; a (f64) = 0.25.
-Résultats attendus : value (f64) = 0.25.
+Run the example with the saved inputs.
+Check output-value = 0.25
 
 ## Open the actual document
 

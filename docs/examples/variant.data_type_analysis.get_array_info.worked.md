@@ -7,7 +7,8 @@ Inspect a two-row matrix. Read the array rank, independently of the values it co
 
 ## What this example demonstrates
 
-Inspect a two-row matrix. Read the array rank, independently of the values it contains.
+Run the example with the saved inputs.
+Check number_of_dimensions = 2, error_out = no error
 
 ## Open the actual document
 

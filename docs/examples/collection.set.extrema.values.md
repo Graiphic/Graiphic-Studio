@@ -7,7 +7,8 @@ Extrema follow the declared exact comparator. The empty Set yields the intrinsic
 
 ## What this example demonstrates
 
-Extrema follow the declared exact comparator. The empty Set yields the intrinsic default of T, without creating an element.
+Run the example with the saved inputs.
+Check maximum = 3, minimum = 1
 
 ## Open the actual document
 

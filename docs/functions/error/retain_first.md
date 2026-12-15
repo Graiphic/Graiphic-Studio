@@ -115,8 +115,8 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Retain First Error : une erreur prime sur un warning](../../examples/error.retain_first.error_before_warning.md) — Retain First Error : une erreur prime sur un warning (`execution`, `studio-draft`).
-- [Retain First : conserver le premier avertissement en l'absence d'erreur](../../examples/error.retain_first.warning_priority.md) — Retain First : conserver le premier avertissement en l'absence d'erreur (`execution`, `studio-draft`).
+- [Prefer an error to a warning](../../examples/error.retain_first.error_before_warning.md) — Error 77 takes precedence over the earlier warning 41. (`execution`, `studio-draft`).
+- [Keep the first warning](../../examples/error.retain_first.warning_priority.md) — With no errors present, the first warning should reach the output. (`execution`, `studio-draft`).
 
 ## Identity and references
 

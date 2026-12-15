@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Cotangent — radian identity](../../../examples/math.trigonometric.cot.radian_identity.md) — cos(x)/sin(x). (`execution`, `studio-draft`).
+- [Cotangent — radian identity](../../../examples/math.trigonometric.cot.radian_identity.md) — Evaluate cos(x)/sin(x) using radians for angles. (`execution`, `studio-draft`).
 
 ## Identity and references
 

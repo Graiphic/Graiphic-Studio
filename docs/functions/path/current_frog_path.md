@@ -95,7 +95,7 @@ Local Studio context-path@1 service; the actual native backend and explicit host
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Current FROG Path uses its source owner](../../examples/path.current_frog_path.context.md) — The result is the actual saved file of this executing FROG, including its file name. The runner computes the expected value independently from its real working document path; no author-machine path is stored. (`execution`, `studio-draft`).
+- [Current FROG Path uses its source owner](../../examples/path.current_frog_path.context.md) — Compare the full path with the saved document, including its file name. (`execution`, `studio-draft`).
 
 ## Identity and references
 

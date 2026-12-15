@@ -7,9 +7,8 @@ Evaluates real Ci(abs(x)), including Euler gamma plus log(q) normalization.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = -2.
-Résultats attendus : result (f64) = 0.42298082877486498.
+Run the example with the saved inputs.
+Check output-result = 0.42298082877486498
 
 ## Open the actual document
 

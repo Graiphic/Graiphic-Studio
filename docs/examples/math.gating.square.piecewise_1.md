@@ -7,9 +7,8 @@ Returns a numeric 0/1 pulse of period 2: 1 on \[2n,2n+1) and 0 elsewhere, also f
 
 ## What this example demonstrates
 
-Primitive de fenêtrage/palier. Gating Square est périodique de période 2; elle ne calcule jamais le carré numérique x*x.
-Entrées : x (f64) = 0.
-Résultats attendus : result (f64) = 1.
+Run the example with the saved inputs.
+Check output-result = 1
 
 ## Open the actual document
 

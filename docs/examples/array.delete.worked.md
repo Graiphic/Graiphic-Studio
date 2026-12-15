@@ -7,7 +7,7 @@ With array = \[-3, 1, -1, 5\], Run displays result = \[-3, 1, -1\], deleted = 5.
 
 ## What this example demonstrates
 
-With array = \[-3, 1, -1, 5\], Run displays result = \[-3, 1, -1\], deleted = 5.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

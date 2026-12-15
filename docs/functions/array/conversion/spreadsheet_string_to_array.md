@@ -113,7 +113,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Spreadsheet String To Array](../../../examples/array.conversion.spreadsheet_string_to_array.worked.md) — Parse two lines of semicolon-separated decimal numbers into a 2 by 2 matrix. (`execution`, `studio-draft`).
+- [Spreadsheet String To Array — Array](../../../examples/array.conversion.spreadsheet_string_to_array.worked.md) — Parse two lines of semicolon-separated decimal numbers into a 2 by 2 matrix. (`execution`, `studio-draft`).
 
 ## Identity and references
 

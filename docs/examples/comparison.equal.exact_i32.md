@@ -7,9 +7,8 @@ Tests equality of compatible values.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (i32) = 3; y (i32) = 2.
-Résultats attendus : result (bool) = false.
+Run the example with the saved inputs.
+Check output-result = false
 
 ## Open the actual document
 

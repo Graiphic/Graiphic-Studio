@@ -91,7 +91,7 @@ Authoring support is not an execution capability.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Assembler des mesures en enregistrements](../../examples/cluster.build_array.worked.md) — Suivre les deux entrées puis la sortie tableau jusqu’au compteur d’enregistrements. (`persistence`, `studio-draft`).
+- [Edit only — Build an array of records](../../examples/cluster.build_array.worked.md) — Follow the input values into the array and locate the record count. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

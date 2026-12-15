@@ -7,7 +7,7 @@ With true = 4294967295, select = true, false = -13, Run displays result = 429496
 
 ## What this example demonstrates
 
-With true = 4294967295, select = true, false = -13, Run displays result = 4294967295.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,7 @@ With value = "  Maple  ", Run displays result = "Maple".
 
 ## What this example demonstrates
 
-With value = "  Maple  ", Run displays result = "Maple".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

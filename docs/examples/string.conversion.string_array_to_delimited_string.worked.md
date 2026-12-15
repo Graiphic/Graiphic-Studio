@@ -7,7 +7,7 @@ With value = \["A", "B", "C"\], Run displays result = "A\tB\tC".
 
 ## What this example demonstrates
 
-With value = \["A", "B", "C"\], Run displays result = "A\tB\tC".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

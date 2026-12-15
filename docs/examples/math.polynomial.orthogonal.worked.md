@@ -7,7 +7,7 @@ With order = 3, Run displays result = \[0, -3, 0, 4\], error = 0.
 
 ## What this example demonstrates
 
-With order = 3, Run displays result = \[0, -3, 0, 4\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

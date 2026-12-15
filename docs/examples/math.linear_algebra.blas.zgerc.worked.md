@@ -7,7 +7,8 @@ Conjugate the second vector in a complex rank-one update. For x = y = 1+i the on
 
 ## What this example demonstrates
 
-Conjugate the second vector in a complex rank-one update. For x = y = 1+i the only matrix entry becomes 2.
+Run the example with the saved inputs.
+Check result = {"elements":\[{"imaginary":0,"real":2}\],"shape":\[1,1\]}
 
 ## Open the actual document
 

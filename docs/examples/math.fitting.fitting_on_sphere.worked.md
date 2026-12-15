@@ -7,7 +7,7 @@ With x = \[3, -1, 1, ...\] (6 elements), y = \[2, 2, 4, ...\] (6 elements), z = 
 
 ## What this example demonstrates
 
-With x = \[3, -1, 1, ...\] (6 elements), y = \[2, 2, 4, ...\] (6 elements), z = \[3, 3, 3, ...\] (6 elements), Run displays center = \[1, 2, 3\], radius = 2.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

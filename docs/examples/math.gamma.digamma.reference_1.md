@@ -7,9 +7,8 @@ Psi, the logarithmic derivative of Gamma, evaluated at abs(x)&gt;0 under the NI 
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 0.1.
-Résultats attendus : value (f64) = -10.423754940411076.
+Run the example with the saved inputs.
+Check output-value = -10.423754940411076
 
 ## Open the actual document
 

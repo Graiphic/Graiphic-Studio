@@ -107,12 +107,12 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [String Length — ascii](../../examples/string.length.ascii.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes; this example does not count Unicode characters. (`execution`, `studio-draft`).
-- [String Length — empty](../../examples/string.length.empty.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes; this example does not count Unicode characters. (`execution`, `studio-draft`).
-- [String Length — utf8](../../examples/string.length.utf8.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes; this example does not count Unicode characters. (`execution`, `studio-draft`).
-- [String Length — nul](../../examples/string.length.nul.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes; this example does not count Unicode characters. (`execution`, `studio-draft`).
+- [String Length — ascii](../../examples/string.length.ascii.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes. This example does not count Unicode characters. (`execution`, `studio-draft`).
+- [String Length — empty](../../examples/string.length.empty.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes. This example does not count Unicode characters. (`execution`, `studio-draft`).
+- [String Length — utf8](../../examples/string.length.utf8.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes. This example does not count Unicode characters. (`execution`, `studio-draft`).
+- [String Length — nul](../../examples/string.length.nul.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes. This example does not count Unicode characters. (`execution`, `studio-draft`).
 - [String Length preserves Cluster fields](../../examples/string.length.cluster-tree.md) — Each String leaf is replaced by its byte length. Cluster field identities and names remain in the same order, including when UTF-8 uses several bytes. (`execution`, `studio-draft`).
-- [Dropdown String Constant](../../examples/string.dropdown_constant.worked.md) — Select Manual in the dropdown and Run in Simulation to read its length (6). Select Auto and Run again to read 4. (`execution`, `studio-draft`).
+- [Dropdown String Constant](../../examples/string.dropdown_constant.worked.md) — Manual has six characters. Auto has four. The saved selection is Manual. (`execution`, `studio-draft`).
 
 ## Identity and references
 

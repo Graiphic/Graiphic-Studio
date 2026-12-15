@@ -7,7 +7,8 @@ Integrate dx/dt = 2 using a single Cash–Karp step from 0 to 1. The exact solut
 
 ## What this example demonstrates
 
-Integrate dx/dt = 2 using a single Cash–Karp step from 0 to 1. The exact solution from x(0) = 1 ends at 3.
+Run the example with the saved inputs.
+Check times = \[0,1\], values = {"elements":\[1,3\],"shape":\[2,1\]}
 
 ## Open the actual document
 

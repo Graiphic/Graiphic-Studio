@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Notifier : Multiple retourne les notifications disponibles](../../../examples/sync.notifier.multiple_available.md) — Notifier : Multiple retourne les notifications disponibles (`execution`, `studio-draft`).
+- [Wait for multiple notifications](../../../examples/sync.notifier.multiple_available.md) — A and B send 10 and 20. The list includes A twice. Check the returned sources. (`execution`, `studio-draft`).
 
 ## Identity and references
 

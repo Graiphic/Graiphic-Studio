@@ -25,9 +25,9 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
 | accuracy `accuracy` | `f64` | Optional | Not specified | — |
-| a (start) `a` | `f64` | Required | Not specified | — |
-| b (start) `b` | `f64` | Required | Not specified | — |
-| c (start) `c` | `f64` | Required | Not specified | — |
+| a (start) `a` | `f64` | Optional | Not specified | — |
+| b (start) `b` | `f64` | Optional | Not specified | — |
+| c (start) `c` | `f64` | Optional | Not specified | — |
 | formula `formula` | `string` | Required | Not specified | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
@@ -91,7 +91,7 @@ Exact owned native service; target admission and end-to-end qualification remain
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Chercher un minimum par la section dorée](../../../examples/math.optimization.golden.worked.md) — Pour vérifier le problème à la main, annuler chaque carré de la formule. Lire la position et le coût sur deux indicateurs distincts. (`persistence`, `studio-draft`).
+- [Edit only — Find a minimum by golden-section search](../../../examples/math.optimization.golden.worked.md) — Compare the minimum of the quadratic with the search interval. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

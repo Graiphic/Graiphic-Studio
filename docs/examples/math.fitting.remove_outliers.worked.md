@@ -7,7 +7,8 @@ Reject the sample 99 outside the supplied y interval \[0,5\] and retain the othe
 
 ## What this example demonstrates
 
-Reject the sample 99 outside the supplied y interval \[0,5\] and retain the other three points with their original abscissas.
+Run the example with the saved inputs.
+Check y_out = \[1,2,3\], x_out = \[0,1,3\], outlier_indices = \[2\]
 
 ## Open the actual document
 

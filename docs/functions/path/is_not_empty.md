@@ -108,9 +108,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
 - [Is Path Not Empty](../../examples/path.is_not_empty.worked.md) — With path = ".", Run displays result = false. (`execution`, `studio-draft`).
-- [Édition uniquement — Situer le composant actif](../../examples/path.get_component_directory.worked.md) — Repérer la sortie Chemin du composant. Un document autonome ne fournit pas la liaison avec un composant propriétaire. (`persistence`, `studio-draft`).
-- [Trouver un dossier système](../../examples/path.get_system_directory.worked.md) — Tester si le chemin renvoyé est renseigné. Son emplacement dépend du poste. (`execution`, `studio-draft`).
-- [Demander un chemin temporaire pour un relevé](../../examples/path.generate_temporary_file.worked.md) — Demander un nom temporaire pour un relevé TSV et vérifier que le chemin est renseigné. Le fichier reste à créer. (`execution`, `studio-draft`).
+- [Edit only — Locate an active component](../../examples/path.get_component_directory.worked.md) — Find the path output. A standalone document has no owning component. (`persistence`, `studio-draft`).
+- [Find a system directory](../../examples/path.get_system_directory.worked.md) — Check that the path is populated. Its location depends on the computer. (`execution`, `studio-draft`).
+- [Request a temporary TSV path](../../examples/path.generate_temporary_file.worked.md) — Verify that a path is returned before any file is created. (`execution`, `studio-draft`).
 
 ## Identity and references
 

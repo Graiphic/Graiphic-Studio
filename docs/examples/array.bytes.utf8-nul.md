@@ -7,7 +7,8 @@ This is a byte conversion, not Unicode character indexing. é, NUL and A produce
 
 ## What this example demonstrates
 
-This is a byte conversion, not Unicode character indexing. é, NUL and A produce bytes 195, 169, 0, 65.
+Run the example with the saved inputs.
+Check result = \[195,169,0,65\]
 
 ## Open the actual document
 

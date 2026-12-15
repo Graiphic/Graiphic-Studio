@@ -7,7 +7,8 @@ Reconstruct the rational polynomial with simple poles -2 and -1 and residues 1. 
 
 ## What this example demonstrates
 
-Reconstruct the rational polynomial with simple poles -2 and -1 and residues 1. Its coefficient vectors represent (3+2x)/(2+3x+x²).
+Run the example with the saved inputs.
+Check numerator = \[{"imaginary":0,"real":3},{"imaginary":0,"real":2}\]
 
 ## Open the actual document
 

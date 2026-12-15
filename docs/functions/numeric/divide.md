@@ -116,14 +116,14 @@ Local arithmetic includes F32/F64 and supported integer leaves, scalar lifting a
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Divide — scalar i32](../../examples/numeric.divide.scalar_i32.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion. (`execution`, `studio-draft`).
-- [Divide — scalar u32](../../examples/numeric.divide.scalar_u32.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion. (`execution`, `studio-draft`).
-- [Divide — scalar i64](../../examples/numeric.divide.scalar_i64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion. (`execution`, `studio-draft`).
-- [Divide — scalar u64](../../examples/numeric.divide.scalar_u64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion. (`execution`, `studio-draft`).
-- [Divide — scalar f64](../../examples/numeric.divide.scalar_f64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion. (`execution`, `studio-draft`).
-- [Max &amp; Min — nan x](../../examples/numeric.max_min.nan_x.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — nan y](../../examples/numeric.max_min.nan_y.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — nan both](../../examples/numeric.max_min.nan_both.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
+- [Divide — scalar i32](../../examples/numeric.divide.scalar_i32.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
+- [Divide — scalar u32](../../examples/numeric.divide.scalar_u32.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
+- [Divide — scalar i64](../../examples/numeric.divide.scalar_i64.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
+- [Divide — scalar u64](../../examples/numeric.divide.scalar_u64.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
+- [Divide — scalar f64](../../examples/numeric.divide.scalar_f64.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
+- [Max &amp; Min — nan x](../../examples/numeric.max_min.nan_x.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — nan y](../../examples/numeric.max_min.nan_y.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — nan both](../../examples/numeric.max_min.nan_both.md) — At X = 0, X / X feeds NaN to both inputs. Y is unused. (`execution`, `studio-draft`).
 
 ## Identity and references
 

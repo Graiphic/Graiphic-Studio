@@ -16,9 +16,9 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
 | machine `machine` | `string` | Recommended; NI flag unverified | `local computer` | Name of the networked computer containing the registry key; the default selects the local computer. |
-| root key `root_key` | `unknown` | Recommended; NI flag unverified | `HKEY_LOCAL_MACHINE` | Registry root under which the named subkey is opened or created. |
+| root key `root_key` | `enum<"labview.enum.2774b284b7b84bada90bc661",u32>` | Recommended; NI flag unverified | `HKEY_LOCAL_MACHINE` | Registry root under which the named subkey is opened or created. |
 | subkey `subkey` | `string` | Recommended; NI flag unverified | Not specified | Name of the child registry key relative to the chosen root or key reference. |
-| security access mask `security_access_mask` | `unknown` | Recommended; NI flag unverified | `KEY_READ \| KEY_WRITE` | Requested access rights for the opened or created registry key. |
+| security access mask `security_access_mask` | `enum<"labview.enum.fcad8439b181c2a280bdf985",u32>` | Recommended; NI flag unverified | `KEY_READ \| KEY_WRITE` | Requested access rights for the opened or created registry key. |
 | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
 | registry view `registry_view` | `u16` | Recommended; NI flag unverified | Not specified | Selects the default, 32-bit or 64-bit registry view on a 64-bit operating system. |
 
@@ -65,9 +65,9 @@ Authoring only; no new function runtime is implemented.
 | Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
 | --- | --- | --- | --- | --- | --- |
 | INPUT | `machine` | `string` | `exact` | `single` | — |
-| INPUT | `root_key` | `unknown` | `exact` | `single` | — |
+| INPUT | `root_key` | `enum<"labview.enum.2774b284b7b84bada90bc661",u32>` | `exact` | `single` | — |
 | INPUT | `subkey` | `string` | `exact` | `single` | — |
-| INPUT | `security_access_mask` | `unknown` | `exact` | `single` | — |
+| INPUT | `security_access_mask` | `enum<"labview.enum.fcad8439b181c2a280bdf985",u32>` | `exact` | `single` | — |
 | INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 | INPUT | `registry_view` | `u16` | `exact` | `single` | — |
 | OUTPUT | `refnum_out` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
@@ -79,12 +79,12 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Inspecter une clé](../../../examples/connectivity.registry.query_key_info.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
-- [Édition uniquement — Énumérer les sous-clés](../../../examples/connectivity.registry.enum_keys.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
-- [Édition uniquement — Énumérer les valeurs](../../../examples/connectivity.registry.enum_values_simple.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
-- [Édition uniquement — Lire une valeur](../../../examples/connectivity.registry.read_value_simple.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
-- [Édition uniquement — Supprimer une valeur de test](../../../examples/connectivity.registry.delete_value.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
-- [Édition uniquement — Supprimer une sous-clé de test](../../../examples/connectivity.registry.delete_key.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
+- [Edit only — Inspect a registry key](../../../examples/connectivity.registry.query_key_info.editable.md) — Find the sample key path and trace its reference to Close Key. (`persistence`, `studio-draft`).
+- [Edit only — List registry subkeys](../../../examples/connectivity.registry.enum_keys.editable.md) — Follow the key reference to the list of child names. (`persistence`, `studio-draft`).
+- [Edit only — List registry values](../../../examples/connectivity.registry.enum_values_simple.editable.md) — Locate the names associated with the selected key. (`persistence`, `studio-draft`).
+- [Edit only — Read a registry value](../../../examples/connectivity.registry.read_value_simple.editable.md) — Follow the sample name from the key to its value output. (`persistence`, `studio-draft`).
+- [Edit only — Delete a sample registry value](../../../examples/connectivity.registry.delete_value.editable.md) — Locate the sample name within the open key and follow the error path. (`persistence`, `studio-draft`).
+- [Edit only — Delete a sample registry subkey](../../../examples/connectivity.registry.delete_key.editable.md) — Identify the child path relative to the parent key before cleanup. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

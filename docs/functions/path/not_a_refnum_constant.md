@@ -78,7 +78,7 @@ Provider identity is retained from Studio. Executability must be established by 
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Reconnaître une référence invalide](../../examples/path.not_a_refnum_constant.worked.md) — Relier la constante de référence invalide au prédicat de validité. (`persistence`, `studio-draft`).
+- [Edit only — Detect an invalid reference](../../examples/path.not_a_refnum_constant.worked.md) — Trace the empty reference to the validity check. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

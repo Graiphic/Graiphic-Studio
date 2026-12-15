@@ -7,10 +7,16 @@
 
 Specializes the input reference to the class supplied by target class. The output addresses the original control. A strict model also specifies the Value type. An incompatible target produces an invalid reference and an error.
 
+## Product execution profiles
+
+The shared index declares native examples for this object; see [the examples below](to_more_specific_class.md#examples) and [document profiles and evidence boundaries](../../reference/studio-draft-examples.md). Older binding/help statements retained below can lag those product profiles. They do not establish or deny the separately measured native profiles. An example declaration alone is not an execution result or admission of every overload.
+
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
 **Vers une classe plus spécifique**
+
+Texte historique de l’aide conservé ci-dessous. Des exemples natifs distincts sont déclarés pour cet objet ; consultez les profils et preuves datés, sans déduire une compatibilité universelle de ce texte.
 
 Spécialise la référence d’entrée selon le modèle de classe. La sortie désigne le contrôle d’origine. Un modèle strict précise également le type de Value. Une classe incompatible produit une référence invalide et une erreur.
 
@@ -20,7 +26,14 @@ Spécialise la référence d’entrée selon le modèle de classe. La sortie dé
 
 Contract status: **defined**. The connector below describes Studio authoring; execution availability is stated separately.
 
+<details>
+<summary>Retained binding and help description</summary>
+
+This is the source declaration, not the current measured product-execution assessment.
+
 Returns a view of the source object using the class and optional strict value schema of the target-class wire. A null model is valid. A class or strict-schema mismatch returns an invalid reference and an error.
+
+</details>
 
 ## IN — inputs
 
@@ -78,7 +91,9 @@ Requires the current document's object-reference authority.
 
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../examples/index.md).
+These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
+
+- [Narrow a control reference](../../examples/application_control.to_more_specific_class.worked.md) — Read the first switch through the class supplied by the second switch. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -7,7 +7,8 @@ Construct the modified Givens rotation of 3 and 4 with both scale factors equal 
 
 ## What this example demonstrates
 
-Construct the modified Givens rotation of 3 and 4 with both scale factors equal to 1. The leading component is 6.25 and the flag is 1.
+Run the example with the saved inputs.
+Check r = 6.25, rotation_matrix_flag = 1
 
 ## Open the actual document
 

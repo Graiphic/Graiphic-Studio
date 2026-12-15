@@ -7,7 +7,7 @@ With x = \[0, 1, 2, ...\] (6 elements), y = \[2.0, 1.2130613194252668, 0.7357588
 
 ## What this example demonstrates
 
-With x = \[0, 1, 2, ...\] (6 elements), y = \[2.0, 1.2130613194252668, 0.7357588823428847, ...\] (6 elements), tolerance = 1e-10, Run displays amplitude = 2, damping = -0.5.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

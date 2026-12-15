@@ -7,7 +7,7 @@ With path = ".", Run displays result = false.
 
 ## What this example demonstrates
 
-With path = ".", Run displays result = false.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

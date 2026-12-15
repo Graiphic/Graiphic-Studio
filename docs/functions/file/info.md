@@ -38,6 +38,7 @@ A default is shown only for an input with an explicitly documented value. Previe
 | last modified `modified` | `timestamp` | Recommended | — | — |
 | is shortcut `is_shortcut` | `bool` | Recommended | — | — |
 | resolved path `resolved_path` | `path` | Recommended | — | — |
+| path out `path_out` | `path` | Recommended | — | — |
 | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
@@ -60,11 +61,17 @@ Port order: `path` → `error_in`.
 
 **Public FROG / target Runtime:** not declared available by this authoring contract.
 
-A real Studio host File provider executes Highlight activations; this is separate from target compilation/runtime availability.
+Scope: `requires_explicit_target_capability`.
+
+Implementation: `frog.studio.file.info.windows.v1`.
+
+Required provider: `frog.studio.file.windows@1`.
+
+The Windows File provider returns path, file or directory metadata, and the resolved path.
 
 **Authoring/target contract limits:**
 
-- No public FROG lowering or target Runtime provider is declared.
+- The selected target must admit the native File operation and its Path connectors.
 - LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
 
 <details>
@@ -79,6 +86,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 | OUTPUT | `modified` | `timestamp` | `exact` | `single` | — |
 | OUTPUT | `is_shortcut` | `bool` | `exact` | `single` | — |
 | OUTPUT | `resolved_path` | `path` | `exact` | `single` | — |
+| OUTPUT | `path_out` | `path` | `exact` | `single` | — |
 | OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
@@ -87,7 +95,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Lire la position et la taille d’un fichier](../../examples/file.readonly.inspection.md) — En Simulation, saisir le chemin absolu d’un fichier non vide, par exemple le Readme.md de cet exemple. Ouvrir en lecture seule, avancer d’un octet et lire la position. Après fermeture, vérifier la taille et le type du fichier. (`interactive`, `studio-draft`).
+- [Read file position and size](../../examples/file.readonly.inspection.md) — Open a nonempty file read-only. Move one byte and compare position with size. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

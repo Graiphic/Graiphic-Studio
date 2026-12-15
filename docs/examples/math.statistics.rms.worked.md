@@ -7,7 +7,7 @@ With x = \[3, -3, 3, -3\], Run displays rms = 3, error = 0.
 
 ## What this example demonstrates
 
-With x = \[3, -3, 3, -3\], Run displays rms = 3, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

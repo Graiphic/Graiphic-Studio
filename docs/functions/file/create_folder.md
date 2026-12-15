@@ -25,6 +25,7 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
 | path `path` | `path` | Required | Not specified | — |
+| prompt `prompt` | `string` | Optional | Not specified | — |
 | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
@@ -49,19 +50,25 @@ Creates an absolute folder path and missing parents; an already existing target 
 
 Arrays are accepted only by the function-specific data connector; file paths and references are never lifted.
 
-**Input count:** 2; this contract does not enable variadic inputs.
+**Input count:** 3; this contract does not enable variadic inputs.
 
-Port order: `path` → `error_in`.
+Port order: `path` → `prompt` → `error_in`.
 
 ## Execution and limits
 
 **Public FROG / target Runtime:** not declared available by this authoring contract.
 
-A real Studio host File provider executes Highlight activations; this is separate from target compilation/runtime availability.
+Scope: `requires_explicit_target_capability`.
+
+Implementation: `frog.studio.file.create_folder.windows.v1`.
+
+Required provider: `frog.studio.file.windows@1`.
+
+The Windows File provider creates the absolute folder and its missing parents. A folder dialog requires a host selection service.
 
 **Authoring/target contract limits:**
 
-- No public FROG lowering or target Runtime provider is declared.
+- The selected target must admit the native File operation and its Path connectors.
 - LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
 
 <details>
@@ -70,6 +77,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 | Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
 | --- | --- | --- | --- | --- | --- |
 | INPUT | `path` | `path` | `exact` | `single` | — |
+| INPUT | `prompt` | `string` | `exact` | `single` | — |
 | INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 | OUTPUT | `path_out` | `path` | `exact` | `single` | — |
 | OUTPUT | `cancelled` | `bool` | `exact` | `single` | — |
@@ -81,7 +89,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Créer un dossier de relevés](../../examples/file.create_folder.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. (`interactive`, `studio-draft`).
+- [Create a folder for measurements](../../examples/file.create_folder.worked.md) — Choose a new folder name in a writable practice directory. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

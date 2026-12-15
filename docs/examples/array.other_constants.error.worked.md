@@ -7,7 +7,7 @@ Run displays the built-in value value = \[{"status": false, "code": 0, "source":
 
 ## What this example demonstrates
 
-Run displays the built-in value value = \[{"status": false, "code": 0, "source": ""}, {"status": true, "code": 7, "source": "sensor"}\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

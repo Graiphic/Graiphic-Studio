@@ -7,9 +7,8 @@ Computes ten raised to x.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 2.
-Résultats attendus : result (f64) = 100.
+Run the example with the saved inputs.
+Check output-result = 100
 
 ## Open the actual document
 

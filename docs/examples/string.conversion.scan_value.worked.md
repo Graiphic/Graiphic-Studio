@@ -7,7 +7,7 @@ With value = "N:3;tail", format_string = "%.;N:%d;", default_value = 1, Run disp
 
 ## What this example demonstrates
 
-With value = "N:3;tail", format_string = "%.;N:%d;", default_value = 1, Run displays result = 3, output_string = "tail".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,8 @@ Perform a Hermitian rank-one update of a one-by-one matrix. The squared magnitud
 
 ## What this example demonstrates
 
-Perform a Hermitian rank-one update of a one-by-one matrix. The squared magnitude of 1+i is 2.
+Run the example with the saved inputs.
+Check result = {"elements":\[{"imaginary":0,"real":2}\],"shape":\[1,1\]}
 
 ## Open the actual document
 

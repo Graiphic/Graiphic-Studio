@@ -7,7 +7,7 @@ With path_1 = "C:\\folder\\a", path_2 = "C:\\folder\\a", Run displays common_pat
 
 ## What this example demonstrates
 
-With path_1 = "C:\\folder\\a", path_2 = "C:\\folder\\a", Run displays common_path = "C:\\folder\\a", path_1_to_common = ".", common_to_path_1 = ".", path_2_to_common = ".", common_to_path_2 = ".".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

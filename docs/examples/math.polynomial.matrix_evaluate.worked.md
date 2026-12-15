@@ -7,7 +7,7 @@ With p = \[2, -3, 1\], a = 2 x 3 array, Run displays error = -9601.
 
 ## What this example demonstrates
 
-With p = \[2, -3, 1\], a = 2 x 3 array, Run displays error = -9601.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

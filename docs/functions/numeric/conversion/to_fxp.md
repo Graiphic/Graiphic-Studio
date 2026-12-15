@@ -86,7 +86,7 @@ No portable Runtime conversion provider is declared.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Convertir une mesure en virgule fixe](../../../examples/numeric.conversion.to_fxp.worked.md) — Suivre la conversion de la mesure vers une représentation fixe, puis vers un affichage DBL. (`persistence`, `studio-draft`).
+- [Edit only — Convert a fixed-point measurement](../../../examples/numeric.conversion.to_fxp.worked.md) — Trace the sample to its fixed-point representation and back to a double. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

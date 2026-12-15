@@ -7,7 +7,7 @@ Run displays the built-in value value = \[3, -2, 7\].
 
 ## What this example demonstrates
 
-Run displays the built-in value value = \[3, -2, 7\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

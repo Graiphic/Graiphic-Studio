@@ -107,7 +107,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Array To Spreadsheet String](../../../examples/string.conversion.array_to_spreadsheet_string.worked.md) — With array = 2 x 2 array, format = "%.;%d", delimiter = ";", Run displays string = "1;2\r\n3;4\r\n". (`execution`, `studio-draft`).
+- [Array To Spreadsheet String — String](../../../examples/string.conversion.array_to_spreadsheet_string.worked.md) — With array = 2 x 2 array, format = "%.;%d", delimiter = ";", Run displays string = "1;2\r\n3;4\r\n". (`execution`, `studio-draft`).
 
 ## Identity and references
 

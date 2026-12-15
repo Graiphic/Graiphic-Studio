@@ -7,7 +7,7 @@ With x = \[1, 2, 3, 4, 5\], y = \[1, 4, 2, 5, 3\], type = 0, alternative = 0, Ru
 
 ## What this example demonstrates
 
-With x = \[1, 2, 3, 4, 5\], y = \[1, 4, 2, 5, 3\], type = 0, alternative = 0, Run displays r = 0.5, p_value = 0.39100221895577025, reject = false, critical = 0.8783394481598046, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

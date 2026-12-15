@@ -7,7 +7,7 @@ With x = 4660, Run displays result = 13330.
 
 ## What this example demonstrates
 
-With x = 4660, Run displays result = 13330.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Solves erf(y)=q; this inverse function is not the reciprocal 1/erf(q).
+Solves erf(y)=q. This inverse function is not the reciprocal 1/erf(q).
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = -0.999999.
-Résultats attendus : result (f64) = 3.458910737275499.
+Run the example with the saved inputs.
+Check output-result = 3.458910737275499
 
 ## Open the actual document
 

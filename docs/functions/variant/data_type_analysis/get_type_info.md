@@ -111,10 +111,10 @@ These declarations belong to the binding snapshot. Compare them with the separat
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
 - [Get Type Information](../../../examples/variant.data_type_analysis.get_type_info.worked.md) — Inspect a double value of 12.5. The type name is f64 and the value has no type definition. (`execution`, `studio-draft`).
-- [Édition uniquement — Mesure typée en face avant](../../../examples/variant.terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme. (`persistence`, `studio-draft`).
-- [Édition uniquement — Examiner le type d’un Variant vide](../../../examples/variant.constant.worked.md) — Relier le Variant à l’inspection de type et suivre le nom déclaré. (`persistence`, `studio-draft`).
-- [Retirer la liaison de type d’une mesure](../../../examples/variant.data_type_analysis.disconnect_g_types.worked.md) — Examiner la donnée typée et son diagnostic. (`execution`, `studio-draft`).
-- [Chercher les types contenus dans une mesure](../../../examples/variant.data_type_analysis.find_contained_data_types.worked.md) — Examiner la donnée typée et son diagnostic. (`execution`, `studio-draft`).
+- [Edit only — Inspect a typed measurement](../../../examples/variant.terminal.worked.md) — Follow the control to its terminal and inspect the stored data type. (`persistence`, `studio-draft`).
+- [Edit only — Inspect an empty Variant](../../../examples/variant.constant.worked.md) — Trace the Variant to the type name output. (`persistence`, `studio-draft`).
+- [Remove a measurement type definition](../../../examples/variant.data_type_analysis.disconnect_g_types.worked.md) — Compare the type before and after removing the definition. (`execution`, `studio-draft`).
+- [Find nested measurement types](../../../examples/variant.data_type_analysis.find_contained_data_types.worked.md) — Follow the measurement into the type list and inspect the diagnostic. (`execution`, `studio-draft`).
 
 ## Identity and references
 

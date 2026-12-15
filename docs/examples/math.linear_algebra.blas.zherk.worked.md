@@ -7,7 +7,8 @@ Compute a one-by-one Hermitian rank-k product using the real-valued complex entr
 
 ## What this example demonstrates
 
-Compute a one-by-one Hermitian rank-k product using the real-valued complex entry 2. The Hermitian product is 4.
+Run the example with the saved inputs.
+Check result = {"elements":\[{"imaginary":0,"real":4}\],"shape":\[1,1\]}
 
 ## Open the actual document
 

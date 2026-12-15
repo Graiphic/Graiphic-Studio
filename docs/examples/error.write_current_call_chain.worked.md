@@ -7,7 +7,8 @@ Write the current call chain to a clean Error Cluster with zero frames removed. 
 
 ## What this example demonstrates
 
-Write the current call chain to a clean Error Cluster with zero frames removed. Observe the resulting clean error.
+Run the example with the saved inputs.
+Check error_out = no error
 
 ## Open the actual document
 

@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-The second array starts at the split index. Indices outside the array clamp to its ends; elements are preserved.
+The second array starts at the split index. Indices outside the array clamp to its ends. Elements are preserved.
 
 ## What this example demonstrates
 
-The second array starts at the split index. Indices outside the array clamp to its ends; elements are preserved.
+Run the example with the saved inputs.
+Check before = \[1,2\], after = \[3,4\]
 
 ## Open the actual document
 

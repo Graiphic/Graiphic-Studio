@@ -7,7 +7,8 @@ An incoming Cluster retains every unwired field. Replacement rows keep their sem
 
 ## What this example demonstrates
 
-An incoming Cluster retains every unwired field. Replacement rows keep their semantic positions even when preceding or intervening rows are unwired.
+Run the example with the saved inputs.
+Check number = -7, text = "FROG", flag = false
 
 ## Open the actual document
 

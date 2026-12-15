@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44">
+  <title>Set Busy</title>
+  <rect x="2.5" y="3.8" width="39" height="38.2" rx="4.3" fill="#303842"/>
+  <rect x="2.5" y="2.5" width="39" height="39" rx="4.3" fill="#45515f" stroke="#a4b2c2" stroke-width="1.65"/>
+  <g transform="translate(10 9) scale(1.05)">
+    <path d="M1 1h16M1 21h16" fill="none" stroke="#f4f7fb" stroke-width="2.2"/>
+    <path d="M3 2l1 5 5 4 5-4 1-5M3 20l1-5 5-4 5 4 1 5" fill="none" stroke="#f4f7fb" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M4 19l5-4 5 4Z" fill="#f4f7fb"/>
+  </g>
+  <path d="M28 30h8m-4-4v8" stroke="#ffcc84" stroke-width="2.3"/>
+</svg>

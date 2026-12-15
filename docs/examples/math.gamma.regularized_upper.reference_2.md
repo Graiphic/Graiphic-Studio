@@ -7,9 +7,8 @@ Regularized upper Gamma Q(shape=abs(x),limit=a).
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 0.1; a (f64) = 1.0.
-Résultats attendus : value (f64) = 0.024127343726327778.
+Run the example with the saved inputs.
+Check output-value = 0.024127343726327778
 
 ## Open the actual document
 

@@ -7,7 +7,8 @@ Multiply 1+i by itself without conjugation. The result is 2i.
 
 ## What this example demonstrates
 
-Multiply 1+i by itself without conjugation. The result is 2i.
+Run the example with the saved inputs.
+Check result = {"imaginary":2,"real":0}
 
 ## Open the actual document
 

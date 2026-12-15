@@ -78,7 +78,7 @@ Requires the shared semaphore resource service, cancellation-aware waits and sup
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Vérifier une référence de sémaphore](../../../examples/synchronization.semaphore.not_a_semaphore.worked.md) — Obtenir un sémaphore de capacité deux. Suivre la référence jusqu’au prédicat. (`persistence`, `studio-draft`).
+- [Edit only — Check a semaphore reference](../../../examples/synchronization.semaphore.not_a_semaphore.worked.md) — Trace the handle of a semaphore with two permits to the validity check. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Inverse Cosecant — radian identity](../../../examples/math.trigonometric.acsc.radian_identity.md) — asin(1/x). (`execution`, `studio-draft`).
+- [Inverse Cosecant — radian identity](../../../examples/math.trigonometric.acsc.radian_identity.md) — Evaluate asin(1/x) using radians for angles. (`execution`, `studio-draft`).
 
 ## Identity and references
 

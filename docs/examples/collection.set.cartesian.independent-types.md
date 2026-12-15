@@ -7,7 +7,8 @@ The Cartesian product keeps its two independent input types. Every result elemen
 
 ## What this example demonstrates
 
-The Cartesian product keeps its two independent input types. Every result element is a Cluster whose stable fields first and second retain the corresponding values.
+Run the example with the saved inputs.
+Compare the result with the values in Readme.md.
 
 ## Open the actual document
 

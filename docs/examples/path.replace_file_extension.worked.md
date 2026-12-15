@@ -7,7 +7,7 @@ With value = "Report.TxT", new_extension = ".csv", Run displays result = "Report
 
 ## What this example demonstrates
 
-With value = "Report.TxT", new_extension = ".csv", Run displays result = "Report.csv", previous_extension = "TxT".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

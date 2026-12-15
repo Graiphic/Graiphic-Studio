@@ -118,7 +118,7 @@ Each selected variant has its own exact public native operation identity and sig
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Ajuster trois mesures · avec bornes](../../../examples/math.fitting.constrained_nonlinear_curve_fit.worked.md) — Les couples (0,1), (1,3) et (2,5) suivent le modèle a + bx. Le terminal de référence attend un modèle appelable compatible. (`persistence`, `studio-draft`).
+- [Edit only — Fit three points within bounds](../../../examples/math.fitting.constrained_nonlinear_curve_fit.worked.md) — Compare the bounds with the line through (0, 1), (1, 3) and (2, 5). (`persistence`, `studio-draft`).
 
 ## Identity and references
 

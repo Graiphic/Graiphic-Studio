@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Studio provides its actual executable context. The default directory is that executable's containing directory, independently from the process working directory or the source document's directory.
+Compare the directory with the Studio installation on this computer.
 
 ## What this example demonstrates
 
-Studio provides its actual executable context. The default directory is that executable's containing directory, independently from the process working directory or the source document's directory.
+Run the example with the saved inputs.
+Check result = Studio directory
 
 ## Open the actual document
 

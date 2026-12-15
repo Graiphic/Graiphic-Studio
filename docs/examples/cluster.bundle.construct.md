@@ -7,7 +7,8 @@ Without an incoming Cluster, Bundle constructs its ordered heterogeneous schema.
 
 ## What this example demonstrates
 
-Without an incoming Cluster, Bundle constructs its ordered heterogeneous schema. The Cluster keeps individual exact field values.
+Run the example with the saved inputs.
+Check number = 9007199254740993, text = "FROG", flag = true
 
 ## Open the actual document
 

@@ -104,7 +104,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Préparer une commande locale](../../examples/connectivity.system_exec.worked.md) — Suivre la commande echo FROG depuis la constante jusqu’au nœud. Repérer les trois sorties qui recevraient le texte, le code retour et l’erreur. (`persistence`, `studio-draft`).
+- [Edit only — Inspect a local command](../../examples/connectivity.system_exec.worked.md) — Trace echo FROG to the text, exit code and error outputs. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

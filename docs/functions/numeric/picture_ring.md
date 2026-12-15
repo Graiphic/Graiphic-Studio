@@ -88,7 +88,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Associer une image à un mode](../../examples/numeric.picture_ring.worked.md) — Suivre la valeur sélectionnée jusqu’à l’indicateur. (`execution`, `studio-draft`).
+- [Associate an image with a mode](../../examples/numeric.picture_ring.worked.md) — Follow the selected picture to the corresponding output value. (`execution`, `studio-draft`).
 
 ## Identity and references
 

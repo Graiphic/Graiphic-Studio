@@ -100,7 +100,7 @@ Per selected exact signature; complete-graph target admission, native execution 
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Compter quatre tirages · continu](../../../../examples/math.statistics.probability.continuous_random.worked.md) — Fixer la graine et vérifier la longueur du tableau obtenu. (`execution`, `studio-draft`).
+- [Count continuous random samples](../../../../examples/math.statistics.probability.continuous_random.worked.md) — Use the saved seed and check the number of values drawn. (`execution`, `studio-draft`).
 
 ## Identity and references
 

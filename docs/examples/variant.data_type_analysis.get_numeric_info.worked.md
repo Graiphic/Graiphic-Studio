@@ -7,7 +7,8 @@ Inspect an I32 numeric value. It has no enumeration names and inspection complet
 
 ## What this example demonstrates
 
-Inspect an I32 numeric value. It has no enumeration names and inspection completes successfully.
+Run the example with the saved inputs.
+Check enum_names = \[\], error_out = no error
 
 ## Open the actual document
 

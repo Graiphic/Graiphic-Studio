@@ -99,7 +99,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Date/Time To Timestamp](../../examples/timestamp.from_date_time.worked.md) — Construire le 1er janvier 1904, une demi-seconde après minuit UTC. Le calendrier déduit le jour de semaine et le jour de l’année. (`execution`, `studio-draft`).
+- [Convert a UTC date to a timestamp](../../examples/timestamp.from_date_time.worked.md) — Use 1 January 1904 at 00:00:00.500 UTC to check fractional seconds. (`execution`, `studio-draft`).
 
 ## Identity and references
 

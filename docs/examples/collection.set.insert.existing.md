@@ -7,7 +7,8 @@ Set insertion preserves exact element type and reports whether the element was a
 
 ## What this example demonstrates
 
-Set insertion preserves exact element type and reports whether the element was already included. Repeated insertion does not duplicate it.
+Run the example with the saved inputs.
+Check result = {"elements":\[1,2,3\]}, already = true
 
 ## Open the actual document
 

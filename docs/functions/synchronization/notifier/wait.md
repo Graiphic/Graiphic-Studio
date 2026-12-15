@@ -110,9 +110,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Notifier : lire le dernier signal et nettoyer](../../../examples/sync.notifier.publish_receive.md) — Notifier : lire le dernier signal et nettoyer (`execution`, `studio-draft`).
-- [Notifier : Status, Cancel et Release ont des rôles différents](../../../examples/sync.notifier.cancel_status_release.md) — Notifier : Status, Cancel et Release ont des rôles différents (`execution`, `studio-draft`).
-- [Notifier : ignorer un signal précédent sans l'effacer](../../../examples/sync.notifier.ignore_previous.md) — Notifier : ignorer un signal précédent sans l'effacer (`execution`, `studio-draft`).
+- [Read the last notification](../../../examples/sync.notifier.publish_receive.md) — Send 42 before polling. Allow the wait to return the previous notification. (`execution`, `studio-draft`).
+- [Inspect, cancel and release a notifier](../../../examples/sync.notifier.cancel_status_release.md) — Read 42 without consuming it. Cancel the notification before polling again. (`execution`, `studio-draft`).
+- [Ignore a previous notification](../../../examples/sync.notifier.ignore_previous.md) — Poll for a new signal and verify that the previous value is still available. (`execution`, `studio-draft`).
 
 ## Identity and references
 

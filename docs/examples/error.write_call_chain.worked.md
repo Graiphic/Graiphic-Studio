@@ -7,7 +7,8 @@ Write the two call sites Main and Read in order. Inspect their encoding in the e
 
 ## What this example demonstrates
 
-Write the two call sites Main and Read in order. Inspect their encoding in the error source and the unchanged status and code.
+Run the example with the saved inputs.
+Compare the result with the values in Readme.md.
 
 ## Open the actual document
 

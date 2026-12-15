@@ -7,9 +7,8 @@ Incomplete elliptic integral of the second kind.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : k (f64) = 0.0; a (f64) = -2.0.
-Résultats attendus : value (f64) = -2.0.
+Run the example with the saved inputs.
+Check output-value = -2.0
 
 ## Open the actual document
 

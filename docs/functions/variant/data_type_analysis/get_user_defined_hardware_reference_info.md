@@ -106,7 +106,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Reconnaître une référence matérielle personnalisée incompatible](../../../examples/variant.data_type_analysis.get_user_defined_hardware_reference_info.worked.md) — Examiner la donnée typée et son diagnostic. (`execution`, `studio-draft`).
+- [Detect an incompatible hardware reference](../../../examples/variant.data_type_analysis.get_user_defined_hardware_reference_info.worked.md) — Compare the supplied type with the custom hardware reference type. (`execution`, `studio-draft`).
 
 ## Identity and references
 

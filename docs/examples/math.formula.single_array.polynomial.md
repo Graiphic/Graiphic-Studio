@@ -7,7 +7,8 @@ A rank-one F64 Array is evaluated element by element: x^2+1 at \[-2,0,3\] gives 
 
 ## What this example demonstrates
 
-A rank-one F64 Array is evaluated element by element: x^2+1 at \[-2,0,3\] gives \[5,1,10\]. No shape or point is manufactured.
+Run the example with the saved inputs.
+Check output-y_values = \[5,1,10\]
 
 ## Open the actual document
 

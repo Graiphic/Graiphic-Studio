@@ -7,7 +7,7 @@ With x = \[1, 4\], y = \[3, 2\], Run displays mse = 4, error = 0.
 
 ## What this example demonstrates
 
-With x = \[1, 4\], y = \[3, 2\], Run displays mse = 4, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

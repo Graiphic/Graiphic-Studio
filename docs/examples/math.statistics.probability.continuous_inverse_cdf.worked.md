@@ -7,7 +7,7 @@ With a = 2, b = 3, probability = 0.6875, Run displays error = 0, quantile = 0.5.
 
 ## What this example demonstrates
 
-With a = 2, b = 3, probability = 0.6875, Run displays error = 0, quantile = 0.5.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,8 @@ Array reversal changes element order only. The embedded NUL and UTF-8 bytes insi
 
 ## What this example demonstrates
 
-Array reversal changes element order only. The embedded NUL and UTF-8 bytes inside each String remain unchanged.
+Run the example with the saved inputs.
+Check result = \["FROG","é","A\u0000B"\]
 
 ## Open the actual document
 

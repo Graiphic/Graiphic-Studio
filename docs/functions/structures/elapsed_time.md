@@ -104,7 +104,7 @@ Compiled instance-owned Timing service; steady monotonic clock from the C++ stan
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Examiner la remise à zéro du chronomètre](../../examples/structures.elapsed_time.worked.md) — Réinitialiser le chronomètre avec une cible de dix secondes. Le seuil ne doit pas être atteint à l’initialisation. (`execution`, `studio-draft`).
+- [Reset an elapsed time check](../../examples/structures.elapsed_time.worked.md) — Reset the timer with a ten-second target. The target should still be pending. (`execution`, `studio-draft`).
 
 ## Identity and references
 

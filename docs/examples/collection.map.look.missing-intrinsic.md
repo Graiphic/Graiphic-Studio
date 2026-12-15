@@ -7,7 +7,8 @@ Lookup does not modify the Map. A missing key returns the connected default, or 
 
 ## What this example demonstrates
 
-Lookup does not modify the Map. A missing key returns the connected default, or the exact intrinsic value for V when the default is unwired.
+Run the example with the saved inputs.
+Check result = 0, not-found = true
 
 ## Open the actual document
 

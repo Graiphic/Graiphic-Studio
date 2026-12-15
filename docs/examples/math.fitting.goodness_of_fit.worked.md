@@ -7,7 +7,8 @@ Compare a fitted line with its exact observations. The residual sum of squares a
 
 ## What this example demonstrates
 
-Compare a fitted line with its exact observations. The residual sum of squares and RMSE are zero and R squared is one.
+Run the example with the saved inputs.
+Check sse = 0, r_square = 1, rmse = 0
 
 ## Open the actual document
 

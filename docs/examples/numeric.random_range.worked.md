@@ -7,7 +7,8 @@ Request a random number between 4 and 4. A range with equal bounds has just one 
 
 ## What this example demonstrates
 
-Request a random number between 4 and 4. A range with equal bounds has just one possible value, 4.
+Run the example with the saved inputs.
+Check result = 4
 
 ## Open the actual document
 

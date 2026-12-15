@@ -7,7 +7,8 @@ Apply back-transformation to unit eigenvectors with unity scale. With no balanci
 
 ## What this example demonstrates
 
-Apply back-transformation to unit eigenvectors with unity scale. With no balancing change the eigenvector matrix stays the identity.
+Run the example with the saved inputs.
+Check result = {"elements":\[1,0,0,1\],"shape":\[2,2\]}
 
 ## Open the actual document
 

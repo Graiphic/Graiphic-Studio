@@ -7,7 +7,7 @@ With x = \[-1, 0, 4\], a = 2, b = -3, Run displays result = \[-5, -3, 5\], error
 
 ## What this example demonstrates
 
-With x = \[-1, 0, 4\], a = 2, b = -3, Run displays result = \[-5, -3, 5\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

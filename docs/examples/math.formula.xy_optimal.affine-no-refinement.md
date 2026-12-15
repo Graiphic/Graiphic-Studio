@@ -7,7 +7,8 @@ For \[2*t,t+1\], every intermediate point lies exactly on the chord. The FROG re
 
 ## What this example demonstrates
 
-For \[2*t,t+1\], every intermediate point lies exactly on the chord. The FROG refinement rule keeps the initial three parameter points and both endpoint occurrences.
+Run the example with the saved inputs.
+Check output-x_values = \[0,2,4\], output-y_values = \[1,2,3\], output-error = 0
 
 ## Open the actual document
 

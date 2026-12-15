@@ -7,7 +7,8 @@ Analyse a balanced experiment with two levels per factor and two observations pe
 
 ## What this example demonstrates
 
-Analyse a balanced experiment with two levels per factor and two observations per cell. Read the eight-row ANOVA table.
+Run the example with the saved inputs.
+Compare the result with the values in Readme.md.
 
 ## Open the actual document
 

@@ -114,12 +114,12 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Round To Nearest — ties even half](../../examples/numeric.round_nearest.ties_even_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Round To Nearest — ties even one half](../../examples/numeric.round_nearest.ties_even_one_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Round To Nearest — ties even two half](../../examples/numeric.round_nearest.ties_even_two_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Round To Nearest — ties even negative half](../../examples/numeric.round_nearest.ties_even_negative_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Round To Nearest — ties even negative one half](../../examples/numeric.round_nearest.ties_even_negative_one_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Round To Nearest — ties even negative two half](../../examples/numeric.round_nearest.ties_even_negative_two_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
+- [Round To Nearest — ties even half](../../examples/numeric.round_nearest.ties_even_half.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
+- [Round To Nearest — ties even one half](../../examples/numeric.round_nearest.ties_even_one_half.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
+- [Round To Nearest — ties even two half](../../examples/numeric.round_nearest.ties_even_two_half.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
+- [Round To Nearest — ties even negative half](../../examples/numeric.round_nearest.ties_even_negative_half.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
+- [Round To Nearest — ties even negative one half](../../examples/numeric.round_nearest.ties_even_negative_one_half.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
+- [Round To Nearest — ties even negative two half](../../examples/numeric.round_nearest.ties_even_negative_two_half.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
 
 ## Identity and references
 

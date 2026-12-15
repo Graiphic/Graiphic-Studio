@@ -7,7 +7,7 @@ With array = \[1, 7, 2, 15\], Run displays result = \[1, 2, 7, 15\].
 
 ## What this example demonstrates
 
-With array = \[1, 7, 2, 15\], Run displays result = \[1, 2, 7, 15\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

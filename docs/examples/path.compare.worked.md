@@ -7,7 +7,8 @@ Compare the paths C:/data and C:/data/logs. The child lies inside the parent and
 
 ## What this example demonstrates
 
-Compare the paths C:/data and C:/data/logs. The child lies inside the parent and the relative path is logs.
+Run the example with the saved inputs.
+Check relative_path = "logs", path_2_relative_to_path_1 = true, error_out = no error
 
 ## Open the actual document
 

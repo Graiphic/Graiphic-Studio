@@ -109,7 +109,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Number To Boolean Array](../../examples/boolean.number_to_array.worked.md) — With value = 5, Run displays result = \[True, False, True, ...\] (8 elements). (`execution`, `studio-draft`).
+- [Number To Boolean Array — Boolean](../../examples/boolean.number_to_array.worked.md) — With value = 5, Run displays result = \[True, False, True, ...\] (8 elements). (`execution`, `studio-draft`).
 
 ## Identity and references
 

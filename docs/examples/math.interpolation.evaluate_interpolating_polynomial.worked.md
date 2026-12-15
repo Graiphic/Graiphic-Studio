@@ -7,7 +7,8 @@ Evaluate the interval polynomial 2 + 3x on \[0,2\]. Coefficients are stored in i
 
 ## What this example demonstrates
 
-Evaluate the interval polynomial 2 + 3x on \[0,2\]. Coefficients are stored in increasing power. Its values at 0, 1 and 2 are 2, 5 and 8.
+Run the example with the saved inputs.
+Check yi = \[2,5,8\]
 
 ## Open the actual document
 

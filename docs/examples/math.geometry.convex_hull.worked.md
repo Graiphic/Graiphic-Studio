@@ -7,7 +7,7 @@ With x = \[0, 2, 2, 0, 1\], y = \[0, 0, 2, 2, 1\], Run displays hull = \[0, 1, 2
 
 ## What this example demonstrates
 
-With x = \[0, 2, 2, 0, 1\], y = \[0, 0, 2, 2, 1\], Run displays hull = \[0, 1, 2, 3, 0\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

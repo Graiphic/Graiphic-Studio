@@ -7,7 +7,8 @@ An exact byte substring search returns the prefix and matching suffix. A missing
 
 ## What this example demonstrates
 
-An exact byte substring search returns the prefix and matching suffix. A missing match returns offset -1 and an empty matching suffix.
+Run the example with the saved inputs.
+Check before = "ab", rest = "cdef", offset = 2
 
 ## Open the actual document
 

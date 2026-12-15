@@ -7,7 +7,8 @@ Translate sensor error code 41 to 101. The status remains true and the original 
 
 ## What this example demonstrates
 
-Translate sensor error code 41 to 101. The status remains true and the original location is retained. Translation clears the description associated with the previous code.
+Run the example with the saved inputs.
+Compare the result with the values in Readme.md.
 
 ## Open the actual document
 

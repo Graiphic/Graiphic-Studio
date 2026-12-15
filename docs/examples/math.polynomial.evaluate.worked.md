@@ -7,7 +7,7 @@ With p = \[1, 2\], x = 3, Run displays result = 7, error = 0.
 
 ## What this example demonstrates
 
-With p = \[1, 2\], x = 3, Run displays result = 7, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

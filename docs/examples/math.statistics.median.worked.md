@@ -7,7 +7,7 @@ With x = \[9, 2, 4\], Run displays median = 4, error = 0.
 
 ## What this example demonstrates
 
-With x = \[9, 2, 4\], Run displays median = 4, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

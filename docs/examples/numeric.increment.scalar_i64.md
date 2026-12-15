@@ -7,9 +7,8 @@ Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : in (i64) = 3.
-Résultats attendus : result (i64) = 4.
+Run the example with the saved inputs.
+Check output-result = 4
 
 ## Open the actual document
 

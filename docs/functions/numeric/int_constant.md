@@ -101,7 +101,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Compter 42 pièces](../../examples/numeric.int_constant.worked.md) — Suivre la valeur sélectionnée jusqu’à l’indicateur. (`execution`, `studio-draft`).
+- [Count 42 parts](../../examples/numeric.int_constant.worked.md) — Follow the integer value from the input to the count indicator. (`execution`, `studio-draft`).
 
 ## Identity and references
 

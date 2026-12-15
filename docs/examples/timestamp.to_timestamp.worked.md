@@ -7,7 +7,8 @@ Convert one and a half seconds after the FROG timestamp epoch. Inspect the integ
 
 ## What this example demonstrates
 
-Convert one and a half seconds after the FROG timestamp epoch. Inspect the integer second and exact half-second fraction.
+Run the example with the saved inputs.
+Check time_stamp = {"fraction":"9223372036854775808","seconds":"1"}
 
 ## Open the actual document
 

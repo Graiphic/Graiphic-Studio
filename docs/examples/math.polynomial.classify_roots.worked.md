@@ -7,7 +7,8 @@ Classify five roots into real roots, conjugate pairs and unpaired complex roots.
 
 ## What this example demonstrates
 
-Classify five roots into real roots, conjugate pairs and unpaired complex roots.
+Run the example with the saved inputs.
+Check real_roots = \[-2,3\], unpaired_roots = \[{"imaginary":4.0,"real":0.0}\]
 
 ## Open the actual document
 

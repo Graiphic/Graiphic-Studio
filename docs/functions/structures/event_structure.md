@@ -113,7 +113,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Event : traiter un Timeout immédiat](../../examples/structure.event.timeout_zero.md) — Event : traiter un Timeout immédiat (`execution`, `studio-draft`).
+- [Handle an immediate timeout](../../examples/structure.event.timeout_zero.md) — With a timeout of zero, the event structure can finish without a user action. (`execution`, `studio-draft`).
 
 ## Identity and references
 

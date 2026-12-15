@@ -109,7 +109,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Decimal String To Number](../../../examples/string.conversion.decimal_string_to_number.worked.md) — With value = "3tail", Run displays result = 3, offset_past_number = 1. (`execution`, `studio-draft`).
+- [Decimal String To Number — String](../../../examples/string.conversion.decimal_string_to_number.worked.md) — With value = "3tail", Run displays result = 3, offset_past_number = 1. (`execution`, `studio-draft`).
 
 ## Identity and references
 

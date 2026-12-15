@@ -7,7 +7,8 @@ The t1 axis varies fastest in the FROG v1 flattened grid. Formulas \[t1,t2,t1+2*
 
 ## What this example demonstrates
 
-The t1 axis varies fastest in the FROG v1 flattened grid. Formulas \[t1,t2,t1+2*t2\] preserve the ordered coordinate triple at all four points.
+Run the example with the saved inputs.
+Check output-x_values = \[0,1,0,1\], output-y_values = \[10,10,20,20\], output-error = 0
 
 ## Open the actual document
 

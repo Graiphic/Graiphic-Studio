@@ -7,7 +7,8 @@ The canonical persisted endpoint order a, b, input_3 controls concatenation. Geo
 
 ## What this example demonstrates
 
-The canonical persisted endpoint order a, b, input_3 controls concatenation. Geometry does not reorder bytes.
+Run the example with the saved inputs.
+Check result = "FROG"
 
 ## Open the actual document
 

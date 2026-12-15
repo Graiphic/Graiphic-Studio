@@ -30,7 +30,11 @@ A default is shown only for an input with an explicitly documented value. Previe
 
 ## OUT — outputs
 
-No fixed outputs are declared in this binding profile. No connector is invented here.
+| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| --- | --- | --- | --- | --- |
+| millisecond timer value `millisecond_timer_value` | `u32` | Optional | — | — |
+
+A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
 
 ## Types and Compatibility
 
@@ -38,7 +42,7 @@ The notes below retain the reviewed help's original NI and Studio scopes. An NI 
 
 Integer millisecond multiple -&gt; timer integer after wait. Studio: Studio currently exposes the wait input, not the NI timer output.
 
-Cooperatively suspends to the next multiple of the U32 monotonic millisecond counter. Zero yields once; rollover to zero is a boundary. Stop cancels the execution instance.
+Cooperatively suspends to the next multiple of the U32 monotonic millisecond counter. Zero yields once; rollover to zero is a boundary. Stop cancels the execution instance. The optional output is the U32 millisecond timer value at completion.
 
 <details>
 <summary>Notes de types et de compatibilité de l’aide Studio</summary>
@@ -49,7 +53,7 @@ Multiple entier de millisecondes -&gt; compteur entier après attente. Studio: S
 
 </details>
 
-- Type resolution: `fixed`; result expression: `undecided`.
+- Type resolution: `fixed`; result expression: `u32`.
 - Implicit coercion: permitted by this profile.
 - Arrays: not established; lifting policy: `none`.
 
@@ -75,6 +79,7 @@ Compiled instance-owned Timing service; steady monotonic clock from the C++ stan
 | Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
 | --- | --- | --- | --- | --- | --- |
 | INPUT | `millisecond_multiple` | `u32` | `numeric_implicit` | `single` | — |
+| OUTPUT | `millisecond_timer_value` | `u32` | `exact` | `single` | — |
 
 </details>
 
@@ -82,7 +87,7 @@ Compiled instance-owned Timing service; steady monotonic clock from the C++ stan
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Attendre le prochain multiple de 10 ms](../../examples/structures.wait_until_next.worked.md) — Le délai est fourni en millisecondes au terminal de temporisation. (`persistence`, `studio-draft`).
+- [Edit only — Wait for a ten-millisecond boundary](../../examples/structures.wait_until_next.worked.md) — Compare the period input with a fixed delay of the same length. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

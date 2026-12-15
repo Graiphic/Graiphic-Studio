@@ -7,7 +7,7 @@ With base_path = "C:\\work", name_or_relative_path = "first.txt", Run displays r
 
 ## What this example demonstrates
 
-With base_path = "C:\\work", name_or_relative_path = "first.txt", Run displays result = "C:\\work\\first.txt".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

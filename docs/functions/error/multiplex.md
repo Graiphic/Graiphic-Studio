@@ -115,8 +115,8 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Retrouver deux erreurs regroupées](../../examples/error.demultiplex.worked.md) — Les voies Mesure et Lecture portent les codes 17 et 23. Regrouper les deux erreurs puis compter les entrées retrouvées. (`execution`, `studio-draft`).
-- [Regrouper deux voies d’erreur](../../examples/error.multiplex.worked.md) — La première voie est saine, la seconde signale le code 17. Examiner la sortie du multiplexeur. (`execution`, `studio-draft`).
+- [Recover two merged errors](../../examples/error.demultiplex.worked.md) — Combine codes 17 and 23 and count the individual errors recovered. (`execution`, `studio-draft`).
+- [Merge two error paths](../../examples/error.multiplex.worked.md) — The first path is clear. Check that the second path supplies error 17. (`execution`, `studio-draft`).
 
 ## Identity and references
 

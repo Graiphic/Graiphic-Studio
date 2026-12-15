@@ -7,9 +7,8 @@ The Studio node stores and exposes the fixed Boolean value true through output v
 
 ## What this example demonstrates
 
-La véritable constante booléenne de palette est directement reliée à un indicateur. Aucun opérateur d'identité ni contrôle synthétique ne remplace cette constante.
-Entrées : aucune; constante typée.
-Résultats attendus : value (bool) = true.
+Run the example with the saved inputs.
+Check output-value = true
 
 ## Open the actual document
 

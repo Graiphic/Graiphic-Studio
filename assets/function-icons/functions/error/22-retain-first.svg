@@ -1,14 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 36" data-frog-extension-standard="error-retain-first-input-rail">
-  <rect id="shell" x=".8" y=".8" width="70.4" height="34.4" rx="4.5" ry="4.5" fill="#4B5563" stroke="#dec01b" stroke-width="1.6" style="fill:#4B5563;stroke:#dec01b"/>
-  <path id="spine" d="M52 9V27" fill="none" stroke="#F8FAFC" stroke-width="1.4" stroke-linecap="round" style="stroke:#F8FAFC"/>
-  <path id="header-input" d="M1.5 9H11" fill="none" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round" style="stroke:#F8FAFC"/>
-  <rect id="header-error" x="11" y="2" width="18" height="14" rx="2.5" ry="2.5" fill="#dec01b" stroke="#000000" stroke-width="1.4"/>
-  <path id="header-mark" d="M20 5V9.5M20 12.5V13" fill="none" stroke="#4B5563" stroke-width="1.8" stroke-linecap="round"/>
-  <path id="header-flow" d="M30 9H52M43 5L47 9 43 13" fill="none" stroke="#F8FAFC" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="stroke:#F8FAFC"/>
-  <path id="output-flow" d="M52 18H70.5" fill="none" stroke="#F8FAFC" stroke-width="1.4" stroke-linecap="round" style="stroke:#F8FAFC"/>
-  <path id="row-input" d="M1.5 27H11" fill="none" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round" style="stroke:#F8FAFC"/>
-  <rect id="row-error" x="11" y="21" width="18" height="12" rx="2.5" ry="2.5" fill="#dec01b" stroke="#000000" stroke-width="1.2"/>
-  <path id="row-mark" d="M20 23.5V27M20 30V30.5" fill="none" stroke="#4B5563" stroke-width="1.6" stroke-linecap="round"/>
-  <path id="row-flow" d="M30 27H52M47 23L51 27 47 31" fill="none" stroke="#F8FAFC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" style="stroke:#F8FAFC"/>
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 36" data-frog-extension-standard="error-retain-first-input-rail" role="img" aria-label="Retain First Error">
+  <title>Retain First Error</title>
+  <rect x=".9" y=".9" width="46.2" height="34.2" rx="4.5" fill="#4b5563" stroke="#dec01b" stroke-width="1.8" id="shell" />
+  <g transform="translate(48 0) scale(-1 1)" fill="#dec01b" id="error-badge">
+    <path d="M.54,18.19V7.02C.54,3.45,3.45.54,7.02.54h11.17v17.65H.54Z" />
+    <path d="M17.87.86v17.01H.86V7.02C.86,3.62,3.62.86,7.02.86h10.85ZM18.52.22H7.02C3.27.22.22,3.27.22,7.02v11.5h18.3V.22h0Z" />
+  </g>
+  <g transform="translate(24.28 -2.75)" fill="#4b5563" id="error-glyph">
+    <rect x="18.58" y="5.71" width="2.72" height="9.71" transform="translate(39.87 21.13) rotate(-180)" />
+    <rect x="18.58" y="17.36" width="2.72" height="2.03" transform="translate(39.87 36.75) rotate(-180)" />
+    <polygon points="16.11 9.65 10.92 5.41 9.21 7.83 16.11 9.65" />
+    <polygon points="15 11.06 10.35 13.8 9.95 11.57 15 11.06" />
+  </g>
+  <path d="M 0 9 H 16.75 M 0 27 H 6.4 C 10.2 27 12.2 24.1 12.2 20.6 V 14 C 12.2 10.8 14.2 9 16.3 9" fill="none" stroke="#b8bec5" stroke-width="4" stroke-linecap="butt" stroke-linejoin="round" id="input-outline" />
+  <path d="M 0 9 H 16.75 M 0 27 H 6.4 C 10.2 27 12.2 24.1 12.2 20.6 V 14 C 12.2 10.8 14.2 9 16.3 9" fill="none" stroke="#dec01b" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" id="input-network" />
+  <g transform="translate(-11.14 3.4)" fill="#dec01b" id="arrowhead">
+    <polygon points="34.14 5.6 26.06 9.8 27.27 5.6 26.06 1.4 34.14 5.6" />
+  </g>
 </svg>

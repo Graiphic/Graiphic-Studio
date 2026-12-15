@@ -7,7 +7,8 @@ Take the conjugate inner product of 1+i with itself. The squared magnitude is 2.
 
 ## What this example demonstrates
 
-Take the conjugate inner product of 1+i with itself. The squared magnitude is 2.
+Run the example with the saved inputs.
+Check result = {"imaginary":0,"real":2}
 
 ## Open the actual document
 

@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Spherical Bessel function of the second kind, signed integer order n; y_0(r)=-cos(r)/r.
+Spherical Bessel function of the second kind, signed integer order n. Y_0(r)=-cos(r)/r.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 3.0; n (i32) = -1.
-Résultats attendus : value (f64) = 0.04704000268662241.
+Run the example with the saved inputs.
+Check output-value = 0.04704000268662241
 
 ## Open the actual document
 

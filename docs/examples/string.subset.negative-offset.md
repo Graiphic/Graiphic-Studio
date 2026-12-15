@@ -7,7 +7,8 @@ Offsets and length are bytes. Negative offset uses zero, absent length means the
 
 ## What this example demonstrates
 
-Offsets and length are bytes. Negative offset uses zero, absent length means the rest, and a nonpositive length produces an empty String.
+Run the example with the saved inputs.
+Check result = "ab"
 
 ## Open the actual document
 

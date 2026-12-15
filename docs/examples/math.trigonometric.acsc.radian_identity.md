@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-asin(1/x).
+Evaluate asin(1/x) using radians for angles.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 1.
-Résultats attendus : result (f64) = 1.5707963267948966.
+Run the example with the saved inputs.
+Check output-result = 1.5707963267948966
 
 ## Open the actual document
 

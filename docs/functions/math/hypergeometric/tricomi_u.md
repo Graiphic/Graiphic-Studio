@@ -113,9 +113,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Tricomi — reference 1](../../../examples/math.hypergeometric.tricomi_u.reference_1.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M; never 1/M, 1-M or regularized M. (`execution`, `studio-draft`).
-- [Tricomi — reference 2](../../../examples/math.hypergeometric.tricomi_u.reference_2.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M; never 1/M, 1-M or regularized M. (`execution`, `studio-draft`).
-- [Tricomi — reference 3](../../../examples/math.hypergeometric.tricomi_u.reference_3.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M; never 1/M, 1-M or regularized M. (`execution`, `studio-draft`).
+- [Tricomi — reference 1](../../../examples/math.hypergeometric.tricomi_u.reference_1.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M. Never 1/M, 1-M or regularized M. (`execution`, `studio-draft`).
+- [Tricomi — reference 2](../../../examples/math.hypergeometric.tricomi_u.reference_2.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M. Never 1/M, 1-M or regularized M. (`execution`, `studio-draft`).
+- [Tricomi — reference 3](../../../examples/math.hypergeometric.tricomi_u.reference_3.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M. Never 1/M, 1-M or regularized M. (`execution`, `studio-draft`).
 
 ## Identity and references
 

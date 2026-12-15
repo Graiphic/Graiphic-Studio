@@ -1,5 +1,6 @@
 - [Overview](/docs/index.md)
 - [Getting started](/docs/getting-started.md)
+- [December 15 Studio update](/docs/reference/studio-update-2026-12-15.md)
 - [November 27 Studio update](/docs/reference/studio-update-2026-11-27.md)
 - [Examples — actual .frog documents](/docs/examples/index.md)
 

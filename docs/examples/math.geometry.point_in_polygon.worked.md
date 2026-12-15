@@ -7,7 +7,7 @@ With x = \[0, 4, 0\], y = \[0, 0, 3\], x_query = 1, y_query = 1, Run displays in
 
 ## What this example demonstrates
 
-With x = \[0, 4, 0\], y = \[0, 0, 3\], x_query = 1, y_query = 1, Run displays inside = true, boundary = false, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

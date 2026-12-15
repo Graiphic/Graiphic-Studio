@@ -7,7 +7,7 @@ With value = "cat", search_string = "(cat\|dog)", replace_string = "\\$", error_
 
 ## What this example demonstrates
 
-With value = "cat", search_string = "(cat\|dog)", replace_string = "\\$", error_in = {"status": false, "code": 0, "source": ""}, Run displays result = "$", number_of_replacements = 1, offset_past_replacement = 1, error_out = {"status": false, "code": 0, "source": ""}.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

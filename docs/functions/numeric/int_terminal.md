@@ -101,7 +101,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Essais en face avant](../../examples/numeric.int_terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme. (`execution`, `studio-draft`).
+- [Display a trial count](../../examples/numeric.int_terminal.worked.md) — Change the count and follow the integer wire from the control. (`execution`, `studio-draft`).
 
 ## Identity and references
 

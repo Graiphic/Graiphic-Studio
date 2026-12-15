@@ -7,9 +7,8 @@ Evaluates ordinary confluent hypergeometric M=1F1, not M/Gamma(b).
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 1; a (f64) = 1; b (f64) = 1.
-Résultats attendus : value (f64) = 2.718281828459045235360287471352662497757247093699959575.
+Run the example with the saved inputs.
+Check output-value = 2.718281828459045235360287471352662497757247093699959575
 
 ## Open the actual document
 

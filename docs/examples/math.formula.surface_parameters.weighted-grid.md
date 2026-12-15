@@ -7,7 +7,8 @@ With a=2,b=3, a*x1+b*x2 is sampled at x1=\[0,1\],x2=\[0,2\]. Named parameter Rec
 
 ## What this example demonstrates
 
-With a=2,b=3, a*x1+b*x2 is sampled at x1=\[0,1\],x2=\[0,2\]. Named parameter Records and the rank-two output persist in the actual document.
+Run the example with the saved inputs.
+Check output-x1_values = \[0,1\], output-x2_values = \[0,2\], output-error = 0
 
 ## Open the actual document
 

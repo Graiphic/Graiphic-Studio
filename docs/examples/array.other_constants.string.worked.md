@@ -7,7 +7,7 @@ Run displays the built-in value value = \["Red", "Blue"\].
 
 ## What this example demonstrates
 
-Run displays the built-in value value = \["Red", "Blue"\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

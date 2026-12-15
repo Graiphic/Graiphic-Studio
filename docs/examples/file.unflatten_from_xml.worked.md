@@ -7,7 +7,8 @@ In the Simulation profile, decode a signed I32 from a literal XML element. The I
 
 ## What this example demonstrates
 
-In the Simulation profile, decode a signed I32 from a literal XML element. The I32 wired to type is a prototype, so the output is -42 even though the prototype value is 0. The example reads no file.
+Run the example with the simulation runner.
+Check data = -42
 
 ## Open the actual document
 

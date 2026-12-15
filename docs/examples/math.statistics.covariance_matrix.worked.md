@@ -7,7 +7,8 @@ Treat the rows \[1,2\], \[2,4\], \[3,6\] as paired observations. Their sample co
 
 ## What this example demonstrates
 
-Treat the rows \[1,2\], \[2,4\], \[3,6\] as paired observations. Their sample covariance matrix contains 1, 2, 2 and 4.
+Run the example with the saved inputs.
+Check covariance = {"elements":\[1,2,2,4\],"shape":\[2,2\]}, means = \[2,4\]
 
 ## Open the actual document
 

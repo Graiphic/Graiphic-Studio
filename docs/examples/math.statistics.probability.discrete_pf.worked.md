@@ -7,7 +7,7 @@ With p = 0.3, x = 1, Run displays error = 0, pf = 0.3.
 
 ## What this example demonstrates
 
-With p = 0.3, x = 1, Run displays error = 0, pf = 0.3.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,7 @@ With x = 2147483649, y = 1, Run displays result = 3.
 
 ## What this example demonstrates
 
-With x = 2147483649, y = 1, Run displays result = 3.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

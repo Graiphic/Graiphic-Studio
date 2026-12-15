@@ -111,7 +111,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Floating String To Number](../../../examples/string.conversion.floating_string_to_number.worked.md) — With value = "12.5tail", default_value = 0, use_system_decimal_point = false, Run displays result = 12.5, offset_past_number = 4. (`execution`, `studio-draft`).
+- [Floating String To Number — String](../../../examples/string.conversion.floating_string_to_number.worked.md) — With value = "12.5tail", default_value = 0, use_system_decimal_point = false, Run displays result = 12.5, offset_past_number = 4. (`execution`, `studio-draft`).
 
 ## Identity and references
 

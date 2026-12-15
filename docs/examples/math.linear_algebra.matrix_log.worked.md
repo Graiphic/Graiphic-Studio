@@ -7,7 +7,8 @@ The principal matrix logarithm of the identity is the zero matrix.
 
 ## What this example demonstrates
 
-The principal matrix logarithm of the identity is the zero matrix.
+Run the example with the saved inputs.
+Compare the result with the values in Readme.md.
 
 ## Open the actual document
 

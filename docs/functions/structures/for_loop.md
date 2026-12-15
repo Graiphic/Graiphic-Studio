@@ -111,12 +111,12 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Notifier History : revenir à A sans relire son ancien signal](../../examples/sync.notifier.history_a_b_a.md) — Notifier History : revenir à A sans relire son ancien signal (`execution`, `studio-draft`).
-- [First Call? : le premier passage, pas chaque itération](../../examples/sync.first_call.iterations.md) — First Call? : le premier passage, pas chaque itération (`execution`, `studio-draft`).
-- [For : un registre initialisé accumule quatre incréments](../../examples/structure.for.initialized_shift_register.md) — For : un registre initialisé accumule quatre incréments (`execution`, `studio-draft`).
-- [For : zéro itération conserve l'initialisation](../../examples/structure.for.zero_iterations.md) — For : zéro itération conserve l'initialisation (`execution`, `studio-draft`).
-- [For : l'entrée auto-indexée limite N](../../examples/structure.for.indexed_input_limits_count.md) — For : l'entrée auto-indexée limite N (`execution`, `studio-draft`).
-- [For : collecter les trois éléments par auto-indexation](../../examples/structure.for.indexed_output.md) — For : collecter les trois éléments par auto-indexation (`execution`, `studio-draft`).
+- [Avoid replaying an old notification](../../examples/sync.notifier.history_a_b_a.md) — Visit A, B and A again. The last wait must skip the signal already observed. (`execution`, `studio-draft`).
+- [Detect the first call in a loop](../../examples/sync.first_call.iterations.md) — Compare the first iteration with the later iterations of the same call site. (`execution`, `studio-draft`).
+- [Accumulate four increments](../../examples/structure.for.initialized_shift_register.md) — Each iteration adds one to the value in the shift register. (`execution`, `studio-draft`).
+- [Keep the initial value with zero iterations](../../examples/structure.for.zero_iterations.md) — Set the loop count to zero and inspect the initialized register at the exit. (`execution`, `studio-draft`).
+- [Limit a For Loop with an indexed input](../../examples/structure.for.indexed_input_limits_count.md) — Compare the requested count with the number of available array elements. (`execution`, `studio-draft`).
+- [Collect three loop results](../../examples/structure.for.indexed_output.md) — The indexed exit adds one element to the output array per iteration. (`execution`, `studio-draft`).
 
 ## Identity and references
 

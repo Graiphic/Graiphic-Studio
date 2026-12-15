@@ -7,7 +7,8 @@ An empty Array still has two distinct dimensions. Shape \[0,3\] becomes \[3,0\],
 
 ## What this example demonstrates
 
-An empty Array still has two distinct dimensions. Shape \[0,3\] becomes \[3,0\], without allocating elements or losing its rank.
+Run the example with the saved inputs.
+Check result = {"shape":\[3,0\],"elements":\[\]}
 
 ## Open the actual document
 

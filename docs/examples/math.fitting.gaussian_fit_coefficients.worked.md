@@ -7,7 +7,8 @@ Fit nine samples of a Gaussian pulse with peak 5 at x=1 and standard deviation 2
 
 ## What this example demonstrates
 
-Fit nine samples of a Gaussian pulse with peak 5 at x=1 and standard deviation 2. Read the recovered center and amplitude.
+Run the example with the saved inputs.
+Check center = 1, amplitude = 5
 
 ## Open the actual document
 

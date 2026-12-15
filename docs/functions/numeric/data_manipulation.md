@@ -23,6 +23,7 @@ This entry opens a palette folder; it is not an executable dataflow function.
 | Entry | Purpose |
 | --- | --- |
 | [Adapt To Type](data_manipulation/adapt_to_type.md) | Adapts a numeric value to the type supplied as its target. |
+| [Byte Array Checksum](data_manipulation/byte_array_checksum.md) | Computes the selected SHA digest of a one-dimensional U8 array and returns its lowercase hexadecimal digits. |
 | [Flatten To Byte Array](data_manipulation/flatten_to_byte_array.md) | Flattens a numeric value into its byte-array representation. |
 | [Unflatten From Byte Array](data_manipulation/unflatten_from_byte_array.md) | Reconstructs a numeric value from a byte-array representation. |
 | [Mantissa &amp; Exponent](data_manipulation/mantissa_exponent.md) | Separates a floating-point value into its mantissa and exponent. |

@@ -7,7 +7,8 @@ Solve the continuous Lyapunov equation for the stable diagonal system with rates
 
 ## What this example demonstrates
 
-Solve the continuous Lyapunov equation for the stable diagonal system with rates -1 and -2. The solution diagonal is one half and one quarter.
+Run the example with the saved inputs.
+Check result = {"elements":\[0.5,0,0,0.25\],"shape":\[2,2\]}
 
 ## Open the actual document
 

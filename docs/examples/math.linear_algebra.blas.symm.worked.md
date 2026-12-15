@@ -7,7 +7,7 @@ With a = 2 x 2 array, b = 2 x 2 array, c = 2 x 2 array, alpha = 1, beta = 0, Run
 
 ## What this example demonstrates
 
-With a = 2 x 2 array, b = 2 x 2 array, c = 2 x 2 array, alpha = 1, beta = 0, Run displays result = 2 x 2 array.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

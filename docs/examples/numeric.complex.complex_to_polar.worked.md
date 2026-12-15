@@ -7,7 +7,7 @@ With z = "3+4i", Run displays r = 5, theta = 0.9272952180016122.
 
 ## What this example demonstrates
 
-With z = "3+4i", Run displays r = 5, theta = 0.9272952180016122.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

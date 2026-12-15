@@ -7,7 +7,8 @@ The operation transforms ASCII bytes and leaves non-ASCII bytes unchanged for ca
 
 ## What this example demonstrates
 
-The operation transforms ASCII bytes and leaves non-ASCII bytes unchanged for case conversion. Rotate moves exactly the first byte to the end.
+Run the example with the saved inputs.
+Check result = "dcba"
 
 ## Open the actual document
 

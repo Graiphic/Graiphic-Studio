@@ -9,10 +9,11 @@ The index declares intended results and required backends. Its presence does not
 
 ## ApplicationControl
 
-- [Référence de contrôle : lire sa vraie valeur](application_control.read_value.md) — Référence de contrôle : lire sa vraie valeur
-- [Property Node : écrire la valeur sans événement](application_control.silent_write.md) — Property Node : écrire la valeur sans événement
-- [Invoke Node : réinitialiser la valeur par défaut](application_control.reinitialize.md) — Invoke Node : réinitialiser la valeur par défaut
-- [Édition uniquement — Fermer une référence de document](application_control.close_reference.worked.md) — La référence du diagramme entre dans la fermeture. Suivre le fil d’erreur.
+- [Read a control by reference](application_control.read_value.md) — Follow the reference in the cluster to the current value of control B.
+- [Write a value without raising an event](application_control.silent_write.md) — Use the Value property on control B and inspect its new state.
+- [Restore a control default](application_control.reinitialize.md) — Invoke the reset method on B and compare its value with the saved default.
+- [Edit only — Close a document reference](application_control.close_reference.worked.md) — Trace the document reference to the close operation and follow the error wire.
+- [Narrow a control reference](application_control.to_more_specific_class.worked.md) — Read the first switch through the class supplied by the second switch.
 
 ## Array
 
@@ -20,19 +21,19 @@ The index declares intended results and required backends. Its presence does not
 - [Rotate 1D Array — left](array.rotate.left.md) — Positive offset moves the last elements to the front. Negative offset rotates left. Complete cycles preserve values and order.
 - [Rotate 1D Array — full-cycle](array.rotate.full-cycle.md) — Positive offset moves the last elements to the front. Negative offset rotates left. Complete cycles preserve values and order.
 - [Reverse exact I64 elements](array.reverse.exact-i64.md) — The operation reverses immutable elements without a floating-point conversion. The value 9007199254740993 remains exact.
-- [Split 1D Array — middle](array.split.middle.md) — The second array starts at the split index. Indices outside the array clamp to its ends; elements are preserved.
-- [Split 1D Array — negative](array.split.negative.md) — The second array starts at the split index. Indices outside the array clamp to its ends; elements are preserved.
-- [Split 1D Array — past-end](array.split.past-end.md) — The second array starts at the split index. Indices outside the array clamp to its ends; elements are preserved.
+- [Split 1D Array — middle](array.split.middle.md) — The second array starts at the split index. Indices outside the array clamp to its ends. Elements are preserved.
+- [Split 1D Array — negative](array.split.negative.md) — The second array starts at the split index. Indices outside the array clamp to its ends. Elements are preserved.
+- [Split 1D Array — past-end](array.split.past-end.md) — The second array starts at the split index. Indices outside the array clamp to its ends. Elements are preserved.
 - [Transpose a 2 × 3 Array](array.transpose.rectangular.md) — A two-dimensional Array is distinct from the Matrix type. Transpose swaps the two dimensions and preserves every exact element in row-major order.
 - [Read both Array dimensions](array.size.rank2.md) — Array Size returns one dimension per axis for rank two, independently from its total element count.
 - [Reverse String elements without altering bytes](array.reverse.strings-nul.md) — Array reversal changes element order only. The embedded NUL and UTF-8 bytes inside each String remain unchanged.
 - [Transpose an empty rectangular shape](array.transpose.empty-shape.md) — An empty Array still has two distinct dimensions. Shape \[0,3\] becomes \[3,0\], without allocating elements or losing its rank.
 - [String bytes retain UTF-8 and NUL](array.bytes.utf8-nul.md) — This is a byte conversion, not Unicode character indexing. é, NUL and A produce bytes 195, 169, 0, 65.
-- [Convert bytes including NUL to String](array.bytes.to-string.md) — Byte Array To String preserves all bytes, including NUL; no C-string termination is used.
-- [Array To Cluster pads missing elements](array.to-cluster.padding.md) — The configured Cluster has three fields. Two array elements fill its first fields and the missing final field receives its intrinsic I32 default; excess array elements would be ignored.
-- [Array To Cluster ignores excess elements](array.to-cluster.excess.md) — The configured three fields receive the first three I32 elements in index order. The fourth input element is ignored; no default provider is needed.
+- [Convert bytes including NUL to String](array.bytes.to-string.md) — Byte Array To String preserves all bytes, including NUL. No C-string termination is used.
+- [Array To Cluster pads missing elements](array.to-cluster.padding.md) — The configured Cluster has three fields. Two array elements fill its first fields and the missing final field receives its intrinsic I32 default. Excess array elements would be ignored.
+- [Array To Cluster ignores excess elements](array.to-cluster.excess.md) — The configured three fields receive the first three I32 elements in index order. The fourth input element is ignored. No default provider is needed.
 - [Cluster To Array preserves homogeneous I64 — alternate palette entry](array.cluster-to-array.alias.md) — Homogeneous fields retain their exact integer carrier. An integer above 2^53 remains unchanged, and stable Cluster field order determines Array order.
-- [Array To Spreadsheet String](array.conversion.array_to_spreadsheet_string.worked.md) — With array = \[9007199254740993, 18446744073709551615\], format = "%u", delimiter = ",", Run displays string = "9007199254740993,18446744073709551615\r\n".
+- [Array To Spreadsheet String — Array](array.conversion.array_to_spreadsheet_string.worked.md) — With array = \[9007199254740993, 18446744073709551615\], format = "%u", delimiter = ",", Run displays string = "9007199254740993,18446744073709551615\r\n".
 - [Delete From Array](array.delete.worked.md) — With array = \[-3, 1, -1, 5\], Run displays result = \[-3, 1, -1\], deleted = 5.
 - [Index Array](array.index.worked.md) — With array = \[-3, 1, -1, 5\], Run displays element = -3.
 - [Initialize Array](array.initialize.worked.md) — With element = 7, size = 3, Run displays result = \[7, 7, 7\].
@@ -53,86 +54,86 @@ The index declares intended results and required backends. Its presence does not
 - [Sort 1D Array](array.sort_1d.worked.md) — With array = \[1, 7, 2, 15\], Run displays result = \[1, 2, 7, 15\].
 - [Array Subset](array.subset.worked.md) — With array = \[2, 4, 6, 8\], index = 3, length = 20, Run displays result = \[8\].
 - [Threshold 1D Array](array.threshold_1d.worked.md) — With array = \[0, 2, 4, 6\], threshold = 3, Run displays index = 1.5.
-- [Boolean Array To Number](array.conversion.boolean_array_to_number.worked.md) — Read the least-significant bit first. The array \[true, false, true\] represents 5.
-- [Number To Boolean Array](array.conversion.number_to_boolean_array.worked.md) — The U8 value 5 produces eight bits, with bits 0 and 2 set.
-- [Reshape Array](array.reshape.worked.md) — Resize a one-dimensional I32 array from four values to two; the prefix \[4, 8\] remains.
+- [Boolean Array To Number — Array](array.conversion.boolean_array_to_number.worked.md) — Read the least-significant bit first. The array \[true, false, true\] represents 5.
+- [Number To Boolean Array — Array](array.conversion.number_to_boolean_array.worked.md) — The U8 value 5 produces eight bits, with bits 0 and 2 set.
+- [Reshape Array](array.reshape.worked.md) — Resize a one-dimensional I32 array from four values to two. The prefix \[4, 8\] remains.
 - [Get Matrix Diagonal](array.matrix.get_diagonal.worked.md) — Read the main diagonal of a 3 by 3 matrix as a column containing 1, 5 and 9.
 - [Set Matrix Diagonal](array.matrix.set_diagonal.worked.md) — Replace the entire main diagonal of a 3 by 3 matrix with zero.
 - [Get Matrix Elements](array.matrix.get_elements.worked.md) — Read row 1 and column 2 of a zero-indexed matrix. Two scalar indices select the scalar 6.
-- [Set Matrix Elements](array.matrix.set_elements.worked.md) — Replace the value 6 at row 1 and column 2 with 42; the other eight cells are unchanged.
+- [Set Matrix Elements](array.matrix.set_elements.worked.md) — Replace the value 6 at row 1 and column 2 with 42. The other eight cells are unchanged.
 - [Get Matrix Subset](array.matrix.get_subset.worked.md) — Extract rows 1 through 2 and columns 0 through 1. Both upper bounds are inclusive.
 - [Reshape Matrix](array.matrix.reshape.worked.md) — Resize a 2 by 3 matrix to 3 by 2. Preserve cells at their row and column coordinates, drop the third column and fill the additional row with zeros.
-- [Spreadsheet String To Array](array.conversion.spreadsheet_string_to_array.worked.md) — Parse two lines of semicolon-separated decimal numbers into a 2 by 2 matrix.
+- [Spreadsheet String To Array — Array](array.conversion.spreadsheet_string_to_array.worked.md) — Parse two lines of semicolon-separated decimal numbers into a 2 by 2 matrix.
 - [Decimate 1D Array](array.decimate_1d.worked.md) — Split \[1,2,3,4,5,6\] into two alternating streams. Read \[1,3,5\] and \[2,4,6\] at their terminals.
 - [Set Matrix Subset](array.matrix.set_subset.worked.md) — Replace the center of a three-by-three matrix with 9 at zero-based row 1 and column 1.
 - [Interleave 1D Arrays](array.interleave_1d.worked.md) — Interleave two three-element I32 arrays to obtain 1 through 6 in order.
-- [Build Matrix](array.matrix.build.worked.md) — Former une matrice de trois lignes et deux colonnes. Le premier vecteur remplit la colonne gauche, le second la droite. Lire successivement les lignes \[2,1\], \[4,3\] et \[6,5\].
-- [Édition uniquement — Horodater deux relevés](array.other_constants.timestamp.worked.md) — Examiner les instants 0 et 1,5 seconde.
-- [Édition uniquement — Conserver une acquisition dans un tableau](array.other_constants.waveform.worked.md) — Déplier la première acquisition pour lire les trois échantillons espacés de 0,25 s.
-- [Mesures en face avant](array.terminal.worked.md) — La commande contient les mesures 12, 14 et 18. Son terminal alimente Array Size. Ajouter une quatrième mesure en face avant fait passer le compte de 3 à 4.
+- [Build a matrix from two columns](array.matrix.build.worked.md) — Combine \[2, 4, 6\] with \[1, 3, 5\]. The middle row should be \[4, 3\].
+- [Edit only — Compare two timestamps](array.other_constants.timestamp.worked.md) — Compare the instants at 0 and 1.5 seconds.
+- [Edit only — Store a waveform in an array](array.other_constants.waveform.worked.md) — Inspect the first waveform and its three samples spaced 0.25 seconds apart.
+- [Count front panel measurements](array.terminal.worked.md) — Add a fourth value to \[12, 14, 18\] and watch the array size change.
 
 ## Boolean
 
-- [AND — truth 00](boolean.and.truth_00.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [AND — truth 01](boolean.and.truth_01.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [AND — truth 10](boolean.and.truth_10.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [AND — truth 11](boolean.and.truth_11.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [OR — truth 00](boolean.or.truth_00.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [OR — truth 01](boolean.or.truth_01.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [OR — truth 10](boolean.or.truth_10.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [OR — truth 11](boolean.or.truth_11.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [Exclusive OR — truth 00](boolean.xor.truth_00.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [Exclusive OR — truth 01](boolean.xor.truth_01.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [Exclusive OR — truth 10](boolean.xor.truth_10.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [Exclusive OR — truth 11](boolean.xor.truth_11.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [NAND — truth 00](boolean.nand.truth_00.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [NAND — truth 01](boolean.nand.truth_01.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [NAND — truth 10](boolean.nand.truth_10.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [NAND — truth 11](boolean.nand.truth_11.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [NOR — truth 00](boolean.nor.truth_00.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [NOR — truth 01](boolean.nor.truth_01.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [NOR — truth 10](boolean.nor.truth_10.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [NOR — truth 11](boolean.nor.truth_11.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [XNOR — truth 00](boolean.xnor.truth_00.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [XNOR — truth 01](boolean.xnor.truth_01.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [XNOR — truth 10](boolean.xnor.truth_10.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [XNOR — truth 11](boolean.xnor.truth_11.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [Implies — truth 00](boolean.implies.truth_00.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [Implies — truth 01](boolean.implies.truth_01.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [Implies — truth 10](boolean.implies.truth_10.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [Implies — truth 11](boolean.implies.truth_11.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [NOT — truth 0](boolean.not.truth_0.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
-- [NOT — truth 1](boolean.not.truth_1.md) — Boolean or non-complex numeric scalars, arrays and clusters are accepted.
+- [AND — truth 00](boolean.and.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
+- [AND — truth 01](boolean.and.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
+- [AND — truth 10](boolean.and.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
+- [AND — truth 11](boolean.and.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
+- [OR — truth 00](boolean.or.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
+- [OR — truth 01](boolean.or.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
+- [OR — truth 10](boolean.or.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
+- [OR — truth 11](boolean.or.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
+- [Exclusive OR — truth 00](boolean.xor.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
+- [Exclusive OR — truth 01](boolean.xor.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
+- [Exclusive OR — truth 10](boolean.xor.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
+- [Exclusive OR — truth 11](boolean.xor.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
+- [NAND — truth 00](boolean.nand.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
+- [NAND — truth 01](boolean.nand.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
+- [NAND — truth 10](boolean.nand.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
+- [NAND — truth 11](boolean.nand.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
+- [NOR — truth 00](boolean.nor.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
+- [NOR — truth 01](boolean.nor.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
+- [NOR — truth 10](boolean.nor.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
+- [NOR — truth 11](boolean.nor.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
+- [XNOR — truth 00](boolean.xnor.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
+- [XNOR — truth 01](boolean.xnor.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
+- [XNOR — truth 10](boolean.xnor.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
+- [XNOR — truth 11](boolean.xnor.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
+- [Implies — truth 00](boolean.implies.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
+- [Implies — truth 01](boolean.implies.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
+- [Implies — truth 10](boolean.implies.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
+- [Implies — truth 11](boolean.implies.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
+- [NOT — truth 0](boolean.not.truth_0.md) — Compare the indicator with the result of the operation on the supplied values.
+- [NOT — truth 1](boolean.not.truth_1.md) — Compare the indicator with the result of the operation on the supplied values.
 - [True Constant — direct indicator](boolean.true_constant.direct_indicator.md) — The Studio node stores and exposes the fixed Boolean value true through output value.
 - [False Constant — direct indicator](boolean.false_constant.direct_indicator.md) — The Studio node stores and exposes the fixed Boolean value false through output value.
-- [Number To Boolean Array](boolean.number_to_array.worked.md) — With value = 5, Run displays result = \[True, False, True, ...\] (8 elements).
-- [Boolean To Integer](boolean.to_integer.worked.md) — With value = true, Run displays result = 1.
-- [Boolean Array To Number](boolean.array_to_number.worked.md) — Convert the bits true, false, true into the unsigned integer 5. The first element is bit zero.
+- [Number To Boolean Array — Boolean](boolean.number_to_array.worked.md) — With value = 5, Run displays result = \[True, False, True, ...\] (8 elements).
+- [Boolean To Integer — Boolean](boolean.to_integer.worked.md) — With value = true, Run displays result = 1.
+- [Boolean Array To Number — Boolean](boolean.array_to_number.worked.md) — Convert the bits true, false, true into the unsigned integer 5. The first element is bit zero.
 - [AND Array Elements](boolean.and_array_elements.worked.md) — Reduce the three flags \[true, false, true\] to a single Boolean result.
 - [OR Array Elements](boolean.or_array_elements.worked.md) — Reduce the three flags \[true, false, true\] to a single Boolean result.
-- [Acquisition active en face avant](boolean.terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme.
+- [Display acquisition status](boolean.terminal.worked.md) — Toggle the Boolean control and follow its value to the indicator.
 
 ## Cluster
 
 - [Construct a heterogeneous Cluster](cluster.bundle.construct.md) — Without an incoming Cluster, Bundle constructs its ordered heterogeneous schema. The Cluster keeps individual exact field values.
-- [Replace one ordered Cluster field](cluster.bundle.replace-one.md) — The incoming Cluster fixes its field order and types. Only the wired first field is replaced; the String and Boolean values remain unchanged.
+- [Replace one ordered Cluster field](cluster.bundle.replace-one.md) — The incoming Cluster fixes its field order and types. Only the wired first field is replaced. The String and Boolean values remain unchanged.
 - [Bundle — preserve-all](cluster.bundle.preserve-all.md) — An incoming Cluster retains every unwired field. Replacement rows keep their semantic positions even when preceding or intervening rows are unwired.
 - [Bundle — replace-middle](cluster.bundle.replace-middle.md) — An incoming Cluster retains every unwired field. Replacement rows keep their semantic positions even when preceding or intervening rows are unwired.
 - [Bundle — replace-outer](cluster.bundle.replace-outer.md) — An incoming Cluster retains every unwired field. Replacement rows keep their semantic positions even when preceding or intervening rows are unwired.
 - [Unbundle derives its outputs from the incoming Cluster](cluster.unbundle.schema-arity.md) — The saved node still records one historical row, while its actual incoming Cluster has three fields. Loading and compilation must expose all three outputs without changing that authored count or losing hidden fields.
-- [Cluster To Array promotes numeric fields](cluster.to-array.promotion.md) — I16 and I32 fields promote to the resolver's common I32 element type. Field order determines array order; stable field IDs remain in the original Cluster.
+- [Cluster To Array promotes numeric fields](cluster.to-array.promotion.md) — I16 and I32 fields promote to the resolver's common I32 element type. Field order determines array order. Stable field IDs remain in the original Cluster.
 - [Cluster To Array preserves homogeneous I64](cluster.to-array.exact-i64.md) — Homogeneous fields retain their exact integer carrier. An integer above 2^53 remains unchanged, and stable Cluster field order determines Array order.
-- [Array To Cluster pads missing elements — alternate palette entry](cluster.array-to-cluster.alias.md) — The configured Cluster has three fields. Two array elements fill its first fields and the missing final field receives its intrinsic I32 default; excess array elements would be ignored.
+- [Array To Cluster pads missing elements — alternate palette entry](cluster.array-to-cluster.alias.md) — The configured Cluster has three fields. Two array elements fill its first fields and the missing final field receives its intrinsic I32 default. Excess array elements would be ignored.
 - [Unbundle preserves field order and exact types](cluster.unbundle.order.md) — The incoming Cluster fixes the positional output count and types. Its I64 field must remain exact, and the String is a separate output terminal.
 - [Read a nested field by stable identity](cluster.unbundle-by-name.nested.md) — The displayed Config.Offset path resolves the stable IDs config-id / offset-id. Unrelated fields are not read or rebuilt.
 - [Replace one nested Cluster field](cluster.bundle-by-name.replace-nested.md) — Replacing Config.Offset preserves the nested Name and outer Enabled fields. The selection uses persistent field identities, independently from their displayed names.
-- [Named rows keep selected field order](cluster.by-name.ni-layout-order.md) — The selected row order is second, text, first, deliberately different from the Cluster declaration. Replacing only second must preserve first and text; every output is verified before and after replacement.
-- [Édition uniquement — Assembler des mesures en enregistrements](cluster.build_array.worked.md) — Suivre les deux entrées puis la sortie tableau jusqu’au compteur d’enregistrements.
-- [Édition uniquement — Extraire les mesures par indice](cluster.index_build_array.worked.md) — Suivre les deux entrées puis la sortie tableau jusqu’au compteur d’enregistrements.
+- [Named rows keep selected field order](cluster.by-name.ni-layout-order.md) — The selected row order is second, text, first, deliberately different from the Cluster declaration. Replacing only second must preserve first and text. Every output is verified before and after replacement.
+- [Edit only — Build an array of records](cluster.build_array.worked.md) — Follow the input values into the array and locate the record count.
+- [Edit only — Extract measurements by index](cluster.index_build_array.worked.md) — Compare the selected indices with the values leaving the array.
 
 ## Collection
 
-- [Build Map — last repeated key wins](collection.map.build.duplicate-key.md) — Rows are evaluated in their persisted logical order. The last value supplied for key A replaces the first; the displayed Map is ordered by its declared key comparator.
+- [Build Map — last repeated key wins](collection.map.build.duplicate-key.md) — Rows are evaluated in their persisted logical order. The last value supplied for key A replaces the first. The displayed Map is ordered by its declared key comparator.
 - [Insert Into Map — new](collection.map.insert.new.md) — Insertion preserves the exact Map&lt;K,V&gt; model and reports separately whether the key already existed and its value remained unchanged.
 - [Insert Into Map — replace](collection.map.insert.replace.md) — Insertion preserves the exact Map&lt;K,V&gt; model and reports separately whether the key already existed and its value remained unchanged.
 - [Insert Into Map — unchanged](collection.map.insert.unchanged.md) — Insertion preserves the exact Map&lt;K,V&gt; model and reports separately whether the key already existed and its value remained unchanged.
@@ -146,8 +147,8 @@ The index declares intended results and required backends. Its presence does not
 - [Build Set — deduplicate and order](collection.set.build.deduplicate.md) — A Set stores each exact element once. The logical Build rows 3, 1, 3, 2 produce the ordered set 1, 2, 3.
 - [Insert Into Set — new element](collection.set.insert.new.md) — Set insertion preserves exact element type and reports whether the element was already included. Repeated insertion does not duplicate it.
 - [Insert Into Set — existing element](collection.set.insert.existing.md) — Set insertion preserves exact element type and reports whether the element was already included. Repeated insertion does not duplicate it.
-- [Remove From Set — present element](collection.set.remove.found.md) — Set removal preserves every other element and reports a missing element separately; no fabricated replacement is inserted.
-- [Remove From Set — missing element](collection.set.remove.missing.md) — Set removal preserves every other element and reports a missing element separately; no fabricated replacement is inserted.
+- [Remove From Set — present element](collection.set.remove.found.md) — Set removal preserves every other element and reports a missing element separately. No fabricated replacement is inserted.
+- [Remove From Set — missing element](collection.set.remove.missing.md) — Set removal preserves every other element and reports a missing element separately. No fabricated replacement is inserted.
 - [Set membership — absent](collection.set.contains.missing.md) — Membership compares the complete typed value. It does not consume or mutate the Set.
 - [Set membership — present](collection.set.contains.found.md) — Membership compares the complete typed value. It does not consume or mutate the Set.
 - [Set extrema](collection.set.extrema.values.md) — Extrema follow the declared exact comparator. The empty Set yields the intrinsic default of T, without creating an element.
@@ -161,9 +162,9 @@ The index declares intended results and required backends. Its presence does not
 - [Map size](collection.size.map.md) — Collection Size reports the stored entry count, not a maximum key or highest index.
 - [A default value is still an element](collection.empty.default-element.md) — A Set containing the value zero is nonempty. Default values are real stored elements and must not be confused with absence.
 - [An empty collection](collection.empty.true.md) — A Set containing the value zero is nonempty. Default values are real stored elements and must not be confused with absence.
-- [Parcourir les deux entrées d’une Map](collection.map.to_array.worked.md) — Lire le nombre d’éléments après le passage dans la structure.
-- [Recueillir les trois éléments d’un Set](collection.set.to_array.worked.md) — Lire le nombre d’éléments après le passage dans la structure.
-- [Accéder à la mesure B en place](collection.map.in_place_access.worked.md) — Lire le nombre d’éléments après le passage dans la structure.
+- [Visit two map entries](collection.map.to_array.worked.md) — Count the entries after the loop has visited both keys.
+- [Collect three set elements](collection.set.to_array.worked.md) — Count the collected values without relying on their order.
+- [Read measurement B in place](collection.map.in_place_access.worked.md) — Locate key B and follow the measurement through the paired terminals.
 
 ## Comparison
 
@@ -210,7 +211,7 @@ The index declares intended results and required backends. Its presence does not
 - [Less Or Equal To 0? — zero](comparison.less_or_equal_zero.zero.md) — Tests whether a value is non-positive.
 - [Less Or Equal To 0? — positive](comparison.less_or_equal_zero.positive.md) — Tests whether a value is non-positive.
 - [Decimal Digit?](comparison.decimal_digit.worked.md) — With x = "0", Run displays result = true.
-- [Empty String/Path?](comparison.empty_string_or_path.worked.md) — With x = "notes", Run displays result = false.
+- [Empty String/Path? — Comparison](comparison.empty_string_or_path.worked.md) — With x = "notes", Run displays result = false.
 - [Hex Digit?](comparison.hex_digit.worked.md) — With x = "0", Run displays result = true.
 - [Not A Number/Path/Refnum?](comparison.not_a_number_path_refnum.worked.md) — With x = -3, Run displays result = false.
 - [Octal Digit?](comparison.octal_digit.worked.md) — With x = "0", Run displays result = true.
@@ -219,50 +220,50 @@ The index declares intended results and required backends. Its presence does not
 
 ## Connectivity
 
-- [Appel C : scalaire exact i32](native_call.i32.minimum.md) — Appel C : scalaire exact i32
-- [Appel C : scalaire exact u32](native_call.u32.maximum.md) — Appel C : scalaire exact u32
-- [Appel C : scalaire exact i64](native_call.i64.exact_above_2pow53.md) — Appel C : scalaire exact i64
-- [Appel C : scalaire exact u64](native_call.u64.maximum.md) — Appel C : scalaire exact u64
-- [Appel C : scalaire exact f64](native_call.f64.exact.md) — Appel C : scalaire exact f64
-- [Appel C : ordre visuel différent de l'ordre ABI](native_call.visual_order_independent.md) — Appel C : ordre visuel différent de l'ordre ABI
-- [Appel C : bibliothèque absente](native_call.missing_library.md) — Appel C : bibliothèque absente
-- [Appel C : erreur amont, aucun effet externe](native_call.upstream_error.md) — Appel C : erreur amont, aucun effet externe
-- [Appel C : signature pointeur non admise par scalar5](native_call.pointer_refused_scalar5.md) — Appel C : signature pointeur non admise par scalar5
-- [Édition uniquement — Appeler une fonction Python](connectivity.python.node.editable.md) — Relier la session Python du premier appel au nœud, puis au dernier appel. Le paramètre vaut 21. Le module d’exercice attendu définit double_value(x) avec return 2*x.
-- [Édition uniquement — Récupérer une version](connectivity.source_control.get_latest_version.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Remettre un fichier](connectivity.source_control.check_in.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Réserver un fichier](connectivity.source_control.check_out.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Ajouter un fichier au projet](connectivity.source_control.add.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Retirer un fichier du projet](connectivity.source_control.remove.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Consulter le statut](connectivity.source_control.file_status.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Annuler une réservation](connectivity.source_control.undo_check_out.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Lire les propriétés du fichier](connectivity.source_control.file_properties.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Consulter l’historique](connectivity.source_control.file_history.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Comparer deux versions du fichier](connectivity.source_control.compare_files.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Comparer deux versions du diagramme](connectivity.source_control.compare_vis.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Examiner la référence de projet](connectivity.source_control.not_a_reference.editable.md) — Suivre la référence du projet et le fil d’erreur depuis l’ouverture jusqu’à la fermeture. Le diagramme montre le contrat de l’opération sans lancer de client de gestion de sources.
-- [Édition uniquement — Inspecter une clé](connectivity.registry.query_key_info.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition.
-- [Édition uniquement — Énumérer les sous-clés](connectivity.registry.enum_keys.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition.
-- [Édition uniquement — Énumérer les valeurs](connectivity.registry.enum_values_simple.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition.
-- [Édition uniquement — Lire une valeur](connectivity.registry.read_value_simple.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition.
-- [Édition uniquement — Écrire une valeur](connectivity.registry.write_value_simple.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition.
-- [Édition uniquement — Supprimer une valeur de test](connectivity.registry.delete_value.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition.
-- [Édition uniquement — Supprimer une sous-clé de test](connectivity.registry.delete_key.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition.
-- [Édition uniquement — Acquérir les données d’une manette](connectivity.input_device.acquire_input_data.editable.md) — Choisir l’index 0. Suivre la référence de manette depuis l’initialisation vers l’acquisition puis la fermeture. Examiner les sorties d’axes, de boutons et de direction.
-- [Édition uniquement — Identifier le clavier](connectivity.input_device.initialize_keyboard.editable.md) — Compter les périphériques du type choisi dans l’inventaire, puis examiner la référence device_id de l’initialisation.
-- [Édition uniquement — Identifier la souris](connectivity.input_device.initialize_mouse.editable.md) — Compter les périphériques du type choisi dans l’inventaire, puis examiner la référence device_id de l’initialisation.
-- [Édition uniquement — Préparer une commande locale](connectivity.system_exec.worked.md) — Suivre la commande echo FROG depuis la constante jusqu’au nœud. Repérer les trois sorties qui recevraient le texte, le code retour et l’erreur.
+- [Pass an i32 to C](native_call.i32.minimum.md) — Pass a signed 32-bit integer by value to the sample library.
+- [Pass a u32 to C](native_call.u32.maximum.md) — Check that the call preserves the unsigned 32-bit value.
+- [Pass an i64 to C](native_call.i64.exact_above_2pow53.md) — Trace the signed 64-bit argument and the return value.
+- [Pass a u64 to C](native_call.u64.maximum.md) — Check that both sides of the call use the unsigned 64-bit type.
+- [Pass an f64 to C](native_call.f64.exact.md) — Pass a double by value and inspect the floating-point return.
+- [Map visible ports to C arguments](native_call.visual_order_independent.md) — Follow the parameter identifiers when the display order differs from the ABI.
+- [Handle a missing native library](native_call.missing_library.md) — Inspect the error returned when the specified library cannot load.
+- [Skip a native call on error](native_call.upstream_error.md) — Check that the incoming error prevents the external call.
+- [Diagnostic — Reject a pointer in a scalar call](native_call.pointer_refused_scalar5.md) — I16 pointers are outside scalar5. Check the signature diagnostic.
+- [Edit only — Call a Python function](connectivity.python.node.editable.md) — Trace the session through the call with input 21 and the closing node.
+- [Edit only — Get a revision](connectivity.source_control.get_latest_version.editable.md) — Follow the project reference to the requested file revision.
+- [Edit only — Check in a file](connectivity.source_control.check_in.editable.md) — Inspect the file path and the change description before the check-in call.
+- [Edit only — Check out a file](connectivity.source_control.check_out.editable.md) — Trace the file selection and the project handle through the checkout.
+- [Edit only — Add a project file](connectivity.source_control.add.editable.md) — Find the local file that the operation would add to source control.
+- [Edit only — Remove a project file](connectivity.source_control.remove.editable.md) — Trace the selected path through the project operation and its error output.
+- [Edit only — Check file status](connectivity.source_control.file_status.editable.md) — Locate the status output and the project reference used to request it.
+- [Edit only — Undo a checkout](connectivity.source_control.undo_check_out.editable.md) — Follow the selected file into the operation that releases its reservation.
+- [Edit only — Inspect file properties](connectivity.source_control.file_properties.editable.md) — Identify the project file whose properties the node requests.
+- [Edit only — Read a file history](connectivity.source_control.file_history.editable.md) — Follow the path to the revision history output.
+- [Edit only — Compare file revisions](connectivity.source_control.compare_files.editable.md) — Locate the two file versions and the comparison output.
+- [Edit only — Compare diagram revisions](connectivity.source_control.compare_vis.editable.md) — Inspect the two diagram versions that feed the comparison.
+- [Edit only — Inspect a project reference](connectivity.source_control.not_a_reference.editable.md) — Follow the project reference from acquisition through cleanup.
+- [Edit only — Inspect a registry key](connectivity.registry.query_key_info.editable.md) — Find the sample key path and trace its reference to Close Key.
+- [Edit only — List registry subkeys](connectivity.registry.enum_keys.editable.md) — Follow the key reference to the list of child names.
+- [Edit only — List registry values](connectivity.registry.enum_values_simple.editable.md) — Locate the names associated with the selected key.
+- [Edit only — Read a registry value](connectivity.registry.read_value_simple.editable.md) — Follow the sample name from the key to its value output.
+- [Edit only — Write a registry value](connectivity.registry.write_value_simple.editable.md) — Identify the target key, value name and sample payload.
+- [Edit only — Delete a sample registry value](connectivity.registry.delete_value.editable.md) — Locate the sample name within the open key and follow the error path.
+- [Edit only — Delete a sample registry subkey](connectivity.registry.delete_key.editable.md) — Identify the child path relative to the parent key before cleanup.
+- [Edit only — Read a game controller](connectivity.input_device.acquire_input_data.editable.md) — Trace device index 0 from initialization to the axes and buttons.
+- [Edit only — Identify a keyboard](connectivity.input_device.initialize_keyboard.editable.md) — Compare the keyboard count with the device identifier from initialization.
+- [Edit only — Identify a mouse](connectivity.input_device.initialize_mouse.editable.md) — Find the pointing device identifier and its reference output.
+- [Edit only — Inspect a local command](connectivity.system_exec.worked.md) — Trace echo FROG to the text, exit code and error outputs.
 
 ## DialogUserInterface
 
-- [User Events : inscription, émission, Flush et nettoyage](events.user_event.register_generate_flush_cleanup.md) — User Events : inscription, émission, Flush et nettoyage
+- [Register, send and flush a user event](events.user_event.register_generate_flush_cleanup.md) — Register before sending. Flush removes one event before cleanup.
 
 ## Error
 
-- [Retain First Error : une erreur prime sur un warning](error.retain_first.error_before_warning.md) — Retain First Error : une erreur prime sur un warning
-- [Clear Error : réinitialiser les trois champs du cluster](error.clear.complete_record.md) — Clear Error : réinitialiser les trois champs du cluster
-- [Retain First : conserver le premier avertissement en l'absence d'erreur](error.retain_first.warning_priority.md) — Retain First : conserver le premier avertissement en l'absence d'erreur
-- [Display Error : inspecter un record sans erreur](error.display.clean_record.md) — Display Error : inspecter un record sans erreur
+- [Prefer an error to a warning](error.retain_first.error_before_warning.md) — Error 77 takes precedence over the earlier warning 41.
+- [Clear all three error fields](error.clear.complete_record.md) — Check the status, code and source after clearing the error cluster.
+- [Keep the first warning](error.retain_first.warning_priority.md) — With no errors present, the first warning should reach the output.
+- [Inspect a clear error cluster](error.display.clean_record.md) — Check the display path when the incoming record contains no error.
 - [Downgrade To Warning](error.downgrade_to_warning.worked.md) — With error_in = {"status": true, "code": 41, "source": "&lt;3&gt;{\"desc\":\"sensor unplugged\",\"loc\":\"read-sensor\"}"}, Run displays error_out = {"status": false, "code": 41, "source": "&lt;3&gt;{\"desc\":\"sensor unplugged\",\"loc\":\"read-sensor\"}"}.
 - [Filter Error Code](error.filter_code.worked.md) — With codes = \[41, 43\], error_in = {"status": true, "code": 41, "source": "&lt;3&gt;{\"desc\":\"sensor unplugged\",\"loc\":\"read-sensor\"}"}, Run displays codes_cleared = \[41\], error_cleared = true, error_out = {"status": false, "code": 0, "source": ""}.
 - [Is Error](error.is_error.worked.md) — With error_in = {"status": true, "code": 41, "source": "&lt;3&gt;{\"desc\":\"sensor unplugged\",\"loc\":\"read-sensor\"}"}, Run displays result = true.
@@ -280,54 +281,55 @@ The index declares intended results and required backends. Its presence does not
 - [Override Call Chain](error.override_call_chain.worked.md) — Record the location Count samples in the error source while retaining status false and code zero.
 - [Write Current Call Chain](error.write_current_call_chain.worked.md) — Write the current call chain to a clean Error Cluster with zero frames removed. Observe the resulting clean error.
 - [Write Call Chain](error.write_call_chain.worked.md) — Write the two call sites Main and Read in order. Inspect their encoding in the error source and the unchanged status and code.
-- [error in en face avant](error.terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme.
-- [Retrouver deux erreurs regroupées](error.demultiplex.worked.md) — Les voies Mesure et Lecture portent les codes 17 et 23. Regrouper les deux erreurs puis compter les entrées retrouvées.
-- [Regrouper deux voies d’erreur](error.multiplex.worked.md) — La première voie est saine, la seconde signale le code 17. Examiner la sortie du multiplexeur.
+- [Pass an error cluster](error.terminal.worked.md) — Compare the status, code and source on the two sides of the connection.
+- [Recover two merged errors](error.demultiplex.worked.md) — Combine codes 17 and 23 and count the individual errors recovered.
+- [Merge two error paths](error.multiplex.worked.md) — The first path is clear. Check that the second path supplies error 17.
+- [Read the error handler message](error.simple_handler.worked.md) — Leave error in clear. Check that the message reads "No Error".
 
 ## File
 
-- [File Exists : le chemin vide désigne la liste des lecteurs Windows](file.exists.empty_drive_list.md) — File Exists : le chemin vide désigne la liste des lecteurs Windows
-- [Read Text : refuser un chemin relatif sans base explicite](file.read.relative_path_rejected.md) — Read Text : refuser un chemin relatif sans base explicite
-- [Read Text : conserver l'erreur amont sans accès disque](file.read.upstream_error.md) — Read Text : conserver l'erreur amont sans accès disque
+- [Check an empty Windows path](file.exists.empty_drive_list.md) — File Exists interprets the empty path as the Windows drive list.
+- [Reject a relative path without a base](file.read.relative_path_rejected.md) — Read Text reports a path error before reading any file.
+- [Skip a read after an upstream error](file.read.upstream_error.md) — Error 77 propagates through Read Text without opening a file.
 - [Unflatten From XML](file.unflatten_from_xml.worked.md) — In the Simulation profile, decode a signed I32 from a literal XML element. The I32 wired to type is a prototype, so the output is -42 even though the prototype value is 0. The example reads no file.
-- [CSV — write and read a spreadsheet](file.csv.write-read.md) — Choose an absolute base filename in a writable folder (for example, readings.csv), then run in Simulation. Create Incrementing reserves a new file. Write two rows separated by semicolons, read the four numbers back, then delete the file that this example created. An existing file with the chosen name is preserved.
-- [Lire la position et la taille d’un fichier](file.readonly.inspection.md) — En Simulation, saisir le chemin absolu d’un fichier non vide, par exemple le Readme.md de cet exemple. Ouvrir en lecture seule, avancer d’un octet et lire la position. Après fermeture, vérifier la taille et le type du fichier.
-- [Réduire un fichier réservé de quatre à deux octets](file.reserve.write.truncate.md) — En Simulation, saisir un nom de fichier de base dans un dossier accessible en écriture. Réserver un nouveau fichier, y écrire FROG, vider le tampon, puis ramener sa taille à deux octets. Le texte relu est FR. Seul le fichier réservé par le montage est supprimé.
-- [Copier une mesure](file.copy.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic.
-- [Déplacer une copie de travail](file.move.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic.
-- [Créer un dossier de relevés](file.create_folder.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic.
-- [Lister les relevés TSV](file.list_folder.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. Dans un dossier contenant uniquement a.tsv, on trouve un relevé.
-- [Compter les relevés dans une arborescence](file.recursive_list.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. Dans un dossier contenant uniquement a.tsv, on trouve un relevé.
-- [Lire le XML d’un relevé](file.read_xml.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. Choisir un fichier LVData contenant un relevé DBL.
-- [Écrire un relevé XML](file.write_xml.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. Choisir un nouveau nom de fichier .xml.
-- [Examiner les permissions d’un fichier](file.get_permissions.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic.
-- [Rendre une copie accessible en écriture](file.set_permissions.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. Sous Windows, le bit 128 autorise l’écriture sur cette copie.
-- [Lire les métadonnées de type et de créateur](file.get_type_creator.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. Avec un fichier .log, le profil Windows renvoie LVDL et LBVW.
-- [Édition uniquement — Associer un type et un créateur à une copie](file.set_type_creator.worked.md) — Le chemin relatif releves/acquisition.tsv est fictif. Modifier ce chemin sur la face avant et suivre son fil jusqu’à la fonction.
-- [Édition uniquement — Localiser le relevé dans son dossier](file.show_in_file_system.worked.md) — Le chemin relatif releves/acquisition.tsv est fictif. Modifier ce chemin sur la face avant et suivre son fil jusqu’à la fonction.
-- [Examiner la capacité du volume d’un relevé](file.volume_info.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic.
-- [Lire trois octets dans un tampon](file.binary_read_preallocated.worked.md) — Choisir une copie de travail. Ouvrir en lecture seule, suivre la référence jusqu’à la fermeture et examiner le diagnostic. Le fichier de démonstration contient les trois caractères ASCII 123.
-- [Fixer le partage d’un fichier ouvert](file.deny_access.worked.md) — Choisir une copie de travail. Ouvrir en lecture seule, suivre la référence jusqu’à la fermeture et examiner le diagnostic.
-- [Sérialiser puis relire une tension en XML](file.flatten_to_xml.worked.md) — Observer le XML produit puis relire la tension avec un témoin DBL. La valeur relue doit être 12,5.
+- [CSV — write and read a spreadsheet](file.csv.write-read.md) — Write two rows to a new CSV file, read them back and compare the four measurements.
+- [Read file position and size](file.readonly.inspection.md) — Open a nonempty file read-only. Move one byte and compare position with size.
+- [Truncate a new file to two bytes](file.reserve.write.truncate.md) — Write FROG to a new file, flush the buffer and truncate it to FR.
+- [Copy a measurement file](file.copy.worked.md) — Use a disposable source file and a new destination. Compare both copies.
+- [Move a working copy](file.move.worked.md) — Move only a disposable copy. Verify the destination and the old path.
+- [Create a folder for measurements](file.create_folder.worked.md) — Choose a new folder name in a writable practice directory.
+- [List TSV files](file.list_folder.worked.md) — Use a folder with a.tsv and a text file. Only a.tsv should match.
+- [Count files recursively](file.recursive_list.worked.md) — Use a test folder containing only a.tsv. Expect one matching file.
+- [Read an XML measurement](file.read_xml.worked.md) — Choose a disposable LVData XML file containing a double.
+- [Write an XML measurement](file.write_xml.worked.md) — Choose a new .xml path and inspect the measurement written to it.
+- [Read file permissions](file.get_permissions.worked.md) — Inspect the access flags of a disposable file.
+- [Allow writes to a copy](file.set_permissions.worked.md) — On Windows, inspect permission bit 128 on a disposable working copy.
+- [Read file type and creator](file.get_type_creator.worked.md) — For a .log file on Windows, check the LVDL and LBVW codes.
+- [Edit only — Set type and creator metadata](file.set_type_creator.worked.md) — Inspect the sample path and the two metadata codes.
+- [Edit only — Locate a measurement in its folder](file.show_in_file_system.worked.md) — Follow the example path into the file selection operation.
+- [Check volume capacity](file.volume_info.worked.md) — Compare free bytes with total capacity on the volume holding the sample file.
+- [Read three bytes into a buffer](file.binary_read_preallocated.worked.md) — Use a copy containing the three ASCII digits 123. Inspect the buffer and count.
+- [Set sharing for an open file](file.deny_access.worked.md) — Trace the read-only handle through the sharing operation and close it.
+- [Round-trip a voltage through XML](file.flatten_to_xml.worked.md) — Inspect the XML and verify that decoding it as a double returns 12.5.
 
 ## Mathematics
 
-- [Sine — radian identity](math.trigonometric.sin.radian_identity.md) — sin(x).
-- [Cosine — radian identity](math.trigonometric.cos.radian_identity.md) — cos(x).
-- [Tangent — radian identity](math.trigonometric.tan.radian_identity.md) — tan(x).
-- [Cosecant — radian identity](math.trigonometric.csc.radian_identity.md) — 1/sin(x).
-- [Secant — radian identity](math.trigonometric.sec.radian_identity.md) — 1/cos(x).
-- [Cotangent — radian identity](math.trigonometric.cot.radian_identity.md) — cos(x)/sin(x).
-- [Inverse Cosecant — radian identity](math.trigonometric.acsc.radian_identity.md) — asin(1/x).
-- [Inverse Secant — radian identity](math.trigonometric.asec.radian_identity.md) — acos(1/x).
-- [Inverse Cotangent — radian identity](math.trigonometric.acot.radian_identity.md) — atan(1/x).
-- [Inverse Sine — radian identity](math.trigonometric.asin.radian_identity.md) — asin(x).
-- [Inverse Cosine — radian identity](math.trigonometric.acos.radian_identity.md) — acos(x).
-- [Inverse Tangent — radian identity](math.trigonometric.atan.radian_identity.md) — atan(x).
-- [Sinc — radian identity](math.trigonometric.sinc.radian_identity.md) — sin(x)/x; sinc(±0)=1.
-- [Sine — pi over six](math.trigonometric.sin.pi_over_six.md) — sin(x).
-- [Inverse Tangent (2 Input) — ordered y x](math.trigonometric.atan2.ordered_y_x.md) — atan2(y,x).
-- [Sine and Cosine — zero](math.trigonometric.sincos.zero.md) — sin(x), cos(x).
+- [Sine — radian identity](math.trigonometric.sin.radian_identity.md) — Evaluate sin(x) using radians for angles.
+- [Cosine — radian identity](math.trigonometric.cos.radian_identity.md) — Evaluate cos(x) using radians for angles.
+- [Tangent — radian identity](math.trigonometric.tan.radian_identity.md) — Evaluate tan(x) using radians for angles.
+- [Cosecant — radian identity](math.trigonometric.csc.radian_identity.md) — Evaluate 1/sin(x) using radians for angles.
+- [Secant — radian identity](math.trigonometric.sec.radian_identity.md) — Evaluate 1/cos(x) using radians for angles.
+- [Cotangent — radian identity](math.trigonometric.cot.radian_identity.md) — Evaluate cos(x)/sin(x) using radians for angles.
+- [Inverse Cosecant — radian identity](math.trigonometric.acsc.radian_identity.md) — Evaluate asin(1/x) using radians for angles.
+- [Inverse Secant — radian identity](math.trigonometric.asec.radian_identity.md) — Evaluate acos(1/x) using radians for angles.
+- [Inverse Cotangent — radian identity](math.trigonometric.acot.radian_identity.md) — Evaluate atan(1/x) using radians for angles.
+- [Inverse Sine — radian identity](math.trigonometric.asin.radian_identity.md) — Evaluate asin(x) using radians for angles.
+- [Inverse Cosine — radian identity](math.trigonometric.acos.radian_identity.md) — Evaluate acos(x) using radians for angles.
+- [Inverse Tangent — radian identity](math.trigonometric.atan.radian_identity.md) — Evaluate atan(x) using radians for angles.
+- [Sinc — radian identity](math.trigonometric.sinc.radian_identity.md) — Evaluate sin(x)/x. Sinc(±0)=1 using radians for angles.
+- [Sine — pi over six](math.trigonometric.sin.pi_over_six.md) — Evaluate sin(x) using radians for angles.
+- [Inverse Tangent (2 Input) — ordered y x](math.trigonometric.atan2.ordered_y_x.md) — Evaluate atan2(y,x) using radians for angles.
+- [Sine and Cosine — zero](math.trigonometric.sincos.zero.md) — Evaluate sin(x), cos(x) using radians for angles.
 - [Hyperbolic Sine — real identity](math.hyperbolic.sinh.real_identity.md) — Computes the hyperbolic sine of x.
 - [Hyperbolic Cosine — real identity](math.hyperbolic.cosh.real_identity.md) — Computes the hyperbolic cosine of x.
 - [Hyperbolic Tangent — real identity](math.hyperbolic.tanh.real_identity.md) — Computes the hyperbolic tangent of x.
@@ -353,10 +355,10 @@ The index declares intended results and required backends. Its presence does not
 - [Logarithm Base X — ordered y x](math.exponential.logarithm_base_x.ordered_y_x.md) — Computes the logarithm of value y to base x.
 - [Exponential (Arg) -1 — near zero](math.exponential.exponential_minus_one.near_zero.md) — Computes e raised to x minus one, retaining accuracy near zero.
 - [Natural Logarithm (Arg +1) — near zero](math.exponential.natural_logarithm_plus_one.near_zero.md) — Computes the natural logarithm of one plus x, retaining accuracy near zero.
-- [Spike — piecewise 0](math.gating.spike.piecewise_0.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere; a nonperiodic unit rectangular pulse.
-- [Spike — piecewise 1](math.gating.spike.piecewise_1.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere; a nonperiodic unit rectangular pulse.
-- [Spike — piecewise 2](math.gating.spike.piecewise_2.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere; a nonperiodic unit rectangular pulse.
-- [Spike — piecewise 3](math.gating.spike.piecewise_3.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere; a nonperiodic unit rectangular pulse.
+- [Spike — piecewise 0](math.gating.spike.piecewise_0.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere. A nonperiodic unit rectangular pulse.
+- [Spike — piecewise 1](math.gating.spike.piecewise_1.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere. A nonperiodic unit rectangular pulse.
+- [Spike — piecewise 2](math.gating.spike.piecewise_2.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere. A nonperiodic unit rectangular pulse.
+- [Spike — piecewise 3](math.gating.spike.piecewise_3.md) — Returns 1 for 0≤x&lt;1 and 0 elsewhere. A nonperiodic unit rectangular pulse.
 - [Square — piecewise 0](math.gating.square.piecewise_0.md) — Returns a numeric 0/1 pulse of period 2: 1 on \[2n,2n+1) and 0 elsewhere, also for negative x.
 - [Square — piecewise 1](math.gating.square.piecewise_1.md) — Returns a numeric 0/1 pulse of period 2: 1 on \[2n,2n+1) and 0 elsewhere, also for negative x.
 - [Square — piecewise 2](math.gating.square.piecewise_2.md) — Returns a numeric 0/1 pulse of period 2: 1 on \[2n,2n+1) and 0 elsewhere, also for negative x.
@@ -376,12 +378,12 @@ The index declares intended results and required backends. Its presence does not
 - [Bessel K — reference 1](math.special.bessel_mod_k.reference_1.md) — Modified Bessel function of the second kind, signed integer order n.
 - [Bessel K — reference 2](math.special.bessel_mod_k.reference_2.md) — Modified Bessel function of the second kind, signed integer order n.
 - [Bessel K — reference 3](math.special.bessel_mod_k.reference_3.md) — Modified Bessel function of the second kind, signed integer order n.
-- [Bessel j — reference 1](math.special.bessel_sph_j.reference_1.md) — Spherical Bessel function of the first kind, signed integer order n; j_0(r)=sin(r)/r.
-- [Bessel j — reference 2](math.special.bessel_sph_j.reference_2.md) — Spherical Bessel function of the first kind, signed integer order n; j_0(r)=sin(r)/r.
-- [Bessel j — reference 3](math.special.bessel_sph_j.reference_3.md) — Spherical Bessel function of the first kind, signed integer order n; j_0(r)=sin(r)/r.
-- [Bessel y — reference 1](math.special.bessel_sph_y.reference_1.md) — Spherical Bessel function of the second kind, signed integer order n; y_0(r)=-cos(r)/r.
-- [Bessel y — reference 2](math.special.bessel_sph_y.reference_2.md) — Spherical Bessel function of the second kind, signed integer order n; y_0(r)=-cos(r)/r.
-- [Bessel y — reference 3](math.special.bessel_sph_y.reference_3.md) — Spherical Bessel function of the second kind, signed integer order n; y_0(r)=-cos(r)/r.
+- [Bessel j — reference 1](math.special.bessel_sph_j.reference_1.md) — Spherical Bessel function of the first kind, signed integer order n. J_0(r)=sin(r)/r.
+- [Bessel j — reference 2](math.special.bessel_sph_j.reference_2.md) — Spherical Bessel function of the first kind, signed integer order n. J_0(r)=sin(r)/r.
+- [Bessel j — reference 3](math.special.bessel_sph_j.reference_3.md) — Spherical Bessel function of the first kind, signed integer order n. J_0(r)=sin(r)/r.
+- [Bessel y — reference 1](math.special.bessel_sph_y.reference_1.md) — Spherical Bessel function of the second kind, signed integer order n. Y_0(r)=-cos(r)/r.
+- [Bessel y — reference 2](math.special.bessel_sph_y.reference_2.md) — Spherical Bessel function of the second kind, signed integer order n. Y_0(r)=-cos(r)/r.
+- [Bessel y — reference 3](math.special.bessel_sph_y.reference_3.md) — Spherical Bessel function of the second kind, signed integer order n. Y_0(r)=-cos(r)/r.
 - [Airy Ai, Bi — reference 1](math.special.airy_ai_bi.reference_1.md) — Returns both Airy functions on independent real F64 outputs ai and bi.
 - [Airy Ai, Bi — reference 2](math.special.airy_ai_bi.reference_2.md) — Returns both Airy functions on independent real F64 outputs ai and bi.
 - [Airy Ai, Bi — reference 3](math.special.airy_ai_bi.reference_3.md) — Returns both Airy functions on independent real F64 outputs ai and bi.
@@ -421,9 +423,9 @@ The index declares intended results and required backends. Its presence does not
 - [Kummer — reference 1](math.hypergeometric.kummer_m.reference_1.md) — Evaluates ordinary confluent hypergeometric M=1F1, not M/Gamma(b).
 - [Kummer — reference 2](math.hypergeometric.kummer_m.reference_2.md) — Evaluates ordinary confluent hypergeometric M=1F1, not M/Gamma(b).
 - [Kummer — reference 3](math.hypergeometric.kummer_m.reference_3.md) — Evaluates ordinary confluent hypergeometric M=1F1, not M/Gamma(b).
-- [Tricomi — reference 1](math.hypergeometric.tricomi_u.reference_1.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M; never 1/M, 1-M or regularized M.
-- [Tricomi — reference 2](math.hypergeometric.tricomi_u.reference_2.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M; never 1/M, 1-M or regularized M.
-- [Tricomi — reference 3](math.hypergeometric.tricomi_u.reference_3.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M; never 1/M, 1-M or regularized M.
+- [Tricomi — reference 1](math.hypergeometric.tricomi_u.reference_1.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M. Never 1/M, 1-M or regularized M.
+- [Tricomi — reference 2](math.hypergeometric.tricomi_u.reference_2.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M. Never 1/M, 1-M or regularized M.
+- [Tricomi — reference 3](math.hypergeometric.tricomi_u.reference_3.md) — Evaluates confluent hypergeometric U, a distinct solution from Kummer M. Never 1/M, 1-M or regularized M.
 - [Elliptic 1 — Complete K — reference 1](math.elliptic.first_kind.complete_k.reference_1.md) — Complete elliptic integral of the first kind.
 - [Elliptic 1 — Complete K — reference 2](math.elliptic.first_kind.complete_k.reference_2.md) — Complete elliptic integral of the first kind.
 - [Elliptic 1 — Complete K — reference 3](math.elliptic.first_kind.complete_k.reference_3.md) — Complete elliptic integral of the first kind.
@@ -445,12 +447,12 @@ The index declares intended results and required backends. Its presence does not
 - [Scaled ErfC — reference 1](math.special.error_functions.erfcx.reference_1.md) — Evaluates erfcx(q)=exp(q*q)*erfc(q) with a dedicated stable algorithm, avoiding infinity*0.
 - [Scaled ErfC — reference 2](math.special.error_functions.erfcx.reference_2.md) — Evaluates erfcx(q)=exp(q*q)*erfc(q) with a dedicated stable algorithm, avoiding infinity*0.
 - [Scaled ErfC — reference 3](math.special.error_functions.erfcx.reference_3.md) — Evaluates erfcx(q)=exp(q*q)*erfc(q) with a dedicated stable algorithm, avoiding infinity*0.
-- [Inverse Erf — reference 1](math.special.error_functions.erfinv.reference_1.md) — Solves erf(y)=q; this inverse function is not the reciprocal 1/erf(q).
-- [Inverse Erf — reference 2](math.special.error_functions.erfinv.reference_2.md) — Solves erf(y)=q; this inverse function is not the reciprocal 1/erf(q).
-- [Inverse Erf — reference 3](math.special.error_functions.erfinv.reference_3.md) — Solves erf(y)=q; this inverse function is not the reciprocal 1/erf(q).
-- [Inverse ErfC — reference 1](math.special.error_functions.erfcinv.reference_1.md) — Solves erfc(y)=q; this is not inverse erf or reciprocal 1/erfc(q).
-- [Inverse ErfC — reference 2](math.special.error_functions.erfcinv.reference_2.md) — Solves erfc(y)=q; this is not inverse erf or reciprocal 1/erfc(q).
-- [Inverse ErfC — reference 3](math.special.error_functions.erfcinv.reference_3.md) — Solves erfc(y)=q; this is not inverse erf or reciprocal 1/erfc(q).
+- [Inverse Erf — reference 1](math.special.error_functions.erfinv.reference_1.md) — Solves erf(y)=q. This inverse function is not the reciprocal 1/erf(q).
+- [Inverse Erf — reference 2](math.special.error_functions.erfinv.reference_2.md) — Solves erf(y)=q. This inverse function is not the reciprocal 1/erf(q).
+- [Inverse Erf — reference 3](math.special.error_functions.erfinv.reference_3.md) — Solves erf(y)=q. This inverse function is not the reciprocal 1/erf(q).
+- [Inverse ErfC — reference 1](math.special.error_functions.erfcinv.reference_1.md) — Solves erfc(y)=q. This is not inverse erf or reciprocal 1/erfc(q).
+- [Inverse ErfC — reference 2](math.special.error_functions.erfcinv.reference_2.md) — Solves erfc(y)=q. This is not inverse erf or reciprocal 1/erfc(q).
+- [Inverse ErfC — reference 3](math.special.error_functions.erfcinv.reference_3.md) — Solves erfc(y)=q. This is not inverse erf or reciprocal 1/erfc(q).
 - [Fresnel — reference 1](math.special.error_functions.fresnel.reference_1.md) — Evaluates normalized C(q)=integral(0,q,cos(pi*t*t/2),dt) and S(q)=integral(0,q,sin(pi*t*t/2),dt).
 - [Fresnel — reference 2](math.special.error_functions.fresnel.reference_2.md) — Evaluates normalized C(q)=integral(0,q,cos(pi*t*t/2),dt) and S(q)=integral(0,q,sin(pi*t*t/2),dt).
 - [Fresnel — reference 3](math.special.error_functions.fresnel.reference_3.md) — Evaluates normalized C(q)=integral(0,q,cos(pi*t*t/2),dt) and S(q)=integral(0,q,sin(pi*t*t/2),dt).
@@ -488,7 +490,7 @@ The index declares intended results and required backends. Its presence does not
 - [Permute — basic exact](math.discrete.permute.basic_exact.md) — Counts ordered selections of k distinct elements among n, without replacement.
 - [Binomial Coefficient — basic exact](math.discrete.binomial.basic_exact.md) — Counts unordered selections of k distinct elements among n.
 - [Evaluate an arithmetic formula](math.formula.eval_string.precedence.md) — Expression precedence is explicit: 2 + 3 * 4 = 14. This actual compiled Formula service has no free variable.
-- [Evaluate a polynomial at x=3](math.formula.single_scalar.polynomial.md) — The one named variable is bound to scalar x. x^2 + 2*x + 1 at 3 equals 16; the standard Error Cluster is also observed.
+- [Evaluate a polynomial at x=3](math.formula.single_scalar.polynomial.md) — The one named variable is bound to scalar x. x^2 + 2*x + 1 at 3 equals 16. The standard Error Cluster is also observed.
 - [Evaluate a formula at three points](math.formula.single_array.polynomial.md) — A rank-one F64 Array is evaluated element by element: x^2+1 at \[-2,0,3\] gives \[5,1,10\]. No shape or point is manufactured.
 - [Bind three named formula variables](math.formula.multi_scalar.named-variables.md) — variables and x_values have a one-to-one relation. 2*a-b+c^2 with a=4,b=3,c=2 equals 9.
 - [Evaluate named variables over three columns](math.formula.multi_array.variables-by-points.md) — The FROG profile stores one row per variable and one column per point. 10*a+b over rows \[1,2,3\] and \[4,5,6\] gives \[14,25,36\].
@@ -505,7 +507,7 @@ The index declares intended results and required backends. Its presence does not
 - [Sample a polar quarter circle](math.formula.polar.quarter-circle.md) — Radius 2 over angles \[0,pi/4,pi/2\] gives x=\[2,sqrt(2),0\],y=\[0,sqrt(2),2\]. The oracle uses analytic constants with absolute/relative tolerance 1e-12.
 - [Adaptive sampling keeps an exact straight line](math.formula.y_optimal.affine-no-refinement.md) — The explicit FROG refinement rule needs no extra point on 2*x+1. Initial parameter points \[0,1,2\] remain ordered. This example does not claim the same adaptive grid as NI.
 - [Adaptive coordinates preserve a straight line](math.formula.xy_optimal.affine-no-refinement.md) — For \[2*t,t+1\], every intermediate point lies exactly on the chord. The FROG refinement rule keeps the initial three parameter points and both endpoint occurrences.
-- [Adaptive polar sampling preserves parameter occurrences](math.formula.polar_optimal.zero-radius.md) — Zero radius gives three coincident coordinate pairs. At angles 0,1,2, cos(2) is negative, so +0*cos(2) is IEEE -0; the independent x oracle preserves that sign. Distinct parameter occurrences are retained; the output must not deduplicate them merely because their coordinates agree.
+- [Adaptive polar sampling preserves parameter occurrences](math.formula.polar_optimal.zero-radius.md) — Zero radius gives three coincident coordinate pairs. At angles 0,1,2, cos(2) is negative, so +0*cos(2) is IEEE -0. The independent x oracle preserves that sign. Distinct parameter occurrences are retained. The output must not deduplicate them merely because their coordinates agree.
 - [Numeric Integration](math.calculus.numeric_integration.worked.md) — With input_array = \[2, 2, 2\], dt = 1, Run displays result = 4, error = 0.
 - [Quadrature](math.calculus.quadrature.worked.md) — With integrand = "2", upper_limit = 3, lower_limit = 1, Run displays result = 4, error = 0.
 - [Uneven Numeric Integration](math.calculus.uneven_numeric_integration.worked.md) — With x = \[2, 2, 2\], t = \[0, 1, 3\], Run displays result = 6, error = 0.
@@ -592,9 +594,9 @@ The index declares intended results and required backends. Its presence does not
 - [Chebyshev Approx](math.optimization.chebyshev.worked.md) — With start = -1, end = 1, order = 2, points = 3, formula = "x*x", Run displays coefficients = \[0.5, 0, 0.5\].
 - [LP](math.optimization.lp.worked.md) — With c = \[3, 2\], m = 3 x 2 array, b = \[-4, -2, -3\], Run displays maximum = 10, solution = \[2, 2\].
 - [Downhill Simplex nD](math.optimization.simplex_nd.worked.md) — With start = \[-4, 3\], variables = \["u", "v"\], formula = "(u-1)^2+4*(v+2)^2+3", Run displays minimum = \[1, -2\], cost = 3.
-- [Unconstr NLP](math.optimization.unconstrained.conjugate_gradient.formula.worked.md) — With start = \[-4, 3\], variables = \["u", "v"\], formula = "(u-1)^2+4*(v+2)^2+3", error_in = {"status": false, "code": 0, "source": ""}, Run displays minimum = \[1, -2\], cost = 3.
-- [Unconstr NLP](math.optimization.unconstrained.quasi_newton.formula.worked.md) — With start = \[-4, 3\], variables = \["u", "v"\], formula = "(u-1)^2+4*(v+2)^2+3", error_in = {"status": false, "code": 0, "source": ""}, Run displays minimum = \[1, -2\], cost = 3.
-- [Unconstr NLP](math.optimization.unconstrained.simplex.formula.worked.md) — With start = \[-4, 3\], variables = \["u", "v"\], formula = "(u-1)^2+4*(v+2)^2+3", error_in = {"status": false, "code": 0, "source": ""}, Run displays minimum = \[1, -2\], cost = 3.
+- [Unconstr NLP — conjugate gradient](math.optimization.unconstrained.conjugate_gradient.formula.worked.md) — With start = \[-4, 3\], variables = \["u", "v"\], formula = "(u-1)^2+4*(v+2)^2+3", error_in = {"status": false, "code": 0, "source": ""}, Run displays minimum = \[1, -2\], cost = 3.
+- [Unconstr NLP — quasi newton](math.optimization.unconstrained.quasi_newton.formula.worked.md) — With start = \[-4, 3\], variables = \["u", "v"\], formula = "(u-1)^2+4*(v+2)^2+3", error_in = {"status": false, "code": 0, "source": ""}, Run displays minimum = \[1, -2\], cost = 3.
+- [Unconstr NLP — simplex](math.optimization.unconstrained.simplex.formula.worked.md) — With start = \[-4, 3\], variables = \["u", "v"\], formula = "(u-1)^2+4*(v+2)^2+3", error_in = {"status": false, "code": 0, "source": ""}, Run displays minimum = \[1, -2\], cost = 3.
 - [Add Poly](math.polynomial.add.worked.md) — With p = \[1, 2\], q = \[3, 4\], Run displays result = \[4, 6\], error = 0.
 - [Bessel](math.polynomial.bessel.worked.md) — With n = 0, x = 2, Run displays result = 1, error = 0.
 - [Chebyshev](math.polynomial.chebyshev.worked.md) — With n = 2, x = 0.5, Run displays result = -0.5, error = 0.
@@ -660,7 +662,7 @@ The index declares intended results and required backends. Its presence does not
 - [Skewness and Kurtosis](math.statistics.skewness_kurtosis.worked.md) — With x = \[1, 2, 3, 4\], weighting = 0, Run displays skewness = 0, kurtosis = 1.8, error = 0.
 - [Correlation Coefficient (Spearman)](math.statistics.spearman.worked.md) — With x = \[1, 2, 3\], y = \[12, 8, 4\], Run displays r = -1, r_squared = 1.
 - [Std Deviation and Variance](math.statistics.std_variance.worked.md) — With x = \[7\], weighting = 1, Run displays mean = 7, std_deviation = 0, variance = 0.
-- [Euler Method](math.ode.euler.worked.md) — Integrate dx/dt = 2 from x(0) = 1. Two explicit Euler steps of 0.5 s give x = 1, 2, 3; the rows of X Values correspond in order to the three Times.
+- [Euler Method](math.ode.euler.worked.md) — Integrate dx/dt = 2 from x(0) = 1. Two explicit Euler steps of 0.5 s give x = 1, 2, 3. The rows of X Values correspond in order to the three Times.
 - [RK 4th Order](math.ode.rk4.worked.md) — Integrate dx/dt = t from x(0) = 0 using two RK4 steps. Read x(t) = t²/2 at 0, 0.5 and 1.
 - [CK 5th Order](math.ode.cash_karp54.worked.md) — Integrate dx/dt = 2 using a single Cash–Karp step from 0 to 1. The exact solution from x(0) = 1 ends at 3.
 - [Linear nth Order Numeric](math.ode.linear_nth_numeric.worked.md) — Solve x″ = 0 from x(0) = 1 and x′(0) = 2. Three samples of the line x(t) = 1 + 2t show how the coefficients and initial derivatives are ordered.
@@ -739,214 +741,214 @@ The index declares intended results and required backends. Its presence does not
 - [Evaluate Interpolating Polynomial](math.interpolation.evaluate_interpolating_polynomial.worked.md) — Evaluate the interval polynomial 2 + 3x on \[0,2\]. Coefficients are stored in increasing power. Its values at 0, 1 and 2 are 2, 5 and 8.
 - [Create Interpolating Polynomial](math.interpolation.create_interpolating_polynomial.worked.md) — Build a one-piece polynomial representation on \[0,2\] with coefficients \[2,3\]. Read back the breakpoints and the full coefficient matrix.
 - [Heat 1D — solve and render a constant temperature field](math.pde.heat1d.constant-field.md) — Sample x and t from 0 to 1 at three points each. With zero source and temperature 2 at both boundaries and at t=0, the solver and renderer both return a 3 by 3 Array filled with 2.
-- [Édition uniquement — Chercher un minimum par la méthode de Brent](math.optimization.brent.worked.md) — Pour vérifier le problème à la main, annuler chaque carré de la formule. Lire la position et le coût sur deux indicateurs distincts.
-- [Édition uniquement — Chercher un minimum par la section dorée](math.optimization.golden.worked.md) — Pour vérifier le problème à la main, annuler chaque carré de la formule. Lire la position et le coût sur deux indicateurs distincts.
-- [Localiser le creux d’une parabole](math.optimization.minima_1d.worked.md) — Pour vérifier le problème à la main, annuler chaque carré de la formule. Lire la position et le coût sur deux indicateurs distincts.
-- [Localiser le minimum d’un paraboloïde](math.optimization.minima_nd.worked.md) — Pour vérifier le problème à la main, annuler chaque carré de la formule. Lire la position et le coût sur deux indicateurs distincts.
-- [Édition uniquement — Borner un problème d’optimisation entre 0 et 4](math.optimization.constrained.worked.md) — Examiner les bornes et le point de départ. Relier une référence de fonction compatible pour fournir l’objectif.
-- [Édition uniquement — Initialiser une recherche globale avec deux points](math.optimization.global.worked.md) — Examiner les bornes et le point de départ. Relier une référence de fonction compatible pour fournir l’objectif.
-- [Minimiser un coût quadratique par points intérieurs](math.optimization.qp.ip.worked.md) — Examiner les bornes et le point de départ. Le terme quadratique et le terme linéaire décrivent x² − 4x.
-- [Édition uniquement — Ajuster trois mesures · avec bornes](math.fitting.constrained_nonlinear_curve_fit.worked.md) — Les couples (0,1), (1,3) et (2,5) suivent le modèle a + bx. Le terminal de référence attend un modèle appelable compatible.
-- [Édition uniquement — Ajuster trois mesures · paramètres](math.fitting.nonlinear_curve_fit.worked.md) — Les couples (0,1), (1,3) et (2,5) suivent le modèle a + bx. Le terminal de référence attend un modèle appelable compatible.
-- [Édition uniquement — Ajuster trois mesures · intervalles](math.fitting.nonlinear_curve_fit_intervals.worked.md) — Les couples (0,1), (1,3) et (2,5) suivent le modèle a + bx. Le terminal de référence attend un modèle appelable compatible.
-- [Trouver l’expression d’une décroissance exponentielle](math.ode.linear_nth_symbolic.worked.md) — Examiner la solution symbolique de la décroissance de valeur initiale 1.
-- [Résoudre deux décroissances symboliquement](math.ode.linear_system_symbolic.worked.md) — Les deux états décroissent indépendamment aux taux 1 et 2.
-- [Échantillonner une décroissance avec Runge–Kutta](math.ode.solve.worked.md) — Discrétiser la décroissance de x sur une seconde. Sa solution analytique est exp(−t).
-- [Résoudre une équation implicite avec Radau](math.dae.radau_iia5.worked.md) — Relier le résidu dx + x, la condition x(0) = 1 et la dérivée initiale −1.
-- [Édition uniquement — Étudier une rampe échantillonnée](math.calculus.time_domain_math.worked.md) — Quatre échantillons d’une rampe, espacés de 0,25 s, permettent d’examiner le signal en entrée et en sortie.
-- [Calculer le potentiel sur une plaque carrée](math.pde.define_equation.helmholtz2d.numeric.worked.md) — La grille a trois points par axe. Le potentiel imposé vaut 0 à gauche et 2 à droite. Sur les deux autres bords, il passe par 1 au milieu. En l’absence de source, chaque ligne de la solution contient 0, 1 et 2.
-- [Évaluer une fonction de Hankel cylindrique](math.special.hankel_cyl.worked.md) — À l’argument 2 et à l’ordre zéro, lire sur l’indicateur complexe les composantes réelle et imaginaire.
-- [Évaluer une fonction de Hankel sphérique](math.special.hankel_sph.worked.md) — À l’argument 2 et à l’ordre zéro, lire sur l’indicateur complexe les composantes réelle et imaginaire.
-- [Lire les composantes de Kelvin ber et bei](math.special.kelvin_be.worked.md) — À l’argument 2 et à l’ordre zéro, lire sur l’indicateur complexe les composantes réelle et imaginaire.
-- [Lire les composantes de Kelvin ker et kei](math.special.kelvin_ke.worked.md) — À l’argument 2 et à l’ordre zéro, lire sur l’indicateur complexe les composantes réelle et imaginaire.
-- [Compter quatre tirages · continu](math.statistics.probability.continuous_random.worked.md) — Fixer la graine et vérifier la longueur du tableau obtenu.
-- [Compter quatre tirages · discret](math.statistics.probability.discrete_random.worked.md) — Fixer la graine et vérifier la longueur du tableau obtenu.
+- [Edit only — Find a minimum with Brent’s method](math.optimization.brent.worked.md) — Find the point that makes each squared term zero and locate the cost output.
+- [Edit only — Find a minimum by golden-section search](math.optimization.golden.worked.md) — Compare the minimum of the quadratic with the search interval.
+- [Locate the minimum of a parabola](math.optimization.minima_1d.worked.md) — Set the squared term to zero. Compare the minimizing point with its cost.
+- [Locate the minimum of a paraboloid](math.optimization.minima_nd.worked.md) — Find the coordinates where both squared terms vanish.
+- [Edit only — Bound an optimization problem from 0 to 4](math.optimization.constrained.worked.md) — Check the initial point and both bounds at the objective function input.
+- [Edit only — Start a global search from two points](math.optimization.global.worked.md) — Compare the starting points with the bounds on the objective.
+- [Minimize a quadratic by interior points](math.optimization.qp.ip.worked.md) — Complete the square in x² − 4x and compare the minimum with the solver output.
+- [Edit only — Fit three points within bounds](math.fitting.constrained_nonlinear_curve_fit.worked.md) — Compare the bounds with the line through (0, 1), (1, 3) and (2, 5).
+- [Edit only — Fit two line parameters](math.fitting.nonlinear_curve_fit.worked.md) — Use the three points to identify the intercept and slope of a + bx.
+- [Edit only — Inspect fitting intervals](math.fitting.nonlinear_curve_fit_intervals.worked.md) — Locate the interval outputs for the model a + bx fitted to three points.
+- [Solve an exponential decay symbolically](math.ode.linear_nth_symbolic.worked.md) — Inspect the expression for a decay starting at 1.
+- [Solve two independent decays](math.ode.linear_system_symbolic.worked.md) — Compare the two rates of decay, 1 and 2.
+- [Sample a decay with Runge–Kutta](math.ode.solve.worked.md) — Compare one second of simulated decay with exp(−t).
+- [Solve an implicit equation with Radau](math.dae.radau_iia5.worked.md) — Use the residual dx + x with x(0) = 1 and an initial derivative of −1.
+- [Edit only — Inspect a sampled ramp](math.calculus.time_domain_math.worked.md) — Compare the four input and output samples spaced 0.25 seconds apart.
+- [Compute the potential on a square plate](math.pde.define_equation.helmholtz2d.numeric.worked.md) — Inspect the center of the 3 × 3 grid between boundaries at 0 and 2.
+- [Evaluate a cylindrical Hankel function](math.special.hankel_cyl.worked.md) — Read the real and imaginary parts at argument 2 and order zero.
+- [Evaluate a spherical Hankel function](math.special.hankel_sph.worked.md) — Compare the components of the order-zero result at argument 2.
+- [Inspect the Kelvin functions ber and bei](math.special.kelvin_be.worked.md) — Identify ber and bei in the complex result for argument 2.
+- [Inspect the Kelvin functions ker and kei](math.special.kelvin_ke.worked.md) — Identify ker and kei in the complex result for argument 2.
+- [Count continuous random samples](math.statistics.probability.continuous_random.worked.md) — Use the saved seed and check the number of values drawn.
+- [Count discrete random samples](math.statistics.probability.discrete_random.worked.md) — Keep the seed fixed and inspect the length of the result.
 
 ## Numeric
 
-- [Add — scalar i8](numeric.add.scalar_i8.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Square — unary i8](numeric.square.unary_i8.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Add — scalar u8](numeric.add.scalar_u8.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Square — unary u8](numeric.square.unary_u8.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Add — scalar i16](numeric.add.scalar_i16.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Square — unary i16](numeric.square.unary_i16.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Add — scalar u16](numeric.add.scalar_u16.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Square — unary u16](numeric.square.unary_u16.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Add — scalar i32](numeric.add.scalar_i32.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Square — unary i32](numeric.square.unary_i32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Add — scalar u32](numeric.add.scalar_u32.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Square — unary u32](numeric.square.unary_u32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Add — scalar i64](numeric.add.scalar_i64.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Square — unary i64](numeric.square.unary_i64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Add — scalar u64](numeric.add.scalar_u64.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Square — unary u64](numeric.square.unary_u64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Add — scalar f32](numeric.add.scalar_f32.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Square — unary f32](numeric.square.unary_f32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Add — scalar f64](numeric.add.scalar_f64.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Square — unary f64](numeric.square.unary_f64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Add — mixed i32 f64](numeric.add.mixed_i32_f64.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — scalar array](numeric.add.scalar_array.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arrays same shape](numeric.add.arrays_same_shape.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — typed empty](numeric.add.typed_empty.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Square — array](numeric.square.array.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Add — incompatible shapes](numeric.add.incompatible_shapes.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 2](numeric.add.arity_2.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 3](numeric.add.arity_3.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 4](numeric.add.arity_4.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 5](numeric.add.arity_5.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 6](numeric.add.arity_6.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 7](numeric.add.arity_7.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 8](numeric.add.arity_8.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 9](numeric.add.arity_9.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 10](numeric.add.arity_10.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 11](numeric.add.arity_11.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 12](numeric.add.arity_12.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 13](numeric.add.arity_13.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 14](numeric.add.arity_14.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 15](numeric.add.arity_15.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — arity 16](numeric.add.arity_16.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — left fold f64](numeric.add.left_fold_f64.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Add — left fold f32](numeric.add.left_fold_f32.md) — Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
-- [Subtract — scalar i32](numeric.subtract.scalar_i32.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Multiply — scalar i32](numeric.multiply.scalar_i32.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Divide — scalar i32](numeric.divide.scalar_i32.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Square Root — integer promotion i32](numeric.square_root.integer_promotion_i32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Reciprocal — integer promotion i32](numeric.reciprocal.integer_promotion_i32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
+- [Add — scalar i8](numeric.add.scalar_i8.md) — Add the two inputs and check the sum in the same numeric type.
+- [Square — unary i8](numeric.square.unary_i8.md) — Multiply the input by itself and compare the square with the indicator.
+- [Add — scalar u8](numeric.add.scalar_u8.md) — Add the two inputs and check the sum in the same numeric type.
+- [Square — unary u8](numeric.square.unary_u8.md) — Multiply the input by itself and compare the square with the indicator.
+- [Add — scalar i16](numeric.add.scalar_i16.md) — Add the two inputs and check the sum in the same numeric type.
+- [Square — unary i16](numeric.square.unary_i16.md) — Multiply the input by itself and compare the square with the indicator.
+- [Add — scalar u16](numeric.add.scalar_u16.md) — Add the two inputs and check the sum in the same numeric type.
+- [Square — unary u16](numeric.square.unary_u16.md) — Multiply the input by itself and compare the square with the indicator.
+- [Add — scalar i32](numeric.add.scalar_i32.md) — Add the two inputs and check the sum in the same numeric type.
+- [Square — unary i32](numeric.square.unary_i32.md) — Multiply the input by itself and compare the square with the indicator.
+- [Add — scalar u32](numeric.add.scalar_u32.md) — Add the two inputs and check the sum in the same numeric type.
+- [Square — unary u32](numeric.square.unary_u32.md) — Multiply the input by itself and compare the square with the indicator.
+- [Add — scalar i64](numeric.add.scalar_i64.md) — Add the two inputs and check the sum in the same numeric type.
+- [Square — unary i64](numeric.square.unary_i64.md) — Multiply the input by itself and compare the square with the indicator.
+- [Add — scalar u64](numeric.add.scalar_u64.md) — Add the two inputs and check the sum in the same numeric type.
+- [Square — unary u64](numeric.square.unary_u64.md) — Multiply the input by itself and compare the square with the indicator.
+- [Add — scalar f32](numeric.add.scalar_f32.md) — Add the two inputs and check the sum in the same numeric type.
+- [Square — unary f32](numeric.square.unary_f32.md) — Multiply the input by itself and compare the square with the indicator.
+- [Add — scalar f64](numeric.add.scalar_f64.md) — Add the two inputs and check the sum in the same numeric type.
+- [Square — unary f64](numeric.square.unary_f64.md) — Multiply the input by itself and compare the square with the indicator.
+- [Add — mixed i32 f64 — mixed i32 f64](numeric.add.mixed_i32_f64.md) — After conversion to the result type, add the inputs in their wired order.
+- [Add — scalar array](numeric.add.scalar_array.md) — After conversion to the result type, add the inputs in their wired order.
+- [Add — arrays same shape](numeric.add.arrays_same_shape.md) — After conversion to the result type, add the inputs in their wired order.
+- [Add — typed empty](numeric.add.typed_empty.md) — After conversion to the result type, add the inputs in their wired order.
+- [Square — array](numeric.square.array.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Diagnostic — Add — incompatible shapes](numeric.add.incompatible_shapes.md) — An array of length two cannot be added element by element to one of length three.
+- [Add — arity 2 — arity 2](numeric.add.arity_2.md) — Add the 2 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 3 — arity 3](numeric.add.arity_3.md) — Add the 3 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 4 — arity 4](numeric.add.arity_4.md) — Add the 4 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 5 — arity 5](numeric.add.arity_5.md) — Add the 5 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 6 — arity 6](numeric.add.arity_6.md) — Add the 6 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 7 — arity 7](numeric.add.arity_7.md) — Add the 7 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 8 — arity 8](numeric.add.arity_8.md) — Add the 8 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 9 — arity 9](numeric.add.arity_9.md) — Add the 9 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 10 — arity 10](numeric.add.arity_10.md) — Add the 10 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 11 — arity 11](numeric.add.arity_11.md) — Add the 11 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 12 — arity 12](numeric.add.arity_12.md) — Add the 12 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 13 — arity 13](numeric.add.arity_13.md) — Add the 13 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 14 — arity 14](numeric.add.arity_14.md) — Add the 14 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 15 — arity 15](numeric.add.arity_15.md) — Add the 15 inputs in port order. Each partial sum feeds the next addition.
+- [Add — arity 16 — arity 16](numeric.add.arity_16.md) — Add the 16 inputs in port order. Each partial sum feeds the next addition.
+- [Add — left fold f64](numeric.add.left_fold_f64.md) — After conversion to the result type, add the inputs in their wired order.
+- [Add — left fold f32](numeric.add.left_fold_f32.md) — After conversion to the result type, add the inputs in their wired order.
+- [Subtract — scalar i32](numeric.subtract.scalar_i32.md) — Check each pair of elements after promotion to the common result type.
+- [Multiply — scalar i32](numeric.multiply.scalar_i32.md) — Check each pair of elements after promotion to the common result type.
+- [Divide — scalar i32](numeric.divide.scalar_i32.md) — Check each pair of elements after promotion to the common result type.
+- [Square Root — integer promotion i32](numeric.square_root.integer_promotion_i32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Reciprocal — integer promotion i32](numeric.reciprocal.integer_promotion_i32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
 - [Increment — scalar i32](numeric.increment.scalar_i32.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads.
 - [Decrement — scalar i32](numeric.decrement.scalar_i32.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads.
-- [Subtract — scalar u32](numeric.subtract.scalar_u32.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Multiply — scalar u32](numeric.multiply.scalar_u32.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Divide — scalar u32](numeric.divide.scalar_u32.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Square Root — integer promotion u32](numeric.square_root.integer_promotion_u32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Reciprocal — integer promotion u32](numeric.reciprocal.integer_promotion_u32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
+- [Subtract — scalar u32](numeric.subtract.scalar_u32.md) — Check each pair of elements after promotion to the common result type.
+- [Multiply — scalar u32](numeric.multiply.scalar_u32.md) — Check each pair of elements after promotion to the common result type.
+- [Divide — scalar u32](numeric.divide.scalar_u32.md) — Check each pair of elements after promotion to the common result type.
+- [Square Root — integer promotion u32](numeric.square_root.integer_promotion_u32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Reciprocal — integer promotion u32](numeric.reciprocal.integer_promotion_u32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
 - [Increment — scalar u32](numeric.increment.scalar_u32.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads.
 - [Decrement — scalar u32](numeric.decrement.scalar_u32.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads.
-- [Subtract — scalar i64](numeric.subtract.scalar_i64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Multiply — scalar i64](numeric.multiply.scalar_i64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Divide — scalar i64](numeric.divide.scalar_i64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Square Root — integer promotion i64](numeric.square_root.integer_promotion_i64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Reciprocal — integer promotion i64](numeric.reciprocal.integer_promotion_i64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
+- [Subtract — scalar i64](numeric.subtract.scalar_i64.md) — Check each pair of elements after promotion to the common result type.
+- [Multiply — scalar i64](numeric.multiply.scalar_i64.md) — Check each pair of elements after promotion to the common result type.
+- [Divide — scalar i64](numeric.divide.scalar_i64.md) — Check each pair of elements after promotion to the common result type.
+- [Square Root — integer promotion i64](numeric.square_root.integer_promotion_i64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Reciprocal — integer promotion i64](numeric.reciprocal.integer_promotion_i64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
 - [Increment — scalar i64](numeric.increment.scalar_i64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads.
 - [Decrement — scalar i64](numeric.decrement.scalar_i64.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads.
-- [Subtract — scalar u64](numeric.subtract.scalar_u64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Multiply — scalar u64](numeric.multiply.scalar_u64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Divide — scalar u64](numeric.divide.scalar_u64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Square Root — integer promotion u64](numeric.square_root.integer_promotion_u64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Reciprocal — integer promotion u64](numeric.reciprocal.integer_promotion_u64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
+- [Subtract — scalar u64](numeric.subtract.scalar_u64.md) — Check each pair of elements after promotion to the common result type.
+- [Multiply — scalar u64](numeric.multiply.scalar_u64.md) — Check each pair of elements after promotion to the common result type.
+- [Divide — scalar u64](numeric.divide.scalar_u64.md) — Check each pair of elements after promotion to the common result type.
+- [Square Root — integer promotion u64](numeric.square_root.integer_promotion_u64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Reciprocal — integer promotion u64](numeric.reciprocal.integer_promotion_u64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
 - [Increment — scalar u64](numeric.increment.scalar_u64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads.
 - [Decrement — scalar u64](numeric.decrement.scalar_u64.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads.
-- [Subtract — scalar f64](numeric.subtract.scalar_f64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Multiply — scalar f64](numeric.multiply.scalar_f64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Divide — scalar f64](numeric.divide.scalar_f64.md) — Numeric scalars, arrays and numeric clusters operate element by element, with compatible shapes and numeric promotion.
-- [Square Root — integer promotion f64](numeric.square_root.integer_promotion_f64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Reciprocal — integer promotion f64](numeric.reciprocal.integer_promotion_f64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
+- [Subtract — scalar f64](numeric.subtract.scalar_f64.md) — Check each pair of elements after promotion to the common result type.
+- [Multiply — scalar f64](numeric.multiply.scalar_f64.md) — Check each pair of elements after promotion to the common result type.
+- [Divide — scalar f64](numeric.divide.scalar_f64.md) — Check each pair of elements after promotion to the common result type.
+- [Square Root — integer promotion f64](numeric.square_root.integer_promotion_f64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Reciprocal — integer promotion f64](numeric.reciprocal.integer_promotion_f64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
 - [Increment — scalar f64](numeric.increment.scalar_f64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads.
 - [Decrement — scalar f64](numeric.decrement.scalar_f64.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads.
-- [Negate — signed i32](numeric.negate.signed_i32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Absolute Value — signed i32](numeric.absolute_value.signed_i32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Negate — signed i64](numeric.negate.signed_i64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Absolute Value — signed i64](numeric.absolute_value.signed_i64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Negate — signed f64](numeric.negate.signed_f64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Absolute Value — signed f64](numeric.absolute_value.signed_f64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Round To Nearest — ties even half](numeric.round_nearest.ties_even_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Round To Nearest — ties even one half](numeric.round_nearest.ties_even_one_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Round To Nearest — ties even two half](numeric.round_nearest.ties_even_two_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Round To Nearest — ties even negative half](numeric.round_nearest.ties_even_negative_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Round To Nearest — ties even negative one half](numeric.round_nearest.ties_even_negative_one_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Round To Nearest — ties even negative two half](numeric.round_nearest.ties_even_negative_two_half.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Round Toward -Infinity — negative](numeric.round_negative_infinity.negative.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
-- [Round Toward +Infinity — negative](numeric.round_positive_infinity.negative.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
+- [Negate — signed i32](numeric.negate.signed_i32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Absolute Value — signed i32](numeric.absolute_value.signed_i32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Negate — signed i64](numeric.negate.signed_i64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Absolute Value — signed i64](numeric.absolute_value.signed_i64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Negate — signed f64](numeric.negate.signed_f64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Absolute Value — signed f64](numeric.absolute_value.signed_f64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Round To Nearest — ties even half](numeric.round_nearest.ties_even_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Round To Nearest — ties even one half](numeric.round_nearest.ties_even_one_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Round To Nearest — ties even two half](numeric.round_nearest.ties_even_two_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Round To Nearest — ties even negative half](numeric.round_nearest.ties_even_negative_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Round To Nearest — ties even negative one half](numeric.round_nearest.ties_even_negative_one_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Round To Nearest — ties even negative two half](numeric.round_nearest.ties_even_negative_two_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Round Toward -Infinity — negative](numeric.round_negative_infinity.negative.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Round Toward +Infinity — negative](numeric.round_positive_infinity.negative.md) — Apply the operation to each numeric value. Compare the input and result shapes.
 - [Quotient &amp; Remainder — signed x7 y3](numeric.quotient_remainder.signed_x7_y3.md) — Floor quotient q=floor(x/y), remainder r=x-y*q in the promoted numeric structure.
 - [Quotient &amp; Remainder — signed xneg7 y3](numeric.quotient_remainder.signed_xneg7_y3.md) — Floor quotient q=floor(x/y), remainder r=x-y*q in the promoted numeric structure.
 - [Quotient &amp; Remainder — signed x7 yneg3](numeric.quotient_remainder.signed_x7_yneg3.md) — Floor quotient q=floor(x/y), remainder r=x-y*q in the promoted numeric structure.
 - [Quotient &amp; Remainder — signed xneg7 yneg3](numeric.quotient_remainder.signed_xneg7_yneg3.md) — Floor quotient q=floor(x/y), remainder r=x-y*q in the promoted numeric structure.
 - [Quotient &amp; Remainder — signed x7 y0](numeric.quotient_remainder.signed_x7_y0.md) — Floor quotient q=floor(x/y), remainder r=x-y*q in the promoted numeric structure.
-- [Pi — value and persistence](numeric.other_constants.pi.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Pi / 2 — value and persistence](numeric.other_constants.pi_over_two.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [2 Pi — value and persistence](numeric.other_constants.two_pi.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [1 / Pi — value and persistence](numeric.other_constants.one_over_pi.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [e — value and persistence](numeric.other_constants.e.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [1 / e — value and persistence](numeric.other_constants.one_over_e.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Machine Epsilon — value and persistence](numeric.other_constants.machine_epsilon.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Ln 10 — value and persistence](numeric.other_constants.ln_ten.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Ln 2 — value and persistence](numeric.other_constants.ln_two.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Ln Pi — value and persistence](numeric.other_constants.ln_pi.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Log10(e) — value and persistence](numeric.other_constants.log10_e.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Ideal Gas Constant — value and persistence](numeric.other_constants.ideal_gas.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Elementary Charge — value and persistence](numeric.other_constants.elementary_charge.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Avogadro Constant — value and persistence](numeric.other_constants.avogadro.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Rydberg Constant — value and persistence](numeric.other_constants.rydberg.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Gravitational Constant — value and persistence](numeric.other_constants.gravitational.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Planck Constant — value and persistence](numeric.other_constants.planck.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Speed of Light — value and persistence](numeric.other_constants.speed_of_light.value_and_persistence.md) — Emits the fixed f64 value currently catalogued by Studio.
-- [Max &amp; Min — ascending i32](numeric.max_min.ascending_i32.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — descending i32](numeric.max_min.descending_i32.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — ascending u32](numeric.max_min.ascending_u32.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — descending u32](numeric.max_min.descending_u32.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — ascending i64](numeric.max_min.ascending_i64.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — descending i64](numeric.max_min.descending_i64.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — ascending u64](numeric.max_min.ascending_u64.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — descending u64](numeric.max_min.descending_u64.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — ascending f64](numeric.max_min.ascending_f64.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — descending f64](numeric.max_min.descending_f64.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — bounds i32](numeric.max_min.bounds_i32.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — bounds u32](numeric.max_min.bounds_u32.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — bounds i64](numeric.max_min.bounds_i64.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — bounds u64](numeric.max_min.bounds_u64.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — bounds f64](numeric.max_min.bounds_f64.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — nan x](numeric.max_min.nan_x.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — nan y](numeric.max_min.nan_y.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Max &amp; Min — nan both](numeric.max_min.nan_both.md) — Compatible comparable x,y -&gt; max/min of the common type.
-- [Add: mixed i32 f64](numeric.add.native_owned_mixed_i32_f64.md) — Exact representable conversion and elementary sum. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: scalar array i32](numeric.add.native_owned_scalar_array_i32.md) — Apply the scalar independently to each of the three existing elements. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: array scalar i32](numeric.add.native_owned_array_scalar_i32.md) — Same lifting law in the other operand order. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arrays i32](numeric.add.native_owned_arrays_i32.md) — Elementwise sums on exactly equal shapes. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: empty i32](numeric.add.native_owned_empty_i32.md) — A typed empty Array has shape\[0\], retains its type and creates no element. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: rank2 i32](numeric.add.native_owned_rank2_i32.md) — Row-major rank and shape stay unchanged. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: i64 precision](numeric.add.native_owned_i64_precision.md) — Exact integer identity beyond2^53; no floating intermediate is permitted. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: u64 wrap](numeric.add.native_owned_u64_wrap.md) — Modulo2^64: maximum+1 is0. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: i32 wrap](numeric.add.native_owned_i32_wrap.md) — Modulo2^32 with restoration of the signed representation. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: i16 array promoted i32](numeric.add.native_owned_i16_array_promoted_i32.md) — The authored common type is I32; the source Array stays I16 and is not rebound as an I32 input. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: i64 extremes](numeric.add.native_owned_i64_extremes.md) — Exact signed carrier and modulo2^64 restore, with no invalid signed C++ overflow. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: f64 left fold](numeric.add.native_owned_f64_left_fold.md) — (1e16 + -1e16)+1 is1; reassociation would produce0. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: f32 left fold](numeric.add.native_owned_f32_left_fold.md) — A binary32 addition rounds at every step;2^24+1 first rounds to2^24. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: logical i128 then f64](numeric.add.native_owned_logical_i128_then_f64.md) — Type fold I64/U64 logically reachesI128, then finalF64. Convert all actual values to finalF64 before arithmetic; never construct an I128 value. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: negative zero](numeric.add.native_owned_negative_zero.md) — IEEE sum of two negative zeros remains negative zero in the ordinary nearest mode. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: i64 direct f32 round](numeric.add.native_owned_i64_direct_f32_round.md) — Exact integer is1 above the binary32 halfway value: direct nearest-even conversion gives bits0x5e800001. A double intermediate would incorrectly return0x5e800000 for PromotionV1. Adding binary32zero preserves this finite result. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 2](numeric.add.native_owned_arity_2.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 3](numeric.add.native_owned_arity_3.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 4](numeric.add.native_owned_arity_4.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 5](numeric.add.native_owned_arity_5.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 6](numeric.add.native_owned_arity_6.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 7](numeric.add.native_owned_arity_7.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 8](numeric.add.native_owned_arity_8.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 9](numeric.add.native_owned_arity_9.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 10](numeric.add.native_owned_arity_10.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 11](numeric.add.native_owned_arity_11.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 12](numeric.add.native_owned_arity_12.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 13](numeric.add.native_owned_arity_13.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 14](numeric.add.native_owned_arity_14.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 15](numeric.add.native_owned_arity_15.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: arity 16](numeric.add.native_owned_arity_16.md) — The true ordered operands1..N sum toN(N+1)/2 in the first element; only the first Array element of the second position differs by+1. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: shape length rejected](numeric.add.native_owned_shape_length_rejected.md) — Shapes\[2\] and\[3\] are incompatible; keep a connected real indicator to verify that it receives nothing. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: shape equal count rejected](numeric.add.native_owned_shape_equal_count_rejected.md) — Equal element counts do not make shapes\[2,2\] and\[1,4\] compatible. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Add: nonfinite result rejected](numeric.add.native_owned_nonfinite_result_rejected.md) — The finite owned SDK profile cannot carry+Infinity; reject atomically rather than publish an empty Array or zero. Native finite owned profile; original scalar IEEE slots and explicit private Simulation examples remain separate.
-- [Numeric String to byte Array](numeric.conversion.string_to_byte_array.ascii.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs.
-- [Numeric String to byte Array](numeric.conversion.string_to_byte_array.empty.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs.
-- [Numeric String to byte Array](numeric.conversion.string_to_byte_array.utf8-nul.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs.
-- [Numeric byte Array to String](numeric.conversion.byte_array_to_string.ascii.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs.
-- [Numeric byte Array to String](numeric.conversion.byte_array_to_string.empty.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs.
-- [Numeric byte Array to String](numeric.conversion.byte_array_to_string.utf8-nul.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs.
-- [Read an unnormalized binary String](numeric.conversion.string_to_byte_array.binary-intermediate.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs.
-- [Preserve all bytes through both Numeric aliases](numeric.conversion.byte_array_to_string.binary-roundtrip.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs.
-- [Scale by a rounded power of two](numeric.scale_power_two.half.md) — The exact scalar signature is x:F64,n:F64 -&gt; result:F64. With x=8, floating n rounds to the nearest even integer before scaling. The exponent's type remains F64; no implicit promotion or integer shift is claimed.
-- [Scale by a rounded power of two](numeric.scale_power_two.above-half.md) — The exact scalar signature is x:F64,n:F64 -&gt; result:F64. With x=8, floating n rounds to the nearest even integer before scaling. The exponent's type remains F64; no implicit promotion or integer shift is claimed.
-- [Scale by a rounded power of two](numeric.scale_power_two.one-half.md) — The exact scalar signature is x:F64,n:F64 -&gt; result:F64. With x=8, floating n rounds to the nearest even integer before scaling. The exponent's type remains F64; no implicit promotion or integer shift is claimed.
-- [Scale by a rounded power of two](numeric.scale_power_two.two-half.md) — The exact scalar signature is x:F64,n:F64 -&gt; result:F64. With x=8, floating n rounds to the nearest even integer before scaling. The exponent's type remains F64; no implicit promotion or integer shift is claimed.
-- [Scale by a rounded power of two](numeric.scale_power_two.negative-half.md) — The exact scalar signature is x:F64,n:F64 -&gt; result:F64. With x=8, floating n rounds to the nearest even integer before scaling. The exponent's type remains F64; no implicit promotion or integer shift is claimed.
-- [Scale by a rounded power of two](numeric.scale_power_two.below-negative-half.md) — The exact scalar signature is x:F64,n:F64 -&gt; result:F64. With x=8, floating n rounds to the nearest even integer before scaling. The exponent's type remains F64; no implicit promotion or integer shift is claimed.
-- [Scale by a rounded power of two](numeric.scale_power_two.negative-one-half.md) — The exact scalar signature is x:F64,n:F64 -&gt; result:F64. With x=8, floating n rounds to the nearest even integer before scaling. The exponent's type remains F64; no implicit promotion or integer shift is claimed.
-- [Scale by a rounded power of two](numeric.scale_power_two.negative-two-half.md) — The exact scalar signature is x:F64,n:F64 -&gt; result:F64. With x=8, floating n rounds to the nearest even integer before scaling. The exponent's type remains F64; no implicit promotion or integer shift is claimed.
+- [Pi — value and persistence](numeric.other_constants.pi.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Pi / 2 — value and persistence](numeric.other_constants.pi_over_two.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [2 Pi — value and persistence](numeric.other_constants.two_pi.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [1 / Pi — value and persistence](numeric.other_constants.one_over_pi.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [e — value and persistence](numeric.other_constants.e.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [1 / e — value and persistence](numeric.other_constants.one_over_e.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Machine Epsilon — value and persistence](numeric.other_constants.machine_epsilon.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Ln 10 — value and persistence](numeric.other_constants.ln_ten.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Ln 2 — value and persistence](numeric.other_constants.ln_two.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Ln Pi — value and persistence](numeric.other_constants.ln_pi.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Log10(e) — value and persistence](numeric.other_constants.log10_e.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Ideal Gas Constant — value and persistence](numeric.other_constants.ideal_gas.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Elementary Charge — value and persistence](numeric.other_constants.elementary_charge.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Avogadro Constant — value and persistence](numeric.other_constants.avogadro.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Rydberg Constant — value and persistence](numeric.other_constants.rydberg.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Gravitational Constant — value and persistence](numeric.other_constants.gravitational.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Planck Constant — value and persistence](numeric.other_constants.planck.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Speed of Light — value and persistence](numeric.other_constants.speed_of_light.value_and_persistence.md) — Read the constant as a double and check its stored precision.
+- [Max &amp; Min — ascending i32](numeric.max_min.ascending_i32.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — descending i32](numeric.max_min.descending_i32.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — ascending u32](numeric.max_min.ascending_u32.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — descending u32](numeric.max_min.descending_u32.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — ascending i64](numeric.max_min.ascending_i64.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — descending i64](numeric.max_min.descending_i64.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — ascending u64](numeric.max_min.ascending_u64.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — descending u64](numeric.max_min.descending_u64.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — ascending f64](numeric.max_min.ascending_f64.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — descending f64](numeric.max_min.descending_f64.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — bounds i32](numeric.max_min.bounds_i32.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — bounds u32](numeric.max_min.bounds_u32.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — bounds i64](numeric.max_min.bounds_i64.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — bounds u64](numeric.max_min.bounds_u64.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — bounds f64](numeric.max_min.bounds_f64.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — nan x](numeric.max_min.nan_x.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — nan y](numeric.max_min.nan_y.md) — Compare both inputs and inspect the minimum and maximum in the common type.
+- [Max &amp; Min — nan both](numeric.max_min.nan_both.md) — At X = 0, X / X feeds NaN to both inputs. Y is unused.
+- [Add — mixed i32 f64 — native owned mixed i32 f64](numeric.add.native_owned_mixed_i32_f64.md) — Convert the mixed numeric inputs before adding them.
+- [Add — scalar array i32](numeric.add.native_owned_scalar_array_i32.md) — Add the same scalar to each of the three array elements.
+- [Add — array scalar i32](numeric.add.native_owned_array_scalar_i32.md) — Add the scalar on the right to each element on the left.
+- [Add — arrays i32](numeric.add.native_owned_arrays_i32.md) — Match elements at the same position in two arrays of equal size.
+- [Add — empty i32](numeric.add.native_owned_empty_i32.md) — Check that the empty result retains its type and has zero elements.
+- [Add — rank2 i32](numeric.add.native_owned_rank2_i32.md) — Compare the dimensions before and after the element-by-element sum.
+- [Add — i64 precision](numeric.add.native_owned_i64_precision.md) — Check that integer addition preserves the unit above 2⁵³.
+- [Add — u64 wrap](numeric.add.native_owned_u64_wrap.md) — Adding 1 to the maximum unsigned 64-bit value wraps the result to 0.
+- [Add — i32 wrap](numeric.add.native_owned_i32_wrap.md) — Add at the signed 32-bit boundary and check the wrapped result.
+- [Add — i16 array promoted i32](numeric.add.native_owned_i16_array_promoted_i32.md) — Add in 32-bit precision while keeping the original array of 16-bit integers.
+- [Add — i64 extremes](numeric.add.native_owned_i64_extremes.md) — Check the wrapped signed result at the limits of a 64-bit integer.
+- [Add — f64 left fold](numeric.add.native_owned_f64_left_fold.md) — Add 10¹⁶ and −10¹⁶ first. Adding 1 to their sum gives 1.
+- [Add — f32 left fold](numeric.add.native_owned_f32_left_fold.md) — Single precision rounds each sum. The first addition rounds 2²⁴ + 1 to 2²⁴.
+- [Add — logical i128 then f64](numeric.add.native_owned_logical_i128_then_f64.md) — Trace the promotion of the mixed signed and unsigned operands to double precision.
+- [Add — negative zero](numeric.add.native_owned_negative_zero.md) — Check the sign bit when adding two negative zeros.
+- [Add — i64 direct f32 round](numeric.add.native_owned_i64_direct_f32_round.md) — Direct rounding to binary32 gives 0x5e800001. Rounding via binary64 would change the low bit.
+- [Add — arity 2 — native owned arity 2](numeric.add.native_owned_arity_2.md) — Sum 2 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 3 — native owned arity 3](numeric.add.native_owned_arity_3.md) — Sum 3 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 4 — native owned arity 4](numeric.add.native_owned_arity_4.md) — Sum 4 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 5 — native owned arity 5](numeric.add.native_owned_arity_5.md) — Sum 5 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 6 — native owned arity 6](numeric.add.native_owned_arity_6.md) — Sum 6 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 7 — native owned arity 7](numeric.add.native_owned_arity_7.md) — Sum 7 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 8 — native owned arity 8](numeric.add.native_owned_arity_8.md) — Sum 8 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 9 — native owned arity 9](numeric.add.native_owned_arity_9.md) — Sum 9 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 10 — native owned arity 10](numeric.add.native_owned_arity_10.md) — Sum 10 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 11 — native owned arity 11](numeric.add.native_owned_arity_11.md) — Sum 11 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 12 — native owned arity 12](numeric.add.native_owned_arity_12.md) — Sum 12 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 13 — native owned arity 13](numeric.add.native_owned_arity_13.md) — Sum 13 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 14 — native owned arity 14](numeric.add.native_owned_arity_14.md) — Sum 14 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 15 — native owned arity 15](numeric.add.native_owned_arity_15.md) — Sum 15 inputs in port order. Compare the first two elements of the resulting array.
+- [Add — arity 16 — native owned arity 16](numeric.add.native_owned_arity_16.md) — Sum 16 inputs in port order. Compare the first two elements of the resulting array.
+- [Diagnostic — Add — shape length rejected](numeric.add.native_owned_shape_length_rejected.md) — Compare the array lengths 2 and 3. No sum should reach the indicator.
+- [Diagnostic — Add — shape equal count rejected](numeric.add.native_owned_shape_equal_count_rejected.md) — Equal element counts can have incompatible shapes. Compare each dimension.
+- [Diagnostic — Add — nonfinite result rejected](numeric.add.native_owned_nonfinite_result_rejected.md) — The sum exceeds the finite range. Check the diagnostic before reading any output.
+- [Numeric String to byte Array — ascii](numeric.conversion.string_to_byte_array.ascii.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length.
+- [Numeric String to byte Array — empty](numeric.conversion.string_to_byte_array.empty.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length.
+- [Numeric String to byte Array — utf8 nul](numeric.conversion.string_to_byte_array.utf8-nul.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length.
+- [Numeric byte Array to String — ascii](numeric.conversion.byte_array_to_string.ascii.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length.
+- [Numeric byte Array to String — empty](numeric.conversion.byte_array_to_string.empty.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length.
+- [Numeric byte Array to String — utf8 nul](numeric.conversion.byte_array_to_string.utf8-nul.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length.
+- [Read an unnormalized binary String](numeric.conversion.string_to_byte_array.binary-intermediate.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length.
+- [Preserve all bytes through both Numeric aliases](numeric.conversion.byte_array_to_string.binary-roundtrip.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length.
+- [Scale by a rounded power of two — half](numeric.scale_power_two.half.md) — Round the exponent to the nearest integer, breaking ties toward even. Scale 8 by the corresponding power of two.
+- [Scale by a rounded power of two — above half](numeric.scale_power_two.above-half.md) — Round the exponent to the nearest integer, breaking ties toward even. Scale 8 by the corresponding power of two.
+- [Scale by a rounded power of two — one half](numeric.scale_power_two.one-half.md) — Round the exponent to the nearest integer, breaking ties toward even. Scale 8 by the corresponding power of two.
+- [Scale by a rounded power of two — two half](numeric.scale_power_two.two-half.md) — Round the exponent to the nearest integer, breaking ties toward even. Scale 8 by the corresponding power of two.
+- [Scale by a rounded power of two — negative half](numeric.scale_power_two.negative-half.md) — Round the exponent to the nearest integer, breaking ties toward even. Scale 8 by the corresponding power of two.
+- [Scale by a rounded power of two — below negative half](numeric.scale_power_two.below-negative-half.md) — Round the exponent to the nearest integer, breaking ties toward even. Scale 8 by the corresponding power of two.
+- [Scale by a rounded power of two — negative one half](numeric.scale_power_two.negative-one-half.md) — Round the exponent to the nearest integer, breaking ties toward even. Scale 8 by the corresponding power of two.
+- [Scale by a rounded power of two — negative two half](numeric.scale_power_two.negative-two-half.md) — Round the exponent to the nearest integer, breaking ties toward even. Scale 8 by the corresponding power of two.
 - [Add Array Elements](numeric.add_array_elements.worked.md) — With value = \[2, 3, 5\], Run displays result = 10.
 - [Complex To Polar](numeric.complex.complex_to_polar.worked.md) — With z = "3+4i", Run displays r = 5, theta = 0.9272952180016122.
 - [Complex To Re/Im](numeric.complex.complex_to_real_imaginary.worked.md) — With z = "3+4i", Run displays re = 3, im = 4.
@@ -955,8 +957,8 @@ The index declares intended results and required backends. Its presence does not
 - [Polar To Re/Im](numeric.complex.polar_to_real_imaginary.worked.md) — With r = 3, theta = 0, Run displays re = 3, im = 0.
 - [Re/Im To Complex](numeric.complex.real_imaginary_to_complex.worked.md) — With re = 3, im = 4, Run displays z = {"real": 3, "imaginary": 4}.
 - [Re/Im To Polar](numeric.complex.real_imaginary_to_polar.worked.md) — With re = 3, im = 4, Run displays r = 5, theta = 0.9272952180016122.
-- [Boolean To Integer](numeric.conversion.boolean_to_integer.worked.md) — With value = false, Run displays result = 0.
-- [Number To Boolean Array](numeric.conversion.number_to_boolean_array.worked.md) — With value = 5, Run displays result = \[True, False, True, ...\] (8 elements).
+- [Boolean To Integer — Numeric](numeric.conversion.boolean_to_integer.worked.md) — With value = false, Run displays result = 0.
+- [Number To Boolean Array — Numeric](numeric.conversion.number_to_boolean_array.worked.md) — With value = 5, Run displays result = \[True, False, True, ...\] (8 elements).
 - [To DBL](numeric.conversion.to_dbl.worked.md) — With value = 42, Run displays result = 42.
 - [To I16](numeric.conversion.to_i16.worked.md) — With value = 42, Run displays result = 42.
 - [To I32](numeric.conversion.to_i32.worked.md) — With value = 42, Run displays result = 42.
@@ -981,9 +983,9 @@ The index declares intended results and required backends. Its presence does not
 - [Multiply Array Elements](numeric.multiply_array_elements.worked.md) — With value = \[2, 2, 6\], Run displays result = 24.
 - [Convert RTD Reading](numeric.scaling.convert_rtd_reading.worked.md) — With voltage = 0.1, Ro = 100, Iex = 0.001, A = 0.0039083, B = -5.775e-07, Run displays temperature = 0.
 - [Sign](numeric.sign.worked.md) — With in = -6, Run displays result = -1.
-- [Number To Hex String](numeric.conversion.number_to_hex_string.worked.md) — With value = 255, Run displays result = "FF".
-- [Number To Octal String](numeric.conversion.number_to_octal_string.worked.md) — With value = 15, Run displays result = "17".
-- [Boolean Array To Number](numeric.conversion.boolean_array_to_number.worked.md) — Convert the bits true, false, true into the unsigned integer 5. The first element is bit zero.
+- [Number To Hex String — Numeric](numeric.conversion.number_to_hex_string.worked.md) — With value = 255, Run displays result = "FF".
+- [Number To Octal String — Numeric](numeric.conversion.number_to_octal_string.worked.md) — With value = 15, Run displays result = "17".
+- [Boolean Array To Number — Numeric](numeric.conversion.boolean_array_to_number.worked.md) — Convert the bits true, false, true into the unsigned integer 5. The first element is bit zero.
 - [Multiply-Accumulate](numeric.multiply_accumulate.worked.md) — Initialize the accumulator to 10 and add the product of 2 and 3. The indicator reads 16.
 - [Mantissa &amp; Exponent](numeric.data_manipulation.mantissa_exponent.worked.md) — Normalize 12 as 1.5 times 2 cubed. The mantissa indicator reads 1.5 and the exponent indicator reads 3.
 - [To CDB](numeric.conversion.to_cdb.worked.md) — Convert the real I32 value 7 into a complex value with zero imaginary part.
@@ -991,62 +993,62 @@ The index declares intended results and required backends. Its presence does not
 - [Convert Thermistor Reading](numeric.scaling.convert_thermistor_reading.worked.md) — Convert a calibrated sensor voltage using the displayed excitation and calibration parameters. Compare the output to the independent decimal calibration reference.
 - [Convert Strain Gauge Reading](numeric.scaling.convert_strain_gauge_reading.worked.md) — Convert a calibrated sensor voltage using the displayed excitation and calibration parameters. Compare the output to the independent decimal calibration reference.
 - [Convert Thermocouple Reading](numeric.scaling.convert_thermocouple_reading.worked.md) — Convert 0.001 V from a type B thermocouple using the independent calibration vector.
-- [Decimal String To Number](numeric.conversion.decimal_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '-42' to -42.
-- [Hex String To Number](numeric.conversion.hex_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '2A' to 42.
-- [Octal String To Number](numeric.conversion.octal_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '52' to 42.
-- [Floating String To Number](numeric.conversion.floating_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '12.5' to 12.5.
-- [Number To Fractional String](numeric.conversion.number_to_fractional_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 12.5 to '12.500000'.
-- [Number To Engineering String](numeric.conversion.number_to_engineering_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 1000 to '1.000000E+3'.
-- [Number To Exponential String](numeric.conversion.number_to_exponential_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 1000 to '1.000000E+3'.
+- [Decimal String To Number — Numeric](numeric.conversion.decimal_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '-42' to -42.
+- [Hex String To Number — Numeric](numeric.conversion.hex_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '2A' to 42.
+- [Octal String To Number — Numeric](numeric.conversion.octal_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '52' to 42.
+- [Floating String To Number — Numeric](numeric.conversion.floating_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '12.5' to 12.5.
+- [Number To Fractional String — Numeric](numeric.conversion.number_to_fractional_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 12.5 to '12.500000'.
+- [Number To Engineering String — Numeric](numeric.conversion.number_to_engineering_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 1000 to '1.000000E+3'.
+- [Number To Exponential String — Numeric](numeric.conversion.number_to_exponential_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 1000 to '1.000000E+3'.
 - [Flatten To Byte Array](numeric.data_manipulation.flatten_to_byte_array.worked.md) — Flatten the U16 value 258 in big-endian order. The two bytes are 1 then 2.
-- [Number To Decimal String](numeric.conversion.number_to_decimal_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 42 to '42'.
+- [Number To Decimal String — Numeric](numeric.conversion.number_to_decimal_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 42 to '42'.
 - [Random Number (Range)](numeric.random_range.worked.md) — Request a random number between 4 and 4. A range with equal bounds has just one possible value, 4.
-- [Format Into String](numeric.conversion.format_into_string.worked.md) — Formater le DBL 12,5 avec la conversion unaire de la palette numérique. Vérifier le point décimal et les six chiffres après le point dans la chaîne 12.500000.
-- [Vérifier l’intervalle d’un tirage aléatoire](numeric.random_zero_one.interval.md) — Lire un tirage DBL. Sa valeur est supérieure ou égale à zéro et strictement inférieure à un. Les deux comparaisons utilisent le même tirage.
-- [Tension en face avant](numeric.numeric_terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme.
-- [Essais en face avant](numeric.int_terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme.
-- [Mode en face avant](numeric.ring_terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme.
-- [Compter 42 pièces](numeric.int_constant.worked.md) — Suivre la valeur sélectionnée jusqu’à l’indicateur.
-- [Lire la valeur RVB d’une couleur](numeric.color_box_constant.worked.md) — Suivre la valeur sélectionnée jusqu’à l’indicateur.
-- [Choisir un calibre](numeric.ring_constant.worked.md) — Suivre la valeur sélectionnée jusqu’à l’indicateur.
-- [Associer une image à un mode](numeric.picture_ring.worked.md) — Suivre la valeur sélectionnée jusqu’à l’indicateur.
-- [Tester le signe de l’infini positif](numeric.other_constants.positive_infinity.worked.md) — Comparer la constante DBL à zéro et lire le booléen.
-- [Tester le signe de l’infini négatif](numeric.other_constants.negative_infinity.worked.md) — Comparer la constante DBL à zéro et lire le booléen.
-- [Édition uniquement — Convertir une mesure en virgule fixe complexe](numeric.conversion.to_cfx.worked.md) — Suivre la conversion de la mesure vers une représentation fixe, puis vers un affichage DBL.
-- [Édition uniquement — Convertir une mesure en virgule fixe](numeric.conversion.to_fxp.worked.md) — Suivre la conversion de la mesure vers une représentation fixe, puis vers un affichage DBL.
-- [Décoder une mesure dans une trame](numeric.data_manipulation.unflatten_from_byte_array.worked.md) — Les huit premiers octets codent le DBL 12,5 en ordre réseau. Le dernier octet, 165, appartient au prochain champ.
+- [Format a double as text](numeric.conversion.format_into_string.worked.md) — Format the double 12.5 and compare the resulting string with the format.
+- [Check a random value against two bounds](numeric.random_zero_one.interval.md) — Both comparisons use the same draw. It must be at least 0 and less than 1.
+- [Display a voltage](numeric.numeric_terminal.worked.md) — Change the voltage and compare the numeric control with its terminal.
+- [Display a trial count](numeric.int_terminal.worked.md) — Change the count and follow the integer wire from the control.
+- [Choose an operating mode](numeric.ring_terminal.worked.md) — Select another item and compare its value with the terminal on the diagram.
+- [Count 42 parts](numeric.int_constant.worked.md) — Follow the integer value from the input to the count indicator.
+- [Read an RGB color](numeric.color_box_constant.worked.md) — Compare the selected color with its numeric representation.
+- [Choose a measurement range](numeric.ring_constant.worked.md) — Inspect the value associated with the selected range.
+- [Associate an image with a mode](numeric.picture_ring.worked.md) — Follow the selected picture to the corresponding output value.
+- [Check the sign of positive infinity](numeric.other_constants.positive_infinity.worked.md) — Compare the positive infinite value with zero.
+- [Check the sign of negative infinity](numeric.other_constants.negative_infinity.worked.md) — Compare the negative infinite value with zero.
+- [Edit only — Convert a complex fixed-point measurement](numeric.conversion.to_cfx.worked.md) — Follow both components through the fixed-point conversion.
+- [Edit only — Convert a fixed-point measurement](numeric.conversion.to_fxp.worked.md) — Trace the sample to its fixed-point representation and back to a double.
+- [Decode a measurement from a frame](numeric.data_manipulation.unflatten_from_byte_array.worked.md) — The first eight bytes encode 12.5 in network order. Byte 165 belongs to the next field.
 
 ## Path
 
-- [Current FROG Path uses its source owner](path.current_frog_path.context.md) — The result is the actual saved file of this executing FROG, including its file name. The runner computes the expected value independently from its real working document path; no author-machine path is stored.
-- [Application Directory uses the saved root document directory](path.application_directory.context.md) — In Studio, a saved root FROG without a loaded project uses its containing directory as the application directory. The runner computes this exact expected path independently from the actual saved example file; it must not substitute the Studio installation or current working directory.
-- [Default Directory uses the Studio installation](path.default_directory.context.md) — Studio provides its actual executable context. The default directory is that executable's containing directory, independently from the process working directory or the source document's directory.
-- [Temporary Directory follows the current system](path.temporary_directory.context.md) — The existing native Path service obtains the current system temporary directory. The expected path is computed at execution time, so this example remains portable between users and machines.
+- [Current FROG Path uses its source owner](path.current_frog_path.context.md) — Compare the full path with the saved document, including its file name.
+- [Application Directory uses the saved root document directory](path.application_directory.context.md) — Find the containing directory of the saved root document.
+- [Default Directory uses the Studio installation](path.default_directory.context.md) — Compare the directory with the Studio installation on this computer.
+- [Temporary Directory follows the current system](path.temporary_directory.context.md) — Compare the returned path with the current system temporary directory.
 - [Get Common/Relative Paths](path.common_relative.worked.md) — With path_1 = "C:\\folder\\a", path_2 = "C:\\folder\\a", Run displays common_path = "C:\\folder\\a", path_1_to_common = ".", common_to_path_1 = ".", path_2_to_common = ".", common_to_path_2 = ".".
 - [Compose Path](path.compose.worked.md) — With base_path = "C:\\work", name_or_relative_path = "first.txt", Run displays result = "C:\\work\\first.txt".
 - [Decompose Path](path.decompose.worked.md) — With path = "file.txt", Run displays stripped_path = ".", name = "file.txt".
-- [Empty String/Path?](path.empty_string_or_path.worked.md) — With value = ".", Run displays result = true.
-- [String To Path](path.from_string.worked.md) — With value = ".", Run displays result = ".".
-- [String Array To Path](path.from_string_array.worked.md) — With array = \["C", "dir", "file.txt"\], Run displays path = "C:\\dir\\file.txt".
+- [Empty String/Path? — Path](path.empty_string_or_path.worked.md) — With value = ".", Run displays result = true.
+- [String To Path — Path](path.from_string.worked.md) — With value = ".", Run displays result = ".".
+- [String Array To Path — Path](path.from_string_array.worked.md) — With array = \["C", "dir", "file.txt"\], Run displays path = "C:\\dir\\file.txt".
 - [Get File Extension](path.get_file_extension.worked.md) — With file = "notes.TXT", error_in = {"status": false, "code": 0, "source": ""}, Run displays lowercase_extension = "txt", unmodified_extension = "TXT", error_out = {"status": false, "code": 0, "source": ""}.
 - [Is Path Not Empty](path.is_not_empty.worked.md) — With path = ".", Run displays result = false.
 - [Replace File Extension](path.replace_file_extension.worked.md) — With value = "Report.TxT", new_extension = ".csv", Run displays result = "Report.csv", previous_extension = "TxT".
-- [Path To String](path.to_string.worked.md) — With value = ".", Run displays result = ".".
-- [Path To String Array](path.to_string_array.worked.md) — With path = "C:\\dir\\file.txt", Run displays relative = false, array = \["C", "dir", "file.txt"\].
+- [Path To String — Path](path.to_string.worked.md) — With value = ".", Run displays result = ".".
+- [Path To String Array — Path](path.to_string_array.worked.md) — With path = "C:\\dir\\file.txt", Run displays relative = false, array = \["C", "dir", "file.txt"\].
 - [Path Type](path.type.worked.md) — With path = "a\\b", Run displays result = 1.
 - [Compare Paths](path.compare.worked.md) — Compare the paths C:/data and C:/data/logs. The child lies inside the parent and the relative path is logs.
-- [Fichier de mesure en face avant](path.terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme.
-- [Édition uniquement — Situer le composant actif](path.get_component_directory.worked.md) — Repérer la sortie Chemin du composant. Un document autonome ne fournit pas la liaison avec un composant propriétaire.
-- [Trouver un dossier système](path.get_system_directory.worked.md) — Tester si le chemin renvoyé est renseigné. Son emplacement dépend du poste.
-- [Demander un chemin temporaire pour un relevé](path.generate_temporary_file.worked.md) — Demander un nom temporaire pour un relevé TSV et vérifier que le chemin est renseigné. Le fichier reste à créer.
-- [Édition uniquement — Reconnaître une référence invalide](path.not_a_refnum_constant.worked.md) — Relier la constante de référence invalide au prédicat de validité.
+- [Choose a measurement file](path.terminal.worked.md) — Follow the path from the front panel control to the diagram.
+- [Edit only — Locate an active component](path.get_component_directory.worked.md) — Find the path output. A standalone document has no owning component.
+- [Find a system directory](path.get_system_directory.worked.md) — Check that the path is populated. Its location depends on the computer.
+- [Request a temporary TSV path](path.generate_temporary_file.worked.md) — Verify that a path is returned before any file is created.
+- [Edit only — Detect an invalid reference](path.not_a_refnum_constant.worked.md) — Trace the empty reference to the validity check.
 
 ## String
 
-- [String Length — ascii](string.length.ascii.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes; this example does not count Unicode characters.
-- [String Length — empty](string.length.empty.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes; this example does not count Unicode characters.
-- [String Length — utf8](string.length.utf8.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes; this example does not count Unicode characters.
-- [String Length — nul](string.length.nul.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes; this example does not count Unicode characters.
+- [String Length — ascii](string.length.ascii.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes. This example does not count Unicode characters.
+- [String Length — empty](string.length.empty.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes. This example does not count Unicode characters.
+- [String Length — utf8](string.length.utf8.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes. This example does not count Unicode characters.
+- [String Length — nul](string.length.nul.md) — Length counts bytes, including NUL. UTF-8 é occupies two bytes. This example does not count Unicode characters.
 - [String Subset — basic](string.subset.basic.md) — Offsets and length are bytes. Negative offset uses zero, absent length means the rest, and a nonpositive length produces an empty String.
 - [String Subset — defaults](string.subset.defaults.md) — Offsets and length are bytes. Negative offset uses zero, absent length means the rest, and a nonpositive length produces an empty String.
 - [String Subset — negative-offset](string.subset.negative-offset.md) — Offsets and length are bytes. Negative offset uses zero, absent length means the rest, and a nonpositive length produces an empty String.
@@ -1066,51 +1068,51 @@ The index declares intended results and required backends. Its presence does not
 - [Replace Substring — default-length](string.replace-substring.default-length.md) — The offset and replacement length are bytes. Missing length uses the replacement byte count, zero inserts, and empty replacement deletes.
 - [Replace Substring — insert](string.replace-substring.insert.md) — The offset and replacement length are bytes. Missing length uses the replacement byte count, zero inserts, and empty replacement deletes.
 - [Replace Substring — delete](string.replace-substring.delete.md) — The offset and replacement length are bytes. Missing length uses the replacement byte count, zero inserts, and empty replacement deletes.
-- [Reverse bytes without repairing UTF-8](string.reverse.binary-intermediate.md) — Reverse moves bytes, not Unicode characters. Reversing the UTF-8 encoding of é creates bytes 169, 195. The next real function reads this binary intermediate as U8; no invalid UTF-8 string is saved as a literal.
-- [Convert ASCII codes without rounding I64](string.to-upper.exact-i64-array.md) — The numeric overload preserves the exact I64 Array schema and order. ASCII codes 97 and 122 become 65 and 90; the unrelated exact integer 9007199254740993 remains unchanged.
+- [Reverse bytes without repairing UTF-8](string.reverse.binary-intermediate.md) — Reverse moves bytes, not Unicode characters. Reversing the UTF-8 encoding of é creates bytes 169, 195. The next real function reads this binary intermediate as U8. No invalid UTF-8 string is saved as a literal.
+- [Convert ASCII codes without rounding I64](string.to-upper.exact-i64-array.md) — The numeric overload preserves the exact I64 Array schema and order. ASCII codes 97 and 122 become 65 and 90. The unrelated exact integer 9007199254740993 remains unchanged.
 - [String Length preserves Cluster fields](string.length.cluster-tree.md) — Each String leaf is replaced by its byte length. Cluster field identities and names remain in the same order, including when UTF-8 uses several bytes.
-- [Search And Replace String — first](string.search-replace.first.md) — The existing UTF-8 literal-search target reports replacement count and the offset in the resulting String. Omitted replacement deletes a match. This version rejects empty searches and invalid UTF-8 offsets with ordinary error 1; Unicode case-folding is an explicit unavailable-provider diagnostic.
-- [Search And Replace String — all](string.search-replace.all.md) — The existing UTF-8 literal-search target reports replacement count and the offset in the resulting String. Omitted replacement deletes a match. This version rejects empty searches and invalid UTF-8 offsets with ordinary error 1; Unicode case-folding is an explicit unavailable-provider diagnostic.
-- [Search And Replace String — delete-default](string.search-replace.delete-default.md) — The existing UTF-8 literal-search target reports replacement count and the offset in the resulting String. Omitted replacement deletes a match. This version rejects empty searches and invalid UTF-8 offsets with ordinary error 1; Unicode case-folding is an explicit unavailable-provider diagnostic.
-- [Search And Replace String — offset](string.search-replace.offset.md) — The existing UTF-8 literal-search target reports replacement count and the offset in the resulting String. Omitted replacement deletes a match. This version rejects empty searches and invalid UTF-8 offsets with ordinary error 1; Unicode case-folding is an explicit unavailable-provider diagnostic.
-- [Search And Replace String — not-found](string.search-replace.not-found.md) — The existing UTF-8 literal-search target reports replacement count and the offset in the resulting String. Omitted replacement deletes a match. This version rejects empty searches and invalid UTF-8 offsets with ordinary error 1; Unicode case-folding is an explicit unavailable-provider diagnostic.
-- [Search And Replace String — incoming-error](string.search-replace.incoming-error.md) — The existing UTF-8 literal-search target reports replacement count and the offset in the resulting String. Omitted replacement deletes a match. This version rejects empty searches and invalid UTF-8 offsets with ordinary error 1; Unicode case-folding is an explicit unavailable-provider diagnostic.
-- [Search And Replace String — empty-search.profile-error](string.search-replace.empty-search.profile-error.md) — The existing UTF-8 literal-search target reports replacement count and the offset in the resulting String. Omitted replacement deletes a match. This version rejects empty searches and invalid UTF-8 offsets with ordinary error 1; Unicode case-folding is an explicit unavailable-provider diagnostic.
-- [Search And Replace String — offset-outside.profile-error](string.search-replace.offset-outside.profile-error.md) — The existing UTF-8 literal-search target reports replacement count and the offset in the resulting String. Omitted replacement deletes a match. This version rejects empty searches and invalid UTF-8 offsets with ordinary error 1; Unicode case-folding is an explicit unavailable-provider diagnostic.
-- [Search And Replace String — utf8-boundary.profile-error](string.search-replace.utf8-boundary.profile-error.md) — The existing UTF-8 literal-search target reports replacement count and the offset in the resulting String. Omitted replacement deletes a match. This version rejects empty searches and invalid UTF-8 offsets with ordinary error 1; Unicode case-folding is an explicit unavailable-provider diagnostic.
-- [Search And Replace String — casefold-unavailable](string.search-replace.casefold-unavailable.md) — The existing UTF-8 literal-search target reports replacement count and the offset in the resulting String. Omitted replacement deletes a match. This version rejects empty searches and invalid UTF-8 offsets with ordinary error 1; Unicode case-folding is an explicit unavailable-provider diagnostic.
+- [Search And Replace String — first](string.search-replace.first.md) — Check the replacement count and the byte offset in the result. A missing replacement deletes the match.
+- [Search And Replace String — all](string.search-replace.all.md) — Check the replacement count and the byte offset in the result. A missing replacement deletes the match.
+- [Search And Replace String — delete-default](string.search-replace.delete-default.md) — Check the replacement count and the byte offset in the result. A missing replacement deletes the match.
+- [Search And Replace String — offset](string.search-replace.offset.md) — Check the replacement count and the byte offset in the result. A missing replacement deletes the match.
+- [Search And Replace String — not-found](string.search-replace.not-found.md) — Check the replacement count and the byte offset in the result. A missing replacement deletes the match.
+- [Search And Replace String — incoming-error](string.search-replace.incoming-error.md) — Check the replacement count and the byte offset in the result. A missing replacement deletes the match.
+- [Search And Replace String — empty-search.profile-error](string.search-replace.empty-search.profile-error.md) — Check the replacement count and the byte offset in the result. A missing replacement deletes the match.
+- [Search And Replace String — offset-outside.profile-error](string.search-replace.offset-outside.profile-error.md) — Check the replacement count and the byte offset in the result. A missing replacement deletes the match.
+- [Search And Replace String — utf8-boundary.profile-error](string.search-replace.utf8-boundary.profile-error.md) — Check the replacement count and the byte offset in the result. A missing replacement deletes the match.
+- [Diagnostic — Search And Replace String — casefold-unavailable](string.search-replace.casefold-unavailable.md) — This example requests Unicode case folding. Check the unsupported operation diagnostic.
 - [Append Multiline String](string.append_multiline.worked.md) — With initial_string = "prefix:", value = "a\r\nb\u0000c\n", line_index = 2, Run displays result = "prefix:".
 - [Append True/False String](string.append_true_false.worked.md) — With value = "prefix:", true_string = "YES", false_string = "NO", selector = true, Run displays result = "prefix:YES".
 - [String Constant](string.constant.worked.md) — Run displays the built-in value value = "Welcome".
-- [Array To Spreadsheet String](string.conversion.array_to_spreadsheet_string.worked.md) — With array = 2 x 2 array, format = "%.;%d", delimiter = ";", Run displays string = "1;2\r\n3;4\r\n".
-- [Decimal String To Number](string.conversion.decimal_string_to_number.worked.md) — With value = "3tail", Run displays result = 3, offset_past_number = 1.
+- [Array To Spreadsheet String — String](string.conversion.array_to_spreadsheet_string.worked.md) — With array = 2 x 2 array, format = "%.;%d", delimiter = ";", Run displays string = "1;2\r\n3;4\r\n".
+- [Decimal String To Number — String](string.conversion.decimal_string_to_number.worked.md) — With value = "3tail", Run displays result = 3, offset_past_number = 1.
 - [Delimited String To String Array](string.conversion.delimited_string_to_string_array.worked.md) — With value = "A::B\|C", delimiter = "::", Run displays result = \["A", "B\|C"\].
 - [Flatten To JSON](string.conversion.flatten_to_json.worked.md) — With value = -3, error_in = {"status": false, "code": 0, "source": ""}, Run displays result = "-3", error_out = {"status": false, "code": 0, "source": ""}.
 - [Flatten To String](string.conversion.flatten_to_string.worked.md) — With anything = true, error_in = {"status": false, "code": 0, "source": ""}, Run displays flattened_string = "\u0001", error_out = {"status": false, "code": 0, "source": ""}.
-- [Floating String To Number](string.conversion.floating_string_to_number.worked.md) — With value = "12.5tail", default_value = 0, use_system_decimal_point = false, Run displays result = 12.5, offset_past_number = 4.
+- [Floating String To Number — String](string.conversion.floating_string_to_number.worked.md) — With value = "12.5tail", default_value = 0, use_system_decimal_point = false, Run displays result = 12.5, offset_past_number = 4.
 - [Format Into String](string.conversion.format_into_string.worked.md) — With value = 3, format_string = "%.;%x", error_in = {"status": false, "code": 0, "source": ""}, Run displays result = "3", error_out = {"status": false, "code": 0, "source": ""}.
 - [Format Value](string.conversion.format_value.worked.md) — With value = -2.5, format_string = "%.;%f", initial_string = "prefix:", Run displays result = "prefix:-2.500000".
-- [Hex String To Number](string.conversion.hex_string_to_number.worked.md) — With value = "x 7!", offset = 2, default_value = 1, Run displays result = 7, offset_past_number = 3.
-- [Number To Decimal String](string.conversion.number_to_decimal_string.worked.md) — With value = 3, width = 2, Run displays result = " 3".
-- [Number To Engineering String](string.conversion.number_to_engineering_string.worked.md) — With value = 2.5, precision = 2, use_system_decimal_point = false, Run displays result = "2.50E+0".
-- [Number To Exponential String](string.conversion.number_to_exponential_string.worked.md) — With value = 2.5, precision = 2, use_system_decimal_point = false, Run displays result = "2.50E+0".
-- [Number To Fractional String](string.conversion.number_to_fractional_string.worked.md) — With value = 2.5, precision = 2, use_system_decimal_point = false, Run displays result = "2.50".
-- [Number To Hex String](string.conversion.number_to_hex_string.worked.md) — With value = 255, Run displays result = "FF".
-- [Number To Octal String](string.conversion.number_to_octal_string.worked.md) — With value = 15, Run displays result = "17".
-- [Octal String To Number](string.conversion.octal_string_to_number.worked.md) — With value = "x 7!", offset = 2, default_value = 1, Run displays result = 7, offset_past_number = 3.
-- [Path To String](string.conversion.path_to_string.worked.md) — With value = "dir\\file.txt", Run displays result = "dir\\file.txt".
-- [Path To String Array](string.conversion.path_to_string_array.worked.md) — With value = "C:\\dir\\file.txt", Run displays result = \["C", "dir", "file.txt"\], relative = false.
+- [Hex String To Number — String](string.conversion.hex_string_to_number.worked.md) — With value = "x 7!", offset = 2, default_value = 1, Run displays result = 7, offset_past_number = 3.
+- [Number To Decimal String — String](string.conversion.number_to_decimal_string.worked.md) — With value = 3, width = 2, Run displays result = " 3".
+- [Number To Engineering String — String](string.conversion.number_to_engineering_string.worked.md) — With value = 2.5, precision = 2, use_system_decimal_point = false, Run displays result = "2.50E+0".
+- [Number To Exponential String — String](string.conversion.number_to_exponential_string.worked.md) — With value = 2.5, precision = 2, use_system_decimal_point = false, Run displays result = "2.50E+0".
+- [Number To Fractional String — String](string.conversion.number_to_fractional_string.worked.md) — With value = 2.5, precision = 2, use_system_decimal_point = false, Run displays result = "2.50".
+- [Number To Hex String — String](string.conversion.number_to_hex_string.worked.md) — With value = 255, Run displays result = "FF".
+- [Number To Octal String — String](string.conversion.number_to_octal_string.worked.md) — With value = 15, Run displays result = "17".
+- [Octal String To Number — String](string.conversion.octal_string_to_number.worked.md) — With value = "x 7!", offset = 2, default_value = 1, Run displays result = 7, offset_past_number = 3.
+- [Path To String — String](string.conversion.path_to_string.worked.md) — With value = "dir\\file.txt", Run displays result = "dir\\file.txt".
+- [Path To String Array — String](string.conversion.path_to_string_array.worked.md) — With value = "C:\\dir\\file.txt", Run displays result = \["C", "dir", "file.txt"\], relative = false.
 - [Relative Path To Portable String](string.conversion.relative_path_to_portable_string.worked.md) — With value = "a\\b\\c", Run displays result = "a/b/c", error_out = {"status": false, "code": 0, "source": ""}.
 - [Scan From String](string.conversion.scan_from_string.worked.md) — With value = "N:3;tail", format_string = "%.;N:%d;", default_value = 1, error_in = {"status": false, "code": 0, "source": ""}, Run displays result = 3, remaining_string = "tail", offset_past_scan = 4, error_out = {"status": false, "code": 0, "source": ""}.
 - [Scan Value](string.conversion.scan_value.worked.md) — With value = "N:3;tail", format_string = "%.;N:%d;", default_value = 1, Run displays result = 3, output_string = "tail".
-- [Spreadsheet String To Array](string.conversion.spreadsheet_string_to_array.worked.md) — With string = "3\t\t2\r\n", format = "%.;%d", delimiter = "\t", array_type = 0 x 0 array, Run displays array = 1 x 3 array.
+- [Spreadsheet String To Array — String](string.conversion.spreadsheet_string_to_array.worked.md) — With string = "3\t\t2\r\n", format = "%.;%d", delimiter = "\t", array_type = 0 x 0 array, Run displays array = 1 x 3 array.
 - [String Array To Delimited String](string.conversion.string_array_to_delimited_string.worked.md) — With value = \["A", "B", "C"\], Run displays result = "A\tB\tC".
-- [String Array To Path](string.conversion.string_array_to_path.worked.md) — With value = \["C", "dir", "file.txt"\], Run displays result = "C:\\dir\\file.txt".
-- [String To Path](string.conversion.string_to_path.worked.md) — With value = "dir\\file.txt", Run displays result = "dir\\file.txt".
+- [String Array To Path — String](string.conversion.string_array_to_path.worked.md) — With value = \["C", "dir", "file.txt"\], Run displays result = "C:\\dir\\file.txt".
+- [String To Path — String](string.conversion.string_to_path.worked.md) — With value = "dir\\file.txt", Run displays result = "dir\\file.txt".
 - [Unflatten From JSON](string.conversion.unflatten_from_json.worked.md) — With value = "-3", type = 4, error_in = {"status": false, "code": 0, "source": ""}, Run displays result = -3, error_out = {"status": false, "code": 0, "source": ""}.
 - [Unflatten From String](string.conversion.unflatten_from_string.worked.md) — With binary_string = "ABCDrest", type = 0, error_in = {"status": false, "code": 0, "source": ""}, Run displays value = 1094861636, remainder = "rest", error_out = {"status": false, "code": 0, "source": ""}.
-- [Dropdown String Constant](string.dropdown_constant.worked.md) — Select Manual in the dropdown and Run in Simulation to read its length (6). Select Auto and Run again to read 4.
-- [Empty String/Path?](string.empty_string_or_path.worked.md) — With value = "", Run displays result = true.
+- [Dropdown String Constant](string.dropdown_constant.worked.md) — Manual has six characters. Auto has four. The saved selection is Manual.
+- [Empty String/Path? — String](string.empty_string_or_path.worked.md) — With value = "", Run displays result = true.
 - [Escape String](string.escape.worked.md) — With value = "A+B", escapes = 2 array, Run displays result = "1+22".
 - [Lexical Class](string.lexical_class.worked.md) — With value = 97, Run displays result = 5.
 - [Match Pattern](string.match_pattern.worked.md) — With value = "aaLEVEL", regular_expression = "^LEVEL", offset = 2, Run displays before_substring = "aa", match_substring = "LEVEL", after_substring = "", offset_past_match = 7.
@@ -1130,87 +1132,87 @@ The index declares intended results and required backends. Its presence does not
 
 ## Structures
 
-- [Flat Sequence : entrée et passages entre trois frames](structure.sequence.three_frames.md) — Flat Sequence : entrée et passages entre trois frames
-- [For : un registre initialisé accumule quatre incréments](structure.for.initialized_shift_register.md) — For : un registre initialisé accumule quatre incréments
-- [For : zéro itération conserve l'initialisation](structure.for.zero_iterations.md) — For : zéro itération conserve l'initialisation
-- [While : Stop if True exécute au moins une itération](structure.while.stop_true_one_iteration.md) — While : Stop if True exécute au moins une itération
-- [While : Continue if True s'arrête sur False](structure.while.continue_false_one_iteration.md) — While : Continue if True s'arrête sur False
-- [While : arrêter au troisième incrément](structure.while.three_iterations.md) — While : arrêter au troisième incrément
-- [For : l'entrée auto-indexée limite N](structure.for.indexed_input_limits_count.md) — For : l'entrée auto-indexée limite N
-- [For : collecter les trois éléments par auto-indexation](structure.for.indexed_output.md) — For : collecter les trois éléments par auto-indexation
-- [Case bool : sélection exacte et tunnels](structure.case.bool.true.md) — Case bool : sélection exacte et tunnels
-- [Case bool : branche alternative](structure.case.bool.false.md) — Case bool : branche alternative
-- [Case i64 : sélection exacte et tunnels](structure.case.i64.exact.md) — Case i64 : sélection exacte et tunnels
-- [Case u64 : sélection exacte et tunnels](structure.case.u64.exact.md) — Case u64 : sélection exacte et tunnels
-- [Case string : sélection exacte et tunnels](structure.case.string.exact.md) — Case string : sélection exacte et tunnels
-- [Case string : branche alternative](structure.case.string.default.md) — Case string : branche alternative
-- [Case enum : sélection exacte et tunnels](structure.case.enum.exact.md) — Case enum : sélection exacte et tunnels
-- [In Place : modifier une donnée par la paire entrée/sortie](structure.ipe.generic_modify.md) — In Place : modifier une donnée par la paire entrée/sortie
-- [In Place : indexer et remplacer un élément du tableau](structure.ipe.array_index_replace.md) — In Place : indexer et remplacer un élément du tableau
-- [Event : traiter un Timeout immédiat](structure.event.timeout_zero.md) — Event : traiter un Timeout immédiat
-- [Diagram Disable : la branche visible n'est pas la branche active](structure.diagram_disable.hidden_enabled.md) — Diagram Disable : la branche visible n'est pas la branche active
-- [Conditional Disable : symbole sauvegardé et branches conservées](structure.conditional_disable.saved_symbol.md) — Conditional Disable : symbole sauvegardé et branches conservées
-- [Timed Loop : configuration des nœuds de temporisation](structure.timed_loop.saved_schedule.md) — Timed Loop : configuration des nœuds de temporisation
-- [Flat Sequence : traverser trois frames et une frame vide](structure.sequence.native.flat_passages.md) — Flat Sequence : traverser trois frames et une frame vide
-- [Flat Sequence : publier une frame terminée avant une attente](structure.sequence.native.flat_wait_abort.md) — Flat Sequence : publier une frame terminée avant une attente
-- [Stacked Sequence : conserver et exécuter toutes les frames](structure.sequence.native.stacked_passages.md) — Stacked Sequence : conserver et exécuter toutes les frames
-- [Stacked Sequence : ne pas publier avant la dernière frame](structure.sequence.native.stacked_wait_abort.md) — Stacked Sequence : ne pas publier avant la dernière frame
-- [Flat Sequence : une sortie précoce alimente une entrée tardive](structure.sequence.native.flat_late_input.md) — Flat Sequence : une sortie précoce alimente une entrée tardive
-- [Stacked Sequence : diagnostiquer une dépendance circulaire](structure.sequence.native.stacked_late_cycle.md) — Stacked Sequence : diagnostiquer une dépendance circulaire
+- [Pass a value through three frames](structure.sequence.three_frames.md) — The value 7 crosses the empty frame. The final increment produces 8.
+- [Accumulate four increments](structure.for.initialized_shift_register.md) — Each iteration adds one to the value in the shift register.
+- [Keep the initial value with zero iterations](structure.for.zero_iterations.md) — Set the loop count to zero and inspect the initialized register at the exit.
+- [Stop a While Loop on true](structure.while.stop_true_one_iteration.md) — The stop condition is tested after the first iteration.
+- [Continue a While Loop on true](structure.while.continue_false_one_iteration.md) — The loop terminates when the continuation condition becomes false.
+- [Stop after the third increment](structure.while.three_iterations.md) — Follow the accumulated value into the loop condition.
+- [Limit a For Loop with an indexed input](structure.for.indexed_input_limits_count.md) — Compare the requested count with the number of available array elements.
+- [Collect three loop results](structure.for.indexed_output.md) — The indexed exit adds one element to the output array per iteration.
+- [Select a Boolean case](structure.case.bool.true.md) — Follow the matching Boolean branch from its input tunnel to the shared exit.
+- [Select the other Boolean case](structure.case.bool.false.md) — Trace the alternative branch and compare its output with the selected input.
+- [Match a signed 64-bit case](structure.case.i64.exact.md) — Check that the signed selector chooses the exact integer branch.
+- [Match an unsigned 64-bit case](structure.case.u64.exact.md) — Read the selector as an unsigned integer and follow its matching tunnel.
+- [Match a string case](structure.case.string.exact.md) — Compare the input string with the selected branch label.
+- [Select the alternate string case](structure.case.string.default.md) — Follow the alternative string branch to the common output.
+- [Select a case by enum value](structure.case.enum.exact.md) — Match the enum item to the branch that supplies the exit tunnel.
+- [Update a value in place](structure.ipe.generic_modify.md) — Follow the paired input and output terminals around the update.
+- [Replace an array element in place](structure.ipe.array_index_replace.md) — Find the selected index and compare it with the same position in the result.
+- [Handle an immediate timeout](structure.event.timeout_zero.md) — With a timeout of zero, the event structure can finish without a user action.
+- [Edit only — Inspect the enabled diagram](structure.diagram_disable.hidden_enabled.md) — Compare 99 in the visible diagram with 7 in the enabled diagram.
+- [Edit only — Preserve a conditional symbol](structure.conditional_disable.saved_symbol.md) — Save and reopen the example. Compare the stored symbol and both branches.
+- [Edit only — Inspect a Timed Loop schedule](structure.timed_loop.saved_schedule.md) — Check that the timing terminals retain their configuration after reopening.
+- [Carry data across an empty frame](structure.sequence.native.flat_passages.md) — Trace the sequence tunnels through the frame that performs no operation.
+- [Stop test — Publish before the final wait](structure.sequence.native.flat_wait_abort.md) — The flat sequence publishes 7 before the final wait. Stop cancels the wait.
+- [Run a stacked sequence](structure.sequence.native.stacked_passages.md) — Inspect each frame in order and follow the values passed to the last frame.
+- [Stop test — Wait for the last stacked frame](structure.sequence.native.stacked_wait_abort.md) — Press Stop during the wait. The unfinished sequence must withhold its output.
+- [Feed a later frame from an early output](structure.sequence.native.flat_late_input.md) — Frame 0 sends 7 to the external +1. Frame 2 receives 8 and adds 1.
+- [Diagnostic — Detect a cycle in a stacked sequence](structure.sequence.native.stacked_late_cycle.md) — A stacked sequence holds all outputs until its last frame finishes.
 - [Select](structures.select.worked.md) — With true = 4294967295, select = true, false = -13, Run displays result = 4294967295.
-- [Édition uniquement — Examiner la pile des appels](structures.call_chain.worked.md) — Compter les documents présents dans la pile lorsque le programme est lancé.
-- [Examiner la remise à zéro du chronomètre](structures.elapsed_time.worked.md) — Réinitialiser le chronomètre avec une cible de dix secondes. Le seuil ne doit pas être atteint à l’initialisation.
-- [Mémoriser la dernière mesure](structures.feedback_node.worked.md) — Au premier passage, distinguer la valeur initiale 3 et la nouvelle mesure 12.
-- [Édition uniquement — Lire le compteur de millisecondes](structures.tick_count.worked.md) — Le compteur U32 dépend de la session. Suivre sa valeur jusqu’à l’indicateur.
-- [Édition uniquement — Câbler une attente de 10 ms](structures.wait.worked.md) — Le délai est fourni en millisecondes au terminal de temporisation.
-- [Édition uniquement — Attendre le prochain multiple de 10 ms](structures.wait_until_next.worked.md) — Le délai est fourni en millisecondes au terminal de temporisation.
+- [Edit only — Inspect the call stack](structures.call_chain.worked.md) — Locate the output that counts the documents in the call stack.
+- [Reset an elapsed time check](structures.elapsed_time.worked.md) — Reset the timer with a ten-second target. The target should still be pending.
+- [Remember the previous measurement](structures.feedback_node.worked.md) — Compare the initial value 3 with the new sample 12 on the first iteration.
+- [Edit only — Read the millisecond counter](structures.tick_count.worked.md) — Follow the session-dependent unsigned count to the indicator.
+- [Edit only — Wire a ten-millisecond delay](structures.wait.worked.md) — Inspect the delay input and its millisecond unit.
+- [Edit only — Wait for a ten-millisecond boundary](structures.wait_until_next.worked.md) — Compare the period input with a fixed delay of the same length.
 
 ## Synchronization
 
-- [Semaphore : capacité, acquisition, restitution et fermeture](sync.semaphore.capacity_and_cleanup.md) — Semaphore : capacité, acquisition, restitution et fermeture
-- [Semaphore : timeout zéro sur une capacité épuisée](sync.semaphore.poll_saturated.md) — Semaphore : timeout zéro sur une capacité épuisée
-- [Semaphore : acquérir et nettoyer malgré une erreur](sync.semaphore.upstream_cleanup.md) — Semaphore : acquérir et nettoyer malgré une erreur
-- [semaphore : référence nulle correctement typée](sync.semaphore.typed_null.md) — semaphore : référence nulle correctement typée
-- [Rendezvous : seuil par défaut et variation nulle](sync.rendezvous.defaults.md) — Rendezvous : seuil par défaut et variation nulle
-- [Rendezvous : diminuer le seuil de 1](sync.rendezvous.resize_negative.md) — Rendezvous : diminuer le seuil de 1
-- [Rendezvous : augmenter le seuil de 2](sync.rendezvous.resize_positive.md) — Rendezvous : augmenter le seuil de 2
-- [Rendezvous : erreur standard et exception de destruction](sync.rendezvous.upstream_error.md) — Rendezvous : erreur standard et exception de destruction
-- [rendezvous : référence nulle correctement typée](sync.rendezvous.typed_null.md) — rendezvous : référence nulle correctement typée
-- [Rendezvous : trois préparations indépendantes](sync.rendezvous.three_participants.md) — Rendezvous : trois préparations indépendantes
-- [Rendezvous : trois participants, deux générations](sync.rendezvous.two_generations.md) — Rendezvous : trois participants, deux générations
-- [Occurrence : un signal réveille trois attentes](sync.occurrence.broadcast.md) — Occurrence : un signal réveille trois attentes
-- [Occurrence : deux nœuds Generate distincts](sync.occurrence.distinct_nodes.md) — Occurrence : deux nœuds Generate distincts
-- [Occurrence : timeout zéro sans signal](sync.occurrence.poll_no_signal.md) — Occurrence : timeout zéro sans signal
-- [Occurrence : arrêter une attente infinie](sync.occurrence.infinite_stop.md) — Occurrence : arrêter une attente infinie
-- [occurrence : référence nulle correctement typée](sync.occurrence.typed_null.md) — occurrence : référence nulle correctement typée
-- [Queue : enfiler, défiler et nettoyer](sync.queue.publish_receive.md) — Queue : enfiler, défiler et nettoyer
-- [Notifier : lire le dernier signal et nettoyer](sync.notifier.publish_receive.md) — Notifier : lire le dernier signal et nettoyer
-- [Queue : capacité, Preview, perte contrôlée et Flush](sync.queue.bounded_preview_lossy_flush.md) — Queue : capacité, Preview, perte contrôlée et Flush
-- [Notifier : Status, Cancel et Release ont des rôles différents](sync.notifier.cancel_status_release.md) — Notifier : Status, Cancel et Release ont des rôles différents
-- [Notifier : ignorer un signal précédent sans l'effacer](sync.notifier.ignore_previous.md) — Notifier : ignorer un signal précédent sans l'effacer
-- [Notifier : Multiple retourne les notifications disponibles](sync.notifier.multiple_available.md) — Notifier : Multiple retourne les notifications disponibles
-- [Notifier : Multiple History conserve les identités de source](sync.notifier.multiple_history_available.md) — Notifier : Multiple History conserve les identités de source
-- [Notifier History : revenir à A sans relire son ancien signal](sync.notifier.history_a_b_a.md) — Notifier History : revenir à A sans relire son ancien signal
-- [First Call? : le premier passage, pas chaque itération](sync.first_call.iterations.md) — First Call? : le premier passage, pas chaque itération
-- [Édition uniquement — Vérifier une référence de rendez-vous](synchronization.rendezvous.not_a_rendezvous.worked.md) — Créer un rendez-vous pour deux participants. Suivre la référence jusqu’au prédicat.
-- [Édition uniquement — Vérifier une référence de sémaphore](synchronization.semaphore.not_a_semaphore.worked.md) — Obtenir un sémaphore de capacité deux. Suivre la référence jusqu’au prédicat.
+- [Semaphore capacity and release](sync.semaphore.capacity_and_cleanup.md) — Acquire one of two permits. Check the remaining count before and after release.
+- [Poll a full semaphore](sync.semaphore.poll_saturated.md) — The first call takes the only permit. The second call must time out immediately.
+- [Release a semaphore after an error](sync.semaphore.upstream_cleanup.md) — Track error 77 through acquisition, release and reference cleanup.
+- [Invalid semaphore reference](sync.semaphore.typed_null.md) — Check the invalid handle without creating a live semaphore.
+- [Default rendezvous threshold](sync.rendezvous.defaults.md) — One participant times out. A change of zero leaves the threshold at two.
+- [Lower the rendezvous threshold](sync.rendezvous.resize_negative.md) — Subtract one from the initial count of three.
+- [Raise the rendezvous threshold](sync.rendezvous.resize_positive.md) — Add two to the initial count of three. The input specifies a change in size.
+- [Destroy a rendezvous after an error](sync.rendezvous.upstream_error.md) — Error 77 prevents waiting and resizing. Destroy still releases the resource.
+- [Invalid rendezvous reference](sync.rendezvous.typed_null.md) — Check the type of the empty handle before attempting a wait.
+- [Prepare three independent participants](sync.rendezvous.three_participants.md) — Each branch increments its initial value until it reaches −1.
+- [Three participants and two rounds](sync.rendezvous.two_generations.md) — All three branches must finish both rounds before the rendezvous closes.
+- [Wake three waiters with one occurrence](sync.occurrence.broadcast.md) — Each wait can observe the same signal even if it arrives early.
+- [Keep two occurrences independent](sync.occurrence.distinct_nodes.md) — Signal A and poll B. Only the wait on B should time out.
+- [Poll an occurrence without a signal](sync.occurrence.poll_no_signal.md) — A timeout of zero tests the unsignaled occurrence immediately.
+- [Stop test — Stop an indefinite wait](sync.occurrence.infinite_stop.md) — Start the wait without a signal. Press Stop to cancel it and release the waiter.
+- [Invalid occurrence reference](sync.occurrence.typed_null.md) — Check the empty reference without creating an occurrence.
+- [Send a value through a queue](sync.queue.publish_receive.md) — Enqueue 42, dequeue the oldest item and release the queue.
+- [Read the last notification](sync.notifier.publish_receive.md) — Send 42 before polling. Allow the wait to return the previous notification.
+- [Preview and flush a bounded queue](sync.queue.bounded_preview_lossy_flush.md) — Preview 10 without consuming it. Check which item a lossy enqueue displaces.
+- [Inspect, cancel and release a notifier](sync.notifier.cancel_status_release.md) — Read 42 without consuming it. Cancel the notification before polling again.
+- [Ignore a previous notification](sync.notifier.ignore_previous.md) — Poll for a new signal and verify that the previous value is still available.
+- [Wait for multiple notifications](sync.notifier.multiple_available.md) — A and B send 10 and 20. The list includes A twice. Check the returned sources.
+- [Keep source identities in notification history](sync.notifier.multiple_history_available.md) — Compare the returned references with the input order A, B, A.
+- [Avoid replaying an old notification](sync.notifier.history_a_b_a.md) — Visit A, B and A again. The last wait must skip the signal already observed.
+- [Detect the first call in a loop](sync.first_call.iterations.md) — Compare the first iteration with the later iterations of the same call site.
+- [Edit only — Check a rendezvous reference](synchronization.rendezvous.not_a_rendezvous.worked.md) — Follow the reference for a two-participant rendezvous to the validity check.
+- [Edit only — Check a semaphore reference](synchronization.semaphore.not_a_semaphore.worked.md) — Trace the handle of a semaphore with two permits to the validity check.
 
 ## Timestamp
 
-- [Timestamp : constante et indicateur conservés dans le document](timestamp.editor_managed.saved_value.md) — Timestamp : constante et indicateur conservés dans le document
+- [Edit only — Keep a timestamp across a save](timestamp.editor_managed.saved_value.md) — Check the stored timestamp and its indicator after reopening the document.
 - [Format Date/Time String](timestamp.format_date_time.worked.md) — Format a fixed time of 90,061 seconds from the FROG Timestamp epoch (January 1, 1904). UTC formatting gives 1904-01-02 01:01:01 on every computer without reading the clock.
 - [To Timestamp](timestamp.to_timestamp.worked.md) — Convert one and a half seconds after the FROG timestamp epoch. Inspect the integer second and exact half-second fraction.
-- [Date/Time To Timestamp](timestamp.from_date_time.worked.md) — Construire le 1er janvier 1904, une demi-seconde après minuit UTC. Le calendrier déduit le jour de semaine et le jour de l’année.
-- [Timestamp To Date/Time](timestamp.to_date_time.worked.md) — Décomposer en UTC le 31 décembre 2001 à minuit et une demi-seconde. La date est un lundi, le 365e jour de l’année.
-- [Édition uniquement — Lire l’horloge de la session](timestamp.get_current_time.worked.md) — Afficher l’horodatage retourné par le système. La valeur exacte dépend de l’instant de lecture.
-- [Édition uniquement — Formater une date et son heure](timestamp.get_date_time_string.worked.md) — Convertir un instant fixe en deux textes selon les réglages régionaux du poste.
+- [Convert a UTC date to a timestamp](timestamp.from_date_time.worked.md) — Use 1 January 1904 at 00:00:00.500 UTC to check fractional seconds.
+- [Convert a timestamp to UTC](timestamp.to_date_time.worked.md) — Find the date and fractional second for 31 December 2001 at 00:00:00.500 UTC.
+- [Edit only — Read the session clock](timestamp.get_current_time.worked.md) — Find the timestamp output. The value depends on when the clock is read.
+- [Edit only — Format a date and time](timestamp.get_date_time_string.worked.md) — Inspect both strings and the locale settings used to format the fixed instant.
 
 ## Variant
 
-- [Variant retains an exact I64](variant.exact-i64-roundtrip.md) — Boxing owns an immutable typed value. Variant To Data extracts one envelope only when its type specimen matches exactly; it must not route I64 through F64.
+- [Variant retains an exact I64](variant.exact-i64-roundtrip.md) — Boxing owns an immutable typed value. Variant To Data extracts one envelope only when its type specimen matches exactly. It must not route I64 through F64.
 - [Variant preserves an Array shape](variant.rank2-roundtrip.md) — Boxing and unboxing retain the complete rank-two I64 Array shape and row-major values, including an integer above 2^53. The type specimen contributes its schema, not its value.
-- [Variant preserves a named Cluster](variant.cluster-roundtrip.md) — The typed Variant retains the Cluster field identities and values. The same Cluster is used only as a schema witness for unboxing; it is not substituted for the payload.
-- [Variant type mismatch is a normal error](variant.type-mismatch.error.md) — A boxed String cannot be extracted as I32. The result is the I32 intrinsic default and an error status; no numeric parsing or reinterpretation is attempted. Native and historical Simulation currently have distinct error codes, so this example compares the shared status and data behavior.
+- [Variant preserves a named Cluster](variant.cluster-roundtrip.md) — The typed Variant retains the Cluster field identities and values. The same Cluster is used only as a schema witness for unboxing. It is not substituted for the payload.
+- [Variant type mismatch is a normal error](variant.type-mismatch.error.md) — A boxed String cannot be extracted as I32. The result is the I32 intrinsic default and an error status. No numeric parsing or reinterpretation is attempted. Native and historical Simulation currently have distinct error codes, so this example compares the shared status and data behavior.
 - [Get Type Information](variant.data_type_analysis.get_type_info.worked.md) — Inspect a double value of 12.5. The type name is f64 and the value has no type definition.
 - [Get Array Information](variant.data_type_analysis.get_array_info.worked.md) — Inspect a two-row matrix. Read the array rank, independently of the values it contains.
 - [Is Or Contains G Type](variant.data_type_analysis.is_or_contains_g_type.worked.md) — Determine whether an ordinary DBL value contains a G type. Read the Boolean result and the error output.
@@ -1218,14 +1220,14 @@ The index declares intended results and required backends. Its presence does not
 - [Is Error Cluster — examine the type of a Variant](variant.is-error-cluster.typed-inputs.md) — Box I32 17 and a Cluster with status, code and source fields. Is Error Cluster reports false for the number and true for the error record.
 - [Write, read and remove a named attribute](variant.attribute-lifecycle.md) — Attach a DBL gain of 2.5 to a Variant containing 12. Read gain, remove it, then look it up again with a default of -1. The second lookup reports that the name is missing.
 - [Recover a typed value from flattened Variant bytes](variant.binary-roundtrip.md) — Box the I32 value 42. Carry its type descriptor alongside the bytes through the decoder. An I32 specimen of zero selects the output type and the recovered value is 42.
-- [Édition uniquement — Mesure typée en face avant](variant.terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme.
-- [Édition uniquement — Examiner le type d’un Variant vide](variant.constant.worked.md) — Relier le Variant à l’inspection de type et suivre le nom déclaré.
-- [Retirer la liaison de type d’une mesure](variant.data_type_analysis.disconnect_g_types.worked.md) — Examiner la donnée typée et son diagnostic.
-- [Chercher les types contenus dans une mesure](variant.data_type_analysis.find_contained_data_types.worked.md) — Examiner la donnée typée et son diagnostic.
-- [Examiner les champs du cluster de mesures](variant.data_type_analysis.get_cluster_info.worked.md) — Examiner la donnée typée et son diagnostic.
-- [Présenter un DBL à l’inspection de virgule fixe](variant.data_type_analysis.get_fixed_point_info.worked.md) — Examiner la donnée typée et son diagnostic.
-- [Présenter un DBL à l’inspection de référence matérielle](variant.data_type_analysis.get_hardware_reference_info.worked.md) — Examiner la donnée typée et son diagnostic.
-- [Distinguer un DBL d’une référence](variant.data_type_analysis.get_refnum_info.worked.md) — Examiner la donnée typée et son diagnostic.
-- [Reconnaître une référence matérielle personnalisée incompatible](variant.data_type_analysis.get_user_defined_hardware_reference_info.worked.md) — Examiner la donnée typée et son diagnostic.
-- [Reconnaître une référence personnalisée incompatible](variant.data_type_analysis.get_user_defined_refnum_info.worked.md) — Examiner la donnée typée et son diagnostic.
-- [Examiner le type des échantillons d’une acquisition](variant.data_type_analysis.get_waveform_info.worked.md) — Examiner la donnée typée et son diagnostic.
+- [Edit only — Inspect a typed measurement](variant.terminal.worked.md) — Follow the control to its terminal and inspect the stored data type.
+- [Edit only — Inspect an empty Variant](variant.constant.worked.md) — Trace the Variant to the type name output.
+- [Remove a measurement type definition](variant.data_type_analysis.disconnect_g_types.worked.md) — Compare the type before and after removing the definition.
+- [Find nested measurement types](variant.data_type_analysis.find_contained_data_types.worked.md) — Follow the measurement into the type list and inspect the diagnostic.
+- [Inspect measurement cluster fields](variant.data_type_analysis.get_cluster_info.worked.md) — Compare the field names with the stored cluster definition.
+- [Inspect a double as fixed-point data](variant.data_type_analysis.get_fixed_point_info.worked.md) — Check the diagnostic when the input is a double.
+- [Inspect a double as a hardware reference](variant.data_type_analysis.get_hardware_reference_info.worked.md) — Compare the given numeric type with the required hardware reference.
+- [Distinguish a double from a reference](variant.data_type_analysis.get_refnum_info.worked.md) — Follow the input type to the reference inspection diagnostic.
+- [Detect an incompatible hardware reference](variant.data_type_analysis.get_user_defined_hardware_reference_info.worked.md) — Compare the supplied type with the custom hardware reference type.
+- [Detect an incompatible custom reference](variant.data_type_analysis.get_user_defined_refnum_info.worked.md) — Check the returned diagnostic for a mismatched reference type.
+- [Inspect waveform sample types](variant.data_type_analysis.get_waveform_info.worked.md) — Follow the waveform into the type inspector and read its sample type.

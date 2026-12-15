@@ -7,7 +7,8 @@ Extract rows 1 through 2 and columns 0 through 1. Both upper bounds are inclusiv
 
 ## What this example demonstrates
 
-Extract rows 1 through 2 and columns 0 through 1. Both upper bounds are inclusive.
+Run the example with the saved inputs.
+Check result = {"elements":\[4,5,7,8\],"shape":\[2,2\]}
 
 ## Open the actual document
 

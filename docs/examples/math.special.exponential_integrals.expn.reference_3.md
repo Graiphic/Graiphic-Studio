@@ -7,9 +7,8 @@ Evaluates E_n(q)=integral(1,infinity,exp(-q*t)/t^n,dt), q=abs(x), with required 
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 1; n (i32) = 0.
-Résultats attendus : result (f64) = 0.36787944117144233.
+Run the example with the saved inputs.
+Check output-result = 0.36787944117144233
 
 ## Open the actual document
 

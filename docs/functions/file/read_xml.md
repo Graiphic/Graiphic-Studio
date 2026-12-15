@@ -82,7 +82,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Lire le XML d’un relevé](../../examples/file.read_xml.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. Choisir un fichier LVData contenant un relevé DBL. (`interactive`, `studio-draft`).
+- [Read an XML measurement](../../examples/file.read_xml.worked.md) — Choose a disposable LVData XML file containing a double. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

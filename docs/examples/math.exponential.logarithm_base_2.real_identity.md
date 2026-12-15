@@ -7,9 +7,8 @@ Computes the logarithm of x to base two.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 8.
-Résultats attendus : result (f64) = 3.
+Run the example with the saved inputs.
+Check output-result = 3
 
 ## Open the actual document
 

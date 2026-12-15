@@ -7,7 +7,7 @@ With array = \[-3, 1, -1, 5\], Run displays element = -3.
 
 ## What this example demonstrates
 
-With array = \[-3, 1, -1, 5\], Run displays element = -3.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

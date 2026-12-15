@@ -101,7 +101,7 @@ Exact owned native service; target admission and end-to-end qualification remain
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Borner un problème d’optimisation entre 0 et 4](../../../examples/math.optimization.constrained.worked.md) — Examiner les bornes et le point de départ. Relier une référence de fonction compatible pour fournir l’objectif. (`persistence`, `studio-draft`).
+- [Edit only — Bound an optimization problem from 0 to 4](../../../examples/math.optimization.constrained.worked.md) — Check the initial point and both bounds at the objective function input. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

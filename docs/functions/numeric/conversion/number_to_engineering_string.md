@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Number To Engineering String](../../../examples/numeric.conversion.number_to_engineering_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 1000 to '1.000000E+3'. (`execution`, `studio-draft`).
+- [Number To Engineering String — Numeric](../../../examples/numeric.conversion.number_to_engineering_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 1000 to '1.000000E+3'. (`execution`, `studio-draft`).
 
 ## Identity and references
 

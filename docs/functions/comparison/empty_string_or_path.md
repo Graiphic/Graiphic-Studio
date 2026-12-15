@@ -98,7 +98,7 @@ The existing compiled NumericAggregate service provides the bounded Comparison p
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Empty String/Path?](../../examples/comparison.empty_string_or_path.worked.md) — With x = "notes", Run displays result = false. (`execution`, `studio-draft`).
+- [Empty String/Path? — Comparison](../../examples/comparison.empty_string_or_path.worked.md) — With x = "notes", Run displays result = false. (`execution`, `studio-draft`).
 
 ## Identity and references
 

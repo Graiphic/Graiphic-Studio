@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Sinc — radian identity](../../../examples/math.trigonometric.sinc.radian_identity.md) — sin(x)/x; sinc(±0)=1. (`execution`, `studio-draft`).
+- [Sinc — radian identity](../../../examples/math.trigonometric.sinc.radian_identity.md) — Evaluate sin(x)/x. Sinc(±0)=1 using radians for angles. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -105,7 +105,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Tester le signe de l’infini négatif](../../../examples/numeric.other_constants.negative_infinity.worked.md) — Comparer la constante DBL à zéro et lire le booléen. (`execution`, `studio-draft`).
+- [Check the sign of negative infinity](../../../examples/numeric.other_constants.negative_infinity.worked.md) — Compare the negative infinite value with zero. (`execution`, `studio-draft`).
 
 ## Identity and references
 

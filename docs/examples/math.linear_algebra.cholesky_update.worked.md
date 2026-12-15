@@ -7,7 +7,7 @@ With r = 2 x 2 array, x = \[0, 0\], Run displays result = 2 x 2 array.
 
 ## What this example demonstrates
 
-With r = 2 x 2 array, x = \[0, 0\], Run displays result = 2 x 2 array.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

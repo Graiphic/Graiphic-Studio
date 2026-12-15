@@ -112,9 +112,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Absolute Value — signed i32](../../examples/numeric.absolute_value.signed_i32.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Absolute Value — signed i64](../../examples/numeric.absolute_value.signed_i64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
-- [Absolute Value — signed f64](../../examples/numeric.absolute_value.signed_f64.md) — Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure. (`execution`, `studio-draft`).
+- [Absolute Value — signed i32](../../examples/numeric.absolute_value.signed_i32.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
+- [Absolute Value — signed i64](../../examples/numeric.absolute_value.signed_i64.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
+- [Absolute Value — signed f64](../../examples/numeric.absolute_value.signed_f64.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
 
 ## Identity and references
 

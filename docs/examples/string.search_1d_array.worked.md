@@ -7,7 +7,7 @@ With value = \["dog", "CAT2", "cat99"\], regular_expression = "cat\[0-9\]+", ign
 
 ## What this example demonstrates
 
-With value = \["dog", "CAT2", "cat99"\], regular_expression = "cat\[0-9\]+", ignore_case = false, start_index = 0, Run displays result = "cat99", index_of_element = 2.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

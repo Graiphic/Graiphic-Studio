@@ -104,7 +104,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Examiner les champs du cluster de mesures](../../../examples/variant.data_type_analysis.get_cluster_info.worked.md) — Examiner la donnée typée et son diagnostic. (`execution`, `studio-draft`).
+- [Inspect measurement cluster fields](../../../examples/variant.data_type_analysis.get_cluster_info.worked.md) — Compare the field names with the stored cluster definition. (`execution`, `studio-draft`).
 
 ## Identity and references
 

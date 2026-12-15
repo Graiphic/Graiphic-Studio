@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Floating String To Number](../../../examples/numeric.conversion.floating_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '12.5' to 12.5. (`execution`, `studio-draft`).
+- [Floating String To Number — Numeric](../../../examples/numeric.conversion.floating_string_to_number.worked.md) — Use the unary conversion in the Numeric palette. Convert '12.5' to 12.5. (`execution`, `studio-draft`).
 
 ## Identity and references
 

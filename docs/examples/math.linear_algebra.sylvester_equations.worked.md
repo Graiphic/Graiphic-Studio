@@ -7,7 +7,8 @@ Solve A X + X B = C for two diagonal matrices A and B. Each result equals one di
 
 ## What this example demonstrates
 
-Solve A X + X B = C for two diagonal matrices A and B. Each result equals one divided by the sum of its row and column eigenvalues.
+Run the example with the saved inputs.
+Check result = {"elements":\[0.25,0.2,0.2,0.16666666666666666\],"shape":\[2,2\]}
 
 ## Open the actual document
 

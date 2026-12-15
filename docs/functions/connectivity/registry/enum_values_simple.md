@@ -29,7 +29,7 @@ A default is shown only for an input with an explicitly documented value. Previe
 | DWORD data `dword_data` | `array<u32,rank=1>` | Recommended; NI flag unverified | — | One-dimensional U32 array containing the DWORD datum for each registry value. |
 | refnum out `refnum_out` | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | — | The open registry key refnum forwarded by this operation. |
 | values `values` | `array<string,rank=1>` | Recommended; NI flag unverified | — | Names of the registry values enumerated from the referenced key. |
-| simple data types `simple_data_types` | `unknown` | Recommended; NI flag unverified | — | Simplified Windows registry type associated with each enumerated value. |
+| simple data types `simple_data_types` | `array<enum<"labview.enum.32f3f9705f6921189a265594",u16>>` | Recommended; NI flag unverified | — | Simplified Windows registry type associated with each enumerated value. |
 | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | — | Error information from this node using the shared status, code and source cluster. |
 | String/Binary data `string_binary_data` | `array<string,rank=1>` | Recommended; NI flag unverified | — | One-dimensional string array containing the string or binary datum for each registry value. |
 
@@ -73,7 +73,7 @@ Authoring only; no new function runtime is implemented.
 | OUTPUT | `dword_data` | `array<u32,rank=1>` | `exact` | `single` | — |
 | OUTPUT | `refnum_out` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
 | OUTPUT | `values` | `array<string,rank=1>` | `exact` | `single` | — |
-| OUTPUT | `simple_data_types` | `unknown` | `exact` | `single` | — |
+| OUTPUT | `simple_data_types` | `array<enum<"labview.enum.32f3f9705f6921189a265594",u16>>` | `exact` | `single` | — |
 | OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 | OUTPUT | `string_binary_data` | `array<string,rank=1>` | `exact` | `single` | — |
 
@@ -83,7 +83,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Énumérer les valeurs](../../../examples/connectivity.registry.enum_values_simple.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
+- [Edit only — List registry values](../../../examples/connectivity.registry.enum_values_simple.editable.md) — Locate the names associated with the selected key. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

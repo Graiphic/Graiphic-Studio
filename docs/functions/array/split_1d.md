@@ -111,9 +111,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Split 1D Array — middle](../../examples/array.split.middle.md) — The second array starts at the split index. Indices outside the array clamp to its ends; elements are preserved. (`execution`, `studio-draft`).
-- [Split 1D Array — negative](../../examples/array.split.negative.md) — The second array starts at the split index. Indices outside the array clamp to its ends; elements are preserved. (`execution`, `studio-draft`).
-- [Split 1D Array — past-end](../../examples/array.split.past-end.md) — The second array starts at the split index. Indices outside the array clamp to its ends; elements are preserved. (`execution`, `studio-draft`).
+- [Split 1D Array — middle](../../examples/array.split.middle.md) — The second array starts at the split index. Indices outside the array clamp to its ends. Elements are preserved. (`execution`, `studio-draft`).
+- [Split 1D Array — negative](../../examples/array.split.negative.md) — The second array starts at the split index. Indices outside the array clamp to its ends. Elements are preserved. (`execution`, `studio-draft`).
+- [Split 1D Array — past-end](../../examples/array.split.past-end.md) — The second array starts at the split index. Indices outside the array clamp to its ends. Elements are preserved. (`execution`, `studio-draft`).
 
 ## Identity and references
 

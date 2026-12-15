@@ -72,7 +72,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Supprimer une valeur de test](../../../examples/connectivity.registry.delete_value.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
+- [Edit only — Delete a sample registry value](../../../examples/connectivity.registry.delete_value.editable.md) — Locate the sample name within the open key and follow the error path. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

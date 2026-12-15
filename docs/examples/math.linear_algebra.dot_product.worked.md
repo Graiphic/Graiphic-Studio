@@ -7,7 +7,7 @@ With x = \[2, 3\], y = \[4, 5\], Run displays result = 23.
 
 ## What this example demonstrates
 
-With x = \[2, 3\], y = \[4, 5\], Run displays result = 23.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

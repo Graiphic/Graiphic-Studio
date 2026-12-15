@@ -7,7 +7,8 @@ Factor a positive diagonal matrix without pivoting. For this diagonal input the 
 
 ## What this example demonstrates
 
-Factor a positive diagonal matrix without pivoting. For this diagonal input the native QR factors are Q = I and R = A.
+Run the example with the saved inputs.
+Check q = {"elements":\[1,0,0,1\],"shape":\[2,2\]}
 
 ## Open the actual document
 

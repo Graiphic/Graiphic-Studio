@@ -7,7 +7,7 @@ With x = \[1, 4, 16\], type = 1, Run displays mean = 4, error = 0.
 
 ## What this example demonstrates
 
-With x = \[1, 4, 16\], type = 1, Run displays mean = 4, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

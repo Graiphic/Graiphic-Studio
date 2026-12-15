@@ -7,7 +7,7 @@ With x = \[0, 2\], y = \[0, 4\], z = 2 x 2 array, method = 1, ntimes = 1, Run di
 
 ## What this example demonstrates
 
-With x = \[0, 2\], y = \[0, 4\], z = 2 x 2 array, method = 1, ntimes = 1, Run displays zi = 3 x 3 array, xi_used = 3 x 3 array, yi_used = 3 x 3 array, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -107,9 +107,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Read an unnormalized binary String](../../examples/numeric.conversion.string_to_byte_array.binary-intermediate.md) — The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs. (`execution`, `studio-draft`).
+- [Read an unnormalized binary String](../../examples/numeric.conversion.string_to_byte_array.binary-intermediate.md) — Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length. (`execution`, `studio-draft`).
 - [string.reverse — bytes](../../examples/string.reverse.ascii.md) — The operation transforms ASCII bytes and leaves non-ASCII bytes unchanged for case conversion. Rotate moves exactly the first byte to the end. (`execution`, `studio-draft`).
-- [Reverse bytes without repairing UTF-8](../../examples/string.reverse.binary-intermediate.md) — Reverse moves bytes, not Unicode characters. Reversing the UTF-8 encoding of é creates bytes 169, 195. The next real function reads this binary intermediate as U8; no invalid UTF-8 string is saved as a literal. (`execution`, `studio-draft`).
+- [Reverse bytes without repairing UTF-8](../../examples/string.reverse.binary-intermediate.md) — Reverse moves bytes, not Unicode characters. Reversing the UTF-8 encoding of é creates bytes 169, 195. The next real function reads this binary intermediate as U8. No invalid UTF-8 string is saved as a literal. (`execution`, `studio-draft`).
 
 ## Identity and references
 

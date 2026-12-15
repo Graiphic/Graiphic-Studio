@@ -7,7 +7,7 @@ With array = \[-3, 1, -1, 5\], value = -1, start_index = 0, Run displays index =
 
 ## What this example demonstrates
 
-With array = \[-3, 1, -1, 5\], value = -1, start_index = 0, Run displays index = 2.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

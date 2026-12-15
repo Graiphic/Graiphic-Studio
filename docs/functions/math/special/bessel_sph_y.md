@@ -113,9 +113,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Bessel y — reference 1](../../../examples/math.special.bessel_sph_y.reference_1.md) — Spherical Bessel function of the second kind, signed integer order n; y_0(r)=-cos(r)/r. (`execution`, `studio-draft`).
-- [Bessel y — reference 2](../../../examples/math.special.bessel_sph_y.reference_2.md) — Spherical Bessel function of the second kind, signed integer order n; y_0(r)=-cos(r)/r. (`execution`, `studio-draft`).
-- [Bessel y — reference 3](../../../examples/math.special.bessel_sph_y.reference_3.md) — Spherical Bessel function of the second kind, signed integer order n; y_0(r)=-cos(r)/r. (`execution`, `studio-draft`).
+- [Bessel y — reference 1](../../../examples/math.special.bessel_sph_y.reference_1.md) — Spherical Bessel function of the second kind, signed integer order n. Y_0(r)=-cos(r)/r. (`execution`, `studio-draft`).
+- [Bessel y — reference 2](../../../examples/math.special.bessel_sph_y.reference_2.md) — Spherical Bessel function of the second kind, signed integer order n. Y_0(r)=-cos(r)/r. (`execution`, `studio-draft`).
+- [Bessel y — reference 3](../../../examples/math.special.bessel_sph_y.reference_3.md) — Spherical Bessel function of the second kind, signed integer order n. Y_0(r)=-cos(r)/r. (`execution`, `studio-draft`).
 
 ## Identity and references
 

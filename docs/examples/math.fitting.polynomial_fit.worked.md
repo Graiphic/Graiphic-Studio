@@ -7,7 +7,7 @@ With x = \[0, 1, 2, ...\] (6 elements), y = \[1, 6, 17, ...\] (6 elements), poly
 
 ## What this example demonstrates
 
-With x = \[0, 1, 2, ...\] (6 elements), y = \[1, 6, 17, ...\] (6 elements), polynomial_order = 2, Run displays coefficients = \[1, 2, 3\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

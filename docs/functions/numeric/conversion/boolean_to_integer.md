@@ -111,7 +111,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Boolean To Integer](../../../examples/numeric.conversion.boolean_to_integer.worked.md) — With value = false, Run displays result = 0. (`execution`, `studio-draft`).
+- [Boolean To Integer — Numeric](../../../examples/numeric.conversion.boolean_to_integer.worked.md) — With value = false, Run displays result = 0. (`execution`, `studio-draft`).
 
 ## Identity and references
 

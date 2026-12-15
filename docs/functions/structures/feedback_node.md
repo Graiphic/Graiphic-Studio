@@ -115,7 +115,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Mémoriser la dernière mesure](../../examples/structures.feedback_node.worked.md) — Au premier passage, distinguer la valeur initiale 3 et la nouvelle mesure 12. (`execution`, `studio-draft`).
+- [Remember the previous measurement](../../examples/structures.feedback_node.worked.md) — Compare the initial value 3 with the new sample 12 on the first iteration. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -7,7 +7,7 @@ With hi = 1, lo = 2, Run displays result = 65538.
 
 ## What this example demonstrates
 
-With hi = 1, lo = 2, Run displays result = 65538.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

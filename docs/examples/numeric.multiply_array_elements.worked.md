@@ -7,7 +7,7 @@ With value = \[2, 2, 6\], Run displays result = 24.
 
 ## What this example demonstrates
 
-With value = \[2, 2, 6\], Run displays result = 24.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

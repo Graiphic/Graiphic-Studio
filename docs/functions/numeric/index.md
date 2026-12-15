@@ -2,7 +2,7 @@
 
 [All functions](../index.md)
 
-107 operations or editor elements; 5 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+120 operations or editor elements; 5 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
 
 ## Operations and editor elements
 
@@ -18,8 +18,12 @@
 | [Avogadro Constant](other_constants/avogadro.md) | Places the Avogadro constant on the diagram. |
 | [Boolean Array To Number](conversion/boolean_array_to_number.md) | Packs Boolean array values into a numeric bit pattern. |
 | [Boolean To Integer](conversion/boolean_to_integer.md) | Converts false and true to their integer representations. |
+| [Byte Array Checksum](data_manipulation/byte_array_checksum.md) | Computes the selected SHA digest of a one-dimensional U8 array and returns its lowercase hexadecimal digits. |
 | [Byte Array To String](conversion/byte_array_to_string.md) | Builds a string from an array of bytes. |
+| [Clear Fixed-Point Overflow Status](fixed_point/clear_overflow.md) | Clears the overflow status of the fixed-point value and reports the previous status. |
+| [Coerce To Type](conversion/coerce_to_type.md) | Converts the numeric value to the representation of the wired type model. |
 | [Color Box Constant](color_box_constant.md) | Places a U32 color constant on the diagram. Click the color to select its value. |
+| [Color to RGB](color_to_rgb.md) | Resolves the input color and returns its red, green and blue components. |
 | [Complex Conjugate](complex/conjugate.md) | Returns the complex conjugate of the input value. |
 | [Complex To Polar](complex/complex_to_polar.md) | Extracts the magnitude and phase of a complex value. |
 | [Complex To Re/Im](complex/complex_to_real_imaginary.md) | Extracts the real and imaginary components of a complex value. |
@@ -33,6 +37,7 @@
 | [e](other_constants/e.md) | Places Euler's number on the diagram. |
 | [Elementary Charge](other_constants/elementary_charge.md) | Places the elementary electric charge constant on the diagram. |
 | [Enum Constant](enum_constant.md) | Places an enumerated constant on the diagram. |
+| [Fixed-Point to Integer Cast](fixed_point/cast_to_i8.md) | Returns the signed integer code of a fixed-point value as I8. |
 | [Flatten To Byte Array](data_manipulation/flatten_to_byte_array.md) | Flattens a numeric value into its byte-array representation. |
 | [Floating String To Number](conversion/floating_string_to_number.md) | Parses a floating-point string into a numeric value. |
 | [Format Into String](conversion/format_into_string.md) | Formats one or more values into a string. |
@@ -40,9 +45,11 @@
 | [Hex String To Number](conversion/hex_string_to_number.md) | Parses a hexadecimal string into a numeric value. |
 | [Ideal Gas Constant](other_constants/ideal_gas.md) | Places the molar ideal gas constant on the diagram. |
 | [In Range](in_range.md) | Tests whether a value lies inside configured lower and upper limits. |
+| [Include Fixed-Point Overflow Status](fixed_point/include_overflow.md) | Attaches the supplied overflow status to the fixed-point value. |
 | [Increment](increment.md) | Adds one to the input value. |
 | [INT Constant](int_constant.md) | Places a signed 32-bit integer (I32) constant on the diagram. |
 | [INT Terminal](int_terminal.md) | Creates a signed 32-bit integer (I32) control on the Front Panel and its linked diagram terminal. |
+| [Integer to Fixed-Point Cast](fixed_point/cast_from_i8.md) | Interprets a signed I8 code using the scaling of the fixed-point model. |
 | [Join Numbers](data_manipulation/join_numbers.md) | Joins lower and upper numeric parts into one value. |
 | [Ln 10](other_constants/ln_ten.md) | Places the natural logarithm of ten on the diagram. |
 | [Ln 2](other_constants/ln_two.md) | Places the natural logarithm of two on the diagram. |
@@ -81,6 +88,7 @@
 | [Re/Im To Polar](complex/real_imaginary_to_polar.md) | Converts real and imaginary components to magnitude and phase. |
 | [Reciprocal](reciprocal.md) | Returns one divided by the input value. |
 | [Reinterpret Number](data_manipulation/reinterpret_number.md) | Reinterprets the stored bits using another numeric representation. |
+| [Remove Fixed-Point Overflow Status](fixed_point/remove_overflow.md) | Returns the fixed-point value without an overflow status and reports the previous status. |
 | [Ring Constant](ring_constant.md) | Places a typed Ring constant on the diagram. |
 | [Ring Terminal](ring_terminal.md) | Represents a U8 Ring control or indicator in the dataflow. |
 | [Rotate](data_manipulation/rotate.md) | Rotates the bits by the requested amount. |
@@ -100,10 +108,15 @@
 | [Subtract](subtract.md) | Subtracts the second numeric input from the first. |
 | [Swap Bytes](data_manipulation/swap_bytes.md) | Reverses the byte order within each word of the value. |
 | [Swap Words](data_manipulation/swap_words.md) | Reverses the word order within the numeric value. |
+| [Tensor Add](add/onnx-multidirectional.md) | Add two matching int8..int64, uint8..uint64, float32 or float64 tensors using multidirectional broadcasting on trailing axes. |
+| [Tensor Multiply](mul/onnx-multidirectional.md) | Multiply two matching int8..int64, uint8..uint64, float32 or float64 tensors using multidirectional broadcasting on trailing axes. |
+| [Tensor Subtract](sub/onnx-multidirectional.md) | Subtract two matching int8..int64, uint8..uint64, float32 or float64 tensors using multidirectional broadcasting on trailing axes. |
 | [To CDB](conversion/to_cdb.md) | Converts the input to a double-precision complex value. |
 | [To CFX](conversion/to_cfx.md) | Converts the input to a complex fixed-point value. |
 | [To CSG](conversion/to_csg.md) | Converts the input to a single-precision complex value. |
 | [To DBL](conversion/to_dbl.md) | Converts the input to a 64-bit floating-point value. |
+| [To Extended Precision Float](conversion/to_ext.md) | Converts a scalar double to an 80-bit extended real without rounding. |
+| [To Fixed-Point](fixed_point/from_number.md) | Converts an F64 value to the model's fixed-point format, with half-even rounding and saturation. |
 | [To FXP](conversion/to_fxp.md) | Converts the input to a fixed-point value. |
 | [To I16](conversion/to_i16.md) | Converts the input to a 16-bit signed integer. |
 | [To I32](conversion/to_i32.md) | Converts the input to a 32-bit signed integer. |

@@ -7,7 +7,8 @@ Construct the real companion matrix for roots 2 and 3. Its characteristic polyno
 
 ## What this example demonstrates
 
-Construct the real companion matrix for roots 2 and 3. Its characteristic polynomial is t squared minus 5t plus 6. The last row is \[-6,5\].
+Run the example with the saved inputs.
+Check result = {"elements":\[0,1,-6,5\],"shape":\[2,2\]}
 
 ## Open the actual document
 

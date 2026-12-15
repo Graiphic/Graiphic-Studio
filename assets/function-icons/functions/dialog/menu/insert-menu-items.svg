@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <title>Insert Menu Items</title>
+  <rect x="1" y="1" width="38" height="38" rx="4.5" fill="#465261" stroke="#AAB6C4" stroke-width="1.4"/>
+  <g fill="none" stroke="#F2F6FB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 10h15m-15 5h15m-15 12h15"/><path d="M9 21h11m7 0h8m-4-4v8" stroke="#8BD8A7"/><circle cx="7.5" cy="21" r="1" fill="#8BD8A7" stroke="none"/></g>
+</svg>

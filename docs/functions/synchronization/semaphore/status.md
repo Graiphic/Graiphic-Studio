@@ -110,8 +110,8 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Semaphore : capacité, acquisition, restitution et fermeture](../../../examples/sync.semaphore.capacity_and_cleanup.md) — Semaphore : capacité, acquisition, restitution et fermeture (`execution`, `studio-draft`).
-- [Semaphore : acquérir et nettoyer malgré une erreur](../../../examples/sync.semaphore.upstream_cleanup.md) — Semaphore : acquérir et nettoyer malgré une erreur (`execution`, `studio-draft`).
+- [Semaphore capacity and release](../../../examples/sync.semaphore.capacity_and_cleanup.md) — Acquire one of two permits. Check the remaining count before and after release. (`execution`, `studio-draft`).
+- [Release a semaphore after an error](../../../examples/sync.semaphore.upstream_cleanup.md) — Track error 77 through acquisition, release and reference cleanup. (`execution`, `studio-draft`).
 
 ## Identity and references
 

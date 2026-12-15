@@ -108,7 +108,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
 - [String bytes retain UTF-8 and NUL](../../../examples/array.bytes.utf8-nul.md) — This is a byte conversion, not Unicode character indexing. é, NUL and A produce bytes 195, 169, 0, 65. (`execution`, `studio-draft`).
-- [Reverse bytes without repairing UTF-8](../../../examples/string.reverse.binary-intermediate.md) — Reverse moves bytes, not Unicode characters. Reversing the UTF-8 encoding of é creates bytes 169, 195. The next real function reads this binary intermediate as U8; no invalid UTF-8 string is saved as a literal. (`execution`, `studio-draft`).
+- [Reverse bytes without repairing UTF-8](../../../examples/string.reverse.binary-intermediate.md) — Reverse moves bytes, not Unicode characters. Reversing the UTF-8 encoding of é creates bytes 169, 195. The next real function reads this binary intermediate as U8. No invalid UTF-8 string is saved as a literal. (`execution`, `studio-draft`).
 
 ## Identity and references
 

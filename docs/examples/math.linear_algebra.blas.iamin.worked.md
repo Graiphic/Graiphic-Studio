@@ -7,7 +7,8 @@ Find the position of the smallest magnitude in \[5, -2, 8\] at unit stride.
 
 ## What this example demonstrates
 
-Find the position of the smallest magnitude in \[5, -2, 8\] at unit stride.
+Run the example with the saved inputs.
+Check result = 1
 
 ## Open the actual document
 

@@ -7,7 +7,7 @@ With x = \[0, 2, 4\], y = \[1, 5, 9\], method = 1, ntimes = 1, Run displays yi =
 
 ## What this example demonstrates
 
-With x = \[0, 2, 4\], y = \[1, 5, 9\], method = 1, ntimes = 1, Run displays yi = \[1, 3, 5, 7, 9\], xi_used = \[0, 1, 2, 3, 4\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

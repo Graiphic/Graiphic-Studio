@@ -7,7 +7,8 @@ When search String is unwired, the offset alone splits the value. No search toke
 
 ## What this example demonstrates
 
-When search String is unwired, the offset alone splits the value. No search token or Enter-like validation is fabricated.
+Run the example with the saved inputs.
+Check before = "abc", rest = "def", offset = 3
 
 ## Open the actual document
 

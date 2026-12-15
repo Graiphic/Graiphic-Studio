@@ -95,7 +95,7 @@ Generic authoring metadata does not imply universal target support. The selected
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Évaluer une fonction de Hankel sphérique](../../../examples/math.special.hankel_sph.worked.md) — À l’argument 2 et à l’ordre zéro, lire sur l’indicateur complexe les composantes réelle et imaginaire. (`execution`, `studio-draft`).
+- [Evaluate a spherical Hankel function](../../../examples/math.special.hankel_sph.worked.md) — Compare the components of the order-zero result at argument 2. (`execution`, `studio-draft`).
 
 ## Identity and references
 

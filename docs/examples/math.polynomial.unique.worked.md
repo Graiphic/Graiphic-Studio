@@ -7,7 +7,7 @@ With numbers = \[1, 1, 2, 3, 3\], Run displays result = \[1, 2, 3\], multiplicit
 
 ## What this example demonstrates
 
-With numbers = \[1, 1, 2, 3, 3\], Run displays result = \[1, 2, 3\], multiplicity = \[2, 1, 2\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,8 @@ Initialize the accumulator to 10 and add the product of 2 and 3. The indicator r
 
 ## What this example demonstrates
 
-Initialize the accumulator to 10 and add the product of 2 and 3. The indicator reads 16.
+Run the example with the saved inputs.
+Check result = 16
 
 ## Open the actual document
 

@@ -7,7 +7,7 @@ With re = 3, im = 4, Run displays z = {"real": 3, "imaginary": 4}.
 
 ## What this example demonstrates
 
-With re = 3, im = 4, Run displays z = {"real": 3, "imaginary": 4}.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

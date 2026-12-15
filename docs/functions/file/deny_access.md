@@ -57,12 +57,18 @@ Port order: `file_ref` → `mode` → `error_in`.
 
 **Public FROG / target Runtime:** not declared available by this authoring contract.
 
-A real Studio host File provider executes Highlight activations; this is separate from target compilation/runtime availability.
+Scope: `requires_explicit_target_capability`.
+
+Implementation: `frog.studio.file.deny_access.windows.v1`.
+
+Required provider: `frog.studio.file.windows@1`.
+
+Updates Windows sharing policy on the instance-owned file and preserves its cursor.
 
 **Authoring/target contract limits:**
 
-- No public FROG lowering or target Runtime provider is declared.
-- LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
+- The native provider is Windows-only.
+- The provider requires an instance-owned file reference.
 
 <details>
 <summary>Connector type defaults and persistence aliases</summary>
@@ -81,7 +87,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Fixer le partage d’un fichier ouvert](../../examples/file.deny_access.worked.md) — Choisir une copie de travail. Ouvrir en lecture seule, suivre la référence jusqu’à la fermeture et examiner le diagnostic. (`interactive`, `studio-draft`).
+- [Set sharing for an open file](../../examples/file.deny_access.worked.md) — Trace the read-only handle through the sharing operation and close it. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

@@ -60,11 +60,17 @@ Port order: `path` → `error_in`.
 
 **Public FROG / target Runtime:** not declared available by this authoring contract.
 
-A real Studio host File provider executes Highlight activations; this is separate from target compilation/runtime availability.
+Scope: `requires_explicit_target_capability`.
+
+Implementation: `frog.studio.file.volume_info.windows.v1`.
+
+Required provider: `frog.studio.file.windows@1`.
+
+Queries the containing Windows volume, total and free bytes, and logical sector size.
 
 **Authoring/target contract limits:**
 
-- No public FROG lowering or target Runtime provider is declared.
+- The native provider is Windows-only.
 - LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
 
 <details>
@@ -87,7 +93,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Examiner la capacité du volume d’un relevé](../../examples/file.volume_info.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. (`interactive`, `studio-draft`).
+- [Check volume capacity](../../examples/file.volume_info.worked.md) — Compare free bytes with total capacity on the volume holding the sample file. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

@@ -25,7 +25,7 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
 | file (path or open refnum) `file` | `T:path_or_file` | Optional | Not specified | — |
-| count `count` | `i32` | Optional | `-1` | — |
+| count `count` | `i32` | Optional | Not specified | — |
 | prompt `prompt` | `string` | Optional | `Open existing file` | — |
 | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
 
@@ -96,9 +96,9 @@ Bounded native Windows File service on complete immutable SDK carriers and per-R
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Read Text : refuser un chemin relatif sans base explicite](../../examples/file.read.relative_path_rejected.md) — Read Text : refuser un chemin relatif sans base explicite (`execution`, `studio-draft`).
-- [Read Text : conserver l'erreur amont sans accès disque](../../examples/file.read.upstream_error.md) — Read Text : conserver l'erreur amont sans accès disque (`execution`, `studio-draft`).
-- [Réduire un fichier réservé de quatre à deux octets](../../examples/file.reserve.write.truncate.md) — En Simulation, saisir un nom de fichier de base dans un dossier accessible en écriture. Réserver un nouveau fichier, y écrire FROG, vider le tampon, puis ramener sa taille à deux octets. Le texte relu est FR. Seul le fichier réservé par le montage est supprimé. (`interactive`, `studio-draft`).
+- [Reject a relative path without a base](../../examples/file.read.relative_path_rejected.md) — Read Text reports a path error before reading any file. (`execution`, `studio-draft`).
+- [Skip a read after an upstream error](../../examples/file.read.upstream_error.md) — Error 77 propagates through Read Text without opening a file. (`execution`, `studio-draft`).
+- [Truncate a new file to two bytes](../../examples/file.reserve.write.truncate.md) — Write FROG to a new file, flush the buffer and truncate it to FR. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

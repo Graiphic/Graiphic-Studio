@@ -7,7 +7,7 @@ With p = \[0, 2, 0, 0\], Run displays result = \[0, 2\], removed = 2, error = 0.
 
 ## What this example demonstrates
 
-With p = \[0, 2, 0, 0\], Run displays result = \[0, 2\], removed = 2, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

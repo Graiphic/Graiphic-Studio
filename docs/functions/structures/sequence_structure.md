@@ -100,13 +100,13 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Flat Sequence : entrée et passages entre trois frames](../../examples/structure.sequence.three_frames.md) — Flat Sequence : entrée et passages entre trois frames (`execution`, `studio-draft`).
-- [Flat Sequence : traverser trois frames et une frame vide](../../examples/structure.sequence.native.flat_passages.md) — Flat Sequence : traverser trois frames et une frame vide (`execution`, `studio-draft`).
-- [Flat Sequence : publier une frame terminée avant une attente](../../examples/structure.sequence.native.flat_wait_abort.md) — Flat Sequence : publier une frame terminée avant une attente (`expected-abort`, `studio-draft`).
-- [Stacked Sequence : conserver et exécuter toutes les frames](../../examples/structure.sequence.native.stacked_passages.md) — Stacked Sequence : conserver et exécuter toutes les frames (`execution`, `studio-draft`).
-- [Stacked Sequence : ne pas publier avant la dernière frame](../../examples/structure.sequence.native.stacked_wait_abort.md) — Stacked Sequence : ne pas publier avant la dernière frame (`expected-abort`, `studio-draft`).
-- [Flat Sequence : une sortie précoce alimente une entrée tardive](../../examples/structure.sequence.native.flat_late_input.md) — Flat Sequence : une sortie précoce alimente une entrée tardive (`execution`, `studio-draft`).
-- [Stacked Sequence : diagnostiquer une dépendance circulaire](../../examples/structure.sequence.native.stacked_late_cycle.md) — Stacked Sequence : diagnostiquer une dépendance circulaire (`expected-diagnostic`, `studio-draft`).
+- [Pass a value through three frames](../../examples/structure.sequence.three_frames.md) — The value 7 crosses the empty frame. The final increment produces 8. (`execution`, `studio-draft`).
+- [Carry data across an empty frame](../../examples/structure.sequence.native.flat_passages.md) — Trace the sequence tunnels through the frame that performs no operation. (`execution`, `studio-draft`).
+- [Stop test — Publish before the final wait](../../examples/structure.sequence.native.flat_wait_abort.md) — The flat sequence publishes 7 before the final wait. Stop cancels the wait. (`expected-abort`, `studio-draft`).
+- [Run a stacked sequence](../../examples/structure.sequence.native.stacked_passages.md) — Inspect each frame in order and follow the values passed to the last frame. (`execution`, `studio-draft`).
+- [Stop test — Wait for the last stacked frame](../../examples/structure.sequence.native.stacked_wait_abort.md) — Press Stop during the wait. The unfinished sequence must withhold its output. (`expected-abort`, `studio-draft`).
+- [Feed a later frame from an early output](../../examples/structure.sequence.native.flat_late_input.md) — Frame 0 sends 7 to the external +1. Frame 2 receives 8 and adds 1. (`execution`, `studio-draft`).
+- [Diagnostic — Detect a cycle in a stacked sequence](../../examples/structure.sequence.native.stacked_late_cycle.md) — A stacked sequence holds all outputs until its last frame finishes. (`expected-diagnostic`, `studio-draft`).
 
 ## Identity and references
 

@@ -107,7 +107,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Boolean Array To Number](../../../examples/array.conversion.boolean_array_to_number.worked.md) — Read the least-significant bit first. The array \[true, false, true\] represents 5. (`execution`, `studio-draft`).
+- [Boolean Array To Number — Array](../../../examples/array.conversion.boolean_array_to_number.worked.md) — Read the least-significant bit first. The array \[true, false, true\] represents 5. (`execution`, `studio-draft`).
 
 ## Identity and references
 

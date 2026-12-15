@@ -7,9 +7,8 @@ Modified Bessel function of the second kind, signed integer order n.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 1.0; n (i32) = 0.
-Résultats attendus : value (f64) = 0.42102443824070834.
+Run the example with the saved inputs.
+Check output-value = 0.42102443824070834
 
 ## Open the actual document
 

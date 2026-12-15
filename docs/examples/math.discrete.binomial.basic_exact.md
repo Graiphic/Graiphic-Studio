@@ -7,9 +7,8 @@ Counts unordered selections of k distinct elements among n.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : n (u32) = 5; k (u32) = 2.
-Résultats attendus : coefficient (f64) = 10; error (i32) = 0.
+Run the example with the saved inputs.
+Check output-coefficient = 10, output-error = 0
 
 ## Open the actual document
 

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38">
+  <title>Start Stream</title>
+  <rect x="1" y="1" width="36" height="36" rx="3" fill="#34495b" stroke="#718aa0" stroke-width="2"/>
+  <g fill="none" stroke="#f4f7fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m15 10 14 9-14 9Z" fill="#75ce8b"/>
+  </g>
+</svg>

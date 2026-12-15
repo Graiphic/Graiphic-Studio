@@ -7,7 +7,8 @@ Apply both conjugate outer products to a zero matrix. With identical vectors 1+i
 
 ## What this example demonstrates
 
-Apply both conjugate outer products to a zero matrix. With identical vectors 1+i, their sum is 4.
+Run the example with the saved inputs.
+Check result = {"elements":\[{"imaginary":0,"real":4}\],"shape":\[1,1\]}
 
 ## Open the actual document
 

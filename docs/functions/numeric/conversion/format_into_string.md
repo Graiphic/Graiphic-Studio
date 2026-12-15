@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Format Into String](../../../examples/numeric.conversion.format_into_string.worked.md) — Formater le DBL 12,5 avec la conversion unaire de la palette numérique. Vérifier le point décimal et les six chiffres après le point dans la chaîne 12.500000. (`execution`, `studio-draft`).
+- [Format a double as text](../../../examples/numeric.conversion.format_into_string.worked.md) — Format the double 12.5 and compare the resulting string with the format. (`execution`, `studio-draft`).
 
 ## Identity and references
 

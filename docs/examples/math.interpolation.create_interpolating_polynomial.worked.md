@@ -7,7 +7,8 @@ Build a one-piece polynomial representation on \[0,2\] with coefficients \[2,3\]
 
 ## What this example demonstrates
 
-Build a one-piece polynomial representation on \[0,2\] with coefficients \[2,3\]. Read back the breakpoints and the full coefficient matrix.
+Run the example with the saved inputs.
+Compare the result with the values in Readme.md.
 
 ## Open the actual document
 

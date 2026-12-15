@@ -69,7 +69,7 @@ Authoring support does not establish runtime execution on the active target.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Timestamp : constante et indicateur conservés dans le document](../../examples/timestamp.editor_managed.saved_value.md) — Timestamp : constante et indicateur conservés dans le document (`persistence`, `studio-draft`).
+- [Edit only — Keep a timestamp across a save](../../examples/timestamp.editor_managed.saved_value.md) — Check the stored timestamp and its indicator after reopening the document. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

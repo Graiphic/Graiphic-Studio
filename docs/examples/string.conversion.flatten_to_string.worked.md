@@ -7,7 +7,7 @@ With anything = true, error_in = {"status": false, "code": 0, "source": ""}, Run
 
 ## What this example demonstrates
 
-With anything = true, error_in = {"status": false, "code": 0, "source": ""}, Run displays flattened_string = "\u0001", error_out = {"status": false, "code": 0, "source": ""}.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

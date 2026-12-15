@@ -105,7 +105,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Number To Octal String](../../../examples/string.conversion.number_to_octal_string.worked.md) — With value = 15, Run displays result = "17". (`execution`, `studio-draft`).
+- [Number To Octal String — String](../../../examples/string.conversion.number_to_octal_string.worked.md) — With value = 15, Run displays result = "17". (`execution`, `studio-draft`).
 
 ## Identity and references
 

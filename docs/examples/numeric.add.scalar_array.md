@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
+After conversion to the result type, add the inputs in their wired order.
 
 ## What this example demonstrates
 
-Une valeur scalaire s'applique à chaque élément du tableau. Les trois valeurs attendues sont 11,12,13 et la forme reste \[3\]. Ceci ne constitue pas du broadcasting entre axes.
-Entrées : a (i32) = 10; b (array&lt;i32&gt;) = \[1, 2, 3\].
-Résultats attendus : result (array&lt;i32&gt;) = \[11, 12, 13\].
+Run the example with the simulation runner.
+Check output-result = \[11, 12, 13\]
 
 ## Open the actual document
 

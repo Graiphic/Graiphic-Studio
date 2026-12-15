@@ -103,9 +103,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Array To Cluster pads missing elements](../../../examples/array.to-cluster.padding.md) — The configured Cluster has three fields. Two array elements fill its first fields and the missing final field receives its intrinsic I32 default; excess array elements would be ignored. (`execution`, `studio-draft`).
-- [Array To Cluster ignores excess elements](../../../examples/array.to-cluster.excess.md) — The configured three fields receive the first three I32 elements in index order. The fourth input element is ignored; no default provider is needed. (`execution`, `studio-draft`).
-- [Array To Cluster pads missing elements — alternate palette entry](../../../examples/cluster.array-to-cluster.alias.md) — The configured Cluster has three fields. Two array elements fill its first fields and the missing final field receives its intrinsic I32 default; excess array elements would be ignored. (`execution`, `studio-draft`).
+- [Array To Cluster pads missing elements](../../../examples/array.to-cluster.padding.md) — The configured Cluster has three fields. Two array elements fill its first fields and the missing final field receives its intrinsic I32 default. Excess array elements would be ignored. (`execution`, `studio-draft`).
+- [Array To Cluster ignores excess elements](../../../examples/array.to-cluster.excess.md) — The configured three fields receive the first three I32 elements in index order. The fourth input element is ignored. No default provider is needed. (`execution`, `studio-draft`).
+- [Array To Cluster pads missing elements — alternate palette entry](../../../examples/cluster.array-to-cluster.alias.md) — The configured Cluster has three fields. Two array elements fill its first fields and the missing final field receives its intrinsic I32 default. Excess array elements would be ignored. (`execution`, `studio-draft`).
 
 ## Identity and references
 

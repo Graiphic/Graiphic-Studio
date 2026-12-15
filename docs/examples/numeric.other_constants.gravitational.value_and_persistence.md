@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Emits the fixed f64 value currently catalogued by Studio.
+Read the constant as a double and check its stored precision.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : aucune; constante typée.
-Résultats attendus : value (f64) = 6.6743e-11.
+Run the example with the saved inputs.
+Check output-value = 6.6743e-11
 
 ## Open the actual document
 

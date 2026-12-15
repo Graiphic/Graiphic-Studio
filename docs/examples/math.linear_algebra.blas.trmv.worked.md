@@ -7,7 +7,7 @@ With a = 2 x 2 array, x = \[2, 3\], Run displays result = \[4, 9\].
 
 ## What this example demonstrates
 
-With a = 2 x 2 array, x = \[2, 3\], Run displays result = \[4, 9\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

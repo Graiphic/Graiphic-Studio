@@ -95,7 +95,7 @@ Local Studio context-path@1 service; the actual native backend and explicit host
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Temporary Directory follows the current system](../../examples/path.temporary_directory.context.md) — The existing native Path service obtains the current system temporary directory. The expected path is computed at execution time, so this example remains portable between users and machines. (`execution`, `studio-draft`).
+- [Temporary Directory follows the current system](../../examples/path.temporary_directory.context.md) — Compare the returned path with the current system temporary directory. (`execution`, `studio-draft`).
 
 ## Identity and references
 

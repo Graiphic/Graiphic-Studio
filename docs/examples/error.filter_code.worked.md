@@ -7,7 +7,7 @@ With codes = \[41, 43\], error_in = {"status": true, "code": 41, "source": "&lt;
 
 ## What this example demonstrates
 
-With codes = \[41, 43\], error_in = {"status": true, "code": 41, "source": "&lt;3&gt;{\"desc\":\"sensor unplugged\",\"loc\":\"read-sensor\"}"}, Run displays codes_cleared = \[41\], error_cleared = true, error_out = {"status": false, "code": 0, "source": ""}.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

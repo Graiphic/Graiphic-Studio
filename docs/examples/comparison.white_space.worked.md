@@ -7,7 +7,7 @@ With x = "0", Run displays result = false.
 
 ## What this example demonstrates
 
-With x = "0", Run displays result = false.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

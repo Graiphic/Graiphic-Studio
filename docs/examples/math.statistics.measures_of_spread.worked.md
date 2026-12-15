@@ -7,7 +7,7 @@ With x = \[1, 2, 3, 4\], type = 1, Run displays spread = 3, error = 0.
 
 ## What this example demonstrates
 
-With x = \[1, 2, 3, 4\], type = 1, Run displays spread = 3, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

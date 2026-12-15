@@ -104,7 +104,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Notifier : Status, Cancel et Release ont des rôles différents](../../../examples/sync.notifier.cancel_status_release.md) — Notifier : Status, Cancel et Release ont des rôles différents (`execution`, `studio-draft`).
+- [Inspect, cancel and release a notifier](../../../examples/sync.notifier.cancel_status_release.md) — Read 42 without consuming it. Cancel the notification before polling again. (`execution`, `studio-draft`).
 
 ## Identity and references
 

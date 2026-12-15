@@ -7,9 +7,8 @@ Complete Beta B(x,y), symmetric in strictly positive real shapes x and y.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 2.0; y (f64) = 1.0.
-Résultats attendus : value (f64) = 0.5.
+Run the example with the saved inputs.
+Check output-value = 0.5
 
 ## Open the actual document
 

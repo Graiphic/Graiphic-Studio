@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Inverse Cosine — radian identity](../../../examples/math.trigonometric.acos.radian_identity.md) — acos(x). (`execution`, `studio-draft`).
+- [Inverse Cosine — radian identity](../../../examples/math.trigonometric.acos.radian_identity.md) — Evaluate acos(x) using radians for angles. (`execution`, `studio-draft`).
 
 ## Identity and references
 

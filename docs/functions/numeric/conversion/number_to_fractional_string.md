@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Number To Fractional String](../../../examples/numeric.conversion.number_to_fractional_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 12.5 to '12.500000'. (`execution`, `studio-draft`).
+- [Number To Fractional String — Numeric](../../../examples/numeric.conversion.number_to_fractional_string.worked.md) — Use the unary conversion in the Numeric palette. Convert 12.5 to '12.500000'. (`execution`, `studio-draft`).
 
 ## Identity and references
 

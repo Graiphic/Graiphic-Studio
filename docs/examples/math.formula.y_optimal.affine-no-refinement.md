@@ -7,7 +7,8 @@ The explicit FROG refinement rule needs no extra point on 2*x+1. Initial paramet
 
 ## What this example demonstrates
 
-The explicit FROG refinement rule needs no extra point on 2*x+1. Initial parameter points \[0,1,2\] remain ordered. This example does not claim the same adaptive grid as NI.
+Run the example with the saved inputs.
+Check output-x_values = \[0,1,2\], output-y_values = \[1,3,5\], output-error = 0
 
 ## Open the actual document
 

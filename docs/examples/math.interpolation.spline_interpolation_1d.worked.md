@@ -7,7 +7,8 @@ Sample the straight line y = 2x at 0.5 and 1.5. The interpolated ordinates are 1
 
 ## What this example demonstrates
 
-Sample the straight line y = 2x at 0.5 and 1.5. The interpolated ordinates are 1 and 3.
+Run the example with the saved inputs.
+Check yi = \[1,3\]
 
 ## Open the actual document
 

@@ -7,9 +7,8 @@ Evaluates the complementary error function erfc(q)=2/sqrt(pi)*integral(q,infinit
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = -2.0.
-Résultats attendus : result (f64) = 0.004677734981047266.
+Run the example with the saved inputs.
+Check output-result = 0.004677734981047266
 
 ## Open the actual document
 

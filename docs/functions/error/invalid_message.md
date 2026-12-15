@@ -5,11 +5,22 @@
 
 [Error functions](index.md) · [All functions](../index.md)
 
-Builds the qualified imported LabVIEW invalid-message error with code 1 and its complete caller chain.
+Returns error code 1 with the unrecognized message and the call chain.
+
+<details>
+<summary>Résumé français de l’aide Studio</summary>
+
+**Message invalide**
+
+Renvoie le code d’erreur 1 avec le message inconnu et la chaîne d’appels.
+
+</details>
 
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
+
+Builds the qualified imported LabVIEW invalid-message error with code 1 and its complete caller chain.
 
 ## IN — inputs
 

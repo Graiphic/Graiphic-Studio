@@ -7,7 +7,7 @@ With angle_units = 2, angle_range = 1, shortest_arc = false, start = 10, end = 3
 
 ## What this example demonstrates
 
-With angle_units = 2, angle_range = 1, shortest_arc = false, start = 10, end = 350, Run displays angle_out = 180.0, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -82,7 +82,7 @@ Authoring support is not an execution capability.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Conserver une acquisition dans un tableau](../../../examples/array.other_constants.waveform.worked.md) — Déplier la première acquisition pour lire les trois échantillons espacés de 0,25 s. (`persistence`, `studio-draft`).
+- [Edit only — Store a waveform in an array](../../../examples/array.other_constants.waveform.worked.md) — Inspect the first waveform and its three samples spaced 0.25 seconds apart. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

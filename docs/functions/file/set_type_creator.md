@@ -20,6 +20,8 @@ Modifier les codes historiques de type et de créateur. Rôle. Modifie les codes
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
+Empty Type and Creator codes perform no change. An actual request to change the codes is unsupported on Windows.
+
 ## IN — inputs
 
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
@@ -58,11 +60,17 @@ Port order: `path` → `type` → `creator` → `error_in`.
 
 **Public FROG / target Runtime:** not declared available by this authoring contract.
 
-A real Studio host File provider executes Highlight activations; this is separate from target compilation/runtime availability.
+Scope: `requires_explicit_target_capability`.
+
+Implementation: `frog.studio.file.set_type_creator.windows.v1`.
+
+Required provider: `frog.studio.file.windows@1`.
+
+Empty codes leave the file unchanged. An actual request to change codes is unsupported on Windows.
 
 **Authoring/target contract limits:**
 
-- No public FROG lowering or target Runtime provider is declared.
+- The native provider is Windows-only.
 - LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
 - Changing type/creator is not supported on the Windows host.
 
@@ -84,7 +92,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Associer un type et un créateur à une copie](../../examples/file.set_type_creator.worked.md) — Le chemin relatif releves/acquisition.tsv est fictif. Modifier ce chemin sur la face avant et suivre son fil jusqu’à la fonction. (`persistence`, `studio-draft`).
+- [Edit only — Set type and creator metadata](../../examples/file.set_type_creator.worked.md) — Inspect the sample path and the two metadata codes. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

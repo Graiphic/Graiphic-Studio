@@ -7,7 +7,8 @@ Replace the center of a three-by-three matrix with 9 at zero-based row 1 and col
 
 ## What this example demonstrates
 
-Replace the center of a three-by-three matrix with 9 at zero-based row 1 and column 1.
+Run the example with the saved inputs.
+Check result = {"elements":\[1,2,3,4,9,6,7,8,9\],"shape":\[3,3\]}
 
 ## Open the actual document
 

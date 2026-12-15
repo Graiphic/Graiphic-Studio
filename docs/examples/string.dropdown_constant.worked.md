@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Select Manual in the dropdown and Run in Simulation to read its length (6). Select Auto and Run again to read 4.
+Manual has six characters. Auto has four. The saved selection is Manual.
 
 ## What this example demonstrates
 
-Select Manual in the dropdown and Run in Simulation to read its length (6). Select Auto and Run again to read 4.
+Studio 0.0.11.150 requires recovery to preview this dropdown. The example runner verifies the saved selection in simulation.
+Check result = 6
 
 ## Open the actual document
 

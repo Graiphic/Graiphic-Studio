@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Evaluates confluent hypergeometric U, a distinct solution from Kummer M; never 1/M, 1-M or regularized M.
+Evaluates confluent hypergeometric U, a distinct solution from Kummer M. Never 1/M, 1-M or regularized M.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 0.1; a (f64) = 1; b (f64) = 1.
-Résultats attendus : value (f64) = 2.014642544708451634772419619941391333108115722066586327.
+Run the example with the saved inputs.
+Check output-value = 2.014642544708451634772419619941391333108115722066586327
 
 ## Open the actual document
 

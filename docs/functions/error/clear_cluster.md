@@ -30,6 +30,7 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
+| specific error code to clear (0: all) `specific_code` | `i32` | Optional | Not specified | — |
 | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Required (binding) | Not specified | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
@@ -38,6 +39,7 @@ A default is shown only for an input with an explicitly documented value. Previe
 
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
+| specific error cleared? `specific_cleared` | `bool` | Recommended (help); Optional (binding) | — | — |
 | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Required (binding) | — | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
@@ -52,6 +54,8 @@ The notes below retain the reviewed help's original NI and Studio scopes. An NI 
 These are source declarations, not the current measured product-execution assessment. Compare historical limitations with the separately dated native profiles above.
 
 Error = status:Boolean, code:I32, source:String. No automatic array lifting; no runtime provider in this delivery.
+
+A zero or unwired specific code clears the whole Error cluster. A matching nonzero code clears it and sets specific error cleared to true. A different code preserves the input cluster.
 
 </details>
 
@@ -68,7 +72,7 @@ Erreur = status:booléen, code:I32, source:chaîne. Pas de traitement implicite 
 - Implicit coercion: not enabled by this resolver; individual port policies remain explicit.
 - Arrays: not accepted; lifting policy: `none`.
 
-**Input count:** 1; this contract does not enable variadic inputs.
+**Input count:** 2; this contract does not enable variadic inputs.
 
 ## Execution and limits
 
@@ -99,7 +103,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 | Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
 | --- | --- | --- | --- | --- | --- |
+| INPUT | `specific_code` | `i32` | `exact` | `single` | — |
 | INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `specific_cleared` | `bool` | `exact` | `single` | — |
 | OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
@@ -108,7 +114,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Clear Error : réinitialiser les trois champs du cluster](../../examples/error.clear.complete_record.md) — Clear Error : réinitialiser les trois champs du cluster (`execution`, `studio-draft`).
+- [Clear all three error fields](../../examples/error.clear.complete_record.md) — Check the status, code and source after clearing the error cluster. (`execution`, `studio-draft`).
 
 ## Identity and references
 

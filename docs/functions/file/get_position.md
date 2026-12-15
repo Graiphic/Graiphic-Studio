@@ -57,12 +57,17 @@ Port order: `file_ref` → `error_in`.
 
 **Public FROG / target Runtime:** not declared available by this authoring contract.
 
-A real Studio host File provider executes Highlight activations; this is separate from target compilation/runtime availability.
+Scope: `requires_explicit_target_capability`.
+
+Implementation: `frog.studio.file.get_position.windows.v1`.
+
+Required provider: `frog.studio.file.windows@1`.
+
+The Windows File service operates on an existing runtime-owned file reference.
 
 **Authoring/target contract limits:**
 
-- No public FROG lowering or target Runtime provider is declared.
-- LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
+- The selected target must admit the native File operation and the exact file-reference connector types.
 
 <details>
 <summary>Connector type defaults and persistence aliases</summary>
@@ -81,7 +86,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Lire la position et la taille d’un fichier](../../examples/file.readonly.inspection.md) — En Simulation, saisir le chemin absolu d’un fichier non vide, par exemple le Readme.md de cet exemple. Ouvrir en lecture seule, avancer d’un octet et lire la position. Après fermeture, vérifier la taille et le type du fichier. (`interactive`, `studio-draft`).
+- [Read file position and size](../../examples/file.readonly.inspection.md) — Open a nonempty file read-only. Move one byte and compare position with size. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

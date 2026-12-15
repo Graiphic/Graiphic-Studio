@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Resize a one-dimensional I32 array from four values to two; the prefix \[4, 8\] remains.
+Resize a one-dimensional I32 array from four values to two. The prefix \[4, 8\] remains.
 
 ## What this example demonstrates
 
-Resize a one-dimensional I32 array from four values to two; the prefix \[4, 8\] remains.
+Run the example with the saved inputs.
+Check result = \[4,8\]
 
 ## Open the actual document
 

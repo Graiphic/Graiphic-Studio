@@ -82,7 +82,7 @@ Authoring support is not an execution capability.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Mesure typée en face avant](../../examples/variant.terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme. (`persistence`, `studio-draft`).
+- [Edit only — Inspect a typed measurement](../../examples/variant.terminal.worked.md) — Follow the control to its terminal and inspect the stored data type. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

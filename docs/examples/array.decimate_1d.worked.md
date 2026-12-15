@@ -7,7 +7,8 @@ Split \[1,2,3,4,5,6\] into two alternating streams. Read \[1,3,5\] and \[2,4,6\]
 
 ## What this example demonstrates
 
-Split \[1,2,3,4,5,6\] into two alternating streams. Read \[1,3,5\] and \[2,4,6\] at their terminals.
+Run the example with the saved inputs.
+Check first = \[1,3,5\], second = \[2,4,6\]
 
 ## Open the actual document
 

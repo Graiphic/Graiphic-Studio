@@ -104,13 +104,13 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Occurrence : un signal réveille trois attentes](../../../examples/sync.occurrence.broadcast.md) — Occurrence : un signal réveille trois attentes (`execution`, `studio-draft`).
-- [Occurrence : deux nœuds Generate distincts](../../../examples/sync.occurrence.distinct_nodes.md) — Occurrence : deux nœuds Generate distincts (`execution`, `studio-draft`).
-- [Occurrence : timeout zéro sans signal](../../../examples/sync.occurrence.poll_no_signal.md) — Occurrence : timeout zéro sans signal (`execution`, `studio-draft`).
-- [Occurrence : arrêter une attente infinie](../../../examples/sync.occurrence.infinite_stop.md) — Occurrence : arrêter une attente infinie (`expected-abort`, `studio-draft`).
-- [occurrence : référence nulle correctement typée](../../../examples/sync.occurrence.typed_null.md) — occurrence : référence nulle correctement typée (`execution`, `studio-draft`).
-- [Flat Sequence : publier une frame terminée avant une attente](../../../examples/structure.sequence.native.flat_wait_abort.md) — Flat Sequence : publier une frame terminée avant une attente (`expected-abort`, `studio-draft`).
-- [Stacked Sequence : ne pas publier avant la dernière frame](../../../examples/structure.sequence.native.stacked_wait_abort.md) — Stacked Sequence : ne pas publier avant la dernière frame (`expected-abort`, `studio-draft`).
+- [Wake three waiters with one occurrence](../../../examples/sync.occurrence.broadcast.md) — Each wait can observe the same signal even if it arrives early. (`execution`, `studio-draft`).
+- [Keep two occurrences independent](../../../examples/sync.occurrence.distinct_nodes.md) — Signal A and poll B. Only the wait on B should time out. (`execution`, `studio-draft`).
+- [Poll an occurrence without a signal](../../../examples/sync.occurrence.poll_no_signal.md) — A timeout of zero tests the unsignaled occurrence immediately. (`execution`, `studio-draft`).
+- [Stop test — Stop an indefinite wait](../../../examples/sync.occurrence.infinite_stop.md) — Start the wait without a signal. Press Stop to cancel it and release the waiter. (`expected-abort`, `studio-draft`).
+- [Invalid occurrence reference](../../../examples/sync.occurrence.typed_null.md) — Check the empty reference without creating an occurrence. (`execution`, `studio-draft`).
+- [Stop test — Publish before the final wait](../../../examples/structure.sequence.native.flat_wait_abort.md) — The flat sequence publishes 7 before the final wait. Stop cancels the wait. (`expected-abort`, `studio-draft`).
+- [Stop test — Wait for the last stacked frame](../../../examples/structure.sequence.native.stacked_wait_abort.md) — Press Stop during the wait. The unfinished sequence must withhold its output. (`expected-abort`, `studio-draft`).
 
 ## Identity and references
 

@@ -7,7 +7,7 @@ With c = \[3, 2\], m = 3 x 2 array, b = \[-4, -2, -3\], Run displays maximum = 1
 
 ## What this example demonstrates
 
-With c = \[3, 2\], m = 3 x 2 array, b = \[-4, -2, -3\], Run displays maximum = 10, solution = \[2, 2\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

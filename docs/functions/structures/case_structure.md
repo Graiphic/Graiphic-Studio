@@ -107,13 +107,13 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Case bool : sélection exacte et tunnels](../../examples/structure.case.bool.true.md) — Case bool : sélection exacte et tunnels (`execution`, `studio-draft`).
-- [Case bool : branche alternative](../../examples/structure.case.bool.false.md) — Case bool : branche alternative (`execution`, `studio-draft`).
-- [Case i64 : sélection exacte et tunnels](../../examples/structure.case.i64.exact.md) — Case i64 : sélection exacte et tunnels (`execution`, `studio-draft`).
-- [Case u64 : sélection exacte et tunnels](../../examples/structure.case.u64.exact.md) — Case u64 : sélection exacte et tunnels (`execution`, `studio-draft`).
-- [Case string : sélection exacte et tunnels](../../examples/structure.case.string.exact.md) — Case string : sélection exacte et tunnels (`execution`, `studio-draft`).
-- [Case string : branche alternative](../../examples/structure.case.string.default.md) — Case string : branche alternative (`execution`, `studio-draft`).
-- [Case enum : sélection exacte et tunnels](../../examples/structure.case.enum.exact.md) — Case enum : sélection exacte et tunnels (`execution`, `studio-draft`).
+- [Select a Boolean case](../../examples/structure.case.bool.true.md) — Follow the matching Boolean branch from its input tunnel to the shared exit. (`execution`, `studio-draft`).
+- [Select the other Boolean case](../../examples/structure.case.bool.false.md) — Trace the alternative branch and compare its output with the selected input. (`execution`, `studio-draft`).
+- [Match a signed 64-bit case](../../examples/structure.case.i64.exact.md) — Check that the signed selector chooses the exact integer branch. (`execution`, `studio-draft`).
+- [Match an unsigned 64-bit case](../../examples/structure.case.u64.exact.md) — Read the selector as an unsigned integer and follow its matching tunnel. (`execution`, `studio-draft`).
+- [Match a string case](../../examples/structure.case.string.exact.md) — Compare the input string with the selected branch label. (`execution`, `studio-draft`).
+- [Select the alternate string case](../../examples/structure.case.string.default.md) — Follow the alternative string branch to the common output. (`execution`, `studio-draft`).
+- [Select a case by enum value](../../examples/structure.case.enum.exact.md) — Match the enum item to the branch that supplies the exit tunnel. (`execution`, `studio-draft`).
 
 ## Identity and references
 

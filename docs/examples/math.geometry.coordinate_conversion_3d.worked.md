@@ -7,7 +7,7 @@ With conversion_type = 0, axis1 = 2.0, axis2 = 2.0, axis3 = 3.0, Run displays ax
 
 ## What this example demonstrates
 
-With conversion_type = 0, axis1 = 2.0, axis2 = 2.0, axis3 = 3.0, Run displays axis1_out = 4.123105625617661, axis2_out = 0.7853981633974483, axis3_out = 0.7559694104239078, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,8 @@ The real authoring producer stores the versioned FROG AST of x^2+c. Binding \[c,
 
 ## What this example demonstrates
 
-The real authoring producer stores the versioned FROG AST of x^2+c. Binding \[c,x\] to \[4,5\] yields 29. This portable Record is not an NI binary instruction table.
+Run the example with the saved inputs.
+Check output-result = 29, output-error = {"status":false,"code":0,"source":""}
 
 ## Open the actual document
 

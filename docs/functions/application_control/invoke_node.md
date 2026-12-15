@@ -102,7 +102,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Invoke Node : réinitialiser la valeur par défaut](../../examples/application_control.reinitialize.md) — Invoke Node : réinitialiser la valeur par défaut (`execution`, `studio-draft`).
+- [Restore a control default](../../examples/application_control.reinitialize.md) — Invoke the reset method on B and compare its value with the saved default. (`execution`, `studio-draft`).
 
 ## Identity and references
 

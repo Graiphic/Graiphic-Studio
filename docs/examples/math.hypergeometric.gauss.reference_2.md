@@ -7,9 +7,8 @@ Evaluates ordinary Gauss hypergeometric 2F1, not a Gaussian density or regulariz
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 0.1; a (f64) = 1; b (f64) = 1; c (f64) = 2.
-Résultats attendus : value (f64) = 1.053605156578263015467231547163895356671665471164437968.
+Run the example with the saved inputs.
+Check output-value = 1.053605156578263015467231547163895356671665471164437968
 
 ## Open the actual document
 

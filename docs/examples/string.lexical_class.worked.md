@@ -7,7 +7,7 @@ With value = 97, Run displays result = 5.
 
 ## What this example demonstrates
 
-With value = 97, Run displays result = 5.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

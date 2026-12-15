@@ -7,7 +7,8 @@ Sort the three complex numbers by the default order and display their original z
 
 ## What this example demonstrates
 
-Sort the three complex numbers by the default order and display their original zero-based indices.
+Run the example with the saved inputs.
+Check indices = \[1,2,0\]
 
 ## Open the actual document
 

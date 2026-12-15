@@ -7,7 +7,8 @@ The displayed Config.Offset path resolves the stable IDs config-id / offset-id. 
 
 ## What this example demonstrates
 
-The displayed Config.Offset path resolves the stable IDs config-id / offset-id. Unrelated fields are not read or rebuilt.
+Run the example with the saved inputs.
+Check result = 9007199254740993
 
 ## Open the actual document
 

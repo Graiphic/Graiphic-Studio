@@ -7,7 +7,7 @@ With value = "aaLEVEL", regular_expression = "^LEVEL", offset = 2, Run displays 
 
 ## What this example demonstrates
 
-With value = "aaLEVEL", regular_expression = "^LEVEL", offset = 2, Run displays before_substring = "aa", match_substring = "LEVEL", after_substring = "", offset_past_match = 7.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

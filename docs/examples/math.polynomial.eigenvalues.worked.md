@@ -7,7 +7,7 @@ With coefficients = 2 x 1 x 1 array, Run displays error = -9602.
 
 ## What this example demonstrates
 
-With coefficients = 2 x 1 x 1 array, Run displays error = -9602.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

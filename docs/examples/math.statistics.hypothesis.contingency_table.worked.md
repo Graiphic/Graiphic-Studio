@@ -7,7 +7,8 @@ Compare the paired counts \[\[10,20\],\[20,10\]\]. The chi-square statistic is a
 
 ## What this example demonstrates
 
-Compare the paired counts \[\[10,20\],\[20,10\]\]. The chi-square statistic is approximately 6.667 and its upper-tail probability is about 0.00982.
+Run the example with the saved inputs.
+Check chi_square = 6.666666666666667, p_value = 0.009823274507519242
 
 ## Open the actual document
 

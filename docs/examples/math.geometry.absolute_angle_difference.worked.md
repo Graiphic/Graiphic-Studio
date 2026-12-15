@@ -7,7 +7,7 @@ With a = 0.75, b = 0.25, Run displays angle_out = 0.5, error = 0.
 
 ## What this example demonstrates
 
-With a = 0.75, b = 0.25, Run displays angle_out = 0.5, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

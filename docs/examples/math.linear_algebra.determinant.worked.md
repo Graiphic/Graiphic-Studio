@@ -7,7 +7,7 @@ With a = 2 x 2 array, Run displays result = -2.
 
 ## What this example demonstrates
 
-With a = 2 x 2 array, Run displays result = -2.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

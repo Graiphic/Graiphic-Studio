@@ -121,7 +121,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Résoudre une équation implicite avec Radau](../../../examples/math.dae.radau_iia5.worked.md) — Relier le résidu dx + x, la condition x(0) = 1 et la dérivée initiale −1. (`execution`, `studio-draft`).
+- [Solve an implicit equation with Radau](../../../examples/math.dae.radau_iia5.worked.md) — Use the residual dx + x with x(0) = 1 and an initial derivative of −1. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -7,7 +7,8 @@ Compute the confidence intervals for the exact line y=2x+1 using its known slope
 
 ## What this example demonstrates
 
-Compute the confidence intervals for the exact line y=2x+1 using its known slope and intercept. Both bounds reproduce the fitted line.
+Run the example with the saved inputs.
+Check lower_bound = \[3,5,7,9,11,13\], upper_bound = \[3,5,7,9,11,13\]
 
 ## Open the actual document
 

@@ -7,7 +7,7 @@ With x = \[0, 2, 0\], y = \[0, 0, 2\], Run displays vertices = 1 x 2 array, edge
 
 ## What this example demonstrates
 
-With x = \[0, 2, 0\], y = \[0, 0, 2\], Run displays vertices = 1 x 2 array, edges = 3 x 2 array, directions = 3 x 2 array, sites = 3 x 2 array, edge_kind = \[1, 1, 1\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

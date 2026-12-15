@@ -113,9 +113,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Bessel j — reference 1](../../../examples/math.special.bessel_sph_j.reference_1.md) — Spherical Bessel function of the first kind, signed integer order n; j_0(r)=sin(r)/r. (`execution`, `studio-draft`).
-- [Bessel j — reference 2](../../../examples/math.special.bessel_sph_j.reference_2.md) — Spherical Bessel function of the first kind, signed integer order n; j_0(r)=sin(r)/r. (`execution`, `studio-draft`).
-- [Bessel j — reference 3](../../../examples/math.special.bessel_sph_j.reference_3.md) — Spherical Bessel function of the first kind, signed integer order n; j_0(r)=sin(r)/r. (`execution`, `studio-draft`).
+- [Bessel j — reference 1](../../../examples/math.special.bessel_sph_j.reference_1.md) — Spherical Bessel function of the first kind, signed integer order n. J_0(r)=sin(r)/r. (`execution`, `studio-draft`).
+- [Bessel j — reference 2](../../../examples/math.special.bessel_sph_j.reference_2.md) — Spherical Bessel function of the first kind, signed integer order n. J_0(r)=sin(r)/r. (`execution`, `studio-draft`).
+- [Bessel j — reference 3](../../../examples/math.special.bessel_sph_j.reference_3.md) — Spherical Bessel function of the first kind, signed integer order n. J_0(r)=sin(r)/r. (`execution`, `studio-draft`).
 
 ## Identity and references
 

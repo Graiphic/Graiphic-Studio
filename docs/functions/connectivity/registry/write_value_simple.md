@@ -18,7 +18,7 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 | String/Binary data `string_binary_data` | `string` | Recommended; NI flag unverified | Not specified | String or binary registry data represented as a LabVIEW string for this instance. |
 | refnum `refnum` | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | Not specified | DLL refnum identifying the open registry key used by this operation. |
 | value `value` | `string` | Recommended; NI flag unverified | Not specified | Name of the registry value to read, write or delete under the referenced key. |
-| simple data type `simple_data_type` | `unknown` | Recommended; NI flag unverified | Not specified | Simplified Windows registry type associated with the value being read or written. |
+| simple data type `simple_data_type` | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | Recommended; NI flag unverified | Not specified | Simplified Windows registry type associated with the value being read or written. |
 | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
@@ -55,7 +55,7 @@ Instance: `str`.
 | INPUT | String/Binary data `string_binary_data` | `string` | unverified | Not specified |
 | INPUT | refnum `refnum` | `ref<connectivity.registry.key>` | unverified | Not specified |
 | INPUT | value `value` | `string` | unverified | Not specified |
-| INPUT | simple data type `simple_data_type` | `unresolved:NI enum terminal icon establishes enum identity, but its integer representation is not exposed` | unverified | Not specified |
+| INPUT | simple data type `simple_data_type` | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | unverified | Not specified |
 | INPUT | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | unverified | `no error` |
 | OUTPUT | refnum out `refnum_out` | `ref<connectivity.registry.key>` | unverified | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | unverified | Not specified |
@@ -69,7 +69,7 @@ Instance: `u32`.
 | INPUT | DWORD data `dword_data` | `u32` | unverified | Not specified |
 | INPUT | refnum `refnum` | `ref<connectivity.registry.key>` | unverified | Not specified |
 | INPUT | value `value` | `string` | unverified | Not specified |
-| INPUT | simple data type `simple_data_type` | `unresolved:NI enum terminal icon establishes enum identity, but its integer representation is not exposed` | unverified | Not specified |
+| INPUT | simple data type `simple_data_type` | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | unverified | Not specified |
 | INPUT | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | unverified | `no error` |
 | OUTPUT | refnum out `refnum_out` | `ref<connectivity.registry.key>` | unverified | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | unverified | Not specified |
@@ -98,7 +98,7 @@ Authoring only; no new function runtime is implemented.
 | INPUT | `string_binary_data` | `string` | `exact` | `single` | — |
 | INPUT | `refnum` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
 | INPUT | `value` | `string` | `exact` | `single` | — |
-| INPUT | `simple_data_type` | `unknown` | `exact` | `single` | — |
+| INPUT | `simple_data_type` | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | `exact` | `single` | — |
 | INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 | OUTPUT | `refnum_out` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
 | OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
@@ -109,7 +109,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Écrire une valeur](../../../examples/connectivity.registry.write_value_simple.editable.md) — Suivre la référence de clé depuis son obtention jusqu’à Close Key. Le chemin et les noms sont des valeurs pédagogiques. Ce montage est destiné à l’édition. (`persistence`, `studio-draft`).
+- [Edit only — Write a registry value](../../../examples/connectivity.registry.write_value_simple.editable.md) — Identify the target key, value name and sample payload. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

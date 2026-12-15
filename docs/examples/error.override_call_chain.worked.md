@@ -7,7 +7,8 @@ Record the location Count samples in the error source while retaining status fal
 
 ## What this example demonstrates
 
-Record the location Count samples in the error source while retaining status false and code zero.
+Run the example with the saved inputs.
+Compare the result with the values in Readme.md.
 
 ## Open the actual document
 

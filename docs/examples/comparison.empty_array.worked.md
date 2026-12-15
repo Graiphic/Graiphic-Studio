@@ -7,7 +7,8 @@ Test a non-empty numeric Array of two elements. The empty-array indicator is fal
 
 ## What this example demonstrates
 
-Test a non-empty numeric Array of two elements. The empty-array indicator is false.
+Run the example with the saved inputs.
+Check result = false
 
 ## Open the actual document
 

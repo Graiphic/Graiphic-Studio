@@ -7,7 +7,8 @@ Each String leaf is replaced by its byte length. Cluster field identities and na
 
 ## What this example demonstrates
 
-Each String leaf is replaced by its byte length. Cluster field identities and names remain in the same order, including when UTF-8 uses several bytes.
+Run the example with the saved inputs.
+Check result = {"accent":2,"word":4}
 
 ## Open the actual document
 

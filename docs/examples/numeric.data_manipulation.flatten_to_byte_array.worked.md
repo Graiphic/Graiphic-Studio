@@ -7,7 +7,8 @@ Flatten the U16 value 258 in big-endian order. The two bytes are 1 then 2.
 
 ## What this example demonstrates
 
-Flatten the U16 value 258 in big-endian order. The two bytes are 1 then 2.
+Run the example with the saved inputs.
+Check data_bytes = \[1,2\], error_out = no error
 
 ## Open the actual document
 

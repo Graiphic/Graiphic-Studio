@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Numeric scalar, array or recursively numeric cluster; result preserves aggregate structure.
+Apply the operation to each numeric value. Compare the input and result shapes.
 
 ## What this example demonstrates
 
-Une égalité exacte se départage vers l'entier pair. Le nouveau profil Studio even64 est indépendant du mode FENV du processus; le profil historique fenv64 explicitement enregistré garde son sens propre.
-Entrées : in (f64) = 1.5.
-Résultats attendus : result (f64) = 2.0.
+Run the example with the saved inputs.
+Check output-result = 2.0
 
 ## Open the actual document
 

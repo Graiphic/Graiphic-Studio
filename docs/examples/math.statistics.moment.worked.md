@@ -7,7 +7,7 @@ With x = \[1, 3\], order = 2, Run displays moment = 1, error = 0.
 
 ## What this example demonstrates
 
-With x = \[1, 3\], order = 2, Run displays moment = 1, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

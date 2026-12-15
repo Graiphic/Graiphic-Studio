@@ -7,7 +7,7 @@ With x = \[0, 1, 0\], y = \[0, 0, 1\], z = \[1, 3, 4\], xi = 1 x 2 array, yi = 1
 
 ## What this example demonstrates
 
-With x = \[0, 1, 0\], y = \[0, 0, 1\], z = \[1, 3, 4\], xi = 1 x 2 array, yi = 1 x 2 array, method = 0, Run displays zi = 1 x 2 array.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

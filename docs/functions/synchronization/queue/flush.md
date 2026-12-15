@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Queue : capacité, Preview, perte contrôlée et Flush](../../../examples/sync.queue.bounded_preview_lossy_flush.md) — Queue : capacité, Preview, perte contrôlée et Flush (`execution`, `studio-draft`).
+- [Preview and flush a bounded queue](../../../examples/sync.queue.bounded_preview_lossy_flush.md) — Preview 10 without consuming it. Check which item a lossy enqueue displaces. (`execution`, `studio-draft`).
 
 ## Identity and references
 

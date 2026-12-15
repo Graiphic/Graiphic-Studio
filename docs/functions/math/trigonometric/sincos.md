@@ -112,7 +112,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Sine and Cosine — zero](../../../examples/math.trigonometric.sincos.zero.md) — sin(x), cos(x). (`execution`, `studio-draft`).
+- [Sine and Cosine — zero](../../../examples/math.trigonometric.sincos.zero.md) — Evaluate sin(x), cos(x) using radians for angles. (`execution`, `studio-draft`).
 
 ## Identity and references
 

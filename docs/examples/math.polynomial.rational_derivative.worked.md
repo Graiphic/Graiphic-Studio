@@ -7,7 +7,7 @@ With numerator = \[1\], denominator = \[1, 1\], Run displays numerator_out = \[-
 
 ## What this example demonstrates
 
-With numerator = \[1\], denominator = \[1, 1\], Run displays numerator_out = \[-1\], denominator_out = \[1, 2, 1\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

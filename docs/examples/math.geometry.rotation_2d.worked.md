@@ -7,7 +7,7 @@ With theta = 1.5707963267948966, x = 1.0, y = 2.0, Run displays x_out = 2.0, y_o
 
 ## What this example demonstrates
 
-With theta = 1.5707963267948966, x = 1.0, y = 2.0, Run displays x_out = 2.0, y_out = -1.0, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

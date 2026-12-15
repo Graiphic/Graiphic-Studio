@@ -115,7 +115,7 @@ Local typed Studio formula service; actual native backend admission is required.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Adaptive polar sampling preserves parameter occurrences](../../../examples/math.formula.polar_optimal.zero-radius.md) — Zero radius gives three coincident coordinate pairs. At angles 0,1,2, cos(2) is negative, so +0*cos(2) is IEEE -0; the independent x oracle preserves that sign. Distinct parameter occurrences are retained; the output must not deduplicate them merely because their coordinates agree. (`execution`, `studio-draft`).
+- [Adaptive polar sampling preserves parameter occurrences](../../../examples/math.formula.polar_optimal.zero-radius.md) — Zero radius gives three coincident coordinate pairs. At angles 0,1,2, cos(2) is negative, so +0*cos(2) is IEEE -0. The independent x oracle preserves that sign. Distinct parameter occurrences are retained. The output must not deduplicate them merely because their coordinates agree. (`execution`, `studio-draft`).
 
 ## Identity and references
 

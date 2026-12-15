@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Byte Array To String preserves all bytes, including NUL; no C-string termination is used.
+Byte Array To String preserves all bytes, including NUL. No C-string termination is used.
 
 ## What this example demonstrates
 
-Byte Array To String preserves all bytes, including NUL; no C-string termination is used.
+Run the example with the saved inputs.
+Check result = "A\u0000B"
 
 ## Open the actual document
 

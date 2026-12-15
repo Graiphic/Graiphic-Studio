@@ -7,7 +7,7 @@ With x = \[0, 6, 0\], y = \[0, 0, 3\], Run displays centroid_x = 2, centroid_y =
 
 ## What this example demonstrates
 
-With x = \[0, 6, 0\], y = \[0, 0, 3\], Run displays centroid_x = 2, centroid_y = 1, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

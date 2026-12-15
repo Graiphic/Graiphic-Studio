@@ -108,12 +108,12 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Rendezvous : seuil par défaut et variation nulle](../../../examples/sync.rendezvous.defaults.md) — Rendezvous : seuil par défaut et variation nulle (`execution`, `studio-draft`).
-- [Rendezvous : diminuer le seuil de 1](../../../examples/sync.rendezvous.resize_negative.md) — Rendezvous : diminuer le seuil de 1 (`execution`, `studio-draft`).
-- [Rendezvous : augmenter le seuil de 2](../../../examples/sync.rendezvous.resize_positive.md) — Rendezvous : augmenter le seuil de 2 (`execution`, `studio-draft`).
-- [Rendezvous : trois préparations indépendantes](../../../examples/sync.rendezvous.three_participants.md) — Rendezvous : trois préparations indépendantes (`execution`, `studio-draft`).
-- [Rendezvous : trois participants, deux générations](../../../examples/sync.rendezvous.two_generations.md) — Rendezvous : trois participants, deux générations (`execution`, `studio-draft`).
-- [Édition uniquement — Vérifier une référence de rendez-vous](../../../examples/synchronization.rendezvous.not_a_rendezvous.worked.md) — Créer un rendez-vous pour deux participants. Suivre la référence jusqu’au prédicat. (`persistence`, `studio-draft`).
+- [Default rendezvous threshold](../../../examples/sync.rendezvous.defaults.md) — One participant times out. A change of zero leaves the threshold at two. (`execution`, `studio-draft`).
+- [Lower the rendezvous threshold](../../../examples/sync.rendezvous.resize_negative.md) — Subtract one from the initial count of three. (`execution`, `studio-draft`).
+- [Raise the rendezvous threshold](../../../examples/sync.rendezvous.resize_positive.md) — Add two to the initial count of three. The input specifies a change in size. (`execution`, `studio-draft`).
+- [Prepare three independent participants](../../../examples/sync.rendezvous.three_participants.md) — Each branch increments its initial value until it reaches −1. (`execution`, `studio-draft`).
+- [Three participants and two rounds](../../../examples/sync.rendezvous.two_generations.md) — All three branches must finish both rounds before the rendezvous closes. (`execution`, `studio-draft`).
+- [Edit only — Check a rendezvous reference](../../../examples/synchronization.rendezvous.not_a_rendezvous.worked.md) — Follow the reference for a two-participant rendezvous to the validity check. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

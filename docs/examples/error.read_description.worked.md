@@ -7,7 +7,7 @@ With error_in = {"status": true, "code": 41, "source": "&lt;3&gt;{\"desc\":\"sen
 
 ## What this example demonstrates
 
-With error_in = {"status": true, "code": 41, "source": "&lt;3&gt;{\"desc\":\"sensor unplugged\",\"loc\":\"read-sensor\"}"}, Run displays description = "sensor unplugged".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

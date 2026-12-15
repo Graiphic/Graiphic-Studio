@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Spherical Bessel function of the first kind, signed integer order n; j_0(r)=sin(r)/r.
+Spherical Bessel function of the first kind, signed integer order n. J_0(r)=sin(r)/r.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 3.0; n (i32) = -1.
-Résultats attendus : value (f64) = -0.3299974988668152.
+Run the example with the saved inputs.
+Check output-value = -0.3299974988668152
 
 ## Open the actual document
 

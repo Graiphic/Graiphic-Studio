@@ -7,7 +7,8 @@ Homogeneous fields retain their exact integer carrier. An integer above 2^53 rem
 
 ## What this example demonstrates
 
-Homogeneous fields retain their exact integer carrier. An integer above 2^53 remains unchanged, and stable Cluster field order determines Array order.
+Run the example with the saved inputs.
+Check result = \[9007199254740993,-7\]
 
 ## Open the actual document
 

@@ -7,7 +7,8 @@ The offset and replacement length are bytes. Missing length uses the replacement
 
 ## What this example demonstrates
 
-The offset and replacement length are bytes. Missing length uses the replacement byte count, zero inserts, and empty replacement deletes.
+Run the example with the saved inputs.
+Check result = "abef", replaced = "cd"
 
 ## Open the actual document
 

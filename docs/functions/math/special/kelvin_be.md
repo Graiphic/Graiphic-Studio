@@ -93,7 +93,7 @@ Generic authoring metadata does not imply universal target support. The selected
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Lire les composantes de Kelvin ber et bei](../../../examples/math.special.kelvin_be.worked.md) — À l’argument 2 et à l’ordre zéro, lire sur l’indicateur complexe les composantes réelle et imaginaire. (`execution`, `studio-draft`).
+- [Inspect the Kelvin functions ber and bei](../../../examples/math.special.kelvin_be.worked.md) — Identify ber and bei in the complex result for argument 2. (`execution`, `studio-draft`).
 
 ## Identity and references
 

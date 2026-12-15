@@ -1,5 +1,13 @@
 # Exporting the shared examples into the public reference
 
+## December 2026 export
+
+The export contains 1,171 example documents, 1,201 function contracts and
+75 palette folders. It checks 4,597 files. Use the commands below to
+regenerate the reference from the matching catalogue and example index.
+The verification checks file contents, icons and links. Run each program
+on its declared backend to check the expected result.
+
 ## November 2026 export
 
 The public example catalogue contains 1,169 downloadable documents. The export checks 4,254 files, including the shared function and folder reference. Its read-only check verifies content, icon bytes and generated links. The corpus includes 911 function or editor-object entries in 72 palette folders. To reproduce the export, point `--source` and `--examples-index` at the matching Studio catalogue and FROG example index. The function pages for the loop conditions, Variant conversions, named cluster operations and queue access link directly to the [error wiring walkthrough](../docs/interface/error-variant-loop.md).

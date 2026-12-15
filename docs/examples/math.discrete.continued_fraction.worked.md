@@ -7,7 +7,8 @@ A single numerator 3 and denominator 2 give 1.5 with error code zero.
 
 ## What this example demonstrates
 
-A single numerator 3 and denominator 2 give 1.5 with error code zero.
+Run the example with the saved inputs.
+Check result = 1.5, error = 0
 
 ## Open the actual document
 

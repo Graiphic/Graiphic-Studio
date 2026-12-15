@@ -7,7 +7,7 @@ With p = \[2, 6\], Run displays result = \[0, 2, 3\], error = 0.
 
 ## What this example demonstrates
 
-With p = \[2, 6\], Run displays result = \[0, 2, 3\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Adds connected operands in canonical port order with a canonical left fold after coercion to the resolved result leaf type.
+After conversion to the result type, add the inputs in their wired order.
 
 ## What this example demonstrates
 
-L'ordre public FROG est (a+b)+input_3. Avec 10^16, -10^16 puis 1, le résultat vaut 1; réassocier a+(b+input_3) donnerait 0. L'exemple contrôle une vraie réduction, pas seulement une somme mathématique.
-Entrées : a (f64) = 1e+16; b (f64) = -1e+16; input_3 (f64) = 1.
-Résultats attendus : result (f64) = 1.
+Run the example with the saved inputs.
+Check output-result = 1
 
 ## Open the actual document
 

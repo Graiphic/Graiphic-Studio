@@ -118,24 +118,24 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Max &amp; Min — ascending i32](../../examples/numeric.max_min.ascending_i32.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — descending i32](../../examples/numeric.max_min.descending_i32.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — ascending u32](../../examples/numeric.max_min.ascending_u32.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — descending u32](../../examples/numeric.max_min.descending_u32.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — ascending i64](../../examples/numeric.max_min.ascending_i64.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — descending i64](../../examples/numeric.max_min.descending_i64.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — ascending u64](../../examples/numeric.max_min.ascending_u64.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — descending u64](../../examples/numeric.max_min.descending_u64.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — ascending f64](../../examples/numeric.max_min.ascending_f64.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — descending f64](../../examples/numeric.max_min.descending_f64.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — bounds i32](../../examples/numeric.max_min.bounds_i32.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — bounds u32](../../examples/numeric.max_min.bounds_u32.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — bounds i64](../../examples/numeric.max_min.bounds_i64.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — bounds u64](../../examples/numeric.max_min.bounds_u64.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — bounds f64](../../examples/numeric.max_min.bounds_f64.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — nan x](../../examples/numeric.max_min.nan_x.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — nan y](../../examples/numeric.max_min.nan_y.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
-- [Max &amp; Min — nan both](../../examples/numeric.max_min.nan_both.md) — Compatible comparable x,y -&gt; max/min of the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — ascending i32](../../examples/numeric.max_min.ascending_i32.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — descending i32](../../examples/numeric.max_min.descending_i32.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — ascending u32](../../examples/numeric.max_min.ascending_u32.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — descending u32](../../examples/numeric.max_min.descending_u32.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — ascending i64](../../examples/numeric.max_min.ascending_i64.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — descending i64](../../examples/numeric.max_min.descending_i64.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — ascending u64](../../examples/numeric.max_min.ascending_u64.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — descending u64](../../examples/numeric.max_min.descending_u64.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — ascending f64](../../examples/numeric.max_min.ascending_f64.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — descending f64](../../examples/numeric.max_min.descending_f64.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — bounds i32](../../examples/numeric.max_min.bounds_i32.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — bounds u32](../../examples/numeric.max_min.bounds_u32.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — bounds i64](../../examples/numeric.max_min.bounds_i64.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — bounds u64](../../examples/numeric.max_min.bounds_u64.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — bounds f64](../../examples/numeric.max_min.bounds_f64.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — nan x](../../examples/numeric.max_min.nan_x.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — nan y](../../examples/numeric.max_min.nan_y.md) — Compare both inputs and inspect the minimum and maximum in the common type. (`execution`, `studio-draft`).
+- [Max &amp; Min — nan both](../../examples/numeric.max_min.nan_both.md) — At X = 0, X / X feeds NaN to both inputs. Y is unused. (`execution`, `studio-draft`).
 
 ## Identity and references
 

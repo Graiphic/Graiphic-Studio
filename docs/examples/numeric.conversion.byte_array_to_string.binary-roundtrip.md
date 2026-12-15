@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs.
+Inspect the raw bytes. A NUL byte belongs to the data and contributes to the length.
 
 ## What this example demonstrates
 
-The Numeric palette alias uses the existing native raw-byte operation. The persisted endpoints remain value/result. NUL is data; no character decoding or numeric conversion occurs.
+Run the example with the saved inputs.
+Check result = \[0,128,255,65\]
 
 ## Open the actual document
 

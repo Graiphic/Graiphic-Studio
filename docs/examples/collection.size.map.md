@@ -7,7 +7,8 @@ Collection Size reports the stored entry count, not a maximum key or highest ind
 
 ## What this example demonstrates
 
-Collection Size reports the stored entry count, not a maximum key or highest index.
+Run the example with the saved inputs.
+Check result = 2
 
 ## Open the actual document
 

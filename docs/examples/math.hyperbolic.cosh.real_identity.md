@@ -7,9 +7,8 @@ Computes the hyperbolic cosine of x.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 0.
-Résultats attendus : result (f64) = 1.
+Run the example with the saved inputs.
+Check output-result = 1
 
 ## Open the actual document
 

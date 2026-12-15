@@ -7,9 +7,8 @@ Returns a Boolean primality result for an I64 integer.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : n (i64) = 97.
-Résultats attendus : prime (bool) = true.
+Run the example with the saved inputs.
+Check output-prime = true
 
 ## Open the actual document
 

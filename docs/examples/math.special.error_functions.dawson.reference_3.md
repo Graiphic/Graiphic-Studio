@@ -7,9 +7,8 @@ Evaluates Dawson D(q)=exp(-q*q)*integral(0,q,exp(t*t),dt) with a dedicated stabl
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = -0.5.
-Résultats attendus : result (f64) = 0.4244363835020223.
+Run the example with the saved inputs.
+Check output-result = 0.4244363835020223
 
 ## Open the actual document
 

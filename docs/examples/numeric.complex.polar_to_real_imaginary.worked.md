@@ -7,7 +7,7 @@ With r = 3, theta = 0, Run displays re = 3, im = 0.
 
 ## What this example demonstrates
 
-With r = 3, theta = 0, Run displays re = 3, im = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

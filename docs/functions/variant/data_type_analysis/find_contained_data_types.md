@@ -110,7 +110,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Chercher les types contenus dans une mesure](../../../examples/variant.data_type_analysis.find_contained_data_types.worked.md) — Examiner la donnée typée et son diagnostic. (`execution`, `studio-draft`).
+- [Find nested measurement types](../../../examples/variant.data_type_analysis.find_contained_data_types.worked.md) — Follow the measurement into the type list and inspect the diagnostic. (`execution`, `studio-draft`).
 
 ## Identity and references
 

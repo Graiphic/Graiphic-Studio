@@ -105,7 +105,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Trouver un dossier système](../../examples/path.get_system_directory.worked.md) — Tester si le chemin renvoyé est renseigné. Son emplacement dépend du poste. (`execution`, `studio-draft`).
+- [Find a system directory](../../examples/path.get_system_directory.worked.md) — Check that the path is populated. Its location depends on the computer. (`execution`, `studio-draft`).
 
 ## Identity and references
 

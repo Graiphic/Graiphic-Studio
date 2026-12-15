@@ -108,7 +108,7 @@ Exact owned native service; target admission and end-to-end qualification remain
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Minimiser un coût quadratique par points intérieurs](../../../../examples/math.optimization.qp.ip.worked.md) — Examiner les bornes et le point de départ. Le terme quadratique et le terme linéaire décrivent x² − 4x. (`execution`, `studio-draft`).
+- [Minimize a quadratic by interior points](../../../../examples/math.optimization.qp.ip.worked.md) — Complete the square in x² − 4x and compare the minimum with the solver output. (`execution`, `studio-draft`).
 
 ## Identity and references
 

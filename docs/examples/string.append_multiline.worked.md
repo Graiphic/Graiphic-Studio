@@ -7,7 +7,7 @@ With initial_string = "prefix:", value = "a\r\nb\u0000c\n", line_index = 2, Run 
 
 ## What this example demonstrates
 
-With initial_string = "prefix:", value = "a\r\nb\u0000c\n", line_index = 2, Run displays result = "prefix:".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

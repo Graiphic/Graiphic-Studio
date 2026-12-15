@@ -111,7 +111,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Array To Spreadsheet String](../../../examples/array.conversion.array_to_spreadsheet_string.worked.md) — With array = \[9007199254740993, 18446744073709551615\], format = "%u", delimiter = ",", Run displays string = "9007199254740993,18446744073709551615\r\n". (`execution`, `studio-draft`).
+- [Array To Spreadsheet String — Array](../../../examples/array.conversion.array_to_spreadsheet_string.worked.md) — With array = \[9007199254740993, 18446744073709551615\], format = "%u", delimiter = ",", Run displays string = "9007199254740993,18446744073709551615\r\n". (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -105,7 +105,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Number To Decimal String](../../../examples/string.conversion.number_to_decimal_string.worked.md) — With value = 3, width = 2, Run displays result = " 3". (`execution`, `studio-draft`).
+- [Number To Decimal String — String](../../../examples/string.conversion.number_to_decimal_string.worked.md) — With value = 3, width = 2, Run displays result = " 3". (`execution`, `studio-draft`).
 
 ## Identity and references
 

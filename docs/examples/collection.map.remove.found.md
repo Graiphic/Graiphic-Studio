@@ -7,7 +7,8 @@ Removal emits a new Map and the removed value. A missing key preserves the Map a
 
 ## What this example demonstrates
 
-Removal emits a new Map and the removed value. A missing key preserves the Map and returns the intrinsic I32 default with key_not_found true.
+Run the example with the saved inputs.
+Check result = {"entries":\[{"key":"B","value":20}\]}, removed = 10, not-found = false
 
 ## Open the actual document
 

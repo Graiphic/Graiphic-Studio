@@ -7,7 +7,7 @@ With element = 7, size = 3, Run displays result = \[7, 7, 7\].
 
 ## What this example demonstrates
 
-With element = 7, size = 3, Run displays result = \[7, 7, 7\].
+Run the example with the saved inputs.
 
 ## Open the actual document
 

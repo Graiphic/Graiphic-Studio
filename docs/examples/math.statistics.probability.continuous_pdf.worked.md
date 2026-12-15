@@ -7,7 +7,7 @@ With a = 2, b = 3, x = 0.5, Run displays error = 0, pdf = 1.5.
 
 ## What this example demonstrates
 
-With a = 2, b = 3, x = 0.5, Run displays error = 0, pdf = 1.5.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

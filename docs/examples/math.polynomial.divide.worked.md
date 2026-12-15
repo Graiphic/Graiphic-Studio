@@ -7,7 +7,7 @@ With p = \[3, 10, 8\], q = \[1, 2\], Run displays quotient = \[3, 4\], remainder
 
 ## What this example demonstrates
 
-With p = \[3, 10, 8\], q = \[1, 2\], Run displays quotient = \[3, 4\], remainder = \[0\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

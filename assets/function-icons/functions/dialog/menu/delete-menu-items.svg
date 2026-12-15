@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <title>Delete Menu Items</title>
+  <rect x="1" y="1" width="38" height="38" rx="4.5" fill="#465261" stroke="#AAB6C4" stroke-width="1.4"/>
+  <g fill="none" stroke="#F2F6FB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 10h15m-15 5h15m-15 12h15"/><path d="M9 21h11m7 0h8" stroke="#F19B9D"/><path d="m27 17 7 8m0-8-7 8" stroke="#F19B9D" opacity=".45" stroke-width="1"/></g>
+</svg>

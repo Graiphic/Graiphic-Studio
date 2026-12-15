@@ -7,7 +7,8 @@ Generate a readable report for an incoming cluster without an error. The string 
 
 ## What this example demonstrates
 
-Generate a readable report for an incoming cluster without an error. The string indicator displays Success.
+Run the example with the saved inputs.
+Check error_report = "Success"
 
 ## Open the actual document
 

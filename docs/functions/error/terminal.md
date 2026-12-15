@@ -98,7 +98,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [error in en face avant](../../examples/error.terminal.worked.md) — Modifier la commande et suivre son terminal sur le diagramme. (`execution`, `studio-draft`).
+- [Pass an error cluster](../../examples/error.terminal.worked.md) — Compare the status, code and source on the two sides of the connection. (`execution`, `studio-draft`).
 
 ## Identity and references
 

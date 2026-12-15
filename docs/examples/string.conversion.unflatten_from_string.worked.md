@@ -7,7 +7,7 @@ With binary_string = "ABCDrest", type = 0, error_in = {"status": false, "code": 
 
 ## What this example demonstrates
 
-With binary_string = "ABCDrest", type = 0, error_in = {"status": false, "code": 0, "source": ""}, Run displays value = 1094861636, remainder = "rest", error_out = {"status": false, "code": 0, "source": ""}.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,8 @@ Integrate dx/dt = t from x(0) = 0 using two RK4 steps. Read x(t) = t²/2 at 0, 0
 
 ## What this example demonstrates
 
-Integrate dx/dt = t from x(0) = 0 using two RK4 steps. Read x(t) = t²/2 at 0, 0.5 and 1.
+Run the example with the saved inputs.
+Check times = \[0,0.5,1\], values = {"elements":\[0,0.125,0.5\],"shape":\[3,1\]}
 
 ## Open the actual document
 

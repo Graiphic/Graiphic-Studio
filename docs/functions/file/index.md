@@ -2,7 +2,7 @@
 
 [All functions](../index.md)
 
-32 operations or editor elements; 5 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+37 operations or editor elements; 5 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
 
 ## Operations and editor elements
 
@@ -30,16 +30,21 @@
 | [Read Delimited Spreadsheet](spreadsheet_read.md) | Reads 2D DBL, I64 or String data from a byte offset; count -1 reads the remainder; first row, resulting byte position and EOF are returned. |
 | [Read from Text File](text_read.md) | Reads bytes or lines; Read Lines changes the output type when count is connected. Convert EOL defaults to true. A path opens read-only; wiring refnum out retains it. |
 | [Read From XML File](read_xml.md) | Reads a LabVIEW XML document and returns its content fragment or top-level fragments; it does not deserialize the final typed data. |
+| [Read From XML File (LabVIEW)](labview_xml_read.md) | Reads the original byte fragments after the LabVIEW XML envelope header and returns a String array. |
 | [Recursive File List](recursive_list.md) | Recursively lists full file/folder paths; exclusions are case-insensitive, wildcards filter files, errors stop by default. LLB content is unsupported by the Studio host provider. |
+| [Recursive File List (LabVIEW)](labview_recursive_list.md) | Lists complete typed paths in LabVIEW traversal order, including the root folder and any partial result before a filesystem error. |
 | [Set File Position](set_position.md) | Moves a live file position by a signed 64-bit byte offset relative to start, end or current position. |
 | [Set File Size](set_size.md) | Changes file length in bytes. A smaller size truncates data; zero preserves the empty file. An open reference retains its lifetime. |
 | [Set Permissions](set_permissions.md) | Changes the exposed permission mask. Windows applies only user-write bit 7 and ignores owner/group; this does not edit ACLs or file sharing. |
 | [Set Type and Creator](set_type_creator.md) | Changes historical four-character codes on supported macOS targets only. Windows reports unsupported; it never simulates success. |
 | [Show in File System](show_in_file_system.md) | Shows a path in the platform file manager; it does not read data or open a file reference. |
+| [Show in File System (LabVIEW)](labview_show_in_file_system.md) | Selects the specified file or directory in its parent folder in Windows Explorer. |
 | [Unflatten From XML](unflatten_from_xml.md) | Parses a supported LabVIEW XML value against the complete connected type specimen. Invalid XML or mismatched schemas report an error. |
 | [Write Delimited Spreadsheet](spreadsheet_write.md) | Writes 1D/2D DBL, I64 or String arrays as delimited text; default tab, numeric format %.3f, overwrite unless append is true. |
+| [Write Delimited Spreadsheet (DBL)](labview_spreadsheet_write.md) | Writes the DBL vector when it contains elements. Otherwise writes the DBL matrix. The imported connector retains both input wires. |
 | [Write to Text File](text_write.md) | Writes a String or String array. A path replaces the file; a live reference writes at its current byte position. Wiring refnum out retains an automatically opened reference. |
 | [Write to XML File](write_xml.md) | Wraps supplied XML fragment(s) in a LabVIEW XML document and writes an .xml file. UTF-8 encoding is the supported Studio adaptation; standalone defaults to true. |
+| [Write to XML File (LabVIEW)](labview_xml_write.md) | Wraps the String in the LabVIEW XML envelope and writes the resulting bytes to the chosen path. |
 
 ## Palette folders
 

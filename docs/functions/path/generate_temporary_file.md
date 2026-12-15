@@ -107,7 +107,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Demander un chemin temporaire pour un relevé](../../examples/path.generate_temporary_file.worked.md) — Demander un nom temporaire pour un relevé TSV et vérifier que le chemin est renseigné. Le fichier reste à créer. (`execution`, `studio-draft`).
+- [Request a temporary TSV path](../../examples/path.generate_temporary_file.worked.md) — Verify that a path is returned before any file is created. (`execution`, `studio-draft`).
 
 ## Identity and references
 

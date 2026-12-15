@@ -72,7 +72,7 @@ Compiled Timestamp6 service declared with exact signed64.64 and Source-prepared 
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Lire l’horloge de la session](../../examples/timestamp.get_current_time.worked.md) — Afficher l’horodatage retourné par le système. La valeur exacte dépend de l’instant de lecture. (`persistence`, `studio-draft`).
+- [Edit only — Read the session clock](../../examples/timestamp.get_current_time.worked.md) — Find the timestamp output. The value depends on when the clock is read. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

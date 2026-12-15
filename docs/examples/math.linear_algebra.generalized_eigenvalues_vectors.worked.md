@@ -7,7 +7,8 @@ Solve A v = lambda B v for one-dimensional A = 6 and B = 2. The generalized eige
 
 ## What this example demonstrates
 
-Solve A v = lambda B v for one-dimensional A = 6 and B = 2. The generalized eigenvalue is 3.
+Run the example with the saved inputs.
+Check eigenvalues = \[{"imaginary":0,"real":3}\]
 
 ## Open the actual document
 

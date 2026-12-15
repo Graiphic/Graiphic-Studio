@@ -7,7 +7,8 @@ Input names \[x,z,q\] bind \[3,4,5\]. The requested output order \[p,y\] yields 
 
 ## What this example demonstrates
 
-Input names \[x,z,q\] bind \[3,4,5\]. The requested output order \[p,y\] yields \[25,10\], independently of assignment order.
+Run the example with the saved inputs.
+Check output-output_values = \[25,10\]
 
 ## Open the actual document
 

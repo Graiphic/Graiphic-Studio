@@ -24,6 +24,7 @@ This entry opens a palette folder; it is not an executable dataflow function.
 | --- | --- |
 | [Write Delimited Spreadsheet](spreadsheet_write.md) | Writes 1D/2D DBL, I64 or String arrays as delimited text; default tab, numeric format %.3f, overwrite unless append is true. |
 | [Read Delimited Spreadsheet](spreadsheet_read.md) | Reads 2D DBL, I64 or String data from a byte offset; count -1 reads the remainder; first row, resulting byte position and EOF are returned. |
+| [Write Delimited Spreadsheet (DBL)](labview_spreadsheet_write.md) | Writes the DBL vector when it contains elements. Otherwise writes the DBL matrix. The imported connector retains both input wires. |
 
 ## Examples
 

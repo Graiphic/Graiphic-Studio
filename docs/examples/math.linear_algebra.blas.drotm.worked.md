@@ -7,7 +7,8 @@ Use the expanded modified Givens matrix for (3,4) to rotate the vector. The two 
 
 ## What this example demonstrates
 
-Use the expanded modified Givens matrix for (3,4) to rotate the vector. The two components become 6.25 and 0.
+Run the example with the saved inputs.
+Check x_out = \[6.25\], y_out = \[0\]
 
 ## Open the actual document
 

@@ -7,9 +7,8 @@ Gamma(x), the real extension of factorial.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 0.1.
-Résultats attendus : value (f64) = 9.51350769866873.
+Run the example with the saved inputs.
+Check output-value = 9.51350769866873
 
 ## Open the actual document
 

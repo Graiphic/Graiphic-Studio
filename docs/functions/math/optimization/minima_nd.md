@@ -112,7 +112,7 @@ Exact owned native service; target admission and end-to-end qualification remain
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Localiser le minimum d’un paraboloïde](../../../examples/math.optimization.minima_nd.worked.md) — Pour vérifier le problème à la main, annuler chaque carré de la formule. Lire la position et le coût sur deux indicateurs distincts. (`execution`, `studio-draft`).
+- [Locate the minimum of a paraboloid](../../../examples/math.optimization.minima_nd.worked.md) — Find the coordinates where both squared terms vanish. (`execution`, `studio-draft`).
 
 ## Identity and references
 

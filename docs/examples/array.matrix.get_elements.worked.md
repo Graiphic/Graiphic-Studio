@@ -7,7 +7,8 @@ Read row 1 and column 2 of a zero-indexed matrix. Two scalar indices select the 
 
 ## What this example demonstrates
 
-Read row 1 and column 2 of a zero-indexed matrix. Two scalar indices select the scalar 6.
+Run the example with the saved inputs.
+Check elements = 6
 
 ## Open the actual document
 

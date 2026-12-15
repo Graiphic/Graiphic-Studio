@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Compatible comparable x,y -&gt; max/min of the common type.
+Compare both inputs and inspect the minimum and maximum in the common type.
 
 ## What this example demonstrates
 
-Max/Min conserve les types exacts et publient les deux sorties de la même activation. Le profil authored v2 ignore un seul NaN; le profil explicite historique exact.v1 reste séparé.
-Entrées : x (i64) = 7; y (i64) = 2.
-Résultats attendus : max (i64) = 7; min (i64) = 2.
+Run the example with the saved inputs.
+Check output-max = 7, output-min = 2
 
 ## Open the actual document
 

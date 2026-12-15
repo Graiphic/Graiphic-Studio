@@ -22,6 +22,9 @@ This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
+| [Cast Map (ONNX)](onnx/cast_map.md) | Cast the values of an integer-keyed Map to a tensor. The prototype supplies element type and rank. A width of -1 selects dense packing. |
+| [Dict Vectorizer (ONNX)](onnx/dict_vectorizer.md) | Place Map values at their vocabulary indices. The prototype supplies the result rank. |
+| [Zip Map (ONNX)](onnx/zip_map.md) | Pair every row of an SGL tensor with the I64 or String class labels to produce an array of Maps. |
 | [Build Map](map/build.md) | Builds Map&lt;K,V&gt; from stable key/value rows, evaluated in logical row order; the last duplicate key wins. An empty Build retains its resolved type. |
 | [Insert Into Map](map/insert.md) | Inserts or replaces a key. key already included? describes the input. FROG: value unchanged? is true only for an existing key and equivalent value. Other branches retain their input value. |
 | [Remove From Map](map/remove.md) | Removes only the requested key and returns its value. key not found? is true when absent. FROG: an absent value returns the typed V default and leaves the Map unchanged. |

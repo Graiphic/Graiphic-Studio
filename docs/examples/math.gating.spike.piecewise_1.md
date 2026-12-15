@@ -3,13 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Returns 1 for 0≤x&lt;1 and 0 elsewhere; a nonperiodic unit rectangular pulse.
+Returns 1 for 0≤x&lt;1 and 0 elsewhere. A nonperiodic unit rectangular pulse.
 
 ## What this example demonstrates
 
-Primitive de fenêtrage/palier. Gating Square est périodique de période 2; elle ne calcule jamais le carré numérique x*x.
-Entrées : x (f64) = 0.
-Résultats attendus : result (f64) = 1.
+Run the example with the saved inputs.
+Check output-result = 1
 
 ## Open the actual document
 

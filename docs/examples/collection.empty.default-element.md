@@ -7,7 +7,8 @@ A Set containing the value zero is nonempty. Default values are real stored elem
 
 ## What this example demonstrates
 
-A Set containing the value zero is nonempty. Default values are real stored elements and must not be confused with absence.
+Run the example with the saved inputs.
+Check result = false
 
 ## Open the actual document
 

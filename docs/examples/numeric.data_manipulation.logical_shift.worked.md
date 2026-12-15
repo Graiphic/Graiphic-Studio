@@ -7,7 +7,7 @@ With x = 3, y = 2, Run displays result = 12.
 
 ## What this example demonstrates
 
-With x = 3, y = 2, Run displays result = 12.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

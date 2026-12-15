@@ -7,7 +7,8 @@ Replacing Config.Offset preserves the nested Name and outer Enabled fields. The 
 
 ## What this example demonstrates
 
-Replacing Config.Offset preserves the nested Name and outer Enabled fields. The selection uses persistent field identities, independently from their displayed names.
+Run the example with the saved inputs.
+Check offset = -7, name = "kept", enabled = true
 
 ## Open the actual document
 

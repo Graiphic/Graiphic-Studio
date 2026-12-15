@@ -7,7 +7,8 @@ Expand (3+2x)/(2+3x+x²) into partial fractions. Inspect its real poles at -2 an
 
 ## What this example demonstrates
 
-Expand (3+2x)/(2+3x+x²) into partial fractions. Inspect its real poles at -2 and -1 and their multiplicities.
+Run the example with the saved inputs.
+Check poles = \[{"imaginary":0.0,"real":-2.0},{"imaginary":0.0,"real":-1.0}\]
 
 ## Open the actual document
 

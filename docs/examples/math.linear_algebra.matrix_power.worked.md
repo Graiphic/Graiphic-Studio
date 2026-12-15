@@ -7,7 +7,7 @@ With a = 2 x 2 array, n = 3, Run displays result = 2 x 2 array.
 
 ## What this example demonstrates
 
-With a = 2 x 2 array, n = 3, Run displays result = 2 x 2 array.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

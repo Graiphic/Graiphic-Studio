@@ -7,7 +7,7 @@ With x = \[10, 30, 20, 20\], Run displays ranks = 4 array, t_sum = 6.0.
 
 ## What this example demonstrates
 
-With x = \[10, 30, 20, 20\], Run displays ranks = 4 array, t_sum = 6.0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

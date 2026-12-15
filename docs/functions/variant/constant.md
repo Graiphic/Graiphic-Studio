@@ -82,7 +82,7 @@ Authoring support is not an execution capability.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Édition uniquement — Examiner le type d’un Variant vide](../../examples/variant.constant.worked.md) — Relier le Variant à l’inspection de type et suivre le nom déclaré. (`persistence`, `studio-draft`).
+- [Edit only — Inspect an empty Variant](../../examples/variant.constant.worked.md) — Trace the Variant to the type name output. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

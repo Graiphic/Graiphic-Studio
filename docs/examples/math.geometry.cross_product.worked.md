@@ -7,7 +7,7 @@ With a = \[1, 0, 0\], b = \[0, 1, 0\], Run displays cross = \[0, 0, 1\], error =
 
 ## What this example demonstrates
 
-With a = \[1, 0, 0\], b = \[0, 1, 0\], Run displays cross = \[0, 0, 1\], error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,7 @@ With x = \[2, 4, 9\], Run displays mean = 5, error = 0.
 
 ## What this example demonstrates
 
-With x = \[2, 4, 9\], Run displays mean = 5, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

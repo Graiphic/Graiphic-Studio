@@ -7,7 +7,8 @@ Test whether the diagonal matrix diag(1,0) is positive semidefinite. The result 
 
 ## What this example demonstrates
 
-Test whether the diagonal matrix diag(1,0) is positive semidefinite. The result is true despite its zero eigenvalue.
+Run the example with the saved inputs.
+Check result = true
 
 ## Open the actual document
 

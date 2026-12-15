@@ -77,7 +77,7 @@ Provider identity is retained from Studio. Executability must be established by 
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Diagram Disable : la branche visible n'est pas la branche active](../../examples/structure.diagram_disable.hidden_enabled.md) — Diagram Disable : la branche visible n'est pas la branche active (`persistence`, `studio-draft`).
+- [Edit only — Inspect the enabled diagram](../../examples/structure.diagram_disable.hidden_enabled.md) — Compare 99 in the visible diagram with 7 in the enabled diagram. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

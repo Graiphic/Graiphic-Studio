@@ -7,7 +7,8 @@ Test five observations against the stated mean and standard deviation. Inspect t
 
 ## What this example demonstrates
 
-Test five observations against the stated mean and standard deviation. Inspect the one-sided probability and the decision at 5%.
+Run the example with the saved inputs.
+Check p_value = 0.8413447460685428, reject = false
 
 ## Open the actual document
 

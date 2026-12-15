@@ -7,7 +7,7 @@ Run displays the built-in value value = "Welcome".
 
 ## What this example demonstrates
 
-Run displays the built-in value value = "Welcome".
+Run the example with the saved inputs.
 
 ## Open the actual document
 

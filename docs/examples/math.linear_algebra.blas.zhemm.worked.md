@@ -7,7 +7,8 @@ Multiply a Hermitian diagonal matrix by the identity, using complex storage. The
 
 ## What this example demonstrates
 
-Multiply a Hermitian diagonal matrix by the identity, using complex storage. The diagonal is unchanged.
+Run the example with the saved inputs.
+Compare the result with the values in Readme.md.
 
 ## Open the actual document
 

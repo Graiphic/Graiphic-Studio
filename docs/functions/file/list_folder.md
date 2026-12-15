@@ -20,12 +20,15 @@ Lister le contenu immédiat d’un dossier. Rôle. Renvoie les fichiers et sous-
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
+Lists sorted immediate file/folder names using * and ? wildcards. A wired I32 datalog type restricts file names to datalogs whose record type is I32. Empty Path lists logical drives.
+
 ## IN — inputs
 
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
 | path `path` | `path` | Required | Not specified | — |
 | pattern `pattern` | `string` | Optional | `""` | — |
+| datalog type `datalog_type` | `i32` | Optional | Not specified | — |
 | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
@@ -51,20 +54,26 @@ Lists sorted immediate file/folder names using * and ? wildcards; returns names,
 
 Arrays are accepted only by the function-specific data connector; file paths and references are never lifted.
 
-**Input count:** 3; this contract does not enable variadic inputs.
+**Input count:** 4; this contract does not enable variadic inputs.
 
-Port order: `path` → `pattern` → `error_in`.
+Port order: `path` → `pattern` → `datalog_type` → `error_in`.
 
 ## Execution and limits
 
 **Public FROG / target Runtime:** not declared available by this authoring contract.
 
-A real Studio host File provider executes Highlight activations; this is separate from target compilation/runtime availability.
+Scope: `requires_explicit_target_capability`.
+
+Implementation: `frog.studio.file.list_folder.windows.v1`.
+
+Required provider: `frog.studio.file.windows@1`.
+
+The Windows File provider lists immediate entries and logical drives.
 
 **Authoring/target contract limits:**
 
-- No public FROG lowering or target Runtime provider is declared.
-- LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
+- The native provider is Windows-only and admits the NI I32 datalog record layout.
+- LLB package content requires an unavailable library adapter and reports an error.
 
 <details>
 <summary>Connector type defaults and persistence aliases</summary>
@@ -73,6 +82,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 | --- | --- | --- | --- | --- | --- |
 | INPUT | `path` | `path` | `exact` | `single` | — |
 | INPUT | `pattern` | `string` | `exact` | `single` | — |
+| INPUT | `datalog_type` | `i32` | `exact` | `single` | — |
 | INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 | OUTPUT | `files` | `array<string,rank=1>` | `exact` | `single` | — |
 | OUTPUT | `folders` | `array<string,rank=1>` | `exact` | `single` | — |
@@ -85,7 +95,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Lister les relevés TSV](../../examples/file.list_folder.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. Dans un dossier contenant uniquement a.tsv, on trouve un relevé. (`interactive`, `studio-draft`).
+- [List TSV files](../../examples/file.list_folder.worked.md) — Use a folder with a.tsv and a text file. Only a.tsv should match. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

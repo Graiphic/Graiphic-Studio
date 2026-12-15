@@ -7,9 +7,8 @@ Cylindrical Bessel function of the second kind (Neumann), real order v.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = 0.1; v (f64) = -0.5.
-Résultats attendus : value (f64) = 0.25189294032600096.
+Run the example with the saved inputs.
+Check output-value = 0.25189294032600096
 
 ## Open the actual document
 

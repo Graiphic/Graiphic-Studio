@@ -7,7 +7,8 @@ Convert three zero Euler angles to the identity direction-cosine matrix.
 
 ## What this example demonstrates
 
-Convert three zero Euler angles to the identity direction-cosine matrix.
+Run the example with the saved inputs.
+Check direction_cosines = {"elements":\[1,0,0,0,1,0,0,0,1\],"shape":\[3,3\]}
 
 ## Open the actual document
 

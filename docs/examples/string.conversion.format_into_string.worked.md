@@ -7,7 +7,7 @@ With value = 3, format_string = "%.;%x", error_in = {"status": false, "code": 0,
 
 ## What this example demonstrates
 
-With value = 3, format_string = "%.;%x", error_in = {"status": false, "code": 0, "source": ""}, Run displays result = "3", error_out = {"status": false, "code": 0, "source": ""}.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

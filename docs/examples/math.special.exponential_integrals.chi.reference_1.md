@@ -7,9 +7,8 @@ Evaluates real Chi(abs(x)) with Euler gamma plus log(q) normalization.
 
 ## What this example demonstrates
 
-Relier les contrôles aux ports nommés, puis lancer Run. Les types et valeurs sont explicites; sélectionner la fiche n'exécute rien.
-Entrées : x (f64) = -2.
-Résultats attendus : result (f64) = 2.4526669226469147.
+Run the example with the saved inputs.
+Check output-result = 2.4526669226469147
 
 ## Open the actual document
 

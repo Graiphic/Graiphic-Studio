@@ -7,7 +7,7 @@ With z = "3+4i", Run displays result = {"real": 3, "imaginary": -4}.
 
 ## What this example demonstrates
 
-With z = "3+4i", Run displays result = {"real": 3, "imaginary": -4}.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,7 @@ With x = \[1, 2, 3, 4\], weighting = 0, Run displays skewness = 0, kurtosis = 1.
 
 ## What this example demonstrates
 
-With x = \[1, 2, 3, 4\], weighting = 0, Run displays skewness = 0, kurtosis = 1.8, error = 0.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

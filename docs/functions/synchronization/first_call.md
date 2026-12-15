@@ -93,7 +93,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [First Call? : le premier passage, pas chaque itération](../../examples/sync.first_call.iterations.md) — First Call? : le premier passage, pas chaque itération (`execution`, `studio-draft`).
+- [Detect the first call in a loop](../../examples/sync.first_call.iterations.md) — Compare the first iteration with the later iterations of the same call site. (`execution`, `studio-draft`).
 
 ## Identity and references
 

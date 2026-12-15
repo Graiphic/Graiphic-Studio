@@ -7,7 +7,8 @@ The incoming Cluster fixes the positional output count and types. Its I64 field 
 
 ## What this example demonstrates
 
-The incoming Cluster fixes the positional output count and types. Its I64 field must remain exact, and the String is a separate output terminal.
+Run the example with the saved inputs.
+Check number = 9007199254740993, text = "kept"
 
 ## Open the actual document
 

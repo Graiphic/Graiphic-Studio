@@ -113,7 +113,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Set Matrix Elements](../../../examples/array.matrix.set_elements.worked.md) — Replace the value 6 at row 1 and column 2 with 42; the other eight cells are unchanged. (`execution`, `studio-draft`).
+- [Set Matrix Elements](../../../examples/array.matrix.set_elements.worked.md) — Replace the value 6 at row 1 and column 2 with 42. The other eight cells are unchanged. (`execution`, `studio-draft`).
 
 ## Identity and references
 

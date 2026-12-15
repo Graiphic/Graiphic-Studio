@@ -7,7 +7,8 @@ Insertion preserves the exact Map&lt;K,V&gt; model and reports separately whethe
 
 ## What this example demonstrates
 
-Insertion preserves the exact Map&lt;K,V&gt; model and reports separately whether the key already existed and its value remained unchanged.
+Run the example with the saved inputs.
+Check result = {"entries":\[{"key":"A","value":10},{"key":"B","value":20}\]}
 
 ## Open the actual document
 

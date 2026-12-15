@@ -2,7 +2,7 @@
 
 [All functions](../index.md)
 
-22 operations or editor elements; 2 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+25 operations or editor elements; 2 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
 
 ## Operations and editor elements
 
@@ -10,9 +10,11 @@
 | --- | --- |
 | [Build Map](map/build.md) | Builds Map&lt;K,V&gt; from stable key/value rows, evaluated in logical row order; the last duplicate key wins. An empty Build retains its resolved type. |
 | [Build Set](set/build.md) | Builds set&lt;T&gt; from stable element rows using the common comparison policy. Duplicate values occur once. An Array as T remains one complete element. |
+| [Cast Map (ONNX)](onnx/cast_map.md) | Cast the values of an integer-keyed Map to a tensor. The prototype supplies element type and rank. A width of -1 selects dense packing. |
 | [Collection Size](size.md) | Counts Map entries or distinct Set elements, as i32. Counts neither nested contents nor allocated capacity. Map and Set palettes access the same operation. |
 | [Convert Map To Array](map/to_array.md) | Places an editable For with AtomicElements indexing and a real internal wire. Map iteration supplies a typed (key,value) cluster in key order; output is a 1D Array of these complete entries. Nested Arrays are not flattened. |
 | [Convert Set To Array](set/to_array.md) | Places an editable For with AtomicElements indexing and its internal wire. Each ordered element T produces one output Array element, even when T is itself an Array. Empty Sets retain the output element schema. |
+| [Dict Vectorizer (ONNX)](onnx/dict_vectorizer.md) | Place Map values at their vocabulary indices. The prototype supplies the result rank. |
 | [Element of Set?](set/contains.md) | found? is true when the complete element belongs to the Set, false when absent or empty. The Set is unchanged. |
 | [Empty Collection?](empty.md) | True only for a collection with zero entries/elements. A stored zero, False or empty string is still an element. This read-only test never empties the collection. |
 | [In Place Map Access](map/in_place_access.md) | Places the common IPE with one Map Get/Replace pair. Action 0 modifies only if found; 1 adds or modifies; 2 deletes. Both absence flags describe the original lookup, including after insertion. Other value branches remain independent. |
@@ -30,6 +32,7 @@
 | [Set Intersection](set/intersection.md) | Returns values present in both Sets of the same complete element type. Empty/disjoint inputs produce a typed empty Set. Search also accepts Set Intersection.vim. |
 | [Set Symmetric Difference](set/symmetric_difference.md) | Returns values present in exactly one input Set. Equal inputs produce a typed empty Set. Search also accepts Set Symmetric Difference.vim. |
 | [Set Union](set/union.md) | Returns values in either Set, once each, with the same complete element type and common order. Search also accepts Set Union.vim; no .vim loader is used. |
+| [Zip Map (ONNX)](onnx/zip_map.md) | Pair every row of an SGL tensor with the I64 or String class labels to produce an array of Maps. |
 
 ## Palette folders
 

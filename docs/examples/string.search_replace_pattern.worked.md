@@ -7,7 +7,7 @@ With value = "a12b34c", regular_expression = "\[0-9\]+", replace_string = "#", r
 
 ## What this example demonstrates
 
-With value = "a12b34c", regular_expression = "\[0-9\]+", replace_string = "#", replace_all = false, Run displays result = "a#b34c", offset_past_match = 2.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

@@ -7,7 +7,8 @@ Compute the arithmetic mean of \[2,6,1\] with the default express configuration.
 
 ## What this example demonstrates
 
-Compute the arithmetic mean of \[2,6,1\] with the default express configuration. The result is 3.
+Run the example with the saved inputs.
+Check mean = 3.0
 
 ## Open the actual document
 

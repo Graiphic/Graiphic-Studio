@@ -7,7 +7,7 @@ With value = "a\\b\\c", Run displays result = "a/b/c", error_out = {"status": fa
 
 ## What this example demonstrates
 
-With value = "a\\b\\c", Run displays result = "a/b/c", error_out = {"status": false, "code": 0, "source": ""}.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

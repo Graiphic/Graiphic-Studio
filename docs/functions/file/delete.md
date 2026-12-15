@@ -27,6 +27,7 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 | path `path` | `path` | Required | Not specified | — |
 | entire hierarchy `entire_hierarchy` | `bool` | Optional | `false` | — |
 | confirm `confirm` | `bool` | Optional | `false` | — |
+| prompt `prompt` | `string` | Optional | Not specified | — |
 | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
@@ -51,19 +52,25 @@ Deletes a file or folder. Recursive removal requires entire hierarchy; confirm d
 
 Arrays are accepted only by the function-specific data connector; file paths and references are never lifted.
 
-**Input count:** 4; this contract does not enable variadic inputs.
+**Input count:** 5; this contract does not enable variadic inputs.
 
-Port order: `path` → `entire_hierarchy` → `confirm` → `error_in`.
+Port order: `path` → `entire_hierarchy` → `confirm` → `prompt` → `error_in`.
 
 ## Execution and limits
 
 **Public FROG / target Runtime:** not declared available by this authoring contract.
 
-A real Studio host File provider executes Highlight activations; this is separate from target compilation/runtime availability.
+Scope: `requires_explicit_target_capability`.
+
+Implementation: `frog.studio.file.delete.windows.v1`.
+
+Required provider: `frog.studio.file.windows@1`.
+
+Deletes an explicitly supplied path on Windows, recursively when requested.
 
 **Authoring/target contract limits:**
 
-- No public FROG lowering or target Runtime provider is declared.
+- The native provider is Windows-only. Selecting a path or confirming deletion requires explicit host services.
 - LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
 
 <details>
@@ -74,6 +81,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 | INPUT | `path` | `path` | `exact` | `single` | — |
 | INPUT | `entire_hierarchy` | `bool` | `exact` | `single` | — |
 | INPUT | `confirm` | `bool` | `exact` | `single` | — |
+| INPUT | `prompt` | `string` | `exact` | `single` | — |
 | INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 | OUTPUT | `path_out` | `path` | `exact` | `single` | — |
 | OUTPUT | `cancelled` | `bool` | `exact` | `single` | — |
@@ -85,8 +93,8 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [CSV — write and read a spreadsheet](../../examples/file.csv.write-read.md) — Choose an absolute base filename in a writable folder (for example, readings.csv), then run in Simulation. Create Incrementing reserves a new file. Write two rows separated by semicolons, read the four numbers back, then delete the file that this example created. An existing file with the chosen name is preserved. (`interactive`, `studio-draft`).
-- [Réduire un fichier réservé de quatre à deux octets](../../examples/file.reserve.write.truncate.md) — En Simulation, saisir un nom de fichier de base dans un dossier accessible en écriture. Réserver un nouveau fichier, y écrire FROG, vider le tampon, puis ramener sa taille à deux octets. Le texte relu est FR. Seul le fichier réservé par le montage est supprimé. (`interactive`, `studio-draft`).
+- [CSV — write and read a spreadsheet](../../examples/file.csv.write-read.md) — Write two rows to a new CSV file, read them back and compare the four measurements. (`interactive`, `studio-draft`).
+- [Truncate a new file to two bytes](../../examples/file.reserve.write.truncate.md) — Write FROG to a new file, flush the buffer and truncate it to FR. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

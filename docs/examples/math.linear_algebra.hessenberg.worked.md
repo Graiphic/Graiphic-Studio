@@ -7,7 +7,8 @@ A two-by-two diagonal matrix already has Hessenberg form. Reduce the whole matri
 
 ## What this example demonstrates
 
-A two-by-two diagonal matrix already has Hessenberg form. Reduce the whole matrix and compare its entries.
+Run the example with the saved inputs.
+Check result = {"elements":\[2,0,0,3\],"shape":\[2,2\]}
 
 ## Open the actual document
 

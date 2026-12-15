@@ -7,7 +7,8 @@ Inspect a double value of 12.5. The type name is f64 and the value has no type d
 
 ## What this example demonstrates
 
-Inspect a double value of 12.5. The type name is f64 and the value has no type definition.
+Run the example with the saved inputs.
+Check name = "f64", type_definition = false, error_out = no error
 
 ## Open the actual document
 

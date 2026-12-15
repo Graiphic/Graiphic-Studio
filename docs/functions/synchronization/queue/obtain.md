@@ -116,8 +116,8 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Queue : enfiler, défiler et nettoyer](../../../examples/sync.queue.publish_receive.md) — Queue : enfiler, défiler et nettoyer (`execution`, `studio-draft`).
-- [Queue : capacité, Preview, perte contrôlée et Flush](../../../examples/sync.queue.bounded_preview_lossy_flush.md) — Queue : capacité, Preview, perte contrôlée et Flush (`execution`, `studio-draft`).
+- [Send a value through a queue](../../../examples/sync.queue.publish_receive.md) — Enqueue 42, dequeue the oldest item and release the queue. (`execution`, `studio-draft`).
+- [Preview and flush a bounded queue](../../../examples/sync.queue.bounded_preview_lossy_flush.md) — Preview 10 without consuming it. Check which item a lossy enqueue displaces. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -93,7 +93,7 @@ A real Studio host File provider executes Highlight activations; this is separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Compter les relevés dans une arborescence](../../examples/file.recursive_list.worked.md) — Renseigner les chemins avec un dossier d’exercice et des copies jetables de ses relevés. Suivre les sorties et le diagnostic. Dans un dossier contenant uniquement a.tsv, on trouve un relevé. (`interactive`, `studio-draft`).
+- [Count files recursively](../../examples/file.recursive_list.worked.md) — Use a test folder containing only a.tsv. Expect one matching file. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

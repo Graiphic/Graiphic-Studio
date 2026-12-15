@@ -3,11 +3,12 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Rows are evaluated in their persisted logical order. The last value supplied for key A replaces the first; the displayed Map is ordered by its declared key comparator.
+Rows are evaluated in their persisted logical order. The last value supplied for key A replaces the first. The displayed Map is ordered by its declared key comparator.
 
 ## What this example demonstrates
 
-Rows are evaluated in their persisted logical order. The last value supplied for key A replaces the first; the displayed Map is ordered by its declared key comparator.
+Run the example with the saved inputs.
+Check result = {"entries":\[{"key":"A","value":30},{"key":"B","value":20}\]}
 
 ## Open the actual document
 

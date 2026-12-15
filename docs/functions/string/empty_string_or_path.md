@@ -103,7 +103,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Empty String/Path?](../../examples/string.empty_string_or_path.worked.md) — With value = "", Run displays result = true. (`execution`, `studio-draft`).
+- [Empty String/Path? — String](../../examples/string.empty_string_or_path.worked.md) — With value = "", Run displays result = true. (`execution`, `studio-draft`).
 
 ## Identity and references
 

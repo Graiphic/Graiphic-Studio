@@ -7,7 +7,8 @@ Decompose two diagonal matrices with B equal to the identity. Inspect the two re
 
 ## What this example demonstrates
 
-Decompose two diagonal matrices with B equal to the identity. Inspect the two real Schur factors.
+Run the example with the saved inputs.
+Check s = {"elements":\[2,0,0,3\],"shape":\[2,2\]}
 
 ## Open the actual document
 

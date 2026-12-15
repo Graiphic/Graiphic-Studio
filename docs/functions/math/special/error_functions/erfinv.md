@@ -98,9 +98,9 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Inverse Erf — reference 1](../../../../examples/math.special.error_functions.erfinv.reference_1.md) — Solves erf(y)=q; this inverse function is not the reciprocal 1/erf(q). (`execution`, `studio-draft`).
-- [Inverse Erf — reference 2](../../../../examples/math.special.error_functions.erfinv.reference_2.md) — Solves erf(y)=q; this inverse function is not the reciprocal 1/erf(q). (`execution`, `studio-draft`).
-- [Inverse Erf — reference 3](../../../../examples/math.special.error_functions.erfinv.reference_3.md) — Solves erf(y)=q; this inverse function is not the reciprocal 1/erf(q). (`execution`, `studio-draft`).
+- [Inverse Erf — reference 1](../../../../examples/math.special.error_functions.erfinv.reference_1.md) — Solves erf(y)=q. This inverse function is not the reciprocal 1/erf(q). (`execution`, `studio-draft`).
+- [Inverse Erf — reference 2](../../../../examples/math.special.error_functions.erfinv.reference_2.md) — Solves erf(y)=q. This inverse function is not the reciprocal 1/erf(q). (`execution`, `studio-draft`).
+- [Inverse Erf — reference 3](../../../../examples/math.special.error_functions.erfinv.reference_3.md) — Solves erf(y)=q. This inverse function is not the reciprocal 1/erf(q). (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -104,7 +104,7 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [Equal? — exact i64](../../examples/comparison.equal.exact_i64.md) — Tests equality of compatible values. (`execution`, `studio-draft`).
 - [Equal? — exact u64](../../examples/comparison.equal.exact_u64.md) — Tests equality of compatible values. (`execution`, `studio-draft`).
 - [Equal? — exact f64](../../examples/comparison.equal.exact_f64.md) — Tests equality of compatible values. (`execution`, `studio-draft`).
-- [While : arrêter au troisième incrément](../../examples/structure.while.three_iterations.md) — While : arrêter au troisième incrément (`execution`, `studio-draft`).
+- [Stop after the third increment](../../examples/structure.while.three_iterations.md) — Follow the accumulated value into the loop condition. (`execution`, `studio-draft`).
 
 ## Identity and references
 

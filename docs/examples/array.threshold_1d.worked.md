@@ -7,7 +7,7 @@ With array = \[0, 2, 4, 6\], threshold = 3, Run displays index = 1.5.
 
 ## What this example demonstrates
 
-With array = \[0, 2, 4, 6\], threshold = 3, Run displays index = 1.5.
+Run the example with the saved inputs.
 
 ## Open the actual document
 

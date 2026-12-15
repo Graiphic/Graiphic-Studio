@@ -3,11 +3,11 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Choose an absolute base filename in a writable folder (for example, readings.csv), then run in Simulation. Create Incrementing reserves a new file. Write two rows separated by semicolons, read the four numbers back, then delete the file that this example created. An existing file with the chosen name is preserved.
+Write two rows to a new CSV file, read them back and compare the four measurements.
 
 ## What this example demonstrates
 
-Choose an absolute base filename in a writable folder (for example, readings.csv), then run in Simulation. Create Incrementing reserves a new file. Write two rows separated by semicolons, read the four numbers back, then delete the file that this example created. An existing file with the chosen name is preserved.
+Use absolute paths and disposable data in a writable practice folder. Check the file and error output with the simulation runner. Studio cannot run Close File in this diagram.
 
 ## Open the actual document
 

@@ -7,7 +7,8 @@ Recover amplitude 2 and scale 3 from six samples of 2 log10(3x).
 
 ## What this example demonstrates
 
-Recover amplitude 2 and scale 3 from six samples of 2 log10(3x).
+Run the example with the saved inputs.
+Check amplitude = 2, scale = 3
 
 ## Open the actual document
 
