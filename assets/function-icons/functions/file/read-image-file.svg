@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 47.8 47.8">
+  <title>Read Image File</title>
+  <rect x=".9" y=".9" width="46" height="46" rx="4.5" fill="#4b5563" stroke="#aab4c0" stroke-width="1.8"/>
+  <path d="M7 7h17l7 7v25H7Z" fill="#f8fafc"/>
+  <path d="M24 7v7h7" fill="none" stroke="#4b5563" stroke-width="1.1"/>
+  <rect x="10" y="17" width="18" height="16" fill="#609bca"/>
+  <circle cx="23" cy="21" r="2.4" fill="#ffe063"/>
+  <path d="M10 30l6-8 6 7 3-3 3 4v3H10Z" fill="#235440"/>
+  <path d="M30 24h7v-4l7 7-7 7v-4h-7Z" fill="#ffe063" stroke="#4b5563" stroke-width="1"/>
+</svg>

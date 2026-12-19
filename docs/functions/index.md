@@ -15,10 +15,10 @@ Use the documentation search for an English or French helper title, a catalogue 
 | [Connectivity](connectivity/index.md) | 35 | 5 |
 | [DialogUserInterface](dialoguserinterface/index.md) | 19 | 3 |
 | [Error](error/index.md) | 27 | 0 |
-| [File](file/index.md) | 37 | 5 |
-| [Hardware](hardware/index.md) | 26 | 1 |
-| [Mathematics](mathematics/index.md) | 414 | 37 |
-| [Numeric](numeric/index.md) | 120 | 5 |
+| [File](file/index.md) | 38 | 5 |
+| [Hardware](hardware/index.md) | 154 | 21 |
+| [Mathematics](mathematics/index.md) | 446 | 37 |
+| [Numeric](numeric/index.md) | 121 | 5 |
 | [Path](path/index.md) | 23 | 0 |
 | [String](string/index.md) | 60 | 2 |
 | [Structures](structures/index.md) | 16 | 3 |
@@ -36,7 +36,7 @@ Constants, terminals and structure containers are included. Their editor-managed
 
 ## Provenance and notation
 
-This deterministic export covers **1276 catalogue entries**, **1201 versioned function contracts** and **75 palette folders** across **19 families**. 999 entries carry an existing context-help section. The remaining purposes come from reviewed family metadata or the versioned authoring contract.
+This deterministic export covers **1458 catalogue entries**, **1363 versioned function contracts** and **95 palette folders** across **19 families**. 1023 entries carry an existing context-help section. The remaining purposes come from reviewed family metadata or the versioned authoring contract.
 
 The English text follows Studio help. French summaries are reproduced only where the existing helper supplies them. Missing French text, defaults, requirements or capabilities are not translated or inferred.
 
@@ -50,7 +50,7 @@ NI API links document reference semantics and connector evidence. They do not pr
 
 Regenerate with Python 3.11+: `python tools/export_studio_help.py --source ../FROG-STUDIO/native-portable-engine`; add `--check` for a read-only deterministic export check. This documentation check does not run application regression tests.
 
-Source snapshot SHA-256: `43e2928cfd244b5bcef29bb60c933491a1ea373d3b9a09e4e1cabb5a33b26d8a`.
+Source snapshot SHA-256: `afd77266df0d3706b2f4cd3c69bfc338d0c58620b0719bc7882f0f9f1cf4dac3`.
 
 ## Actual example documents
 

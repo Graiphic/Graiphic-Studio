@@ -507,6 +507,10 @@
       "sha256": "7d81fc827ad61ed3b9730b9a90c615e90807ab925956a4b7a98845651717dd84"
     },
     {
+      "path": "assets/examples/Native/DialogUserInterface/dialog.cursor.set_cursor.interactive/Choose a pointer.frog",
+      "sha256": "0bf10f268646a7db2547af2f3a9d6d87562e3e091c6ffaca4dcd2db7caa104e9"
+    },
+    {
       "path": "assets/examples/Native/DialogUserInterface/events.user_event.register_generate_flush_cleanup/main.frog",
       "sha256": "0a6c0a330903f2365eed59fd1643e03fdb9e192509cd631cd9073cf5d260e9fd"
     },
@@ -701,6 +705,166 @@
     {
       "path": "assets/examples/Native/File/file.write_xml.worked/ecrire-un-releve-xml.frog",
       "sha256": "56fa63a3a5ac0e12a209b4665e65edce552ffe336fdfa09d9cdd2c0f692b121f"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/board-health/Raspberry Pi Board Health.frog",
+      "sha256": "8b9b6f13e57dfa7caecfa1474094461482586ab17cf0cb10bff509e6cffcee30"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/board-health/Readme.md",
+      "sha256": "55074fa32bcb6b312f7719591e9e420d0c4b6945574e571c2d12f6c1d604c286"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/board-health/board-health.json",
+      "sha256": "44459809f31ad89b221c3cf16b527fb20275b5c635a5354462b5754c73050961"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/counter-autonomous/Pi button and counter.frog",
+      "sha256": "da6aa969c2441e053d756f818a46de5e17cce300278573c8305eda670e747a23"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/counter-autonomous/Pi button and counter.pi-io.json",
+      "sha256": "ff06306612c3afbe61ddb646c85560b46cd66addd7f8e0c416cdcb63cc77e619"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/counter-autonomous/Readme.md",
+      "sha256": "9040845446cc9124a13c5b77e20f5066a2e25b27d294f7762092616149b83189"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-acquisition/ADS1115-block-acquisition.md",
+      "sha256": "f20ae5edbc70f233d7a7478b95510ae09af3481d0e9c4801bf5bbc236839b7e9"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-acquisition/Raspberry Pi — Read blocks from an ADS1115.frog",
+      "sha256": "eaea0c3de42b5e22b1f18a9900ce86bb468c3bb377900debaefdc11d547a3d73"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-acquisition/Readme.md",
+      "sha256": "8189ad98bee24916b254e008afc7f49258cce7e1784d73f017eb40cb614aac28"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-acquisition/ads1115.example.json",
+      "sha256": "d50acff5573ef2ea5ab4da2c20dbae360c42a5ec8ca0f69d30d896cece38c805"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-connected/Raspberry Pi DAQ - Stream statistics.frog",
+      "sha256": "519dbf4ebd9ecec6b60a54025b59cc5dd8d234775925188f3f7c291ac891f7d1"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-connected/Readme.md",
+      "sha256": "6769e4ee26a0b2264c8dda8967b9a51a4dc2341517dff59466b2ccf15ccdd496"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/gpio-edge-counter/Raspberry Pi GPIO - Button edge counter.frog",
+      "sha256": "e08d38027001d536f5065f500fd2a1a9f9f02c9fa9c127130bb45fbf1db96af3"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/gpio-edge-counter/Readme.md",
+      "sha256": "526a52cc7b83b50776a9b8f5383c9da863f5341a66d121e340e1d6cacdde6443"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/gpio-read-back/Raspberry Pi GPIO read-back.frog",
+      "sha256": "fbdc261bb0124138a4a94fde8723983f22f927d3213190a1b7a9ff89a8935555"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/gpio-read-back/Readme.md",
+      "sha256": "72fca1110815f33bac9c48b7fc611e659b13f081f820a7426e1fcee4dd3519a9"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-register/Raspberry Pi I2C register read.frog",
+      "sha256": "86308e5b55e514eb008fbbebcc3dbf73f3823c6e38b61f6260d1560dfac3a62e"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-register/Readme.md",
+      "sha256": "9d99ef5c0bdf6dfe043a2659566cb61472eb35228411d3ba4eae5700cc231776"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-register/i2c-virtual-registers.json",
+      "sha256": "7598ecdcacb554bd8f50675b70d6e61f587b36b23fa3694a977670f198999199"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-temperature/Raspberry Pi — Read a TMP117 temperature.frog",
+      "sha256": "9b0db81527a0dcbd62e45ac091c6b51072f65d3d2ea916a8606b69f1b69ba248"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-temperature/Readme.md",
+      "sha256": "1d789f0151de94584759e4d1fcc51049c7da6156c23e58efe9086093290c77fb"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-temperature/TMP117-fresh-conversion.md",
+      "sha256": "461c1b96e493e8c8de5c7bc2cb1ed99b4f26b95d2f9e8e14aa75d623e362b605"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/io-diagnostics/Raspberry Pi GPIO - I-O diagnostics.frog",
+      "sha256": "3a396b0a36fc2a9836ba8be900840b4e2cb11d1f604c38b5a0d7b8e60d9850d7"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/io-diagnostics/Readme.md",
+      "sha256": "8111d1aff7276cb161be23e217ddc18c73a262245396ebb5827f05ae16604961"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/led-blink/Raspberry Pi LED Blink.frog",
+      "sha256": "27b829db7069a8e37bad84b3e92b9094455466edfbbb693e41ee4c02e71fcd57"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/led-blink/Readme.md",
+      "sha256": "1c8c31e785e219bf6a3b91812f515dc1910c5e93309b483f9983d37b4a54dd9e"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/power-cooling/Raspberry Pi Power and Cooling.frog",
+      "sha256": "73d8cf0ced86e6218a7a24ead0e34d81431a5c978edb2079f5ce906e25073920"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/power-cooling/Readme.md",
+      "sha256": "4aad9d5cb7369121a02156936689464be7e29568389fd3619aedc4c4bcea4906"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/pwm-pulse/Raspberry Pi PWM pulse width.frog",
+      "sha256": "b0161bbaba155209db193eadbd7bec50b2da4d912740e080b331951d4d406d1e"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/pwm-pulse/Readme.md",
+      "sha256": "75fe36a1ccb8890572976a738b8830a59fc4db6c4eca1af7676a647ace245e55"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/pwm-pulse/pwm-virtual-channels.json",
+      "sha256": "6eb2e1aba9fc47ae7a421afa609b89a21c026f4260e21da72182282a60ad8410"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/spi-segments/Raspberry Pi SPI segmented transfer.frog",
+      "sha256": "0f06811bce97e233131fe8d124c2999e19a01a5c6a21baab69cc3bf0dd36b997"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/spi-segments/Readme.md",
+      "sha256": "3e51882796fe7f98e78a135b8fbbf2226e812a4ff4a8e67ff7fa8f168be60013"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/spi-segments/spi-virtual-segments.json",
+      "sha256": "1fc9870b2478eaf62217d148985091b478eb287e009e654429e79f8a16cdeefe"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/stream-pc-to-pi/Raspberry Pi Stream - Pause and resume.frog",
+      "sha256": "d30ec94fb1f4dc84518f1fee18b2a4dbf0817adb4f5bb9f32162d0d7177066df"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/stream-pc-to-pi/Readme.md",
+      "sha256": "5d54d2bf308d2a73c5db7a1a2ac4f50f7277efb669ea00f59ec7dec44e6bbef7"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/stream-queue/Raspberry Pi Stream queued generation.frog",
+      "sha256": "e2d5a9e1b8986b08751aeab270b1543b238256bca124831b25713db654c107cc"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/stream-queue/Readme.md",
+      "sha256": "06f858fa50f2139fed473fe07c7d950087711d0ada1f0983cda5a2a4a3d96404"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/uart-frames/Raspberry Pi UART framed exchange.frog",
+      "sha256": "ff80d0ad7f0340ad5809280220e2f6d2a4cb56882711e8f792d85f483b02bc89"
+    },
+    {
+      "path": "assets/examples/Native/Hardware/Raspberry Pi/uart-frames/Readme.md",
+      "sha256": "5feeb36735fc1f3e2366ec28425945cf7ff0252711ea5273fea3a80386b8fcf0"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.beta.complete.reference_1/main.frog",
@@ -2252,19 +2416,19 @@
     },
     {
       "path": "assets/examples/Native/Mathematics/math.special.hankel_cyl.worked/evaluer-une-fonction-de-hankel-cylindrique.frog",
-      "sha256": "c7d0a1024b572cad9f71b2beca1846cdcf447eeb22874d609c6ff90218b14292"
+      "sha256": "ee6f13242134246b628aed6084afc216924883cb1283801404a51292c467d8cf"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.special.hankel_sph.worked/evaluer-une-fonction-de-hankel-spherique.frog",
-      "sha256": "5009f63b027e52b00fd743bb100ce9560e1537a2f36dda3db29d120d3991ce41"
+      "sha256": "0013bb701cda55400895dc183b9d4fa09bac96c3e393c50feef2293e5cc9ff45"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.special.kelvin_be.worked/lire-les-composantes-de-kelvin-ber-et-bei.frog",
-      "sha256": "aeae69666361c72642fb1c5aa95303ff7ed5af379b8e8a0331baccb88b7a229f"
+      "sha256": "83fc149abf3a06be38a1a18bf83439bd66d450b5f26e045667d6c96b03cd0d6c"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.special.kelvin_ke.worked/lire-les-composantes-de-kelvin-ker-et-kei.frog",
-      "sha256": "983bef6b93fc80cf774e10ecdb1653c0da205e89e40313718fa6cfbebe215b18"
+      "sha256": "95f82a583b7ce5eec59f88ad5e375d900c42beb546fe73c58c275a2445378fba"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.special.struve_h.reference_1/main.frog",
@@ -4180,11 +4344,11 @@
     },
     {
       "path": "assets/examples/Native/lib/CMakeLists.txt",
-      "sha256": "1dde48703c5e07984c2a2c4b9e863b389a27020668cc51fbc4deb34605b86eb8"
+      "sha256": "1539681cdb5b4c1884a53ccc6ec5803a16fe9d6c28799e1df21cbc1313c3118c"
     },
     {
       "path": "assets/examples/Native/lib/README.md",
-      "sha256": "e603b81eb4209caeebada848a8fd7720f6cd038f61fd4f2d8ce470957d099fbd"
+      "sha256": "94a5c07a41b702f98ecc7a2b88ae7781beafe272aad702908b990ffbec6c7f64"
     },
     {
       "path": "assets/examples/Native/lib/frog-example-native-library.dll",
@@ -4192,11 +4356,11 @@
     },
     {
       "path": "assets/examples/Native/lib/resources_structures.c",
-      "sha256": "f41ac2d64022accd2c1762388f7784d8391d20a466ec48f3fd6a5e7a845b5361"
+      "sha256": "3af53893be1596ce7c6d411569b62f25f9a1ca55f6a2d1e22383a56d3b9a1fa1"
     },
     {
       "path": "assets/examples/Native/lib/resources_structures.h",
-      "sha256": "6b08c6a6276b2f5537c9094598a122061f4cc79a0875be60986ad5ef5a7a9b14"
+      "sha256": "123b132bebf1143b8cb83855d817c238a4cc92996b9b45955cef2ac201078fe1"
     },
     {
       "path": "assets/examples/Native/path/path.application_directory.context/main.frog",
@@ -4416,7 +4580,7 @@
     },
     {
       "path": "assets/examples/Native/string/string.dropdown_constant.worked/dropdown_constant.frog",
-      "sha256": "4268ab42f7fbd84a0b674e350a796d159ed2d016d9ab09162be4186a134b981d"
+      "sha256": "ca5411dddd8aa1e2c91eba728c4028dd40094867c4d263e5c14cc70c5afa49e9"
     },
     {
       "path": "assets/examples/Native/string/string.empty_string_or_path.worked/empty_string_or_path.frog",
@@ -4712,7 +4876,7 @@
     },
     {
       "path": "assets/examples/index.v1.json",
-      "sha256": "f43272a76a8c19f05a74068c04cb4c3f3fc602170c3ac0d422a257a7f81ca144"
+      "sha256": "217d6f303468f51b300fcbf0155d6e988cd985f7f5c586d2f5324a7a78229d42"
     },
     {
       "path": "docs/examples/application_control.close_reference.worked.md",
@@ -5583,6 +5747,10 @@
       "sha256": "5575c246280b6fdaa347368960b576943943298667d82da61569596fa4307e76"
     },
     {
+      "path": "docs/examples/dialog.cursor.set_cursor.interactive.md",
+      "sha256": "d01767f3212465df90e68b1ea5d83fe79e9f2510291014e01091ae6f699e1ce4"
+    },
+    {
       "path": "docs/examples/error.build_cluster.worked.md",
       "sha256": "c63f389b5d7a78d5136daeb6e9fb625d88bf0778d389c990f278d5f613e5d9d7"
     },
@@ -5780,7 +5948,7 @@
     },
     {
       "path": "docs/examples/index.md",
-      "sha256": "8ad68046e23e291b3faddb3472af3dceb76aaf4a20d443bebf67a9f402531417"
+      "sha256": "13c2c6a6838ec00efcca20ccf357a2fe07c0425f0365b95e3ec0075c4cda5489"
     },
     {
       "path": "docs/examples/math.beta.complete.reference_1.md",
@@ -8705,6 +8873,70 @@
     {
       "path": "docs/examples/path.type.worked.md",
       "sha256": "15b1cec13aeef77207f8e06fa94847168b568c69e2cf4778ce37f5624f71081f"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.board-health.md",
+      "sha256": "9dd3976ef7b5d6021a3b63346d1a69ad580a5d930d7be6e00715bf27825939d3"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.counter-autonomous.md",
+      "sha256": "053b4ae5a0851f06b3346bd7665c9f1bd5403463327df8a0f233fc379f10a1e5"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.daq-acquisition.md",
+      "sha256": "3971d04b2bcfae7a14be27761d81ca8dd9ede34293d6390846cf6c3d2d5007d0"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.daq-connected.md",
+      "sha256": "f6e13982e748188a506542bc0fb8c17e40f2e975d0c2e02ca793424e0a1efe27"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.gpio-edge-counter.md",
+      "sha256": "7fbb3d2a4d16e740973d7e262374c7f6b4ffcac7f6c1980b61ea5412aef17774"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.gpio-read-back.md",
+      "sha256": "05f762a4a9e1917cfa90e9211420a9c41549e5b3a8e832202726855fd5efad3a"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.i2c-register.md",
+      "sha256": "d7d622d6f687bb20ae8da0cb548003384b6d1025758eea102917139dc99028bb"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.i2c-temperature.md",
+      "sha256": "fc67dace8da3c4b90671d58059a0196353fb12285d76edf562fbb270d41d01ab"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.io-diagnostics.md",
+      "sha256": "30fe7e9cf481474b6393d8c68c1ce3b39efd9b2eb8d8783d4a2f2953252c960d"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.led-blink.md",
+      "sha256": "ecb95ae28a3b821b5dcaeb41bf220c3c0e72c13efbd6f4c00efd8fa7d2e85d08"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.power-cooling.md",
+      "sha256": "26d82cab87c1365c36a438c5988ad37b883ab327c6bd21fbc4cb304f1a332e2d"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.pwm-pulse.md",
+      "sha256": "2ed9b820fe3a4c0956a909db516706aa26821ae6ad91c555a306ab2b57d296dd"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.spi-segments.md",
+      "sha256": "cd9d67711243799c365c41e089cca6fc1a47da0ef9b707fc75f4c052366e1d9d"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.stream-pc-to-pi.md",
+      "sha256": "29adfb60f30e2edd21b412b35a8ac1b56902e4fa7383b25eb30bf5917eb2bd26"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.stream-queue.md",
+      "sha256": "8c0b27771f0b914c8d63f4788fca57ec08235c1c2007f4d186794f94fc5c6b1c"
+    },
+    {
+      "path": "docs/examples/raspberry-pi.uart-frames.md",
+      "sha256": "cf284b348c1ffcb912c033b8eabd314378519e14482a7a5f3db9a1701a2d5caa"
     },
     {
       "path": "docs/examples/string.append_multiline.worked.md",

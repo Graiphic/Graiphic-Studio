@@ -134,6 +134,7 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [Run a stacked sequence](../../examples/structure.sequence.native.stacked_passages.md) — Inspect each frame in order and follow the values passed to the last frame. (`execution`, `studio-draft`).
 - [Feed a later frame from an early output](../../examples/structure.sequence.native.flat_late_input.md) — Frame 0 sends 7 to the external +1. Frame 2 receives 8 and adds 1. (`execution`, `studio-draft`).
 - [Diagnostic — Detect a cycle in a stacked sequence](../../examples/structure.sequence.native.stacked_late_cycle.md) — A stacked sequence holds all outputs until its last frame finishes. (`expected-diagnostic`, `studio-draft`).
+- [Run a standalone counter](../../examples/raspberry-pi.counter-autonomous.md) — Deploy a software counter and monitor the same instance in Studio and in a browser. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

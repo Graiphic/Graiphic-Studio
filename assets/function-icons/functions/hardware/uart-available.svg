@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38">
+  <title>UART Bytes Available</title>
+  <rect x="1" y="1" width="36" height="36" rx="3" fill="#34495b" stroke="#718aa0" stroke-width="2"/>
+  <g fill="none" stroke="#f4f7fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 28h24M10 24V14m5 10V9m5 15v-7m5 7V11m5 13v-6"/></g>
+</svg>

@@ -78,7 +78,9 @@ Requires board.telemetry.v1 and access to the selected sensor on Raspberry Pi 5.
 
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
+
+- [Board health — Check supply voltage and temperatures](../../../../examples/raspberry-pi.board-health.md) — Read the input voltage and the temperatures of the processor and power controller on a Raspberry Pi 5. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

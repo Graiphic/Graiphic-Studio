@@ -5,20 +5,22 @@
 
 [DialogUserInterface functions](../../dialoguserinterface/index.md) · [All functions](../../index.md)
 
-Set a system or custom cursor on the target Front Panel and return its previous cursor. The default target is the current FROG.
+Select a Cursor enum item, wire a legacy U16 (0–11) or use a custom Reference&lt;frog.cursor&gt;. Leave target FROG free for the current panel or wire This FROG or another open FROG. Wire previous cursor back to restore it.
 
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
 **Définir le curseur**
 
-Applique un curseur système ou personnalisé sur la face avant ciblée et renvoie le curseur précédent. Par défaut, la cible est le FROG courant.
+Choisissez une valeur de l’Enum Cursor, un ancien code U16 (0–11) ou une référence personnalisée Reference&lt;frog.cursor&gt;. Laissez la cible libre pour la face avant courante ou câblez Ce FROG ou un autre FROG ouvert. Recâblez le curseur précédent pour le restaurer.
 
 </details>
 
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
+
+Set a system or custom cursor on the target Front Panel and return its previous cursor. The default target is the current FROG.
 
 ## IN — inputs
 
@@ -78,7 +80,9 @@ Requires an active Front Panel and its UI thread.
 
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../examples/index.md).
+These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
+
+- [Choose a pointer](../../../examples/dialog.cursor.set_cursor.interactive.md) — Use a Cursor enum to change the pointer over a running Front Panel. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

@@ -86,7 +86,9 @@ Requires the Raspberry Pi stream service in the target profile.
 
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
+
+- [Connected DAQ — Read stream statistics](../../../../examples/raspberry-pi.daq-connected.md) — Acquire three blocks and report the last block's mean and the buffer counters. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

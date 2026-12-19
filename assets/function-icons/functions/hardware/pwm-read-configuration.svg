@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38">
+  <title>Read PWM Configuration</title>
+  <rect x="1" y="1" width="36" height="36" rx="3" fill="#34495b" stroke="#718aa0" stroke-width="2"/>
+  <path fill="none" stroke="#f4f7fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 7h17l6 6v18H7zM24 7v7h6M10 23h4v-6h7v6h6"/>
+</svg>

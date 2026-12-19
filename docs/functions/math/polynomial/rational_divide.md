@@ -31,6 +31,8 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 This is the source declaration, not the current measured product-execution assessment.
 
+Divide Rational Polynomials. G1/G2. Coefficients are in ascending powers. Without threshold inputs, denominators and the divisor must be nonzero. With a threshold input, trim trailing coefficients of each output separately. Mode 0 uses an absolute cutoff. Mode 1 scales it by the largest coefficient magnitude. A negative cutoff retains high zeros. A denominator reduced to one zero is singular. The second input denominator must always be nonzero. No common factors are cancelled. DBL and CDB inputs are immutable. Empty arrays are errors.
+
 </details>
 
 ## IN — inputs
@@ -41,6 +43,8 @@ This is the source declaration, not the current measured product-execution asses
 | denominator `denominator` | `array<f64>` | Required | Not specified | — |
 | numerator2 `numerator2` | `array<f64>` | Required | Not specified | — |
 | denominator2 `denominator2` | `array<f64>` | Required | Not specified | — |
+| threshold `threshold` | `f64` | Optional | Not specified | — |
+| threshold type `threshold_type` | `u16` | Optional | Not specified | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
 
@@ -56,7 +60,7 @@ A default is shown only for an input with an explicitly documented value. Previe
 
 ## Types and connection rules
 
-Divide Rational Polynomials. G1/G2. Products are polynomial convolutions. All denominators must be nonzero; division also requires nonzero second numerator. No implicit common-factor cancellation. Coefficients are ascending powers. DBL/CDB promotion is explicit; input arrays are immutable. Empty coefficient vectors are errors unless explicitly documented.
+Divide Rational Polynomials. G1/G2. Coefficients are in ascending powers. Without threshold inputs, denominators and the divisor must be nonzero. With a threshold input, trim trailing coefficients of each output separately. Mode 0 uses an absolute cutoff. Mode 1 scales it by the largest coefficient magnitude. A negative cutoff retains high zeros. A denominator reduced to one zero is singular. The second input denominator must always be nonzero. No common factors are cancelled. DBL and CDB inputs are immutable. Empty arrays are errors.
 
 - Type resolution: `custom_resolver`; result expression: `resolve:frog.studio.polynomial.type-resolution@1`.
 - Implicit coercion: permitted by this profile.
@@ -65,9 +69,9 @@ Divide Rational Polynomials. G1/G2. Products are polynomial convolutions. All de
 - Scalar lifting: no.
 - Broadcasting: no.
 
-**Input count:** 4; this contract does not enable variadic inputs.
+**Input count:** 6; this contract does not enable variadic inputs.
 
-Port order: `numerator` → `denominator` → `numerator2` → `denominator2`.
+Port order: `numerator` → `denominator` → `numerator2` → `denominator2` → `threshold` → `threshold_type`.
 
 ## Execution and limits
 
@@ -90,6 +94,8 @@ Declared native provider capability; actual admission, compilation and execution
 | INPUT | `denominator` | `array<f64>` | `numeric_array_implicit` | `single` | — |
 | INPUT | `numerator2` | `array<f64>` | `numeric_array_implicit` | `single` | — |
 | INPUT | `denominator2` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `threshold` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `threshold_type` | `u16` | `numeric_implicit` | `single` | — |
 | OUTPUT | `numerator_out` | `array<f64>` | `exact` | `single` | — |
 | OUTPUT | `denominator_out` | `array<f64>` | `exact` | `single` | — |
 | OUTPUT | `error` | `i32` | `exact` | `single` | — |

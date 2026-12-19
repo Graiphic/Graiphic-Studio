@@ -30,7 +30,7 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
-| time format string (%c) `time_format_string` | `string` | Recommended (help); Optional (binding) | Not specified | — |
+| time format string `time_format_string` | `string` | Recommended (help); Optional (binding) | Not specified | — |
 | time stamp `time_stamp` | `T:any` | Recommended (help); Optional (binding) | Not specified | — |
 | UTC format? `utc_format` | `bool` | Recommended (help); Optional (binding) | Not specified | — |
 

@@ -34,6 +34,7 @@ This entry opens a palette folder; it is not an executable dataflow function.
 | [Exponential Integrals](elementary/exponential_integrals.md) | Six fixed real integral functions after Elliptic Integrals. En has a required integer order; Si keeps signed x. Profile ni_documented_real_v1: Si uses signed x; En, Ci, Dilogarithm, Shi and Chi use q=abs(x). Standard Shi is odd, but the documented node adapter applies abs(x). En is E_n, not Ei; D(q)=-Li2(1-q), not Li2(q) or positive Spence. NI parity has not been measured. |
 | [Error Functions](elementary/error_functions.md) | Seven mathematical special functions: Erf, ErfC, Scaled ErfC, Inverse Erf, Inverse ErfC, Fresnel and Dawson. ni_documented_real_v1 uses q=abs(x); standard_real_v1 is the signed mathematical kernel. These nodes use real numeric data. NI runtime parity and graphical NXG signatures have not been measured. |
 | [Elliptic &amp; Parabolic Functions](elementary/elliptic_parabolic_functions.md) | Jacobi cn, dn, sn and amplitude phi; normalized parabolic cylinder Dv(x). ni_documented_real_v1 evaluates x through abs; standard_real_v1 keeps signed x. k is the parameter m; v is a real order. NI-G documentation; NI/NXG runtime parity unmeasured. |
+| [Riemann Zeta](../math/special/riemann_zeta.md) | Evaluate the Riemann zeta function of a scalar CDB input. |
 
 ## Examples
 

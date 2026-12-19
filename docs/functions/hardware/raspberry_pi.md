@@ -39,6 +39,29 @@ This entry opens a palette folder; it is not an executable dataflow function.
 | [Read RTC Battery Voltage](raspberry_pi/board/battery.md) | Read the backup battery input voltage. The reading alone does not establish battery presence. |
 | [Read Hardware Clock](raspberry_pi/board/rtc.md) | Read RTC0 in whole seconds since the Unix epoch. |
 | [Read System Status](raspberry_pi/board/system.md) | Read Linux uptime, total RAM and available RAM on the target. |
+| [Open UART](raspberry_pi/serial/open.md) | Parity 0 none, 1 even, 2 odd. Flow control 0 none, 1 XON/XOFF, 2 RTS/CTS. |
+| [Configure UART](raspberry_pi/serial/configure.md) | Parity 0 none, 1 even, 2 odd. Flow control 0 none, 1 XON/XOFF, 2 RTS/CTS. |
+| [Read UART](raspberry_pi/serial/read.md) | The byte limit is from 1 to 65536. A free delimiter input reads by size. A 0 ms timeout attempts an immediate read. |
+| [Write UART](raspberry_pi/serial/write.md) | Writes a U8 array and reports the number of bytes accepted, including on partial writes. |
+| [UART Bytes Available](raspberry_pi/serial/available.md) | Counts the bytes ready to read. |
+| [Close UART](raspberry_pi/serial/close.md) | Closes the port and invalidates every copy of its reference, even if an incoming error is set. |
+| [Open I2C Device](raspberry_pi/i2c/open.md) | Opens a device at the given address on an authorized target bus. |
+| [I2C Transfer](raspberry_pi/i2c/transfer.md) | Executes the ordered read and write messages as one I2C transaction. |
+| [Close I2C Device](raspberry_pi/i2c/close.md) | Closes the device and invalidates every copy of its reference, even if an incoming error is set. |
+| [Open SPI Device](raspberry_pi/spi/open.md) | Opens the SPI device identified by its alias on the target. |
+| [Configure SPI Device](raspberry_pi/spi/configure.md) | Applies and reads back the speed, mode, word size and bit order. |
+| [SPI Transfer](raspberry_pi/spi/transfer.md) | Executes the ordered write, read and duplex segments as one SPI transaction. |
+| [Close SPI Device](raspberry_pi/spi/close.md) | Closes the device and invalidates every copy of its reference, even if an incoming error is set. |
+| [Open PWM Channel](raspberry_pi/pwm/open.md) | Reserves the PWM channel identified by its alias on the target. Mode 1 selects hardware PWM. |
+| [Configure PWM Channel](raspberry_pi/pwm/configure.md) | Sets and verifies period, pulse width in nanoseconds, and polarity while the channel is stopped. |
+| [Start PWM](raspberry_pi/pwm/start.md) | Enables the configured PWM channel and reads its state. |
+| [Modify PWM Pulse Width](raspberry_pi/pwm/modify.md) | Changes only the pulse width in nanoseconds while PWM is running. |
+| [Read PWM Configuration](raspberry_pi/pwm/read_configuration.md) | Reads back period, pulse width, polarity and whether the channel is configured and enabled. |
+| [Stop PWM](raspberry_pi/pwm/stop.md) | Disables the PWM output and keeps the channel reserved for another start or configuration. |
+| [Close PWM Channel](raspberry_pi/pwm/close.md) | Disables and releases the PWM channel. The channel reference cannot be used again. |
+| [Configure ADC Stream](raspberry_pi/adc/configure.md) | Configure an ADS1115 channel, converter rate, block period and bounded queue. Use Start Stream to begin acquisition. |
+| [Read ADC Stream](raspberry_pi/adc/read.md) | Read one available block of signed ADC codes with one observation time in nanoseconds per sample. An empty queue returns empty arrays. |
+| [ADC Stream Status](raspberry_pi/adc/status.md) | Read the state, queue occupancy and acquisition counters of the ADS1115 task. |
 
 ## Examples
 

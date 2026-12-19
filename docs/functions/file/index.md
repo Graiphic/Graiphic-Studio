@@ -2,7 +2,7 @@
 
 [All functions](../index.md)
 
-37 operations or editor elements; 5 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+38 operations or editor elements; 5 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
 
 ## Operations and editor elements
 
@@ -31,6 +31,7 @@
 | [Read from Text File](text_read.md) | Reads bytes or lines; Read Lines changes the output type when count is connected. Convert EOL defaults to true. A path opens read-only; wiring refnum out retains it. |
 | [Read From XML File](read_xml.md) | Reads a LabVIEW XML document and returns its content fragment or top-level fragments; it does not deserialize the final typed data. |
 | [Read From XML File (LabVIEW)](labview_xml_read.md) | Reads the original byte fragments after the LabVIEW XML envelope header and returns a String array. |
+| [Read Image File](read_image.md) | Reads a PNG, JPEG or BMP from image path by file content. Wire pixels directly to Picture Display. The U32 matrix is [height, width] from the top left. Each pixel is 0x00RRGGBB with transparency composited over black. A read error returns an empty 2D matrix and error out. An incoming error skips access to the file. |
 | [Recursive File List](recursive_list.md) | Recursively lists full file/folder paths; exclusions are case-insensitive, wildcards filter files, errors stop by default. LLB content is unsupported by the Studio host provider. |
 | [Recursive File List (LabVIEW)](labview_recursive_list.md) | Lists complete typed paths in LabVIEW traversal order, including the root folder and any partial result before a filesystem error. |
 | [Set File Position](set_position.md) | Moves a live file position by a signed 64-bit byte offset relative to start, end or current position. |

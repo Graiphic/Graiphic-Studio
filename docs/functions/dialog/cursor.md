@@ -23,7 +23,7 @@ This entry opens a palette folder; it is not an executable dataflow function.
 | Entry | Purpose |
 | --- | --- |
 | [Create Cursor From File](cursor/create_cursor_from_file.md) | Load a .cur or .ani file with its hotspot. Returns a cursor reference for this Run. |
-| [Set Cursor](cursor/set_cursor.md) | Set a system or custom cursor on the target Front Panel and return its previous cursor. The default target is the current FROG. |
+| [Set Cursor](cursor/set_cursor.md) | Select a Cursor enum item, wire a legacy U16 (0–11) or use a custom Reference&lt;frog.cursor&gt;. Leave target FROG free for the current panel or wire This FROG or another open FROG. Wire previous cursor back to restore it. |
 | [Destroy Cursor](cursor/destroy_cursor.md) | Restore the panels using this custom cursor and release the cursor reference. |
 | [Set Busy](cursor/set_busy.md) | Show the wait cursor or the supplied cursor. Disable click? blocks panel controls by default. Stop remains available. Returns the previous cursor. |
 | [Unset Busy](cursor/unset_busy.md) | Restore the automatic cursor and enable panel controls, even when error in contains an error. Pass the original error to error out. |

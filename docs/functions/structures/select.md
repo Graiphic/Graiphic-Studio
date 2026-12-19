@@ -114,6 +114,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
 - [Select](../../examples/structures.select.worked.md) — With true = 4294967295, select = true, false = -13, Run displays result = 4294967295. (`execution`, `studio-draft`).
+- [Run a standalone counter](../../examples/raspberry-pi.counter-autonomous.md) — Deploy a software counter and monitor the same instance in Studio and in a browser. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

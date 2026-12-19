@@ -124,6 +124,7 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [AND — truth 10](../../examples/boolean.and.truth_10.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
 - [AND — truth 11](../../examples/boolean.and.truth_11.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
 - [Check a random value against two bounds](../../examples/numeric.random_zero_one.interval.md) — Both comparisons use the same draw. It must be at least 0 and less than 1. (`execution`, `studio-draft`).
+- [Run a standalone counter](../../examples/raspberry-pi.counter-autonomous.md) — Deploy a software counter and monitor the same instance in Studio and in a browser. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

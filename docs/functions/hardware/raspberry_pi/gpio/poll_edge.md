@@ -80,7 +80,9 @@ Requires the gpio.v1 service, authorized target aliases and a compatible target 
 
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
+
+- [GPIO — Count button presses](../../../../examples/raspberry-pi.gpio-edge-counter.md) — Count rising edges on a GPIO input and drive an LED through a second alias. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

@@ -86,7 +86,10 @@ Requires the Raspberry Pi stream service in the target profile.
 
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
+
+- [Stream — Queue one block](../../../../examples/raspberry-pi.stream-queue.md) — Configure a buffer, queue a block of four U32 samples and release the stream. (`interactive`, `studio-draft`).
+- [PC-to-Pi stream — Pause and resume](../../../../examples/raspberry-pi.stream-pc-to-pi.md) — Let the Pi consume blocks at its own rate, pause the producer and observe recovery. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

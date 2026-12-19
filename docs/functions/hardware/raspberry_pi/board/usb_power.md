@@ -80,7 +80,9 @@ Requires board.telemetry.v1 and access to the selected sensor on Raspberry Pi 5.
 
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
+
+- [Power and cooling — Check boot flags and fan speed](../../../../examples/raspberry-pi.power-cooling.md) — Read the supply current limit, PMIC reset flags, USB power status and cooling fan speed on a Raspberry Pi 5. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

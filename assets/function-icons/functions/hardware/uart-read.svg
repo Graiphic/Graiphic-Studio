@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38">
+  <title>Read UART</title>
+  <rect x="1" y="1" width="36" height="36" rx="3" fill="#34495b" stroke="#718aa0" stroke-width="2"/>
+  <g fill="none" stroke="#f4f7fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13h8v12H7zM15 19h15m-4-4 4 4-4 4"/></g>
+</svg>

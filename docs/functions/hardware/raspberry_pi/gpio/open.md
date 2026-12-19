@@ -80,7 +80,12 @@ Requires the gpio.v1 service, authorized target aliases and a compatible target 
 
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
+
+- [GPIO — Write and read back an output](../../../../examples/raspberry-pi.gpio-read-back.md) — Reserve a GPIO line, set its logical level, read it back and release the line. (`interactive`, `studio-draft`).
+- [GPIO — Count button presses](../../../../examples/raspberry-pi.gpio-edge-counter.md) — Count rising edges on a GPIO input and drive an LED through a second alias. (`interactive`, `studio-draft`).
+- [GPIO diagnostics — Handle an I/O failure](../../../../examples/raspberry-pi.io-diagnostics.md) — Read a GPIO input and distinguish a low level from an open failure. (`interactive`, `studio-draft`).
+- [GPIO — Blink an LED three times](../../../../examples/raspberry-pi.led-blink.md) — Use a For Loop to invert a digital output every second and release the line after six changes. (`interactive`, `studio-draft`).
 
 ## Identity and references
 

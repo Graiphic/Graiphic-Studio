@@ -1,5 +1,9 @@
 # Exporting the shared examples into the public reference
 
+## 19 December 2026 export
+
+The catalogue contains 1,188 example documents, 1,363 function contracts and 95 palette folders. The export checks 4,984 files, including the reviewed Raspberry Pi instructions and simulation inputs. Keep each companion file next to its example.
+
 ## December 2026 export
 
 The export contains 1,171 example documents, 1,201 function contracts and

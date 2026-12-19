@@ -5,7 +5,7 @@
 
 [Application Control functions](../applicationcontrol/index.md) · [All functions](../index.md)
 
-Produces a symbolic reference to this FROG, the application, the Front Panel or an identified widget. A strict reference carries the value schema. The saved identity resolves in its owning document. Wire the reference to a Property or Invoke Node to operate on that object.
+Click to choose the linked object. Produces a symbolic reference to this FROG, the application, the Front Panel or an identified widget. A strict reference carries the value schema. The saved identity resolves in its owning document. Wire the reference to a Property or Invoke Node to operate on that object.
 
 [Working with references](../../reference/using-object-references.md) · [Properties and methods by reference class](../../reference/object-members/index.md)
 
@@ -20,7 +20,7 @@ The shared index declares native examples for this object; see [the examples bel
 
 Texte historique de l’aide conservé ci-dessous. Des exemples natifs distincts sont déclarés pour cet objet ; consultez les profils et preuves datés, sans déduire une compatibilité universelle de ce texte.
 
-Produit une référence symbolique vers ce FROG, l’application, la face avant ou un widget identifié. Une référence stricte transporte le type de la valeur. L’identité sauvegardée se résout dans le document propriétaire. Câblez la référence à un nœud de propriétés ou de méthodes pour agir sur cet objet.
+Cliquez pour choisir l’objet lié. Produit une référence symbolique vers ce FROG, l’application, la face avant ou un widget identifié. Une référence stricte transporte le type de la valeur. L’identité sauvegardée se résout dans le document propriétaire. Câblez la référence à un nœud de propriétés ou de méthodes pour agir sur cet objet.
 
 </details>
 

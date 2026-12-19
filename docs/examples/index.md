@@ -257,6 +257,7 @@ The index declares intended results and required backends. Its presence does not
 ## DialogUserInterface
 
 - [Register, send and flush a user event](events.user_event.register_generate_flush_cleanup.md) — Register before sending. Flush removes one event before cleanup.
+- [Choose a pointer](dialog.cursor.set_cursor.interactive.md) — Use a Cursor enum to change the pointer over a running Front Panel.
 
 ## Error
 
@@ -311,6 +312,25 @@ The index declares intended results and required backends. Its presence does not
 - [Read three bytes into a buffer](file.binary_read_preallocated.worked.md) — Use a copy containing the three ASCII digits 123. Inspect the buffer and count.
 - [Set sharing for an open file](file.deny_access.worked.md) — Trace the read-only handle through the sharing operation and close it.
 - [Round-trip a voltage through XML](file.flatten_to_xml.worked.md) — Inspect the XML and verify that decoding it as a double returns 12.5.
+
+## Hardware/Raspberry Pi
+
+- [Run a standalone counter](raspberry-pi.counter-autonomous.md) — Deploy a software counter and monitor the same instance in Studio and in a browser.
+- [GPIO — Write and read back an output](raspberry-pi.gpio-read-back.md) — Reserve a GPIO line, set its logical level, read it back and release the line.
+- [GPIO — Count button presses](raspberry-pi.gpio-edge-counter.md) — Count rising edges on a GPIO input and drive an LED through a second alias.
+- [Stream — Queue one block](raspberry-pi.stream-queue.md) — Configure a buffer, queue a block of four U32 samples and release the stream.
+- [Connected DAQ — Read stream statistics](raspberry-pi.daq-connected.md) — Acquire three blocks and report the last block's mean and the buffer counters.
+- [PC-to-Pi stream — Pause and resume](raspberry-pi.stream-pc-to-pi.md) — Let the Pi consume blocks at its own rate, pause the producer and observe recovery.
+- [I2C — Read three bytes from a register](raspberry-pi.i2c-register.md) — Write a register address and read three bytes in one I2C transaction.
+- [SPI — Transfer three segments](raspberry-pi.spi-segments.md) — Configure the bus and exchange seven bytes across three segments.
+- [UART — Read a delimited frame](raspberry-pi.uart-frames.md) — Send a byte sequence and assemble a response received in fragments.
+- [PWM — Change the duty cycle](raspberry-pi.pwm-pulse.md) — Generate a 500 Hz signal and change the duty cycle from 25% to 50%.
+- [I2C — Read a TMP117 temperature](raspberry-pi.i2c-temperature.md) — Check the sensor identity and display a fresh temperature in degrees Celsius.
+- [Acquisition — Read blocks from an ADS1115](raspberry-pi.daq-acquisition.md) — Choose an ADS1115 input channel, then read timestamped blocks of signed measurements.
+- [GPIO diagnostics — Handle an I/O failure](raspberry-pi.io-diagnostics.md) — Read a GPIO input and distinguish a low level from an open failure.
+- [Board health — Check supply voltage and temperatures](raspberry-pi.board-health.md) — Read the input voltage and the temperatures of the processor and power controller on a Raspberry Pi 5.
+- [GPIO — Blink an LED three times](raspberry-pi.led-blink.md) — Use a For Loop to invert a digital output every second and release the line after six changes.
+- [Power and cooling — Check boot flags and fan speed](raspberry-pi.power-cooling.md) — Read the supply current limit, PMIC reset flags, USB power status and cooling fan speed on a Raspberry Pi 5.
 
 ## Mathematics
 

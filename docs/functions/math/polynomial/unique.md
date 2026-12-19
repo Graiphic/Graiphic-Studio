@@ -31,6 +31,8 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 This is the source declaration, not the current measured product-execution assessment.
 
+Unique Numbers and Multiplicity. Group equal values exactly. By default sort by real part then imaginary part. Enable preserve order to keep first occurrences. Each count corresponds to the value at the same index. The input array is unchanged.
+
 </details>
 
 ## IN — inputs
@@ -38,6 +40,7 @@ This is the source declaration, not the current measured product-execution asses
 | Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
 | --- | --- | --- | --- | --- |
 | numbers `numbers` | `array<f64>` | Required | Not specified | — |
+| preserve order `preserve_order` | `bool` | Optional | Not specified | — |
 
 A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
 
@@ -53,7 +56,7 @@ A default is shown only for an input with an explicitly documented value. Previe
 
 ## Types and connection rules
 
-Unique Numbers and Multiplicity. Exact equality groups, deterministically ordered by real then imaginary part; multiplicities sum to the input length. No implicit approximate grouping. Coefficients are ascending powers. DBL/CDB promotion is explicit; input arrays are immutable. Empty coefficient vectors are errors unless explicitly documented.
+Unique Numbers and Multiplicity. Group equal values exactly. By default sort by real part then imaginary part. Enable preserve order to keep first occurrences. Each count corresponds to the value at the same index. The input array is unchanged.
 
 - Type resolution: `custom_resolver`; result expression: `resolve:frog.studio.polynomial.type-resolution@1`.
 - Implicit coercion: permitted by this profile.
@@ -62,9 +65,9 @@ Unique Numbers and Multiplicity. Exact equality groups, deterministically ordere
 - Scalar lifting: no.
 - Broadcasting: no.
 
-**Input count:** 1; this contract does not enable variadic inputs.
+**Input count:** 2; this contract does not enable variadic inputs.
 
-Port order: `numbers`.
+Port order: `numbers` → `preserve_order`.
 
 ## Execution and limits
 
@@ -84,6 +87,7 @@ Declared native provider capability; actual admission, compilation and execution
 | Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
 | --- | --- | --- | --- | --- | --- |
 | INPUT | `numbers` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `preserve_order` | `bool` | `exact` | `single` | — |
 | OUTPUT | `result` | `array<f64>` | `exact` | `single` | — |
 | OUTPUT | `multiplicity` | `array<i32>` | `exact` | `single` | — |
 | OUTPUT | `error` | `i32` | `exact` | `single` | — |

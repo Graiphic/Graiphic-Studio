@@ -2,7 +2,7 @@
 
 [All functions](../index.md)
 
-120 operations or editor elements; 5 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+121 operations or editor elements; 5 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
 
 ## Operations and editor elements
 
@@ -114,6 +114,7 @@
 | [To CDB](conversion/to_cdb.md) | Converts the input to a double-precision complex value. |
 | [To CFX](conversion/to_cfx.md) | Converts the input to a complex fixed-point value. |
 | [To CSG](conversion/to_csg.md) | Converts the input to a single-precision complex value. |
+| [To CXT](conversion/to_cxt.md) | Widen both finite binary64 components of a complex scalar to exact extended precision. |
 | [To DBL](conversion/to_dbl.md) | Converts the input to a 64-bit floating-point value. |
 | [To Extended Precision Float](conversion/to_ext.md) | Converts a scalar double to an 80-bit extended real without rounding. |
 | [To Fixed-Point](fixed_point/from_number.md) | Converts an F64 value to the model's fixed-point format, with half-even rounding and saturation. |

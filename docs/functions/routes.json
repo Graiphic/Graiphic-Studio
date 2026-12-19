@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "base_url": "https://graiphic.github.io/Graiphic-Studio/",
-  "source_snapshot_sha256": "43e2928cfd244b5bcef29bb60c933491a1ea373d3b9a09e4e1cabb5a33b26d8a",
+  "source_snapshot_sha256": "afd77266df0d3706b2f4cd3c69bfc338d0c58620b0719bc7882f0f9f1cf4dac3",
   "routes": [
     {
       "catalog_id": "application_control.close_reference",
@@ -4590,6 +4590,15 @@
       ]
     },
     {
+      "catalog_id": "file.read_image",
+      "route": "docs/functions/file/read_image.md",
+      "keys": [
+        "file.read_image",
+        "frog.studio.file.read_image",
+        "function.file.read_image"
+      ]
+    },
+    {
       "catalog_id": "file.read_xml",
       "route": "docs/functions/file/read_xml.md",
       "keys": [
@@ -4734,12 +4743,1164 @@
       ]
     },
     {
+      "catalog_id": "hardware.jetson_orin",
+      "route": "docs/functions/hardware/jetson_orin.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin",
+        "function.hardware.jetson_orin",
+        "hardware.jetson_orin"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.adc.configure",
+      "route": "docs/functions/hardware/jetson_orin/adc/configure.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.adc.configure",
+        "function.hardware.jetson_orin.adc.configure",
+        "hardware.jetson_orin.adc.configure"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.adc.read",
+      "route": "docs/functions/hardware/jetson_orin/adc/read.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.adc.read",
+        "function.hardware.jetson_orin.adc.read",
+        "hardware.jetson_orin.adc.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.adc.status",
+      "route": "docs/functions/hardware/jetson_orin/adc/status.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.adc.status",
+        "function.hardware.jetson_orin.adc.status",
+        "hardware.jetson_orin.adc.status"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.analog",
+      "route": "docs/functions/hardware/jetson_orin/analog.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.analog",
+        "function.hardware.jetson_orin.analog",
+        "hardware.jetson_orin.analog"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.analog.close",
+      "route": "docs/functions/hardware/jetson_orin/analog/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.analog.close",
+        "function.hardware.jetson_orin.analog.close",
+        "hardware.jetson_orin.analog.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.analog.open",
+      "route": "docs/functions/hardware/jetson_orin/analog/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.analog.open",
+        "function.hardware.jetson_orin.analog.open",
+        "hardware.jetson_orin.analog.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.analog.read",
+      "route": "docs/functions/hardware/jetson_orin/analog/read.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.analog.read",
+        "function.hardware.jetson_orin.analog.read",
+        "hardware.jetson_orin.analog.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.analog.write",
+      "route": "docs/functions/hardware/jetson_orin/analog/write.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.analog.write",
+        "function.hardware.jetson_orin.analog.write",
+        "hardware.jetson_orin.analog.write"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.audio",
+      "route": "docs/functions/hardware/jetson_orin/audio.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.audio",
+        "function.hardware.jetson_orin.audio",
+        "hardware.jetson_orin.audio"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.audio.close",
+      "route": "docs/functions/hardware/jetson_orin/audio/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.audio.close",
+        "function.hardware.jetson_orin.audio.close",
+        "hardware.jetson_orin.audio.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.audio.open",
+      "route": "docs/functions/hardware/jetson_orin/audio/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.audio.open",
+        "function.hardware.jetson_orin.audio.open",
+        "hardware.jetson_orin.audio.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.audio.read",
+      "route": "docs/functions/hardware/jetson_orin/audio/read.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.audio.read",
+        "function.hardware.jetson_orin.audio.read",
+        "hardware.jetson_orin.audio.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.audio.write",
+      "route": "docs/functions/hardware/jetson_orin/audio/write.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.audio.write",
+        "function.hardware.jetson_orin.audio.write",
+        "hardware.jetson_orin.audio.write"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.board.alerts",
+      "route": "docs/functions/hardware/jetson_orin/board/alerts.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.board.alerts",
+        "function.hardware.jetson_orin.board.alerts",
+        "hardware.jetson_orin.board.alerts"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.board.information",
+      "route": "docs/functions/hardware/jetson_orin/board/information.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.board.information",
+        "function.hardware.jetson_orin.board.information",
+        "hardware.jetson_orin.board.information"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.board.system",
+      "route": "docs/functions/hardware/jetson_orin/board/system.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.board.system",
+        "function.hardware.jetson_orin.board.system",
+        "hardware.jetson_orin.board.system"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.camera",
+      "route": "docs/functions/hardware/jetson_orin/camera.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.camera",
+        "function.hardware.jetson_orin.camera",
+        "hardware.jetson_orin.camera"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.camera.capture",
+      "route": "docs/functions/hardware/jetson_orin/camera/capture.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.camera.capture",
+        "function.hardware.jetson_orin.camera.capture",
+        "hardware.jetson_orin.camera.capture"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.camera.close",
+      "route": "docs/functions/hardware/jetson_orin/camera/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.camera.close",
+        "function.hardware.jetson_orin.camera.close",
+        "hardware.jetson_orin.camera.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.camera.open",
+      "route": "docs/functions/hardware/jetson_orin/camera/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.camera.open",
+        "function.hardware.jetson_orin.camera.open",
+        "hardware.jetson_orin.camera.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.can",
+      "route": "docs/functions/hardware/jetson_orin/can.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.can",
+        "function.hardware.jetson_orin.can",
+        "hardware.jetson_orin.can"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.can.close",
+      "route": "docs/functions/hardware/jetson_orin/can/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.can.close",
+        "function.hardware.jetson_orin.can.close",
+        "hardware.jetson_orin.can.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.can.open",
+      "route": "docs/functions/hardware/jetson_orin/can/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.can.open",
+        "function.hardware.jetson_orin.can.open",
+        "hardware.jetson_orin.can.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.can.receive",
+      "route": "docs/functions/hardware/jetson_orin/can/receive.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.can.receive",
+        "function.hardware.jetson_orin.can.receive",
+        "hardware.jetson_orin.can.receive"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.can.send",
+      "route": "docs/functions/hardware/jetson_orin/can/send.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.can.send",
+        "function.hardware.jetson_orin.can.send",
+        "hardware.jetson_orin.can.send"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.compute",
+      "route": "docs/functions/hardware/jetson_orin/compute.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.compute",
+        "function.hardware.jetson_orin.compute",
+        "hardware.jetson_orin.compute"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.compute.close",
+      "route": "docs/functions/hardware/jetson_orin/compute/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.compute.close",
+        "function.hardware.jetson_orin.compute.close",
+        "hardware.jetson_orin.compute.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.compute.download",
+      "route": "docs/functions/hardware/jetson_orin/compute/download.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.compute.download",
+        "function.hardware.jetson_orin.compute.download",
+        "hardware.jetson_orin.compute.download"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.compute.open",
+      "route": "docs/functions/hardware/jetson_orin/compute/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.compute.open",
+        "function.hardware.jetson_orin.compute.open",
+        "hardware.jetson_orin.compute.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.compute.submit",
+      "route": "docs/functions/hardware/jetson_orin/compute/submit.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.compute.submit",
+        "function.hardware.jetson_orin.compute.submit",
+        "hardware.jetson_orin.compute.submit"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.compute.upload",
+      "route": "docs/functions/hardware/jetson_orin/compute/upload.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.compute.upload",
+        "function.hardware.jetson_orin.compute.upload",
+        "hardware.jetson_orin.compute.upload"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.compute.wait",
+      "route": "docs/functions/hardware/jetson_orin/compute/wait.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.compute.wait",
+        "function.hardware.jetson_orin.compute.wait",
+        "hardware.jetson_orin.compute.wait"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.gpio",
+      "route": "docs/functions/hardware/jetson_orin/gpio.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.gpio",
+        "function.hardware.jetson_orin.gpio",
+        "hardware.jetson_orin.gpio"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.gpio.close",
+      "route": "docs/functions/hardware/jetson_orin/gpio/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.gpio.close",
+        "function.hardware.jetson_orin.gpio.close",
+        "hardware.jetson_orin.gpio.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.gpio.edge",
+      "route": "docs/functions/hardware/jetson_orin/gpio/edge.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.gpio.edge",
+        "function.hardware.jetson_orin.gpio.edge",
+        "hardware.jetson_orin.gpio.edge"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.gpio.open",
+      "route": "docs/functions/hardware/jetson_orin/gpio/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.gpio.open",
+        "function.hardware.jetson_orin.gpio.open",
+        "hardware.jetson_orin.gpio.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.gpio.read",
+      "route": "docs/functions/hardware/jetson_orin/gpio/read.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.gpio.read",
+        "function.hardware.jetson_orin.gpio.read",
+        "hardware.jetson_orin.gpio.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.gpio.write",
+      "route": "docs/functions/hardware/jetson_orin/gpio/write.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.gpio.write",
+        "function.hardware.jetson_orin.gpio.write",
+        "hardware.jetson_orin.gpio.write"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.i2c",
+      "route": "docs/functions/hardware/jetson_orin/i2c.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.i2c",
+        "function.hardware.jetson_orin.i2c",
+        "hardware.jetson_orin.i2c"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.i2c.close",
+      "route": "docs/functions/hardware/jetson_orin/i2c/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.i2c.close",
+        "function.hardware.jetson_orin.i2c.close",
+        "hardware.jetson_orin.i2c.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.i2c.open",
+      "route": "docs/functions/hardware/jetson_orin/i2c/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.i2c.open",
+        "function.hardware.jetson_orin.i2c.open",
+        "hardware.jetson_orin.i2c.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.i2c.transfer",
+      "route": "docs/functions/hardware/jetson_orin/i2c/transfer.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.i2c.transfer",
+        "function.hardware.jetson_orin.i2c.transfer",
+        "hardware.jetson_orin.i2c.transfer"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.inference",
+      "route": "docs/functions/hardware/jetson_orin/inference.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.inference",
+        "function.hardware.jetson_orin.inference",
+        "hardware.jetson_orin.inference"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.inference.close",
+      "route": "docs/functions/hardware/jetson_orin/inference/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.inference.close",
+        "function.hardware.jetson_orin.inference.close",
+        "hardware.jetson_orin.inference.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.inference.open",
+      "route": "docs/functions/hardware/jetson_orin/inference/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.inference.open",
+        "function.hardware.jetson_orin.inference.open",
+        "hardware.jetson_orin.inference.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.inference.run",
+      "route": "docs/functions/hardware/jetson_orin/inference/run.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.inference.run",
+        "function.hardware.jetson_orin.inference.run",
+        "hardware.jetson_orin.inference.run"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.monitor",
+      "route": "docs/functions/hardware/jetson_orin/monitor.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.monitor",
+        "function.hardware.jetson_orin.monitor",
+        "hardware.jetson_orin.monitor"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.monitor.capabilities",
+      "route": "docs/functions/hardware/jetson_orin/monitor/capabilities.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.monitor.capabilities",
+        "function.hardware.jetson_orin.monitor.capabilities",
+        "hardware.jetson_orin.monitor.capabilities"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.monitor.close",
+      "route": "docs/functions/hardware/jetson_orin/monitor/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.monitor.close",
+        "function.hardware.jetson_orin.monitor.close",
+        "hardware.jetson_orin.monitor.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.monitor.identity",
+      "route": "docs/functions/hardware/jetson_orin/monitor/identity.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.monitor.identity",
+        "function.hardware.jetson_orin.monitor.identity",
+        "hardware.jetson_orin.monitor.identity"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.monitor.open",
+      "route": "docs/functions/hardware/jetson_orin/monitor/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.monitor.open",
+        "function.hardware.jetson_orin.monitor.open",
+        "hardware.jetson_orin.monitor.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.monitor.refresh",
+      "route": "docs/functions/hardware/jetson_orin/monitor/refresh.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.monitor.refresh",
+        "function.hardware.jetson_orin.monitor.refresh",
+        "hardware.jetson_orin.monitor.refresh"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.monitor.uptime",
+      "route": "docs/functions/hardware/jetson_orin/monitor/uptime.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.monitor.uptime",
+        "function.hardware.jetson_orin.monitor.uptime",
+        "hardware.jetson_orin.monitor.uptime"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.performance",
+      "route": "docs/functions/hardware/jetson_orin/performance.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.performance",
+        "function.hardware.jetson_orin.performance",
+        "hardware.jetson_orin.performance"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.performance.cores",
+      "route": "docs/functions/hardware/jetson_orin/performance/cores.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.performance.cores",
+        "function.hardware.jetson_orin.performance.cores",
+        "hardware.jetson_orin.performance.cores"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.performance.cpu",
+      "route": "docs/functions/hardware/jetson_orin/performance/cpu.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.performance.cpu",
+        "function.hardware.jetson_orin.performance.cpu",
+        "hardware.jetson_orin.performance.cpu"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.performance.emc",
+      "route": "docs/functions/hardware/jetson_orin/performance/emc.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.performance.emc",
+        "function.hardware.jetson_orin.performance.emc",
+        "hardware.jetson_orin.performance.emc"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.performance.engine",
+      "route": "docs/functions/hardware/jetson_orin/performance/engine.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.performance.engine",
+        "function.hardware.jetson_orin.performance.engine",
+        "hardware.jetson_orin.performance.engine"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.performance.engines",
+      "route": "docs/functions/hardware/jetson_orin/performance/engines.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.performance.engines",
+        "function.hardware.jetson_orin.performance.engines",
+        "hardware.jetson_orin.performance.engines"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.performance.gpu",
+      "route": "docs/functions/hardware/jetson_orin/performance/gpu.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.performance.gpu",
+        "function.hardware.jetson_orin.performance.gpu",
+        "hardware.jetson_orin.performance.gpu"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.power",
+      "route": "docs/functions/hardware/jetson_orin/power.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.power",
+        "function.hardware.jetson_orin.power",
+        "hardware.jetson_orin.power"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.power.current_limit",
+      "route": "docs/functions/hardware/jetson_orin/power/current_limit.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.power.current_limit",
+        "function.hardware.jetson_orin.power.current_limit",
+        "hardware.jetson_orin.power.current_limit"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.power.energy",
+      "route": "docs/functions/hardware/jetson_orin/power/energy.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.power.energy",
+        "function.hardware.jetson_orin.power.energy",
+        "hardware.jetson_orin.power.energy"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.power.events",
+      "route": "docs/functions/hardware/jetson_orin/power/events.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.power.events",
+        "function.hardware.jetson_orin.power.events",
+        "hardware.jetson_orin.power.events"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.power.mode",
+      "route": "docs/functions/hardware/jetson_orin/power/mode.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.power.mode",
+        "function.hardware.jetson_orin.power.mode",
+        "hardware.jetson_orin.power.mode"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.power.rails",
+      "route": "docs/functions/hardware/jetson_orin/power/rails.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.power.rails",
+        "function.hardware.jetson_orin.power.rails",
+        "hardware.jetson_orin.power.rails"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.power.read",
+      "route": "docs/functions/hardware/jetson_orin/power/read.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.power.read",
+        "function.hardware.jetson_orin.power.read",
+        "hardware.jetson_orin.power.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.power.reset",
+      "route": "docs/functions/hardware/jetson_orin/power/reset.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.power.reset",
+        "function.hardware.jetson_orin.power.reset",
+        "hardware.jetson_orin.power.reset"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.power.usb",
+      "route": "docs/functions/hardware/jetson_orin/power/usb.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.power.usb",
+        "function.hardware.jetson_orin.power.usb",
+        "hardware.jetson_orin.power.usb"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.pwm",
+      "route": "docs/functions/hardware/jetson_orin/pwm.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.pwm",
+        "function.hardware.jetson_orin.pwm",
+        "hardware.jetson_orin.pwm"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.pwm.close",
+      "route": "docs/functions/hardware/jetson_orin/pwm/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.pwm.close",
+        "function.hardware.jetson_orin.pwm.close",
+        "hardware.jetson_orin.pwm.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.pwm.configure",
+      "route": "docs/functions/hardware/jetson_orin/pwm/configure.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.pwm.configure",
+        "function.hardware.jetson_orin.pwm.configure",
+        "hardware.jetson_orin.pwm.configure"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.pwm.open",
+      "route": "docs/functions/hardware/jetson_orin/pwm/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.pwm.open",
+        "function.hardware.jetson_orin.pwm.open",
+        "hardware.jetson_orin.pwm.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.pwm.read",
+      "route": "docs/functions/hardware/jetson_orin/pwm/read.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.pwm.read",
+        "function.hardware.jetson_orin.pwm.read",
+        "hardware.jetson_orin.pwm.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.pwm.set",
+      "route": "docs/functions/hardware/jetson_orin/pwm/set.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.pwm.set",
+        "function.hardware.jetson_orin.pwm.set",
+        "hardware.jetson_orin.pwm.set"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.pwm.start",
+      "route": "docs/functions/hardware/jetson_orin/pwm/start.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.pwm.start",
+        "function.hardware.jetson_orin.pwm.start",
+        "hardware.jetson_orin.pwm.start"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.pwm.status",
+      "route": "docs/functions/hardware/jetson_orin/pwm/status.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.pwm.status",
+        "function.hardware.jetson_orin.pwm.status",
+        "hardware.jetson_orin.pwm.status"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.pwm.stop",
+      "route": "docs/functions/hardware/jetson_orin/pwm/stop.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.pwm.stop",
+        "function.hardware.jetson_orin.pwm.stop",
+        "hardware.jetson_orin.pwm.stop"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.pwm.width",
+      "route": "docs/functions/hardware/jetson_orin/pwm/width.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.pwm.width",
+        "function.hardware.jetson_orin.pwm.width",
+        "hardware.jetson_orin.pwm.width"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.rtc.battery",
+      "route": "docs/functions/hardware/jetson_orin/rtc/battery.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.rtc.battery",
+        "function.hardware.jetson_orin.rtc.battery",
+        "hardware.jetson_orin.rtc.battery"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.rtc.read",
+      "route": "docs/functions/hardware/jetson_orin/rtc/read.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.rtc.read",
+        "function.hardware.jetson_orin.rtc.read",
+        "hardware.jetson_orin.rtc.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.setup.gpio",
+      "route": "docs/functions/hardware/jetson_orin/setup/gpio.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.setup.gpio",
+        "function.hardware.jetson_orin.setup.gpio",
+        "hardware.jetson_orin.setup.gpio"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.setup.spi",
+      "route": "docs/functions/hardware/jetson_orin/setup/spi.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.setup.spi",
+        "function.hardware.jetson_orin.setup.spi",
+        "hardware.jetson_orin.setup.spi"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.setup.stream",
+      "route": "docs/functions/hardware/jetson_orin/setup/stream.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.setup.stream",
+        "function.hardware.jetson_orin.setup.stream",
+        "hardware.jetson_orin.setup.stream"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.setup.uart",
+      "route": "docs/functions/hardware/jetson_orin/setup/uart.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.setup.uart",
+        "function.hardware.jetson_orin.setup.uart",
+        "hardware.jetson_orin.setup.uart"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.spi",
+      "route": "docs/functions/hardware/jetson_orin/spi.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.spi",
+        "function.hardware.jetson_orin.spi",
+        "hardware.jetson_orin.spi"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.spi.close",
+      "route": "docs/functions/hardware/jetson_orin/spi/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.spi.close",
+        "function.hardware.jetson_orin.spi.close",
+        "hardware.jetson_orin.spi.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.spi.open",
+      "route": "docs/functions/hardware/jetson_orin/spi/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.spi.open",
+        "function.hardware.jetson_orin.spi.open",
+        "hardware.jetson_orin.spi.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.spi.transfer",
+      "route": "docs/functions/hardware/jetson_orin/spi/transfer.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.spi.transfer",
+        "function.hardware.jetson_orin.spi.transfer",
+        "hardware.jetson_orin.spi.transfer"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.stream",
+      "route": "docs/functions/hardware/jetson_orin/stream.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.stream",
+        "function.hardware.jetson_orin.stream",
+        "hardware.jetson_orin.stream"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.stream.close",
+      "route": "docs/functions/hardware/jetson_orin/stream/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.stream.close",
+        "function.hardware.jetson_orin.stream.close",
+        "hardware.jetson_orin.stream.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.stream.open",
+      "route": "docs/functions/hardware/jetson_orin/stream/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.stream.open",
+        "function.hardware.jetson_orin.stream.open",
+        "hardware.jetson_orin.stream.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.stream.read",
+      "route": "docs/functions/hardware/jetson_orin/stream/read.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.stream.read",
+        "function.hardware.jetson_orin.stream.read",
+        "hardware.jetson_orin.stream.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.stream.start",
+      "route": "docs/functions/hardware/jetson_orin/stream/start.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.stream.start",
+        "function.hardware.jetson_orin.stream.start",
+        "hardware.jetson_orin.stream.start"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.stream.status",
+      "route": "docs/functions/hardware/jetson_orin/stream/status.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.stream.status",
+        "function.hardware.jetson_orin.stream.status",
+        "hardware.jetson_orin.stream.status"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.stream.stop",
+      "route": "docs/functions/hardware/jetson_orin/stream/stop.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.stream.stop",
+        "function.hardware.jetson_orin.stream.stop",
+        "hardware.jetson_orin.stream.stop"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.stream.write",
+      "route": "docs/functions/hardware/jetson_orin/stream/write.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.stream.write",
+        "function.hardware.jetson_orin.stream.write",
+        "hardware.jetson_orin.stream.write"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.system",
+      "route": "docs/functions/hardware/jetson_orin/system.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.system",
+        "function.hardware.jetson_orin.system",
+        "hardware.jetson_orin.system"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.system.memory",
+      "route": "docs/functions/hardware/jetson_orin/system/memory.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.system.memory",
+        "function.hardware.jetson_orin.system.memory",
+        "hardware.jetson_orin.system.memory"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.system.network",
+      "route": "docs/functions/hardware/jetson_orin/system/network.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.system.network",
+        "function.hardware.jetson_orin.system.network",
+        "hardware.jetson_orin.system.network"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.system.storage",
+      "route": "docs/functions/hardware/jetson_orin/system/storage.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.system.storage",
+        "function.hardware.jetson_orin.system.storage",
+        "hardware.jetson_orin.system.storage"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.system.swap",
+      "route": "docs/functions/hardware/jetson_orin/system/swap.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.system.swap",
+        "function.hardware.jetson_orin.system.swap",
+        "hardware.jetson_orin.system.swap"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.target",
+      "route": "docs/functions/hardware/jetson_orin/target.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.target",
+        "function.hardware.jetson_orin.target",
+        "hardware.jetson_orin.target"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.target.capabilities",
+      "route": "docs/functions/hardware/jetson_orin/target/capabilities.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.target.capabilities",
+        "function.hardware.jetson_orin.target.capabilities",
+        "hardware.jetson_orin.target.capabilities"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.target.clock",
+      "route": "docs/functions/hardware/jetson_orin/target/clock.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.target.clock",
+        "function.hardware.jetson_orin.target.clock",
+        "hardware.jetson_orin.target.clock"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.target.enumerate",
+      "route": "docs/functions/hardware/jetson_orin/target/enumerate.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.target.enumerate",
+        "function.hardware.jetson_orin.target.enumerate",
+        "hardware.jetson_orin.target.enumerate"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.target.identify",
+      "route": "docs/functions/hardware/jetson_orin/target/identify.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.target.identify",
+        "function.hardware.jetson_orin.target.identify",
+        "hardware.jetson_orin.target.identify"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.thermal",
+      "route": "docs/functions/hardware/jetson_orin/thermal.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.thermal",
+        "function.hardware.jetson_orin.thermal",
+        "hardware.jetson_orin.thermal"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.thermal.fan",
+      "route": "docs/functions/hardware/jetson_orin/thermal/fan.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.thermal.fan",
+        "function.hardware.jetson_orin.thermal.fan",
+        "hardware.jetson_orin.thermal.fan"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.thermal.limits",
+      "route": "docs/functions/hardware/jetson_orin/thermal/limits.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.thermal.limits",
+        "function.hardware.jetson_orin.thermal.limits",
+        "hardware.jetson_orin.thermal.limits"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.thermal.pmic",
+      "route": "docs/functions/hardware/jetson_orin/thermal/pmic.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.thermal.pmic",
+        "function.hardware.jetson_orin.thermal.pmic",
+        "hardware.jetson_orin.thermal.pmic"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.thermal.read",
+      "route": "docs/functions/hardware/jetson_orin/thermal/read.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.thermal.read",
+        "function.hardware.jetson_orin.thermal.read",
+        "hardware.jetson_orin.thermal.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.thermal.zones",
+      "route": "docs/functions/hardware/jetson_orin/thermal/zones.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.thermal.zones",
+        "function.hardware.jetson_orin.thermal.zones",
+        "hardware.jetson_orin.thermal.zones"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.uart",
+      "route": "docs/functions/hardware/jetson_orin/uart.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.uart",
+        "function.hardware.jetson_orin.uart",
+        "hardware.jetson_orin.uart"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.uart.available",
+      "route": "docs/functions/hardware/jetson_orin/uart/available.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.uart.available",
+        "function.hardware.jetson_orin.uart.available",
+        "hardware.jetson_orin.uart.available"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.uart.close",
+      "route": "docs/functions/hardware/jetson_orin/uart/close.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.uart.close",
+        "function.hardware.jetson_orin.uart.close",
+        "hardware.jetson_orin.uart.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.uart.open",
+      "route": "docs/functions/hardware/jetson_orin/uart/open.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.uart.open",
+        "function.hardware.jetson_orin.uart.open",
+        "hardware.jetson_orin.uart.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.uart.read",
+      "route": "docs/functions/hardware/jetson_orin/uart/read.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.uart.read",
+        "function.hardware.jetson_orin.uart.read",
+        "hardware.jetson_orin.uart.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.uart.read_until",
+      "route": "docs/functions/hardware/jetson_orin/uart/read_until.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.uart.read_until",
+        "function.hardware.jetson_orin.uart.read_until",
+        "hardware.jetson_orin.uart.read_until"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.uart.write",
+      "route": "docs/functions/hardware/jetson_orin/uart/write.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.uart.write",
+        "function.hardware.jetson_orin.uart.write",
+        "hardware.jetson_orin.uart.write"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.vision",
+      "route": "docs/functions/hardware/jetson_orin/vision.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.vision",
+        "function.hardware.jetson_orin.vision",
+        "hardware.jetson_orin.vision"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.vision.accelerators",
+      "route": "docs/functions/hardware/jetson_orin/vision/accelerators.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.vision.accelerators",
+        "function.hardware.jetson_orin.vision.accelerators",
+        "hardware.jetson_orin.vision.accelerators"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.vision.threshold",
+      "route": "docs/functions/hardware/jetson_orin/vision/threshold.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.vision.threshold",
+        "function.hardware.jetson_orin.vision.threshold",
+        "hardware.jetson_orin.vision.threshold"
+      ]
+    },
+    {
+      "catalog_id": "hardware.jetson_orin.vision.to_tensor",
+      "route": "docs/functions/hardware/jetson_orin/vision/to_tensor.md",
+      "keys": [
+        "frog.studio.hardware.jetson_orin.vision.to_tensor",
+        "function.hardware.jetson_orin.vision.to_tensor",
+        "hardware.jetson_orin.vision.to_tensor"
+      ]
+    },
+    {
       "catalog_id": "hardware.raspberry_pi",
       "route": "docs/functions/hardware/raspberry_pi.md",
       "keys": [
         "frog.studio.hardware.raspberry_pi",
         "function.hardware.raspberry_pi",
         "hardware.raspberry_pi"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.adc.configure",
+      "route": "docs/functions/hardware/raspberry_pi/adc/configure.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.adc.configure",
+        "function.hardware.raspberry_pi.adc.configure",
+        "hardware.raspberry_pi.adc.configure"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.adc.read",
+      "route": "docs/functions/hardware/raspberry_pi/adc/read.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.adc.read",
+        "function.hardware.raspberry_pi.adc.read",
+        "hardware.raspberry_pi.adc.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.adc.status",
+      "route": "docs/functions/hardware/raspberry_pi/adc/status.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.adc.status",
+        "function.hardware.raspberry_pi.adc.status",
+        "hardware.raspberry_pi.adc.status"
       ]
     },
     {
@@ -4911,6 +6072,186 @@
         "frog.studio.hardware.raspberry_pi.gpio.write",
         "function.hardware.raspberry_pi.gpio.write",
         "hardware.raspberry_pi.gpio.write"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.i2c.close",
+      "route": "docs/functions/hardware/raspberry_pi/i2c/close.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.i2c.close",
+        "function.hardware.raspberry_pi.i2c.close",
+        "hardware.raspberry_pi.i2c.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.i2c.open",
+      "route": "docs/functions/hardware/raspberry_pi/i2c/open.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.i2c.open",
+        "function.hardware.raspberry_pi.i2c.open",
+        "hardware.raspberry_pi.i2c.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.i2c.transfer",
+      "route": "docs/functions/hardware/raspberry_pi/i2c/transfer.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.i2c.transfer",
+        "function.hardware.raspberry_pi.i2c.transfer",
+        "hardware.raspberry_pi.i2c.transfer"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.pwm.close",
+      "route": "docs/functions/hardware/raspberry_pi/pwm/close.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.pwm.close",
+        "function.hardware.raspberry_pi.pwm.close",
+        "hardware.raspberry_pi.pwm.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.pwm.configure",
+      "route": "docs/functions/hardware/raspberry_pi/pwm/configure.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.pwm.configure",
+        "function.hardware.raspberry_pi.pwm.configure",
+        "hardware.raspberry_pi.pwm.configure"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.pwm.modify",
+      "route": "docs/functions/hardware/raspberry_pi/pwm/modify.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.pwm.modify",
+        "function.hardware.raspberry_pi.pwm.modify",
+        "hardware.raspberry_pi.pwm.modify"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.pwm.open",
+      "route": "docs/functions/hardware/raspberry_pi/pwm/open.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.pwm.open",
+        "function.hardware.raspberry_pi.pwm.open",
+        "hardware.raspberry_pi.pwm.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.pwm.read_configuration",
+      "route": "docs/functions/hardware/raspberry_pi/pwm/read_configuration.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.pwm.read_configuration",
+        "function.hardware.raspberry_pi.pwm.read_configuration",
+        "hardware.raspberry_pi.pwm.read_configuration"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.pwm.start",
+      "route": "docs/functions/hardware/raspberry_pi/pwm/start.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.pwm.start",
+        "function.hardware.raspberry_pi.pwm.start",
+        "hardware.raspberry_pi.pwm.start"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.pwm.stop",
+      "route": "docs/functions/hardware/raspberry_pi/pwm/stop.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.pwm.stop",
+        "function.hardware.raspberry_pi.pwm.stop",
+        "hardware.raspberry_pi.pwm.stop"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.serial.available",
+      "route": "docs/functions/hardware/raspberry_pi/serial/available.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.serial.available",
+        "function.hardware.raspberry_pi.serial.available",
+        "hardware.raspberry_pi.serial.available"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.serial.close",
+      "route": "docs/functions/hardware/raspberry_pi/serial/close.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.serial.close",
+        "function.hardware.raspberry_pi.serial.close",
+        "hardware.raspberry_pi.serial.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.serial.configure",
+      "route": "docs/functions/hardware/raspberry_pi/serial/configure.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.serial.configure",
+        "function.hardware.raspberry_pi.serial.configure",
+        "hardware.raspberry_pi.serial.configure"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.serial.open",
+      "route": "docs/functions/hardware/raspberry_pi/serial/open.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.serial.open",
+        "function.hardware.raspberry_pi.serial.open",
+        "hardware.raspberry_pi.serial.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.serial.read",
+      "route": "docs/functions/hardware/raspberry_pi/serial/read.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.serial.read",
+        "function.hardware.raspberry_pi.serial.read",
+        "hardware.raspberry_pi.serial.read"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.serial.write",
+      "route": "docs/functions/hardware/raspberry_pi/serial/write.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.serial.write",
+        "function.hardware.raspberry_pi.serial.write",
+        "hardware.raspberry_pi.serial.write"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.spi.close",
+      "route": "docs/functions/hardware/raspberry_pi/spi/close.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.spi.close",
+        "function.hardware.raspberry_pi.spi.close",
+        "hardware.raspberry_pi.spi.close"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.spi.configure",
+      "route": "docs/functions/hardware/raspberry_pi/spi/configure.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.spi.configure",
+        "function.hardware.raspberry_pi.spi.configure",
+        "hardware.raspberry_pi.spi.configure"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.spi.open",
+      "route": "docs/functions/hardware/raspberry_pi/spi/open.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.spi.open",
+        "function.hardware.raspberry_pi.spi.open",
+        "hardware.raspberry_pi.spi.open"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.spi.transfer",
+      "route": "docs/functions/hardware/raspberry_pi/spi/transfer.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.spi.transfer",
+        "function.hardware.raspberry_pi.spi.transfer",
+        "hardware.raspberry_pi.spi.transfer"
       ]
     },
     {
@@ -5537,12 +6878,84 @@
       ]
     },
     {
+      "catalog_id": "math.formula.all_zeros",
+      "route": "docs/functions/math/formula/all_zeros.md",
+      "keys": [
+        "frog.studio.math.formula.all_zeros",
+        "function.math.formula.all_zeros",
+        "math.formula.all_zeros"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.curve_length",
+      "route": "docs/functions/math/formula/curve_length.md",
+      "keys": [
+        "frog.studio.math.formula.curve_length",
+        "function.math.formula.curve_length",
+        "math.formula.curve_length"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.differentiation",
+      "route": "docs/functions/math/formula/differentiation.md",
+      "keys": [
+        "frog.studio.math.formula.differentiation",
+        "function.math.formula.differentiation",
+        "math.formula.differentiation"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.eval_node_table",
+      "route": "docs/functions/math/formula/eval_node_table.md",
+      "keys": [
+        "frog.studio.math.formula.eval_node_table",
+        "function.math.formula.eval_node_table",
+        "math.formula.eval_node_table"
+      ]
+    },
+    {
       "catalog_id": "math.formula.eval_string",
       "route": "docs/functions/math/formula/eval_string.md",
       "keys": [
         "frog.studio.math.formula.eval_string",
         "function.math.formula.eval_string",
         "math.formula.eval_string"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.eval_table",
+      "route": "docs/functions/math/formula/eval_table.md",
+      "keys": [
+        "frog.studio.math.formula.eval_table",
+        "function.math.formula.eval_table",
+        "math.formula.eval_table"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.extrema_xy",
+      "route": "docs/functions/math/formula/extrema_xy.md",
+      "keys": [
+        "frog.studio.math.formula.extrema_xy",
+        "function.math.formula.extrema_xy",
+        "math.formula.extrema_xy"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.integration",
+      "route": "docs/functions/math/formula/integration.md",
+      "keys": [
+        "frog.studio.math.formula.integration",
+        "function.math.formula.integration",
+        "math.formula.integration"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.limit",
+      "route": "docs/functions/math/formula/limit.md",
+      "keys": [
+        "frog.studio.math.formula.limit",
+        "function.math.formula.limit",
+        "math.formula.limit"
       ]
     },
     {
@@ -5564,12 +6977,48 @@
       ]
     },
     {
+      "catalog_id": "math.formula.newton_raphson",
+      "route": "docs/functions/math/formula/newton_raphson.md",
+      "keys": [
+        "frog.studio.math.formula.newton_raphson",
+        "function.math.formula.newton_raphson",
+        "math.formula.newton_raphson"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.newton_vi",
+      "route": "docs/functions/math/formula/newton_vi.md",
+      "keys": [
+        "frog.studio.math.formula.newton_vi",
+        "function.math.formula.newton_vi",
+        "math.formula.newton_vi"
+      ]
+    },
+    {
       "catalog_id": "math.formula.node",
       "route": "docs/functions/math/formula/node.md",
       "keys": [
         "frog.studio.math.formula.node",
         "function.math.formula.node",
         "math.formula.node"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.parse_node_table",
+      "route": "docs/functions/math/formula/parse_node_table.md",
+      "keys": [
+        "frog.studio.math.formula.parse_node_table",
+        "function.math.formula.parse_node_table",
+        "math.formula.parse_node_table"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.parse_table",
+      "route": "docs/functions/math/formula/parse_table.md",
+      "keys": [
+        "frog.studio.math.formula.parse_table",
+        "function.math.formula.parse_table",
+        "math.formula.parse_table"
       ]
     },
     {
@@ -5591,6 +7040,15 @@
       ]
     },
     {
+      "catalog_id": "math.formula.partial_derivatives",
+      "route": "docs/functions/math/formula/partial_derivatives.md",
+      "keys": [
+        "frog.studio.math.formula.partial_derivatives",
+        "function.math.formula.partial_derivatives",
+        "math.formula.partial_derivatives"
+      ]
+    },
+    {
       "catalog_id": "math.formula.polar",
       "route": "docs/functions/math/formula/polar.md",
       "keys": [
@@ -5606,6 +7064,33 @@
         "frog.studio.math.formula.polar_optimal",
         "function.math.formula.polar_optimal",
         "math.formula.polar_optimal"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.ridders",
+      "route": "docs/functions/math/formula/ridders.md",
+      "keys": [
+        "frog.studio.math.formula.ridders",
+        "function.math.formula.ridders",
+        "math.formula.ridders"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.ridders_vi",
+      "route": "docs/functions/math/formula/ridders_vi.md",
+      "keys": [
+        "frog.studio.math.formula.ridders_vi",
+        "function.math.formula.ridders_vi",
+        "math.formula.ridders_vi"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.roots_vi",
+      "route": "docs/functions/math/formula/roots_vi.md",
+      "keys": [
+        "frog.studio.math.formula.roots_vi",
+        "function.math.formula.roots_vi",
+        "math.formula.roots_vi"
       ]
     },
     {
@@ -5627,6 +7112,15 @@
       ]
     },
     {
+      "catalog_id": "math.formula.substitute_variables",
+      "route": "docs/functions/math/formula/substitute_variables.md",
+      "keys": [
+        "frog.studio.math.formula.substitute_variables",
+        "function.math.formula.substitute_variables",
+        "math.formula.substitute_variables"
+      ]
+    },
+    {
       "catalog_id": "math.formula.surface",
       "route": "docs/functions/math/formula/surface.md",
       "keys": [
@@ -5642,6 +7136,42 @@
         "frog.studio.math.formula.surface_parameters",
         "function.math.formula.surface_parameters",
         "math.formula.surface_parameters"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.system_root",
+      "route": "docs/functions/math/formula/system_root.md",
+      "keys": [
+        "frog.studio.math.formula.system_root",
+        "function.math.formula.system_root",
+        "math.formula.system_root"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.system_root_vi",
+      "route": "docs/functions/math/formula/system_root_vi.md",
+      "keys": [
+        "frog.studio.math.formula.system_root_vi",
+        "function.math.formula.system_root_vi",
+        "math.formula.system_root_vi"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.system_roots",
+      "route": "docs/functions/math/formula/system_roots.md",
+      "keys": [
+        "frog.studio.math.formula.system_roots",
+        "function.math.formula.system_roots",
+        "math.formula.system_roots"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.system_roots_vi",
+      "route": "docs/functions/math/formula/system_roots_vi.md",
+      "keys": [
+        "frog.studio.math.formula.system_roots_vi",
+        "function.math.formula.system_roots_vi",
+        "math.formula.system_roots_vi"
       ]
     },
     {
@@ -5705,6 +7235,15 @@
         "frog.studio.math.formula.y_parameters",
         "function.math.formula.y_parameters",
         "math.formula.y_parameters"
+      ]
+    },
+    {
+      "catalog_id": "math.formula.zeros_extrema",
+      "route": "docs/functions/math/formula/zeros_extrema.md",
+      "keys": [
+        "frog.studio.math.formula.zeros_extrema",
+        "function.math.formula.zeros_extrema",
+        "math.formula.zeros_extrema"
       ]
     },
     {
@@ -6272,6 +7811,87 @@
         "frog.studio.math.interpolation.spline_interpolation_1d",
         "function.math.interpolation.spline_interpolation_1d",
         "math.interpolation.spline_interpolation_1d"
+      ]
+    },
+    {
+      "catalog_id": "math.labview.airy_ai_bi",
+      "route": "docs/functions/math/labview/airy_ai_bi.md",
+      "keys": [
+        "frog.studio.math.labview.airy_ai_bi",
+        "function.math.labview.airy_ai_bi",
+        "math.labview.airy_ai_bi"
+      ]
+    },
+    {
+      "catalog_id": "math.labview.binomial",
+      "route": "docs/functions/math/labview/binomial.md",
+      "keys": [
+        "frog.studio.math.labview.binomial",
+        "function.math.labview.binomial",
+        "math.labview.binomial"
+      ]
+    },
+    {
+      "catalog_id": "math.labview.continued_fraction",
+      "route": "docs/functions/math/labview/continued_fraction.md",
+      "keys": [
+        "frog.studio.math.labview.continued_fraction",
+        "function.math.labview.continued_fraction",
+        "math.labview.continued_fraction"
+      ]
+    },
+    {
+      "catalog_id": "math.labview.fresnel",
+      "route": "docs/functions/math/labview/fresnel.md",
+      "keys": [
+        "frog.studio.math.labview.fresnel",
+        "function.math.labview.fresnel",
+        "math.labview.fresnel"
+      ]
+    },
+    {
+      "catalog_id": "math.labview.hankel_cyl",
+      "route": "docs/functions/math/labview/hankel_cyl.md",
+      "keys": [
+        "frog.studio.math.labview.hankel_cyl",
+        "function.math.labview.hankel_cyl",
+        "math.labview.hankel_cyl"
+      ]
+    },
+    {
+      "catalog_id": "math.labview.hankel_sph",
+      "route": "docs/functions/math/labview/hankel_sph.md",
+      "keys": [
+        "frog.studio.math.labview.hankel_sph",
+        "function.math.labview.hankel_sph",
+        "math.labview.hankel_sph"
+      ]
+    },
+    {
+      "catalog_id": "math.labview.jacobi_elliptic",
+      "route": "docs/functions/math/labview/jacobi_elliptic.md",
+      "keys": [
+        "frog.studio.math.labview.jacobi_elliptic",
+        "function.math.labview.jacobi_elliptic",
+        "math.labview.jacobi_elliptic"
+      ]
+    },
+    {
+      "catalog_id": "math.labview.kelvin_be",
+      "route": "docs/functions/math/labview/kelvin_be.md",
+      "keys": [
+        "frog.studio.math.labview.kelvin_be",
+        "function.math.labview.kelvin_be",
+        "math.labview.kelvin_be"
+      ]
+    },
+    {
+      "catalog_id": "math.labview.kelvin_ke",
+      "route": "docs/functions/math/labview/kelvin_ke.md",
+      "keys": [
+        "frog.studio.math.labview.kelvin_ke",
+        "function.math.labview.kelvin_ke",
+        "math.labview.kelvin_ke"
       ]
     },
     {
@@ -8221,6 +9841,15 @@
       ]
     },
     {
+      "catalog_id": "math.special.riemann_zeta",
+      "route": "docs/functions/math/special/riemann_zeta.md",
+      "keys": [
+        "frog.studio.math.special.riemann_zeta",
+        "function.math.special.riemann_zeta",
+        "math.special.riemann_zeta"
+      ]
+    },
+    {
       "catalog_id": "math.special.struve_h",
       "route": "docs/functions/math/special/struve_h.md",
       "keys": [
@@ -9364,6 +10993,15 @@
         "frog.studio.numeric.conversion.to_csg",
         "function.numeric.conversion.to_csg",
         "numeric.conversion.to_csg"
+      ]
+    },
+    {
+      "catalog_id": "numeric.conversion.to_cxt",
+      "route": "docs/functions/numeric/conversion/to_cxt.md",
+      "keys": [
+        "frog.studio.numeric.conversion.to_cxt",
+        "function.numeric.conversion.to_cxt",
+        "numeric.conversion.to_cxt"
       ]
     },
     {
