@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "base_url": "https://graiphic.github.io/Graiphic-Studio/",
-  "source_snapshot_sha256": "afd77266df0d3706b2f4cd3c69bfc338d0c58620b0719bc7882f0f9f1cf4dac3",
+  "source_snapshot_sha256": "aa395f7861b0328d59c8ab6a9d367f93924d21af764a9aab294d06f079e386d9",
   "routes": [
     {
       "catalog_id": "application_control.close_reference",

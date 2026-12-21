@@ -3,7 +3,7 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Apply the operation to each numeric value. Compare the input and result shapes.
+Divide one by each input and inspect the result type.
 
 ## What this example demonstrates
 

@@ -3,7 +3,7 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Check each pair of elements after promotion to the common result type.
+Subtract the second input from the first.
 
 ## What this example demonstrates
 

@@ -41,7 +41,7 @@ Contract ordered numeric tensors according to an Einstein summation equation.
 
 **Input count:** 2; this contract does not enable variadic inputs.
 
-Fixed named tensor and geometry connectors.
+The authored terminal count supplies ordered data inputs. The equation input remains fixed.
 
 ## Execution and limits
 

@@ -3,7 +3,7 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Apply the operation to each numeric value. Compare the input and result shapes.
+Square each element without changing the array shape.
 
 ## What this example demonstrates
 

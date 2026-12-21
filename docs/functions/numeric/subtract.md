@@ -116,11 +116,11 @@ Local arithmetic includes F32/F64 and supported integer leaves, scalar lifting a
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Subtract — scalar i32](../../examples/numeric.subtract.scalar_i32.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
-- [Subtract — scalar u32](../../examples/numeric.subtract.scalar_u32.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
-- [Subtract — scalar i64](../../examples/numeric.subtract.scalar_i64.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
-- [Subtract — scalar u64](../../examples/numeric.subtract.scalar_u64.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
-- [Subtract — scalar f64](../../examples/numeric.subtract.scalar_f64.md) — Check each pair of elements after promotion to the common result type. (`execution`, `studio-draft`).
+- [Subtract — scalar i32](../../examples/numeric.subtract.scalar_i32.md) — Subtract the second input from the first. (`execution`, `studio-draft`).
+- [Subtract — scalar u32](../../examples/numeric.subtract.scalar_u32.md) — Subtract the second input from the first. (`execution`, `studio-draft`).
+- [Subtract — scalar i64](../../examples/numeric.subtract.scalar_i64.md) — Subtract the second input from the first. (`execution`, `studio-draft`).
+- [Subtract — scalar u64](../../examples/numeric.subtract.scalar_u64.md) — Subtract the second input from the first. (`execution`, `studio-draft`).
+- [Subtract — scalar f64](../../examples/numeric.subtract.scalar_f64.md) — Subtract the second input from the first. (`execution`, `studio-draft`).
 
 ## Identity and references
 

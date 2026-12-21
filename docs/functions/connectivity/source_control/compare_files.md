@@ -103,7 +103,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Compare file revisions](../../../examples/connectivity.source_control.compare_files.editable.md) — Locate the two file versions and the comparison output. (`persistence`, `studio-draft`).
+- [Compare file revisions](../../../examples/connectivity.source_control.compare_files.editable.md) — Locate the two file versions and the comparison output. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

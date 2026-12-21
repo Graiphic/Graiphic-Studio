@@ -99,7 +99,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Remove a project file](../../../examples/connectivity.source_control.remove.editable.md) — Trace the selected path through the project operation and its error output. (`persistence`, `studio-draft`).
+- [Remove a project file](../../../examples/connectivity.source_control.remove.editable.md) — Trace the selected path through the project operation and its error output. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

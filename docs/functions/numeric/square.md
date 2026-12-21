@@ -122,7 +122,7 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [Square — unary u64](../../examples/numeric.square.unary_u64.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
 - [Square — unary f32](../../examples/numeric.square.unary_f32.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
 - [Square — unary f64](../../examples/numeric.square.unary_f64.md) — Multiply the input by itself and compare the square with the indicator. (`execution`, `studio-draft`).
-- [Square — array](../../examples/numeric.square.array.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
+- [Square — array](../../examples/numeric.square.array.md) — Square each element without changing the array shape. (`execution`, `studio-draft`).
 
 ## Identity and references
 

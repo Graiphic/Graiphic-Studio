@@ -112,11 +112,11 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Reciprocal — integer promotion i32](../../examples/numeric.reciprocal.integer_promotion_i32.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
-- [Reciprocal — integer promotion u32](../../examples/numeric.reciprocal.integer_promotion_u32.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
-- [Reciprocal — integer promotion i64](../../examples/numeric.reciprocal.integer_promotion_i64.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
-- [Reciprocal — integer promotion u64](../../examples/numeric.reciprocal.integer_promotion_u64.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
-- [Reciprocal — integer promotion f64](../../examples/numeric.reciprocal.integer_promotion_f64.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
+- [Reciprocal — integer promotion i32](../../examples/numeric.reciprocal.integer_promotion_i32.md) — Divide one by each input and inspect the result type. (`execution`, `studio-draft`).
+- [Reciprocal — integer promotion u32](../../examples/numeric.reciprocal.integer_promotion_u32.md) — Divide one by each input and inspect the result type. (`execution`, `studio-draft`).
+- [Reciprocal — integer promotion i64](../../examples/numeric.reciprocal.integer_promotion_i64.md) — Divide one by each input and inspect the result type. (`execution`, `studio-draft`).
+- [Reciprocal — integer promotion u64](../../examples/numeric.reciprocal.integer_promotion_u64.md) — Divide one by each input and inspect the result type. (`execution`, `studio-draft`).
+- [Reciprocal — integer promotion f64](../../examples/numeric.reciprocal.integer_promotion_f64.md) — Divide one by each input and inspect the result type. (`execution`, `studio-draft`).
 
 ## Identity and references
 

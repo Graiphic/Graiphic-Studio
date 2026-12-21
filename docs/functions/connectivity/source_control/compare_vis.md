@@ -106,7 +106,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Compare diagram revisions](../../../examples/connectivity.source_control.compare_vis.editable.md) — Inspect the two diagram versions that feed the comparison. (`persistence`, `studio-draft`).
+- [Compare diagram revisions](../../../examples/connectivity.source_control.compare_vis.editable.md) — Inspect the two diagram versions that feed the comparison. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

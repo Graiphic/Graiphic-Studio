@@ -7,7 +7,7 @@ Identify ker and kei in the complex result for argument 2.
 
 ## What this example demonstrates
 
-Use the example runner in simulation. Studio 0.0.11.150 blocks Run for this operation before compilation.
+Run the example in Studio with x = 2 and integer order n = 0. In Value, read ker as the real part and kei as the imaginary part. Check the minus sign on both components.
 Check Value = {"imaginary":-0.2024000677647042,"real":-0.041664513991509666}
 
 ## Open the actual document

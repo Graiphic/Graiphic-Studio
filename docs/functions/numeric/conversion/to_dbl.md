@@ -111,7 +111,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [To DBL](../../../examples/numeric.conversion.to_dbl.worked.md) — With value = 42, Run displays result = 42. (`execution`, `studio-draft`).
+- [To DBL](../../../examples/numeric.conversion.to_dbl.worked.md) — Convert 42 to DBL. Check its type and its value. (`execution`, `studio-draft`).
 - [Edit only — Convert a complex fixed-point measurement](../../../examples/numeric.conversion.to_cfx.worked.md) — Follow both components through the fixed-point conversion. (`persistence`, `studio-draft`).
 - [Edit only — Convert a fixed-point measurement](../../../examples/numeric.conversion.to_fxp.worked.md) — Trace the sample to its fixed-point representation and back to a double. (`persistence`, `studio-draft`).
 

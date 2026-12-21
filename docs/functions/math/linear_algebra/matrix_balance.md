@@ -109,7 +109,7 @@ Declared native provider capability; actual admission, compilation and execution
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Matrix Balance](../../../examples/math.linear_algebra.matrix_balance.worked.md) — With a = 2 x 2 array, Run displays result = 2 x 2 array. (`execution`, `studio-draft`).
+- [Matrix Balance](../../../examples/math.linear_algebra.matrix_balance.worked.md) — Compare row and column magnitudes after balancing A. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -69,18 +69,18 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Get a revision](../../../examples/connectivity.source_control.get_latest_version.editable.md) — Follow the project reference to the requested file revision. (`persistence`, `studio-draft`).
-- [Edit only — Check in a file](../../../examples/connectivity.source_control.check_in.editable.md) — Inspect the file path and the change description before the check-in call. (`persistence`, `studio-draft`).
-- [Edit only — Check out a file](../../../examples/connectivity.source_control.check_out.editable.md) — Trace the file selection and the project handle through the checkout. (`persistence`, `studio-draft`).
-- [Edit only — Add a project file](../../../examples/connectivity.source_control.add.editable.md) — Find the local file that the operation would add to source control. (`persistence`, `studio-draft`).
-- [Edit only — Remove a project file](../../../examples/connectivity.source_control.remove.editable.md) — Trace the selected path through the project operation and its error output. (`persistence`, `studio-draft`).
-- [Edit only — Check file status](../../../examples/connectivity.source_control.file_status.editable.md) — Locate the status output and the project reference used to request it. (`persistence`, `studio-draft`).
-- [Edit only — Undo a checkout](../../../examples/connectivity.source_control.undo_check_out.editable.md) — Follow the selected file into the operation that releases its reservation. (`persistence`, `studio-draft`).
-- [Edit only — Inspect file properties](../../../examples/connectivity.source_control.file_properties.editable.md) — Identify the project file whose properties the node requests. (`persistence`, `studio-draft`).
-- [Edit only — Read a file history](../../../examples/connectivity.source_control.file_history.editable.md) — Follow the path to the revision history output. (`persistence`, `studio-draft`).
-- [Edit only — Compare file revisions](../../../examples/connectivity.source_control.compare_files.editable.md) — Locate the two file versions and the comparison output. (`persistence`, `studio-draft`).
-- [Edit only — Compare diagram revisions](../../../examples/connectivity.source_control.compare_vis.editable.md) — Inspect the two diagram versions that feed the comparison. (`persistence`, `studio-draft`).
-- [Edit only — Inspect a project reference](../../../examples/connectivity.source_control.not_a_reference.editable.md) — Follow the project reference from acquisition through cleanup. (`persistence`, `studio-draft`).
+- [Get a revision](../../../examples/connectivity.source_control.get_latest_version.editable.md) — Follow the project reference to the requested file revision. (`persistence`, `studio-draft`).
+- [Check in a file](../../../examples/connectivity.source_control.check_in.editable.md) — Inspect the file path and the change description before the check-in call. (`persistence`, `studio-draft`).
+- [Check out a file](../../../examples/connectivity.source_control.check_out.editable.md) — Trace the file selection and the project handle through the checkout. (`persistence`, `studio-draft`).
+- [Add a project file](../../../examples/connectivity.source_control.add.editable.md) — Find the local file that the operation would add to source control. (`persistence`, `studio-draft`).
+- [Remove a project file](../../../examples/connectivity.source_control.remove.editable.md) — Trace the selected path through the project operation and its error output. (`persistence`, `studio-draft`).
+- [Check file status](../../../examples/connectivity.source_control.file_status.editable.md) — Locate the status output and the project reference used to request it. (`persistence`, `studio-draft`).
+- [Undo a checkout](../../../examples/connectivity.source_control.undo_check_out.editable.md) — Follow the selected file into the operation that releases its reservation. (`persistence`, `studio-draft`).
+- [Inspect file properties](../../../examples/connectivity.source_control.file_properties.editable.md) — Identify the project file whose properties the node requests. (`persistence`, `studio-draft`).
+- [Read a file history](../../../examples/connectivity.source_control.file_history.editable.md) — Follow the path to the revision history output. (`persistence`, `studio-draft`).
+- [Compare file revisions](../../../examples/connectivity.source_control.compare_files.editable.md) — Locate the two file versions and the comparison output. (`persistence`, `studio-draft`).
+- [Compare diagram revisions](../../../examples/connectivity.source_control.compare_vis.editable.md) — Inspect the two diagram versions that feed the comparison. (`persistence`, `studio-draft`).
+- [Inspect a project reference](../../../examples/connectivity.source_control.not_a_reference.editable.md) — Follow the project reference from acquisition through cleanup. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

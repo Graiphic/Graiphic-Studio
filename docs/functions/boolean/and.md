@@ -119,10 +119,11 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [AND — truth 00](../../examples/boolean.and.truth_00.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [AND — truth 01](../../examples/boolean.and.truth_01.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [AND — truth 10](../../examples/boolean.and.truth_10.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [AND — truth 11](../../examples/boolean.and.truth_11.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [AND — truth 00](../../examples/boolean.and.truth_00.md) — Both inputs must be true. (`execution`, `studio-draft`).
+- [AND — truth 01](../../examples/boolean.and.truth_01.md) — Both inputs must be true. (`execution`, `studio-draft`).
+- [AND — truth 10](../../examples/boolean.and.truth_10.md) — Both inputs must be true. (`execution`, `studio-draft`).
+- [AND — truth 11](../../examples/boolean.and.truth_11.md) — Both inputs must be true. (`execution`, `studio-draft`).
+- [Écrire, relire et nettoyer une clé](../../examples/connectivity.registry.roundtrip.md) — Ruche privée en mémoire. Écrire Unité = mV, fermer, rouvrir, comparer et vérifier que le dossier de test est vide. (`execution`, `studio-draft`).
 - [Check a random value against two bounds](../../examples/numeric.random_zero_one.interval.md) — Both comparisons use the same draw. It must be at least 0 and less than 1. (`execution`, `studio-draft`).
 - [Run a standalone counter](../../examples/raspberry-pi.counter-autonomous.md) — Deploy a software counter and monitor the same instance in Studio and in a browser. (`interactive`, `studio-draft`).
 

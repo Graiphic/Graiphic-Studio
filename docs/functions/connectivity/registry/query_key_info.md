@@ -7,9 +7,20 @@
 
 Returns the key class and separate I32 value-information and subkey-information clusters.
 
+## Product execution profiles
+
+The shared index declares native examples for this object; see [the examples below](query_key_info.md#examples) and [document profiles and evidence boundaries](../../../reference/studio-draft-examples.md). Older binding/help statements retained below can lag those product profiles. They do not establish or deny the separately measured native profiles. An example declaration alone is not an execution result or admission of every overload.
+
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
+
+<details>
+<summary>Retained binding and help description</summary>
+
+This is the source declaration, not the current measured product-execution assessment.
+
+</details>
 
 ## IN — inputs
 
@@ -52,10 +63,17 @@ Required provider: `frog.studio.connectivity`.
 
 Authoring only; no new function runtime is implemented.
 
+<details>
+<summary>Retained authoring-contract limitations</summary>
+
+These declarations belong to the binding snapshot. Compare them with the separately admitted native profiles and dated measurements linked above; they are not a current denial of those product profiles.
+
 **Authoring/target contract limits:**
 
 - Connectivity execution and FIR lowering require an explicit provider.
 - NI page does not specify Required/Recommended/Optional flags; these remain unverified.
+
+</details>
 
 <details>
 <summary>Connector type defaults and persistence aliases</summary>
@@ -76,9 +94,10 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Inspect a registry key](../../../examples/connectivity.registry.query_key_info.editable.md) — Find the sample key path and trace its reference to Close Key. (`persistence`, `studio-draft`).
-- [Edit only — List registry subkeys](../../../examples/connectivity.registry.enum_keys.editable.md) — Follow the key reference to the list of child names. (`persistence`, `studio-draft`).
-- [Edit only — List registry values](../../../examples/connectivity.registry.enum_values_simple.editable.md) — Locate the names associated with the selected key. (`persistence`, `studio-draft`).
+- [Inspect a registry key](../../../examples/connectivity.registry.query_key_info.editable.md) — Inspecter une clé. La clé temporaire reste isolée du registre Windows. (`execution`, `studio-draft`).
+- [List registry subkeys](../../../examples/connectivity.registry.enum_keys.editable.md) — Énumérer les sous-clés. La clé temporaire reste isolée du registre Windows. (`execution`, `studio-draft`).
+- [List registry values](../../../examples/connectivity.registry.enum_values_simple.editable.md) — Énumérer les valeurs. La clé temporaire reste isolée du registre Windows. (`execution`, `studio-draft`).
+- [Écrire, relire et nettoyer une clé](../../../examples/connectivity.registry.roundtrip.md) — Ruche privée en mémoire. Écrire Unité = mV, fermer, rouvrir, comparer et vérifier que le dossier de test est vide. (`execution`, `studio-draft`).
 
 ## Identity and references
 

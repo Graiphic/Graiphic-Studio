@@ -108,6 +108,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
 - [Read both Array dimensions](../../examples/array.size.rank2.md) — Array Size returns one dimension per axis for rank two, independently from its total element count. (`execution`, `studio-draft`).
+- [Écrire, relire et nettoyer une clé](../../examples/connectivity.registry.roundtrip.md) — Ruche privée en mémoire. Écrire Unité = mV, fermer, rouvrir, comparer et vérifier que le dossier de test est vide. (`execution`, `studio-draft`).
 - [Count front panel measurements](../../examples/array.terminal.worked.md) — Add a fourth value to \[12, 14, 18\] and watch the array size change. (`execution`, `studio-draft`).
 - [Edit only — Build an array of records](../../examples/cluster.build_array.worked.md) — Follow the input values into the array and locate the record count. (`persistence`, `studio-draft`).
 - [Edit only — Extract measurements by index](../../examples/cluster.index_build_array.worked.md) — Compare the selected indices with the values leaving the array. (`persistence`, `studio-draft`).

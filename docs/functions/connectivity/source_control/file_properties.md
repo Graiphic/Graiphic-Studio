@@ -75,7 +75,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Inspect file properties](../../../examples/connectivity.source_control.file_properties.editable.md) — Identify the project file whose properties the node requests. (`persistence`, `studio-draft`).
+- [Inspect file properties](../../../examples/connectivity.source_control.file_properties.editable.md) — Identify the project file whose properties the node requests. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

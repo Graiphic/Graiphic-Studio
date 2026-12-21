@@ -103,7 +103,7 @@ Declared native provider capability; actual admission, compilation and execution
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [PseudoInv](../../../examples/math.linear_algebra.pseudoinverse.worked.md) — With a = 2 x 2 array, Run displays result = 2 x 2 array. (`execution`, `studio-draft`).
+- [PseudoInv](../../../examples/math.linear_algebra.pseudoinverse.worked.md) — Check the pseudoinverse B by comparing A times B times A with A. (`execution`, `studio-draft`).
 
 ## Identity and references
 

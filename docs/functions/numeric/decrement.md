@@ -112,11 +112,11 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Decrement — scalar i32](../../examples/numeric.decrement.scalar_i32.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
-- [Decrement — scalar u32](../../examples/numeric.decrement.scalar_u32.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
-- [Decrement — scalar i64](../../examples/numeric.decrement.scalar_i64.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
-- [Decrement — scalar u64](../../examples/numeric.decrement.scalar_u64.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
-- [Decrement — scalar f64](../../examples/numeric.decrement.scalar_f64.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
+- [Decrement — scalar i32](../../examples/numeric.decrement.scalar_i32.md) — Subtract one and check the result in the original type. (`execution`, `studio-draft`).
+- [Decrement — scalar u32](../../examples/numeric.decrement.scalar_u32.md) — Subtract one and check the result in the original type. (`execution`, `studio-draft`).
+- [Decrement — scalar i64](../../examples/numeric.decrement.scalar_i64.md) — Subtract one and check the result in the original type. (`execution`, `studio-draft`).
+- [Decrement — scalar u64](../../examples/numeric.decrement.scalar_u64.md) — Subtract one and check the result in the original type. (`execution`, `studio-draft`).
+- [Decrement — scalar f64](../../examples/numeric.decrement.scalar_f64.md) — Subtract one and check the result in the original type. (`execution`, `studio-draft`).
 
 ## Identity and references
 

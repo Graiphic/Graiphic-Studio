@@ -74,36 +74,36 @@ The index declares intended results and required backends. Its presence does not
 
 ## Boolean
 
-- [AND — truth 00](boolean.and.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
-- [AND — truth 01](boolean.and.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
-- [AND — truth 10](boolean.and.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
-- [AND — truth 11](boolean.and.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
-- [OR — truth 00](boolean.or.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
-- [OR — truth 01](boolean.or.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
-- [OR — truth 10](boolean.or.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
-- [OR — truth 11](boolean.or.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
-- [Exclusive OR — truth 00](boolean.xor.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
-- [Exclusive OR — truth 01](boolean.xor.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
-- [Exclusive OR — truth 10](boolean.xor.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
-- [Exclusive OR — truth 11](boolean.xor.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
-- [NAND — truth 00](boolean.nand.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
-- [NAND — truth 01](boolean.nand.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
-- [NAND — truth 10](boolean.nand.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
-- [NAND — truth 11](boolean.nand.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
-- [NOR — truth 00](boolean.nor.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
-- [NOR — truth 01](boolean.nor.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
-- [NOR — truth 10](boolean.nor.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
-- [NOR — truth 11](boolean.nor.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
-- [XNOR — truth 00](boolean.xnor.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
-- [XNOR — truth 01](boolean.xnor.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
-- [XNOR — truth 10](boolean.xnor.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
-- [XNOR — truth 11](boolean.xnor.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
-- [Implies — truth 00](boolean.implies.truth_00.md) — Compare the indicator with the result of the operation on the supplied values.
-- [Implies — truth 01](boolean.implies.truth_01.md) — Compare the indicator with the result of the operation on the supplied values.
-- [Implies — truth 10](boolean.implies.truth_10.md) — Compare the indicator with the result of the operation on the supplied values.
-- [Implies — truth 11](boolean.implies.truth_11.md) — Compare the indicator with the result of the operation on the supplied values.
-- [NOT — truth 0](boolean.not.truth_0.md) — Compare the indicator with the result of the operation on the supplied values.
-- [NOT — truth 1](boolean.not.truth_1.md) — Compare the indicator with the result of the operation on the supplied values.
+- [AND — truth 00](boolean.and.truth_00.md) — Both inputs must be true.
+- [AND — truth 01](boolean.and.truth_01.md) — Both inputs must be true.
+- [AND — truth 10](boolean.and.truth_10.md) — Both inputs must be true.
+- [AND — truth 11](boolean.and.truth_11.md) — Both inputs must be true.
+- [OR — truth 00](boolean.or.truth_00.md) — At least one input must be true.
+- [OR — truth 01](boolean.or.truth_01.md) — At least one input must be true.
+- [OR — truth 10](boolean.or.truth_10.md) — At least one input must be true.
+- [OR — truth 11](boolean.or.truth_11.md) — At least one input must be true.
+- [Exclusive OR — truth 00](boolean.xor.truth_00.md) — Exactly one input must be true.
+- [Exclusive OR — truth 01](boolean.xor.truth_01.md) — Exactly one input must be true.
+- [Exclusive OR — truth 10](boolean.xor.truth_10.md) — Exactly one input must be true.
+- [Exclusive OR — truth 11](boolean.xor.truth_11.md) — Exactly one input must be true.
+- [NAND — truth 00](boolean.nand.truth_00.md) — Only two true inputs give a false result.
+- [NAND — truth 01](boolean.nand.truth_01.md) — Only two true inputs give a false result.
+- [NAND — truth 10](boolean.nand.truth_10.md) — Only two true inputs give a false result.
+- [NAND — truth 11](boolean.nand.truth_11.md) — Only two true inputs give a false result.
+- [NOR — truth 00](boolean.nor.truth_00.md) — The result is true only when both inputs are false.
+- [NOR — truth 01](boolean.nor.truth_01.md) — The result is true only when both inputs are false.
+- [NOR — truth 10](boolean.nor.truth_10.md) — The result is true only when both inputs are false.
+- [NOR — truth 11](boolean.nor.truth_11.md) — The result is true only when both inputs are false.
+- [XNOR — truth 00](boolean.xnor.truth_00.md) — The result is true when the two inputs match.
+- [XNOR — truth 01](boolean.xnor.truth_01.md) — The result is true when the two inputs match.
+- [XNOR — truth 10](boolean.xnor.truth_10.md) — The result is true when the two inputs match.
+- [XNOR — truth 11](boolean.xnor.truth_11.md) — The result is true when the two inputs match.
+- [Implies — truth 00](boolean.implies.truth_00.md) — Only true followed by false gives a false result.
+- [Implies — truth 01](boolean.implies.truth_01.md) — Only true followed by false gives a false result.
+- [Implies — truth 10](boolean.implies.truth_10.md) — Only true followed by false gives a false result.
+- [Implies — truth 11](boolean.implies.truth_11.md) — Only true followed by false gives a false result.
+- [NOT — truth 0](boolean.not.truth_0.md) — Invert the Boolean input.
+- [NOT — truth 1](boolean.not.truth_1.md) — Invert the Boolean input.
 - [True Constant — direct indicator](boolean.true_constant.direct_indicator.md) — The Studio node stores and exposes the fixed Boolean value true through output value.
 - [False Constant — direct indicator](boolean.false_constant.direct_indicator.md) — The Studio node stores and exposes the fixed Boolean value false through output value.
 - [Number To Boolean Array — Boolean](boolean.number_to_array.worked.md) — With value = 5, Run displays result = \[True, False, True, ...\] (8 elements).
@@ -229,30 +229,31 @@ The index declares intended results and required backends. Its presence does not
 - [Handle a missing native library](native_call.missing_library.md) — Inspect the error returned when the specified library cannot load.
 - [Skip a native call on error](native_call.upstream_error.md) — Check that the incoming error prevents the external call.
 - [Diagnostic — Reject a pointer in a scalar call](native_call.pointer_refused_scalar5.md) — I16 pointers are outside scalar5. Check the signature diagnostic.
-- [Edit only — Call a Python function](connectivity.python.node.editable.md) — Trace the session through the call with input 21 and the closing node.
-- [Edit only — Get a revision](connectivity.source_control.get_latest_version.editable.md) — Follow the project reference to the requested file revision.
-- [Edit only — Check in a file](connectivity.source_control.check_in.editable.md) — Inspect the file path and the change description before the check-in call.
-- [Edit only — Check out a file](connectivity.source_control.check_out.editable.md) — Trace the file selection and the project handle through the checkout.
-- [Edit only — Add a project file](connectivity.source_control.add.editable.md) — Find the local file that the operation would add to source control.
-- [Edit only — Remove a project file](connectivity.source_control.remove.editable.md) — Trace the selected path through the project operation and its error output.
-- [Edit only — Check file status](connectivity.source_control.file_status.editable.md) — Locate the status output and the project reference used to request it.
-- [Edit only — Undo a checkout](connectivity.source_control.undo_check_out.editable.md) — Follow the selected file into the operation that releases its reservation.
-- [Edit only — Inspect file properties](connectivity.source_control.file_properties.editable.md) — Identify the project file whose properties the node requests.
-- [Edit only — Read a file history](connectivity.source_control.file_history.editable.md) — Follow the path to the revision history output.
-- [Edit only — Compare file revisions](connectivity.source_control.compare_files.editable.md) — Locate the two file versions and the comparison output.
-- [Edit only — Compare diagram revisions](connectivity.source_control.compare_vis.editable.md) — Inspect the two diagram versions that feed the comparison.
-- [Edit only — Inspect a project reference](connectivity.source_control.not_a_reference.editable.md) — Follow the project reference from acquisition through cleanup.
-- [Edit only — Inspect a registry key](connectivity.registry.query_key_info.editable.md) — Find the sample key path and trace its reference to Close Key.
-- [Edit only — List registry subkeys](connectivity.registry.enum_keys.editable.md) — Follow the key reference to the list of child names.
-- [Edit only — List registry values](connectivity.registry.enum_values_simple.editable.md) — Locate the names associated with the selected key.
-- [Edit only — Read a registry value](connectivity.registry.read_value_simple.editable.md) — Follow the sample name from the key to its value output.
-- [Edit only — Write a registry value](connectivity.registry.write_value_simple.editable.md) — Identify the target key, value name and sample payload.
-- [Edit only — Delete a sample registry value](connectivity.registry.delete_value.editable.md) — Locate the sample name within the open key and follow the error path.
-- [Edit only — Delete a sample registry subkey](connectivity.registry.delete_key.editable.md) — Identify the child path relative to the parent key before cleanup.
-- [Edit only — Read a game controller](connectivity.input_device.acquire_input_data.editable.md) — Trace device index 0 from initialization to the axes and buttons.
-- [Edit only — Identify a keyboard](connectivity.input_device.initialize_keyboard.editable.md) — Compare the keyboard count with the device identifier from initialization.
-- [Edit only — Identify a mouse](connectivity.input_device.initialize_mouse.editable.md) — Find the pointing device identifier and its reference output.
-- [Edit only — Inspect a local command](connectivity.system_exec.worked.md) — Trace echo FROG to the text, exit code and error outputs.
+- [Call a Python function](connectivity.python.node.editable.md) — Trace the session through the call with input 21 and the closing node.
+- [Get a revision](connectivity.source_control.get_latest_version.editable.md) — Follow the project reference to the requested file revision.
+- [Check in a file](connectivity.source_control.check_in.editable.md) — Inspect the file path and the change description before the check-in call.
+- [Check out a file](connectivity.source_control.check_out.editable.md) — Trace the file selection and the project handle through the checkout.
+- [Add a project file](connectivity.source_control.add.editable.md) — Find the local file that the operation would add to source control.
+- [Remove a project file](connectivity.source_control.remove.editable.md) — Trace the selected path through the project operation and its error output.
+- [Check file status](connectivity.source_control.file_status.editable.md) — Locate the status output and the project reference used to request it.
+- [Undo a checkout](connectivity.source_control.undo_check_out.editable.md) — Follow the selected file into the operation that releases its reservation.
+- [Inspect file properties](connectivity.source_control.file_properties.editable.md) — Identify the project file whose properties the node requests.
+- [Read a file history](connectivity.source_control.file_history.editable.md) — Follow the path to the revision history output.
+- [Compare file revisions](connectivity.source_control.compare_files.editable.md) — Locate the two file versions and the comparison output.
+- [Compare diagram revisions](connectivity.source_control.compare_vis.editable.md) — Inspect the two diagram versions that feed the comparison.
+- [Inspect a project reference](connectivity.source_control.not_a_reference.editable.md) — Follow the project reference from acquisition through cleanup.
+- [Inspect a registry key](connectivity.registry.query_key_info.editable.md) — Inspecter une clé. La clé temporaire reste isolée du registre Windows.
+- [List registry subkeys](connectivity.registry.enum_keys.editable.md) — Énumérer les sous-clés. La clé temporaire reste isolée du registre Windows.
+- [List registry values](connectivity.registry.enum_values_simple.editable.md) — Énumérer les valeurs. La clé temporaire reste isolée du registre Windows.
+- [Read a registry value](connectivity.registry.read_value_simple.editable.md) — Lire une valeur. La clé temporaire reste isolée du registre Windows.
+- [Write a registry value](connectivity.registry.write_value_simple.editable.md) — Écrire une valeur. La clé temporaire reste isolée du registre Windows.
+- [Delete a sample registry value](connectivity.registry.delete_value.editable.md) — Supprimer une valeur de test. La clé temporaire reste isolée du registre Windows.
+- [Delete a sample registry subkey](connectivity.registry.delete_key.editable.md) — Supprimer une sous-clé de test. La clé temporaire reste isolée du registre Windows.
+- [Read a game controller](connectivity.input_device.acquire_input_data.editable.md) — Read the first available controller and close its reference.
+- [Identify a keyboard](connectivity.input_device.initialize_keyboard.editable.md) — Compter les périphériques du type choisi dans l’inventaire, puis examiner la référence device_id de l’initialisation.
+- [Identify a mouse](connectivity.input_device.initialize_mouse.editable.md) — Compter les périphériques du type choisi dans l’inventaire, puis examiner la référence device_id de l’initialisation.
+- [Écrire, relire et nettoyer une clé](connectivity.registry.roundtrip.md) — Ruche privée en mémoire. Écrire Unité = mV, fermer, rouvrir, comparer et vérifier que le dossier de test est vide.
+- [Inspect a local command](connectivity.system_exec.worked.md) — Trace echo FROG to the text, exit code and error outputs.
 
 ## DialogUserInterface
 
@@ -588,22 +589,22 @@ The index declares intended results and required backends. Its presence does not
 - [trsm](math.linear_algebra.blas.trsm.worked.md) — With a = 2 x 2 array, x = 2 x 2 array, alpha = 1, Run displays result = 2 x 2 array.
 - [trsv](math.linear_algebra.blas.trsv.worked.md) — With a = 2 x 2 array, x = \[4, 9\], Run displays result = \[2, 3\].
 - [Matrix Characteristic Polynomial](math.linear_algebra.characteristic_polynomial.worked.md) — With a = 2 x 2 array, Run displays result = \[6, -5, 1\].
-- [Cholesky](math.linear_algebra.cholesky.worked.md) — With a = 2 x 2 array, Run displays result = 2 x 2 array.
+- [Cholesky](math.linear_algebra.cholesky.worked.md) — Inspect the triangular factor of the positive definite matrix.
 - [Cholesky Update](math.linear_algebra.cholesky_update.worked.md) — With r = 2 x 2 array, x = \[0, 0\], Run displays result = 2 x 2 array.
 - [Condition Number](math.linear_algebra.condition_number.worked.md) — With a = 2 x 2 array, Run displays result = 2.
 - [Determinant](math.linear_algebra.determinant.worked.md) — With a = 2 x 2 array, Run displays result = -2.
 - [Dot Product](math.linear_algebra.dot_product.worked.md) — With x = \[2, 3\], y = \[4, 5\], Run displays result = 23.
-- [Inverse Matrix](math.linear_algebra.inverse_matrix.worked.md) — With a = 2 x 2 array, Run displays result = 2 x 2 array.
+- [Inverse Matrix](math.linear_algebra.inverse_matrix.worked.md) — Multiply the inverse by A to check for the identity matrix.
 - [Kronecker Prod](math.linear_algebra.kronecker_product.worked.md) — With a = 1 x 2 array, b = 2 x 1 array, Run displays result = 2 x 2 array.
 - [LU](math.linear_algebra.lu.worked.md) — With a = 2 x 2 array, Run displays l = 2 x 2 array, u = 2 x 2 array.
-- [Matrix Balance](math.linear_algebra.matrix_balance.worked.md) — With a = 2 x 2 array, Run displays result = 2 x 2 array.
-- [Matrix Exp](math.linear_algebra.matrix_exp.worked.md) — With a = 2 x 2 array, Run displays result = 2 x 2 array.
+- [Matrix Balance](math.linear_algebra.matrix_balance.worked.md) — Compare row and column magnitudes after balancing A.
+- [Matrix Exp](math.linear_algebra.matrix_exp.worked.md) — Compute the exponential of the matrix as a whole.
 - [A x B](math.linear_algebra.matrix_multiply.worked.md) — With a = 2 x 2 array, b = 2 x 2 array, Run displays result = 2 x 2 array.
 - [Matrix Norm](math.linear_algebra.matrix_norm.worked.md) — With a = 2 x 2 array, Run displays result = 3.
 - [Matrix Power](math.linear_algebra.matrix_power.worked.md) — With a = 2 x 2 array, n = 3, Run displays result = 2 x 2 array.
 - [Matrix Rank](math.linear_algebra.matrix_rank.worked.md) — With a = 2 x 2 array, Run displays result = 1.
 - [Outer Product](math.linear_algebra.outer_product.worked.md) — With x = \[1, 2\], y = \[3, 4\], Run displays result = 2 x 2 array.
-- [PseudoInv](math.linear_algebra.pseudoinverse.worked.md) — With a = 2 x 2 array, Run displays result = 2 x 2 array.
+- [PseudoInv](math.linear_algebra.pseudoinverse.worked.md) — Check the pseudoinverse B by comparing A times B times A with A.
 - [Solve Linear Eqs](math.linear_algebra.solve_linear_equations.worked.md) — With a = 2 x 2 array, b = \[9, 8\], Run displays result = \[2, 3\].
 - [Create Special Matrix](math.linear_algebra.special_matrix.worked.md) — With matrix_size = 2, Run displays result = 2 x 2 array.
 - [Subspaces Angle](math.linear_algebra.subspaces_angle.worked.md) — With a = 2 x 1 array, b = 2 x 1 array, Run displays result = 0.7853981633974483.
@@ -810,7 +811,7 @@ The index declares intended results and required backends. Its presence does not
 - [Add — scalar array](numeric.add.scalar_array.md) — After conversion to the result type, add the inputs in their wired order.
 - [Add — arrays same shape](numeric.add.arrays_same_shape.md) — After conversion to the result type, add the inputs in their wired order.
 - [Add — typed empty](numeric.add.typed_empty.md) — After conversion to the result type, add the inputs in their wired order.
-- [Square — array](numeric.square.array.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Square — array](numeric.square.array.md) — Square each element without changing the array shape.
 - [Diagnostic — Add — incompatible shapes](numeric.add.incompatible_shapes.md) — An array of length two cannot be added element by element to one of length three.
 - [Add — arity 2 — arity 2](numeric.add.arity_2.md) — Add the 2 inputs in port order. Each partial sum feeds the next addition.
 - [Add — arity 3 — arity 3](numeric.add.arity_3.md) — Add the 3 inputs in port order. Each partial sum feeds the next addition.
@@ -829,55 +830,55 @@ The index declares intended results and required backends. Its presence does not
 - [Add — arity 16 — arity 16](numeric.add.arity_16.md) — Add the 16 inputs in port order. Each partial sum feeds the next addition.
 - [Add — left fold f64](numeric.add.left_fold_f64.md) — After conversion to the result type, add the inputs in their wired order.
 - [Add — left fold f32](numeric.add.left_fold_f32.md) — After conversion to the result type, add the inputs in their wired order.
-- [Subtract — scalar i32](numeric.subtract.scalar_i32.md) — Check each pair of elements after promotion to the common result type.
-- [Multiply — scalar i32](numeric.multiply.scalar_i32.md) — Check each pair of elements after promotion to the common result type.
-- [Divide — scalar i32](numeric.divide.scalar_i32.md) — Check each pair of elements after promotion to the common result type.
-- [Square Root — integer promotion i32](numeric.square_root.integer_promotion_i32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Reciprocal — integer promotion i32](numeric.reciprocal.integer_promotion_i32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Increment — scalar i32](numeric.increment.scalar_i32.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads.
-- [Decrement — scalar i32](numeric.decrement.scalar_i32.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads.
-- [Subtract — scalar u32](numeric.subtract.scalar_u32.md) — Check each pair of elements after promotion to the common result type.
-- [Multiply — scalar u32](numeric.multiply.scalar_u32.md) — Check each pair of elements after promotion to the common result type.
-- [Divide — scalar u32](numeric.divide.scalar_u32.md) — Check each pair of elements after promotion to the common result type.
-- [Square Root — integer promotion u32](numeric.square_root.integer_promotion_u32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Reciprocal — integer promotion u32](numeric.reciprocal.integer_promotion_u32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Increment — scalar u32](numeric.increment.scalar_u32.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads.
-- [Decrement — scalar u32](numeric.decrement.scalar_u32.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads.
-- [Subtract — scalar i64](numeric.subtract.scalar_i64.md) — Check each pair of elements after promotion to the common result type.
-- [Multiply — scalar i64](numeric.multiply.scalar_i64.md) — Check each pair of elements after promotion to the common result type.
-- [Divide — scalar i64](numeric.divide.scalar_i64.md) — Check each pair of elements after promotion to the common result type.
-- [Square Root — integer promotion i64](numeric.square_root.integer_promotion_i64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Reciprocal — integer promotion i64](numeric.reciprocal.integer_promotion_i64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Increment — scalar i64](numeric.increment.scalar_i64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads.
-- [Decrement — scalar i64](numeric.decrement.scalar_i64.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads.
-- [Subtract — scalar u64](numeric.subtract.scalar_u64.md) — Check each pair of elements after promotion to the common result type.
-- [Multiply — scalar u64](numeric.multiply.scalar_u64.md) — Check each pair of elements after promotion to the common result type.
-- [Divide — scalar u64](numeric.divide.scalar_u64.md) — Check each pair of elements after promotion to the common result type.
-- [Square Root — integer promotion u64](numeric.square_root.integer_promotion_u64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Reciprocal — integer promotion u64](numeric.reciprocal.integer_promotion_u64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Increment — scalar u64](numeric.increment.scalar_u64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads.
-- [Decrement — scalar u64](numeric.decrement.scalar_u64.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads.
-- [Subtract — scalar f64](numeric.subtract.scalar_f64.md) — Check each pair of elements after promotion to the common result type.
-- [Multiply — scalar f64](numeric.multiply.scalar_f64.md) — Check each pair of elements after promotion to the common result type.
-- [Divide — scalar f64](numeric.divide.scalar_f64.md) — Check each pair of elements after promotion to the common result type.
-- [Square Root — integer promotion f64](numeric.square_root.integer_promotion_f64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Reciprocal — integer promotion f64](numeric.reciprocal.integer_promotion_f64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Increment — scalar f64](numeric.increment.scalar_f64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads.
-- [Decrement — scalar f64](numeric.decrement.scalar_f64.md) — Numeric or enum x -&gt; same structure/representation x-1; NI also has timestamp and waveform overloads.
-- [Negate — signed i32](numeric.negate.signed_i32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Absolute Value — signed i32](numeric.absolute_value.signed_i32.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Negate — signed i64](numeric.negate.signed_i64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Absolute Value — signed i64](numeric.absolute_value.signed_i64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Negate — signed f64](numeric.negate.signed_f64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Absolute Value — signed f64](numeric.absolute_value.signed_f64.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Round To Nearest — ties even half](numeric.round_nearest.ties_even_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Round To Nearest — ties even one half](numeric.round_nearest.ties_even_one_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Round To Nearest — ties even two half](numeric.round_nearest.ties_even_two_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Round To Nearest — ties even negative half](numeric.round_nearest.ties_even_negative_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Round To Nearest — ties even negative one half](numeric.round_nearest.ties_even_negative_one_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Round To Nearest — ties even negative two half](numeric.round_nearest.ties_even_negative_two_half.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Round Toward -Infinity — negative](numeric.round_negative_infinity.negative.md) — Apply the operation to each numeric value. Compare the input and result shapes.
-- [Round Toward +Infinity — negative](numeric.round_positive_infinity.negative.md) — Apply the operation to each numeric value. Compare the input and result shapes.
+- [Subtract — scalar i32](numeric.subtract.scalar_i32.md) — Subtract the second input from the first.
+- [Multiply — scalar i32](numeric.multiply.scalar_i32.md) — Multiply the two numbers and check the product.
+- [Divide — scalar i32](numeric.divide.scalar_i32.md) — Divide the first number by the second and check the quotient.
+- [Square Root — integer promotion i32](numeric.square_root.integer_promotion_i32.md) — Take the square root and check the result type.
+- [Reciprocal — integer promotion i32](numeric.reciprocal.integer_promotion_i32.md) — Divide one by each input and inspect the result type.
+- [Increment — scalar i32](numeric.increment.scalar_i32.md) — Add one and check the result in the original type.
+- [Decrement — scalar i32](numeric.decrement.scalar_i32.md) — Subtract one and check the result in the original type.
+- [Subtract — scalar u32](numeric.subtract.scalar_u32.md) — Subtract the second input from the first.
+- [Multiply — scalar u32](numeric.multiply.scalar_u32.md) — Multiply the two numbers and check the product.
+- [Divide — scalar u32](numeric.divide.scalar_u32.md) — Divide the first number by the second and check the quotient.
+- [Square Root — integer promotion u32](numeric.square_root.integer_promotion_u32.md) — Take the square root and check the result type.
+- [Reciprocal — integer promotion u32](numeric.reciprocal.integer_promotion_u32.md) — Divide one by each input and inspect the result type.
+- [Increment — scalar u32](numeric.increment.scalar_u32.md) — Add one and check the result in the original type.
+- [Decrement — scalar u32](numeric.decrement.scalar_u32.md) — Subtract one and check the result in the original type.
+- [Subtract — scalar i64](numeric.subtract.scalar_i64.md) — Subtract the second input from the first.
+- [Multiply — scalar i64](numeric.multiply.scalar_i64.md) — Multiply the two numbers and check the product.
+- [Divide — scalar i64](numeric.divide.scalar_i64.md) — Divide the first number by the second and check the quotient.
+- [Square Root — integer promotion i64](numeric.square_root.integer_promotion_i64.md) — Take the square root and check the result type.
+- [Reciprocal — integer promotion i64](numeric.reciprocal.integer_promotion_i64.md) — Divide one by each input and inspect the result type.
+- [Increment — scalar i64](numeric.increment.scalar_i64.md) — Add one and check the result in the original type.
+- [Decrement — scalar i64](numeric.decrement.scalar_i64.md) — Subtract one and check the result in the original type.
+- [Subtract — scalar u64](numeric.subtract.scalar_u64.md) — Subtract the second input from the first.
+- [Multiply — scalar u64](numeric.multiply.scalar_u64.md) — Multiply the two numbers and check the product.
+- [Divide — scalar u64](numeric.divide.scalar_u64.md) — Divide the first number by the second and check the quotient.
+- [Square Root — integer promotion u64](numeric.square_root.integer_promotion_u64.md) — Take the square root and check the result type.
+- [Reciprocal — integer promotion u64](numeric.reciprocal.integer_promotion_u64.md) — Divide one by each input and inspect the result type.
+- [Increment — scalar u64](numeric.increment.scalar_u64.md) — Add one and check the result in the original type.
+- [Decrement — scalar u64](numeric.decrement.scalar_u64.md) — Subtract one and check the result in the original type.
+- [Subtract — scalar f64](numeric.subtract.scalar_f64.md) — Subtract the second input from the first.
+- [Multiply — scalar f64](numeric.multiply.scalar_f64.md) — Multiply the two numbers and check the product.
+- [Divide — scalar f64](numeric.divide.scalar_f64.md) — Divide the first number by the second and check the quotient.
+- [Square Root — integer promotion f64](numeric.square_root.integer_promotion_f64.md) — Take the square root and check the result type.
+- [Reciprocal — integer promotion f64](numeric.reciprocal.integer_promotion_f64.md) — Divide one by each input and inspect the result type.
+- [Increment — scalar f64](numeric.increment.scalar_f64.md) — Add one and check the result in the original type.
+- [Decrement — scalar f64](numeric.decrement.scalar_f64.md) — Subtract one and check the result in the original type.
+- [Negate — signed i32](numeric.negate.signed_i32.md) — Reverse the sign of each input.
+- [Absolute Value — signed i32](numeric.absolute_value.signed_i32.md) — Keep the magnitude and remove the sign.
+- [Negate — signed i64](numeric.negate.signed_i64.md) — Reverse the sign of each input.
+- [Absolute Value — signed i64](numeric.absolute_value.signed_i64.md) — Keep the magnitude and remove the sign.
+- [Negate — signed f64](numeric.negate.signed_f64.md) — Reverse the sign of each input.
+- [Absolute Value — signed f64](numeric.absolute_value.signed_f64.md) — Keep the magnitude and remove the sign.
+- [Round To Nearest — ties even half](numeric.round_nearest.ties_even_half.md) — Find the nearest integer to each input.
+- [Round To Nearest — ties even one half](numeric.round_nearest.ties_even_one_half.md) — Find the nearest integer to each input.
+- [Round To Nearest — ties even two half](numeric.round_nearest.ties_even_two_half.md) — Find the nearest integer to each input.
+- [Round To Nearest — ties even negative half](numeric.round_nearest.ties_even_negative_half.md) — Find the nearest integer to each input.
+- [Round To Nearest — ties even negative one half](numeric.round_nearest.ties_even_negative_one_half.md) — Find the nearest integer to each input.
+- [Round To Nearest — ties even negative two half](numeric.round_nearest.ties_even_negative_two_half.md) — Find the nearest integer to each input.
+- [Round Toward -Infinity — negative](numeric.round_negative_infinity.negative.md) — Round down, including for negative inputs.
+- [Round Toward +Infinity — negative](numeric.round_positive_infinity.negative.md) — Round up, including for negative inputs.
 - [Quotient &amp; Remainder — signed x7 y3](numeric.quotient_remainder.signed_x7_y3.md) — Floor quotient q=floor(x/y), remainder r=x-y*q in the promoted numeric structure.
 - [Quotient &amp; Remainder — signed xneg7 y3](numeric.quotient_remainder.signed_xneg7_y3.md) — Floor quotient q=floor(x/y), remainder r=x-y*q in the promoted numeric structure.
 - [Quotient &amp; Remainder — signed x7 yneg3](numeric.quotient_remainder.signed_x7_yneg3.md) — Floor quotient q=floor(x/y), remainder r=x-y*q in the promoted numeric structure.
@@ -979,16 +980,16 @@ The index declares intended results and required backends. Its presence does not
 - [Re/Im To Polar](numeric.complex.real_imaginary_to_polar.worked.md) — With re = 3, im = 4, Run displays r = 5, theta = 0.9272952180016122.
 - [Boolean To Integer — Numeric](numeric.conversion.boolean_to_integer.worked.md) — With value = false, Run displays result = 0.
 - [Number To Boolean Array — Numeric](numeric.conversion.number_to_boolean_array.worked.md) — With value = 5, Run displays result = \[True, False, True, ...\] (8 elements).
-- [To DBL](numeric.conversion.to_dbl.worked.md) — With value = 42, Run displays result = 42.
-- [To I16](numeric.conversion.to_i16.worked.md) — With value = 42, Run displays result = 42.
-- [To I32](numeric.conversion.to_i32.worked.md) — With value = 42, Run displays result = 42.
-- [To I64](numeric.conversion.to_i64.worked.md) — With value = 42, Run displays result = 42.
-- [To I8](numeric.conversion.to_i8.worked.md) — With value = 42, Run displays result = 42.
-- [To SGL](numeric.conversion.to_sgl.worked.md) — With value = 42, Run displays result = 42.
-- [To U16](numeric.conversion.to_u16.worked.md) — With value = 42, Run displays result = 42.
-- [To U32](numeric.conversion.to_u32.worked.md) — With value = 42, Run displays result = 42.
-- [To U64](numeric.conversion.to_u64.worked.md) — With value = 42, Run displays result = 42.
-- [To U8](numeric.conversion.to_u8.worked.md) — With value = 42, Run displays result = 42.
+- [To DBL](numeric.conversion.to_dbl.worked.md) — Convert 42 to DBL. Check its type and its value.
+- [To I16](numeric.conversion.to_i16.worked.md) — Convert 42 to I16. Check its type and its value.
+- [To I32](numeric.conversion.to_i32.worked.md) — Convert 42 to I32. Check its type and its value.
+- [To I64](numeric.conversion.to_i64.worked.md) — Convert 42 to I64. Check its type and its value.
+- [To I8](numeric.conversion.to_i8.worked.md) — Convert 42 to I8. Check its type and its value.
+- [To SGL](numeric.conversion.to_sgl.worked.md) — Convert 42 to SGL. Check its type and its value.
+- [To U16](numeric.conversion.to_u16.worked.md) — Convert 42 to U16. Check its type and its value.
+- [To U32](numeric.conversion.to_u32.worked.md) — Convert 42 to U32. Check its type and its value.
+- [To U64](numeric.conversion.to_u64.worked.md) — Convert 42 to U64. Check its type and its value.
+- [To U8](numeric.conversion.to_u8.worked.md) — Convert 42 to U8. Check its type and its value.
 - [Adapt To Type](numeric.data_manipulation.adapt_to_type.worked.md) — With x = 1065353217, Run displays result = 1065353217.
 - [Join Numbers](numeric.data_manipulation.join_numbers.worked.md) — With hi = 1, lo = 2, Run displays result = 65538.
 - [Logical Shift](numeric.data_manipulation.logical_shift.worked.md) — With x = 3, y = 2, Run displays result = 12.

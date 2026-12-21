@@ -111,7 +111,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [To I8](../../../examples/numeric.conversion.to_i8.worked.md) — With value = 42, Run displays result = 42. (`execution`, `studio-draft`).
+- [To I8](../../../examples/numeric.conversion.to_i8.worked.md) — Convert 42 to I8. Check its type and its value. (`execution`, `studio-draft`).
 
 ## Identity and references
 

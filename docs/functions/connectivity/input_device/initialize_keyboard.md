@@ -7,9 +7,20 @@
 
 Initializes the computer keyboard and returns the device reference used by keyboard acquisition.
 
+## Product execution profiles
+
+The shared index declares native examples for this object; see [the examples below](initialize_keyboard.md#examples) and [document profiles and evidence boundaries](../../../reference/studio-draft-examples.md). Older binding/help statements retained below can lag those product profiles. They do not establish or deny the separately measured native profiles. An example declaration alone is not an execution result or admission of every overload.
+
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
+
+<details>
+<summary>Retained binding and help description</summary>
+
+This is the source declaration, not the current measured product-execution assessment.
+
+</details>
 
 ## IN — inputs
 
@@ -48,10 +59,17 @@ Required provider: `frog.studio.connectivity`.
 
 Authoring only; no new function runtime is implemented.
 
+<details>
+<summary>Retained authoring-contract limitations</summary>
+
+These declarations belong to the binding snapshot. Compare them with the separately admitted native profiles and dated measurements linked above; they are not a current denial of those product profiles.
+
 **Authoring/target contract limits:**
 
 - Connectivity execution and FIR lowering require an explicit provider.
 - NI page does not specify Required/Recommended/Optional flags; these remain unverified.
+
+</details>
 
 <details>
 <summary>Connector type defaults and persistence aliases</summary>
@@ -68,7 +86,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Identify a keyboard](../../../examples/connectivity.input_device.initialize_keyboard.editable.md) — Compare the keyboard count with the device identifier from initialization. (`persistence`, `studio-draft`).
+- [Identify a keyboard](../../../examples/connectivity.input_device.initialize_keyboard.editable.md) — Compter les périphériques du type choisi dans l’inventaire, puis examiner la référence device_id de l’initialisation. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

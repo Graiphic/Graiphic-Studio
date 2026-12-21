@@ -84,7 +84,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Call a Python function](../../../examples/connectivity.python.node.editable.md) — Trace the session through the call with input 21 and the closing node. (`persistence`, `studio-draft`).
+- [Call a Python function](../../../examples/connectivity.python.node.editable.md) — Trace the session through the call with input 21 and the closing node. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

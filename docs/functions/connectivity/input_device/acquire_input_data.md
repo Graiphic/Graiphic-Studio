@@ -7,9 +7,20 @@
 
 Acquires joystick, keyboard or mouse state using the instance selected by the initialized device reference.
 
+## Product execution profiles
+
+The shared index declares native examples for this object; see [the examples below](acquire_input_data.md#examples) and [document profiles and evidence boundaries](../../../reference/studio-draft-examples.md). Older binding/help statements retained below can lag those product profiles. They do not establish or deny the separately measured native profiles. An example declaration alone is not an execution result or admission of every overload.
+
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
+
+<details>
+<summary>Retained binding and help description</summary>
+
+This is the source declaration, not the current measured product-execution assessment.
+
+</details>
 
 ## IN — inputs
 
@@ -69,7 +80,7 @@ Instance: `keyboard`.
 | INPUT | device ID `device_id` | `ref<connectivity.input_device.keyboard>` | unverified | Not specified |
 | INPUT | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | unverified | `no error` |
 | OUTPUT | device ID `device_id_out` | `ref<connectivity.input_device.keyboard>` | unverified | Not specified |
-| OUTPUT | keys pressed `keys_pressed` | `unresolved:NI enum terminal icon establishes enum identity, but its integer representation is not exposed` | unverified | Not specified |
+| OUTPUT | keys pressed `keys_pressed` | `array<enum<"connectivity.input_device.keys_pressed",u16>>` | unverified | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | unverified | Not specified |
 
 ### mouseAcquire VI
@@ -79,7 +90,7 @@ Instance: `mouse`.
 | Direction | Terminal / ID | Type | Requirement evidence | Default |
 | --- | --- | --- | --- | --- |
 | INPUT | device ID `device_id` | `ref<connectivity.input_device.mouse>` | unverified | Not specified |
-| INPUT | key mode `key_mode` | `unresolved:NI enum terminal icon establishes enum identity, but its integer representation is not exposed` | unverified | Not specified |
+| INPUT | key mode `key_mode` | `enum<"connectivity.input_device.key_mode",u16>` | unverified | Not specified |
 | INPUT | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | unverified | `no error` |
 | OUTPUT | device ID `device_id_out` | `ref<connectivity.input_device.mouse>` | unverified | Not specified |
 | OUTPUT | axis info `axis_info` | `cluster<horizontal:i32,vertical:i32,scrolling:i32>` | unverified | Not specified |
@@ -96,10 +107,17 @@ Required provider: `frog.studio.connectivity`.
 
 Authoring only; no new function runtime is implemented.
 
+<details>
+<summary>Retained authoring-contract limitations</summary>
+
+These declarations belong to the binding snapshot. Compare them with the separately admitted native profiles and dated measurements linked above; they are not a current denial of those product profiles.
+
 **Authoring/target contract limits:**
 
 - Connectivity execution and FIR lowering require an explicit provider.
 - NI page does not specify Required/Recommended/Optional flags; these remain unverified.
+
+</details>
 
 <details>
 <summary>Connector type defaults and persistence aliases</summary>
@@ -120,7 +138,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Read a game controller](../../../examples/connectivity.input_device.acquire_input_data.editable.md) — Trace device index 0 from initialization to the axes and buttons. (`persistence`, `studio-draft`).
+- [Read a game controller](../../../examples/connectivity.input_device.acquire_input_data.editable.md) — Read the first available controller and close its reference. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

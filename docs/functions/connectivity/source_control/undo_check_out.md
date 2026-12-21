@@ -96,7 +96,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Undo a checkout](../../../examples/connectivity.source_control.undo_check_out.editable.md) — Follow the selected file into the operation that releases its reservation. (`persistence`, `studio-draft`).
+- [Undo a checkout](../../../examples/connectivity.source_control.undo_check_out.editable.md) — Follow the selected file into the operation that releases its reservation. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

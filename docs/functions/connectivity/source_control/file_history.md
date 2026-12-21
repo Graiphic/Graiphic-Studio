@@ -97,7 +97,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Read a file history](../../../examples/connectivity.source_control.file_history.editable.md) — Follow the path to the revision history output. (`persistence`, `studio-draft`).
+- [Read a file history](../../../examples/connectivity.source_control.file_history.editable.md) — Follow the path to the revision history output. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

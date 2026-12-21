@@ -3,7 +3,7 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads.
+Add one and check the result in the original type.
 
 ## What this example demonstrates
 

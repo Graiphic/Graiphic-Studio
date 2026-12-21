@@ -121,10 +121,10 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [NAND — truth 00](../../examples/boolean.nand.truth_00.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [NAND — truth 01](../../examples/boolean.nand.truth_01.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [NAND — truth 10](../../examples/boolean.nand.truth_10.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [NAND — truth 11](../../examples/boolean.nand.truth_11.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [NAND — truth 00](../../examples/boolean.nand.truth_00.md) — Only two true inputs give a false result. (`execution`, `studio-draft`).
+- [NAND — truth 01](../../examples/boolean.nand.truth_01.md) — Only two true inputs give a false result. (`execution`, `studio-draft`).
+- [NAND — truth 10](../../examples/boolean.nand.truth_10.md) — Only two true inputs give a false result. (`execution`, `studio-draft`).
+- [NAND — truth 11](../../examples/boolean.nand.truth_11.md) — Only two true inputs give a false result. (`execution`, `studio-draft`).
 
 ## Identity and references
 

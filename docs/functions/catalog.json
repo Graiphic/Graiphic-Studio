@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_snapshot": {
-    "sha256": "afd77266df0d3706b2f4cd3c69bfc338d0c58620b0719bc7882f0f9f1cf4dac3",
+    "sha256": "aa395f7861b0328d59c8ab6a9d367f93924d21af764a9aab294d06f079e386d9",
     "files": [
       {
         "path": "../../FROG/Implementations/Frontend/src/FunctionCatalogSemantic.cpp",
@@ -321,11 +321,11 @@
       },
       {
         "path": "assets/icons/functions/boolean/14-constante-vrai.svg",
-        "sha256": "9d94b71e9fc4b8b985ab666a0830c733190eaaaa1a01c60b65cdf2c3ae27a71a"
+        "sha256": "495b0fcb578cb1c0f2744469e46f511d39a47f31357208c9b39a715c531b386f"
       },
       {
         "path": "assets/icons/functions/boolean/15-constante-faux.svg",
-        "sha256": "c67f7d5d30c5ef47853fa73ebfe751219f90abeb9a175996b8b0429f20ddbeb7"
+        "sha256": "fb5fcbfba2ee04c10617e4f9c8575d186b689b5d3b3a506b03f80dcf679fe2ca"
       },
       {
         "path": "assets/icons/functions/boolean/16-terminal-booleen.svg",
@@ -3737,7 +3737,7 @@
       },
       {
         "path": "assets/icons/functions/numeric/picture-ring-constant.svg",
-        "sha256": "d8f6e8a0a6540ec31a1b677782d4a10fda840e22973cd6fe2ac8aefc54000656"
+        "sha256": "a95c4b2ac6888de53d9f114791168352be4bda2b03511af618ccdb7c4fce1d90"
       },
       {
         "path": "assets/icons/functions/path/01-composer-chemin.svg",
@@ -4317,7 +4317,7 @@
       },
       {
         "path": "assets/icons/functions/variant/08-variant-constant.svg",
-        "sha256": "c877cc6e296cea49b368683605f43f650d3a96397d58bf83030abbba34b03fd0"
+        "sha256": "f317750f227523d0f85177098301d2d766369e26558a5a52e24079f02c9d28f0"
       },
       {
         "path": "assets/icons/functions/variant/10-data-type-analysis.svg",
@@ -4393,23 +4393,23 @@
       },
       {
         "path": "manifests/connectivity/entries.generated.inc",
-        "sha256": "43627006f657abd2a81fa499c5843a8343cc7832cd2b2d177b4f190da6a6e694"
+        "sha256": "953a73de1fad3117e4fac6ca4401b629f78eca6b0489e786d3dcd2179e3790cb"
       },
       {
         "path": "manifests/connectivity/inventory.json",
-        "sha256": "a7272ec191d17ae31c80f7caaba41b526b4c452e17176ad854ed5dcf8f5c7dc7"
+        "sha256": "621a3ab7a6bab90ad9b20aaa4d2c255420f46ad565572493c2615fa5be393893"
       },
       {
         "path": "manifests/connectivity/native-call.json",
-        "sha256": "c12946c730119a8aaf1611031c785e9bc0f2e3f325a036ede812ec761879239e"
+        "sha256": "42a06e724e591150554130f976cefd5dfb9deea58c5b3ce90b5e4d7e2e2a603a"
       },
       {
         "path": "manifests/connectivity/platform-dynamic.json",
-        "sha256": "d809f0b62ea3308325ae0d4bf02ebfd79c55f1524bb229601e391429283070d5"
+        "sha256": "bd4163ab94d30b292cae1aaa1af49f20b803dd7f9a1d9a66bb11a4ffe8eef588"
       },
       {
         "path": "manifests/connectivity/web-source-control.json",
-        "sha256": "5d8781e7a2bc03ac4a1d4b59c7079daf78fcd03449cda9da14d701a1e9417ca0"
+        "sha256": "db10a2c5183de8d030f360abfd5c867dfeec09058571023cf4010d58efbf3d89"
       },
       {
         "path": "manifests/file/defaults.inc",
@@ -4421,15 +4421,15 @@
       },
       {
         "path": "manifests/function-bindings/studio.applicationcontrol.v2.json",
-        "sha256": "bd8b0b600f57158f8c6b44faf972b887f87be21cee7aadd0f6aa5d5c8a08cd97"
+        "sha256": "e6334bd695e5281705fffac95fcf4356a3ac17a751b5edc93869a6a1d0860c1b"
       },
       {
         "path": "manifests/function-bindings/studio.array.v2.json",
-        "sha256": "891cdc6806431b1b3e7dcead3db46a52e61045c691ea3cb0a13ddc14138997d6"
+        "sha256": "e5b2893eac6c9efedb3ddb0cf75ffb6c5c84ea83dc79b2a20698ad77f92f9e38"
       },
       {
         "path": "manifests/function-bindings/studio.boolean.v2.json",
-        "sha256": "0f34fb8a74b569a6c322c1d480abf29b6223aebc9415ec81c92dbed4d2a8eb5b"
+        "sha256": "1dfeeae966ace4da4edf180ae6dbee5e90543fcd22b30c399207efd26909e7b6"
       },
       {
         "path": "manifests/function-bindings/studio.cluster.v2.json",
@@ -4437,7 +4437,7 @@
       },
       {
         "path": "manifests/function-bindings/studio.collection.v2.json",
-        "sha256": "5cf30b55c117c2ddb266c1253c56809633ca0b12a7f86d8a024565ab72262097"
+        "sha256": "09817cd05ef7c8facbf63b59fbbe57a0dfa3864f9c083e88ab0f0b51e01debcb"
       },
       {
         "path": "manifests/function-bindings/studio.comparison.v2.json",
@@ -4445,11 +4445,11 @@
       },
       {
         "path": "manifests/function-bindings/studio.connectivity.v2.json",
-        "sha256": "b6ec8af1b2fc6ee5f7be0c8c9644ae6dbfc5bb5f1e55fe96330cd988b6323140"
+        "sha256": "1c65179f1bb70a69d3db711ac6c7424d8b19200a4a0f6aba96c5498d51ce9271"
       },
       {
         "path": "manifests/function-bindings/studio.dialoguserinterface.v2.json",
-        "sha256": "2fecb9b4b319470b1b3a7e130eb44bd7bdbf62ef78269de8a7cf56a7e1b9e4fa"
+        "sha256": "c81612b6eecd4c1db941375cdf1bbd7214c85660d698b07ae37e0b02a7ee5732"
       },
       {
         "path": "manifests/function-bindings/studio.error.v2.json",
@@ -4461,15 +4461,15 @@
       },
       {
         "path": "manifests/function-bindings/studio.hardware.v2.json",
-        "sha256": "1ffec098f252884267f8fc179ea6ceffd49f856a3a490da1f872607fc2218994"
+        "sha256": "7f4a30bc3c206bdafac2069882b278a5ab938a15fb817dccdeef833f61f8e6f0"
       },
       {
         "path": "manifests/function-bindings/studio.mathematics.v2.json",
-        "sha256": "898f74deca53f0ad9ae9c71de10feee1fb54f558ab77d02431e11d5a04dabf9d"
+        "sha256": "6419de1f4726e8fb4f219674fa71b753077d775a58cfe9dff502260a587cdc7c"
       },
       {
         "path": "manifests/function-bindings/studio.numeric.v2.json",
-        "sha256": "bac3b6edb7f448870c0f04104b34a657a63c8a737b6407bfd6633cfc2ef320c0"
+        "sha256": "702f0788d1464dd28adf6916a4eaa2a23c339030e8e4afe2a17775d5ac363aff"
       },
       {
         "path": "manifests/function-bindings/studio.path.v2.json",
@@ -4477,7 +4477,7 @@
       },
       {
         "path": "manifests/function-bindings/studio.string.v2.json",
-        "sha256": "2abf7c7cc0eb9a5c92c3ad638ecf377c5e0832253dc8d6df77c04ad6f22408a9"
+        "sha256": "1309c1b7dd49aa7509250025e43e6622b04ff1201c3ea7ccd8258a417e4dfc2b"
       },
       {
         "path": "manifests/function-bindings/studio.structures.v2.json",
@@ -4497,11 +4497,11 @@
       },
       {
         "path": "manifests/math/elliptic-parabolic-functions.json",
-        "sha256": "19fa71f9c5bddd0eaa8cf9164e162ab608b60b496bd3a15736783da785b024b2"
+        "sha256": "f3a93343afa41db06ce4d27ea1af3f9a66dd60c12c056d9186a0edc5ee970122"
       },
       {
         "path": "manifests/math/entries.inc",
-        "sha256": "d10231045965c4b70b72cac41aa742ef157d02396226c1095c37d08d5a3afadf"
+        "sha256": "5e25f60d9d652d63a966deffa83c17a9097890f503fb772183197b146b57979b"
       },
       {
         "path": "manifests/math/exponential.json",
@@ -4513,19 +4513,19 @@
       },
       {
         "path": "src/FunctionCatalogEntries.inc",
-        "sha256": "8cf6c94c2c6f3c7dadd07c91e3db71993b5c1b8982b88862cc40725cfda5f5cc"
+        "sha256": "529c9a00f1c8f703be97ae66811f925cfa1df7bba32ac86929f649b2a49d7242"
       },
       {
         "path": "src/FunctionCatalogLegacyAliases.inc",
-        "sha256": "525fc9d72dce17246f4171de5ad9a47c475dbc40b49d4ae71dbeede71de2d59a"
+        "sha256": "0150a251b15a81a62f8d7c12bd59bc7891c88ee89508d5665c9343db20efab51"
       },
       {
         "path": "src/HighlightExecutionEvaluator.cpp",
-        "sha256": "9cc6dc26e6dde2a2ba2ac10b070b46b221a5cf6e474d19fbd9faf5e2cc77bc91"
+        "sha256": "8e6da465c88aa1c79ba8a4d2a4feef6101a5c2e7e0d4a91b97c326d050f82168"
       },
       {
         "path": "src/QueueRuntime.cpp",
-        "sha256": "a2f386cb46942b786925a703b292c57f273bf8090de806a45dcb9cc3ec478ccb"
+        "sha256": "91890b38934e781027cd8508af624a35b1c45c5008db74d0bf3abf100932c7e7"
       },
       {
         "path": "src/win32/Win32DiagramPortDisplay.cpp",
@@ -4537,11 +4537,11 @@
       },
       {
         "path": "src/win32/Win32FunctionPortLabels.inc",
-        "sha256": "2dc6c993b8fba10aa6b0c2d3beb065012d0c893b42a7a68fdf6012a24787474a"
+        "sha256": "a54a548e24abd3cca5fab259a3332bd10a849869f321e9ebee0fc3790bdeb98a"
       },
       {
         "path": "src/win32/Win32HighlightExecutionController.cpp",
-        "sha256": "2796a2c5d8defec5c9d0f3c51ce123c38fb1a0ae910c196537d6f9b540a978fc"
+        "sha256": "1490b477fe691a1668deea345426eaecd42a28d58ec1cf3e2b7041a3a2945d11"
       }
     ]
   },
@@ -13252,7 +13252,7 @@
         "FALSE",
         "value"
       ],
-      "icon_sha256": "c67f7d5d30c5ef47853fa73ebfe751219f90abeb9a175996b8b0429f20ddbeb7",
+      "icon_sha256": "fb5fcbfba2ee04c10617e4f9c8575d186b689b5d3b3a506b03f80dcf679fe2ca",
       "contract_source": "manifests/function-bindings/studio.boolean.v2.json"
     },
     {
@@ -13517,7 +13517,7 @@
         "TRUE",
         "value"
       ],
-      "icon_sha256": "9d94b71e9fc4b8b985ab666a0830c733190eaaaa1a01c60b65cdf2c3ae27a71a",
+      "icon_sha256": "495b0fcb578cb1c0f2744469e46f511d39a47f31357208c9b39a715c531b386f",
       "contract_source": "manifests/function-bindings/studio.boolean.v2.json"
     },
     {
@@ -42065,7 +42065,7 @@
       "public_runtime_available": false,
       "private_studio_dispatch": null,
       "connector_names": [],
-      "icon_sha256": "d8f6e8a0a6540ec31a1b677782d4a10fda840e22973cd6fe2ac8aefc54000656",
+      "icon_sha256": "a95c4b2ac6888de53d9f114791168352be4bda2b03511af618ccdb7c4fce1d90",
       "contract_source": "manifests/function-bindings/studio.numeric.v2.json"
     },
     {
@@ -46821,7 +46821,7 @@
       "connector_names": [
         "value"
       ],
-      "icon_sha256": "c877cc6e296cea49b368683605f43f650d3a96397d58bf83030abbba34b03fd0",
+      "icon_sha256": "f317750f227523d0f85177098301d2d766369e26558a5a52e24079f02c9d28f0",
       "contract_source": "manifests/function-bindings/studio.variant.v2.json"
     },
     {
@@ -47575,8 +47575,8 @@
   ],
   "examples_projection": {
     "index": "assets/examples/index.v1.json",
-    "sha256": "217d6f303468f51b300fcbf0155d6e988cd985f7f5c586d2f5324a7a78229d42",
-    "entries": 1188,
+    "sha256": "050c626d2dac9655745f51a08b4678c665bccf27f79700f34f195c6f98d7e783",
+    "entries": 1189,
     "scope": "declared expectations; no execution results inferred"
   }
 }

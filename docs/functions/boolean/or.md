@@ -119,10 +119,10 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [OR — truth 00](../../examples/boolean.or.truth_00.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [OR — truth 01](../../examples/boolean.or.truth_01.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [OR — truth 10](../../examples/boolean.or.truth_10.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [OR — truth 11](../../examples/boolean.or.truth_11.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [OR — truth 00](../../examples/boolean.or.truth_00.md) — At least one input must be true. (`execution`, `studio-draft`).
+- [OR — truth 01](../../examples/boolean.or.truth_01.md) — At least one input must be true. (`execution`, `studio-draft`).
+- [OR — truth 10](../../examples/boolean.or.truth_10.md) — At least one input must be true. (`execution`, `studio-draft`).
+- [OR — truth 11](../../examples/boolean.or.truth_11.md) — At least one input must be true. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -121,10 +121,10 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [XNOR — truth 00](../../examples/boolean.xnor.truth_00.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [XNOR — truth 01](../../examples/boolean.xnor.truth_01.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [XNOR — truth 10](../../examples/boolean.xnor.truth_10.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [XNOR — truth 11](../../examples/boolean.xnor.truth_11.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [XNOR — truth 00](../../examples/boolean.xnor.truth_00.md) — The result is true when the two inputs match. (`execution`, `studio-draft`).
+- [XNOR — truth 01](../../examples/boolean.xnor.truth_01.md) — The result is true when the two inputs match. (`execution`, `studio-draft`).
+- [XNOR — truth 10](../../examples/boolean.xnor.truth_10.md) — The result is true when the two inputs match. (`execution`, `studio-draft`).
+- [XNOR — truth 11](../../examples/boolean.xnor.truth_11.md) — The result is true when the two inputs match. (`execution`, `studio-draft`).
 
 ## Identity and references
 

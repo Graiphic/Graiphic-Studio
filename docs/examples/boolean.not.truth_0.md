@@ -3,7 +3,7 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Compare the indicator with the result of the operation on the supplied values.
+Invert the Boolean input.
 
 ## What this example demonstrates
 

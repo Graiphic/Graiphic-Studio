@@ -102,7 +102,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Check in a file](../../../examples/connectivity.source_control.check_in.editable.md) — Inspect the file path and the change description before the check-in call. (`persistence`, `studio-draft`).
+- [Check in a file](../../../examples/connectivity.source_control.check_in.editable.md) — Inspect the file path and the change description before the check-in call. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

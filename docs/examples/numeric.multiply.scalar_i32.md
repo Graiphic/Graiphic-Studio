@@ -3,7 +3,7 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Check each pair of elements after promotion to the common result type.
+Multiply the two numbers and check the product.
 
 ## What this example demonstrates
 

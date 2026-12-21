@@ -99,7 +99,7 @@ Authoring only; no new function runtime is implemented.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Edit only — Check out a file](../../../examples/connectivity.source_control.check_out.editable.md) — Trace the file selection and the project handle through the checkout. (`persistence`, `studio-draft`).
+- [Check out a file](../../../examples/connectivity.source_control.check_out.editable.md) — Trace the file selection and the project handle through the checkout. (`persistence`, `studio-draft`).
 
 ## Identity and references
 

@@ -50,7 +50,7 @@ NI API links document reference semantics and connector evidence. They do not pr
 
 Regenerate with Python 3.11+: `python tools/export_studio_help.py --source ../FROG-STUDIO/native-portable-engine`; add `--check` for a read-only deterministic export check. This documentation check does not run application regression tests.
 
-Source snapshot SHA-256: `afd77266df0d3706b2f4cd3c69bfc338d0c58620b0719bc7882f0f9f1cf4dac3`.
+Source snapshot SHA-256: `aa395f7861b0328d59c8ab6a9d367f93924d21af764a9aab294d06f079e386d9`.
 
 ## Actual example documents
 

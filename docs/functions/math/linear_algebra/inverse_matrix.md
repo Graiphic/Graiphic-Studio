@@ -103,7 +103,7 @@ Declared native provider capability; actual admission, compilation and execution
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Inverse Matrix](../../../examples/math.linear_algebra.inverse_matrix.worked.md) — With a = 2 x 2 array, Run displays result = 2 x 2 array. (`execution`, `studio-draft`).
+- [Inverse Matrix](../../../examples/math.linear_algebra.inverse_matrix.worked.md) — Multiply the inverse by A to check for the identity matrix. (`execution`, `studio-draft`).
 
 ## Identity and references
 

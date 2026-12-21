@@ -105,6 +105,7 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [Equal? — exact u64](../../examples/comparison.equal.exact_u64.md) — Tests equality of compatible values. (`execution`, `studio-draft`).
 - [Equal? — exact f64](../../examples/comparison.equal.exact_f64.md) — Tests equality of compatible values. (`execution`, `studio-draft`).
 - [Stop after the third increment](../../examples/structure.while.three_iterations.md) — Follow the accumulated value into the loop condition. (`execution`, `studio-draft`).
+- [Écrire, relire et nettoyer une clé](../../examples/connectivity.registry.roundtrip.md) — Ruche privée en mémoire. Écrire Unité = mV, fermer, rouvrir, comparer et vérifier que le dossier de test est vide. (`execution`, `studio-draft`).
 
 ## Identity and references
 

@@ -112,11 +112,11 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Increment — scalar i32](../../examples/numeric.increment.scalar_i32.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
-- [Increment — scalar u32](../../examples/numeric.increment.scalar_u32.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
-- [Increment — scalar i64](../../examples/numeric.increment.scalar_i64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
-- [Increment — scalar u64](../../examples/numeric.increment.scalar_u64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
-- [Increment — scalar f64](../../examples/numeric.increment.scalar_f64.md) — Numeric or enum x -&gt; same structure/representation x+1; NI also has timestamp and waveform overloads. (`execution`, `studio-draft`).
+- [Increment — scalar i32](../../examples/numeric.increment.scalar_i32.md) — Add one and check the result in the original type. (`execution`, `studio-draft`).
+- [Increment — scalar u32](../../examples/numeric.increment.scalar_u32.md) — Add one and check the result in the original type. (`execution`, `studio-draft`).
+- [Increment — scalar i64](../../examples/numeric.increment.scalar_i64.md) — Add one and check the result in the original type. (`execution`, `studio-draft`).
+- [Increment — scalar u64](../../examples/numeric.increment.scalar_u64.md) — Add one and check the result in the original type. (`execution`, `studio-draft`).
+- [Increment — scalar f64](../../examples/numeric.increment.scalar_f64.md) — Add one and check the result in the original type. (`execution`, `studio-draft`).
 - [Pass a value through three frames](../../examples/structure.sequence.three_frames.md) — The value 7 crosses the empty frame. The final increment produces 8. (`execution`, `studio-draft`).
 - [Accumulate four increments](../../examples/structure.for.initialized_shift_register.md) — Each iteration adds one to the value in the shift register. (`execution`, `studio-draft`).
 - [Keep the initial value with zero iterations](../../examples/structure.for.zero_iterations.md) — Set the loop count to zero and inspect the initialized register at the exit. (`execution`, `studio-draft`).

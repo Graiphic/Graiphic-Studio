@@ -101,7 +101,7 @@ Declared native provider capability; actual admission, compilation and execution
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Matrix Exp](../../../examples/math.linear_algebra.matrix_exp.worked.md) — With a = 2 x 2 array, Run displays result = 2 x 2 array. (`execution`, `studio-draft`).
+- [Matrix Exp](../../../examples/math.linear_algebra.matrix_exp.worked.md) — Compute the exponential of the matrix as a whole. (`execution`, `studio-draft`).
 
 ## Identity and references
 

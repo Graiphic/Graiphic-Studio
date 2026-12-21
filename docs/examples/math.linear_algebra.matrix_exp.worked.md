@@ -3,7 +3,7 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-With a = 2 x 2 array, Run displays result = 2 x 2 array.
+Compute the exponential of the matrix as a whole.
 
 ## What this example demonstrates
 

@@ -3,7 +3,7 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Apply the operation to each numeric value. Compare the input and result shapes.
+Reverse the sign of each input.
 
 ## What this example demonstrates
 

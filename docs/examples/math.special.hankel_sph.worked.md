@@ -7,7 +7,7 @@ Compare the components of the order-zero result at argument 2.
 
 ## What this example demonstrates
 
-Use the example runner in simulation. Studio 0.0.11.150 blocks Run for this operation before compilation.
+Run the example in Studio with x = 2, order n = 0 and type = 0. Compare both parts of Value with the values below. Keep the spherical order and type as I32 integers.
 Check Value = {"imaginary":0.2080734182735712,"real":0.45464871341284085}
 
 ## Open the actual document

@@ -3,7 +3,7 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-With value = 42, Run displays result = 42.
+Convert 42 to I64. Check its type and its value.
 
 ## What this example demonstrates
 

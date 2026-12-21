@@ -1,5 +1,9 @@
 # Exporting the shared examples into the public reference
 
+## 21 December 2026 export
+
+The reference includes 1,189 example documents, 1,363 function contracts and 95 palette folders. The export checks 4,986 files. The Windows registry round trip is included in Connectivity.
+
 ## 19 December 2026 export
 
 The catalogue contains 1,188 example documents, 1,363 function contracts and 95 palette folders. The export checks 4,984 files, including the reviewed Raspberry Pi instructions and simulation inputs. Keep each companion file next to its example.

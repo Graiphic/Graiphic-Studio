@@ -112,7 +112,7 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Round Toward -Infinity — negative](../../examples/numeric.round_negative_infinity.negative.md) — Apply the operation to each numeric value. Compare the input and result shapes. (`execution`, `studio-draft`).
+- [Round Toward -Infinity — negative](../../examples/numeric.round_negative_infinity.negative.md) — Round down, including for negative inputs. (`execution`, `studio-draft`).
 
 ## Identity and references
 

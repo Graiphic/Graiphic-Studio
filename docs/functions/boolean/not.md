@@ -113,8 +113,8 @@ These declarations belong to the binding snapshot. Compare them with the separat
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [NOT — truth 0](../../examples/boolean.not.truth_0.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
-- [NOT — truth 1](../../examples/boolean.not.truth_1.md) — Compare the indicator with the result of the operation on the supplied values. (`execution`, `studio-draft`).
+- [NOT — truth 0](../../examples/boolean.not.truth_0.md) — Invert the Boolean input. (`execution`, `studio-draft`).
+- [NOT — truth 1](../../examples/boolean.not.truth_1.md) — Invert the Boolean input. (`execution`, `studio-draft`).
 
 ## Identity and references
 

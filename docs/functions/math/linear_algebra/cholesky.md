@@ -101,7 +101,7 @@ Declared native provider capability; actual admission, compilation and execution
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
-- [Cholesky](../../../examples/math.linear_algebra.cholesky.worked.md) — With a = 2 x 2 array, Run displays result = 2 x 2 array. (`execution`, `studio-draft`).
+- [Cholesky](../../../examples/math.linear_algebra.cholesky.worked.md) — Inspect the triangular factor of the positive definite matrix. (`execution`, `studio-draft`).
 
 ## Identity and references
 

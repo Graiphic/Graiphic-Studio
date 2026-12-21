@@ -3,7 +3,7 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-With a = 2 x 2 array, Run displays result = 2 x 2 array.
+Inspect the triangular factor of the positive definite matrix.
 
 ## What this example demonstrates
 

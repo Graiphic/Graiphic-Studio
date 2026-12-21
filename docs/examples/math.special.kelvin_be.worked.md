@@ -7,7 +7,7 @@ Identify ber and bei in the complex result for argument 2.
 
 ## What this example demonstrates
 
-Use the example runner in simulation. Studio 0.0.11.150 blocks Run for this operation before compilation.
+Run the example in Studio with x = 2 and integer order n = 0. In Value, read ber as the real part and bei as the imaginary part. Save a copy and run it again after reopening.
 Check Value = {"imaginary":0.9722916273066614,"real":0.7517341827138082}
 
 ## Open the actual document

@@ -3,7 +3,7 @@
 
 [All examples](index.md) · [Document profile](../reference/studio-draft-examples.md)
 
-Apply the operation to each numeric value. Compare the input and result shapes.
+Keep the magnitude and remove the sign.
 
 ## What this example demonstrates
 
