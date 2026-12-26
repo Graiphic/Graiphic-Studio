@@ -4,13 +4,11 @@
 
 A personal palette gives you quick access to FROGs on your computer. To give other people the same functions, prepare the palette in a Studio library (`.frlib`) and build a versioned **FROG package** (`.frp`). Recipients install the package in their own profile and place calls from **Functions**. They can run those calls with your source folder offline.
 
-The example below publishes two functions, **Somme** (addition) and **Difference** (subtraction). The addition calls **Init**, a private helper. The example uses source packages on Windows.
-
-## Prepare three small FROGs for the example
-
-You can follow the same steps with your own functions. To reproduce the numbers below, save three FROGs together. Give each a connector with two DBL numeric inputs, **x** and **y**, and one DBL numeric output. In **Init.frog**, wire x and y to Add and return the sum. In **Public Addition.frog**, pass x and y to Init and return its result. In **Subtract.frog**, return x minus y. Save and run both public functions with 7 and 5 before building their palette. See [Make a reusable sub-FROG](projects.md#make-a-reusable-sub-frog) for connector setup.
+The example below publishes two functions, **Somme** (addition) and **Difference** (subtraction). The addition calls **Init**, a private helper. <a href="../../assets/examples/projects/Calculs-Studio-384.zip" download>Download the two example packages and their saved caller</a> to follow the recipient steps. The example uses source packages on Windows.
 
 ## 1. Start with your palette or a folder
+
+To build the example yourself, save three FROGs together. Give each a connector with two DBL numeric inputs, **x** and **y**, and one DBL numeric output. In **Init.frog**, wire x and y to Add and return the sum. In **Public Addition.frog**, pass x and y to Init and return its result. In **Subtract.frog**, return x minus y. Save and run both public functions with 7 and 5 before building their palette. You can also use your own functions. See [Make a reusable sub-FROG](projects.md#make-a-reusable-sub-frog) for connector setup.
 
 | What you have | Where to start |
 | --- | --- |
@@ -19,9 +17,15 @@ You can follow the same steps with your own functions. To reproduce the numbers 
 
 To make a personal palette first, right-click an empty area at the root of **Functions** and choose **New subpalette…**. Choose **Manual palette** to add FROGs from several locations and set their order, or **Linked to a folder** to follow the FROGs directly in one directory. Adding a file to a linked directory updates your personal palette. To send changes to clients, edit the library and build the next package version.
 
+![The Prepare for distribution dialog lets the author choose a library for a personal subpalette](../../assets/screenshots/functions-palettes/prepare.png)
+
+To explore a finished author project first, <a href="../../assets/examples/projects/Calculs-author-1.0.zip" download>download the editable Calculs library</a>, extract it to a working folder and open **Functions.frlib**. Choose **Library Properties → Palettes → Edit palette…**. Its three FROGs, palette descriptor, SVG and sample license are included. Keep this author copy separate from the example packages used by the recipient.
+
 ## 2. Choose what users can call
 
 In **Functions to distribute**, check the entry points to publish. For the example, check **Public Addition.frog** and **Subtract.frog**. Leave **Init.frog** unchecked. Studio includes the called helper as a private member. An unused, unchecked file outside the library can stay out of the package. If a checked function calls another FROG beside it that wasn't included in the initial list, use **Include called FROG files from the same folder as private helpers** and review the result.
+
+![Public Addition and Subtract are checked. Init is unchecked.](../../assets/screenshots/functions-palettes/choose-functions.png)
 
 Confirm the selection. Under **Library Properties → Members**, you can inspect the effective access. Saving the library records membership in the source FROGs. Use a working copy if you are trying this with someone else's example. **Private** controls who can call a member. A **Source** package still includes that member's source.
 
@@ -30,6 +34,8 @@ Confirm the selection. Under **Library Properties → Members**, you can inspect
 Give the palette a name, such as **Calculs**. Select a row and use **Rename…**, **Move up**, **Move down** or **Move to…**. Use **Add folder…** to create a level in the palette. These commands organize what users see. To change access to a function, edit its membership under **Members**. **Remove from palette** only removes the tile.
 
 Use **Choose icon…** for a custom tile. When choosing an SVG file, keep it in the palette descriptor's folder or a subfolder. Open **Preview…** and navigate into folders to inspect the names, order and icons. A palette icon can differ from the FROG's diagram icon. Confirm the editor and save the library.
+
+![The Calculs preview shows a yellow addition tile and a purple subtraction tile](../../assets/screenshots/functions-palettes/preview.png)
 
 ## 4. Build the package
 
@@ -42,16 +48,24 @@ Use **Choose icon…** for a custom tile. When choosing an SVG file, keep it in 
 
 Use a Windows Studio installation that exposes **Tools → Local Libraries…** from the Block Diagram. Open the dialog and choose **Install FROG Package…**. If your installation instead shows **Graiphic Hub…** and has no **Local Libraries…** entry, see the installation note below.
 
-1. Copy the author’s **Calculs-1.0.0.frp** to a working folder and install it. The catalogue should list **Somme** and **Difference** under **Functions / Calculs**. **Init** is used by Somme and has no public tile.
-2. If the author supplied a saved caller, open it and choose **Run**. For the Calculs example, name the caller **Consommateur.frog**. With **x = 7** and **y = 5**, **Calcul A (+)** should read **12** and **Calcul B (−)** should read **2**.
+1. Extract the example ZIP to a working folder. Install **Calculs-1.0.0.frp**. The catalogue should list **Somme** and **Difference** under **Functions / Calculs**. **Init** is used by Somme and has no public tile.
+2. For a quick check, open **Consommateur.frog** from the ZIP and choose **Run**. With **x = 7** and **y = 5**, **Calcul A (+)** should read **12** and **Calcul B (−)** should read **2**.
 3. To build the caller yourself, create a blank FROG with two **DBL** numeric controls and two **DBL** indicators. On the Block Diagram, right-click and open **Functions → Calculs**. Place one **Somme** and one **Difference**. Wire each control to its corresponding input on **both** calls, then wire each output to its own indicator. That makes six connections.
 4. Run with the same two values. Save the caller, close it, reopen it and run again. Both results should be unchanged.
+
+![The Local Libraries catalogue lists Somme and Difference in Calculs 1.0.0](../../assets/screenshots/functions-palettes/installed.png)
+
+![The wired example shows two inputs fanning out to two library calls and one indicator per output](../../assets/screenshots/functions-palettes/wired.png)
+
+![After reopening and running, the front panel reads 12 for addition and 2 for subtraction](../../assets/screenshots/functions-palettes/run.png)
 
 ## 6. Publish an update and keep existing callers working
 
 Edit the **same library**. Change its version to **1.1.0**, rename the **Somme** tile to **Addition**, and move it into a folder named **Operations**. Preview the result, save and build with the same publisher ID. Preserve the existing library member and its connector so the export keeps its identity.
 
 On the recipient's computer, install **Calculs-1.1.0.frp** alongside **1.0.0**. Place **Functions → Calculs 1.1.0 → Operations → Addition** in a new diagram. Then reopen the saved 1.0 caller. Its six wires and original version references should remain intact. Keep **1.0.0** installed while those callers depend on it. Installing 1.1 makes the new layout available for new calls.
+
+![The Operations folder in Calculs 1.1.0 contains the renamed Addition tile](../../assets/screenshots/functions-palettes/updated.png)
 
 ## If something is missing
 
@@ -65,4 +79,4 @@ On the recipient's computer, install **Calculs-1.1.0.frp** alongside **1.0.0**. 
 
 **Installation note.** On installations integrated with Graiphic Hub, the Tools menu can show the Hub in place of Local Libraries. The presence of a **Function libraries** catalogue category alone does not establish that it can import a third-party file from disk. Check the commands available in your installed build before handing a package to users on that channel.
 
-This workflow was rechecked with signed Windows Studio **0.0.12.390**. The author and recipient used separate profiles on one PC, with the original library directory offline during installation. All three Runs returned 12 and 2, including after reopening the saved caller and installing 1.1 alongside 1.0. [Project and library basics](projects.md) · [Function Navigator](../interface/function-navigator.md) · [Connectors and the Interface Map](../interface/interface-map.md)
+Screenshots are from signed Windows Studio **0.0.12.390**. The author and recipient used separate profiles on one PC, with the original library directory offline during installation. All three Runs returned 12 and 2, including after reopening the saved caller and installing 1.1 alongside 1.0. The downloadable packages and saved caller were created with **0.0.12.384**. [Project and library basics](projects.md) · [Function Navigator](../interface/function-navigator.md) · [Connectors and the Interface Map](../interface/interface-map.md)
