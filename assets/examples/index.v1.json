@@ -817,7 +817,7 @@
         "explicit-private-simulation"
       ],
       "timeout_ms": 5000,
-      "title": "Add — mixed i32 f64 — mixed i32 f64"
+      "title": "Add — mixed i32 f64"
     },
     {
       "backends": [
@@ -1041,7 +1041,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 2 — arity 2"
+      "title": "Add — arity 2"
     },
     {
       "backends": [
@@ -1080,7 +1080,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 3 — arity 3"
+      "title": "Add — arity 3"
     },
     {
       "backends": [
@@ -1119,7 +1119,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 4 — arity 4"
+      "title": "Add — arity 4"
     },
     {
       "backends": [
@@ -1158,7 +1158,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 5 — arity 5"
+      "title": "Add — arity 5"
     },
     {
       "backends": [
@@ -1197,7 +1197,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 6 — arity 6"
+      "title": "Add — arity 6"
     },
     {
       "backends": [
@@ -1236,7 +1236,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 7 — arity 7"
+      "title": "Add — arity 7"
     },
     {
       "backends": [
@@ -1275,7 +1275,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 8 — arity 8"
+      "title": "Add — arity 8"
     },
     {
       "backends": [
@@ -1314,7 +1314,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 9 — arity 9"
+      "title": "Add — arity 9"
     },
     {
       "backends": [
@@ -1353,7 +1353,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 10 — arity 10"
+      "title": "Add — arity 10"
     },
     {
       "backends": [
@@ -1392,7 +1392,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 11 — arity 11"
+      "title": "Add — arity 11"
     },
     {
       "backends": [
@@ -1431,7 +1431,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 12 — arity 12"
+      "title": "Add — arity 12"
     },
     {
       "backends": [
@@ -1470,7 +1470,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 13 — arity 13"
+      "title": "Add — arity 13"
     },
     {
       "backends": [
@@ -1509,7 +1509,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 14 — arity 14"
+      "title": "Add — arity 14"
     },
     {
       "backends": [
@@ -1548,7 +1548,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 15 — arity 15"
+      "title": "Add — arity 15"
     },
     {
       "backends": [
@@ -1587,7 +1587,7 @@
         "independent-oracle"
       ],
       "timeout_ms": 5000,
-      "title": "Add — arity 16 — arity 16"
+      "title": "Add — arity 16"
     },
     {
       "backends": [
