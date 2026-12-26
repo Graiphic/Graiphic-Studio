@@ -15,6 +15,16 @@ Use the installer provided for your distribution channel. Open **Graiphic Hub** 
 
 **Up to date** is relative to the catalogue and view you opened. A newer development build can exist outside that channel. If you opened a filtered extensions view from a notification, check the separate system notification as well.
 
+## Check an existing installation
+
+![GS Installer showing recorded versions, an activity indicator and a disabled Upgrade button](../../assets/screenshots/vm/installer-local-inventory.png)
+
+*Windows 11 VM · GS Installer 0.4.0.9 checking a PC with Studio 0.0.12.227.*
+
+**Recorded** shows the last local inventory. In this example, the PC has Studio 0.0.12.227, Hub 0.3.0.22 and Hardware Manager 0.1.0.15. The indicator next to **Checking the server catalog…** moves while the installer checks the catalogue and the installed files. During this check the list is read-only and **Upgrade** is unavailable.
+
+Wait for the proposed versions and sizes. If the check fails, keep the current installation, verify access to your distribution channel and try again. A recorded version alone cannot tell you whether an update is available.
+
 ## Recognize the first catalogue check
 
 The two views below come from a Windows 11 test VM. They illustrate a new installation. **Use the versions offered to your PC.** The WebAssembly and CUDA builds pictured here belong to the test catalogue.
@@ -50,6 +60,16 @@ Choose **Plugins** to open Hub with **Updates** selected. In the example below, 
 ![The filtered Hub shows the installed importer and a separate checkbox for the offered update](../../assets/screenshots/vm/update-importer.png)
 
 Select the version checkbox and review the download size before choosing **Apply**. Use **Close** to leave the installation unchanged. This VM session ended at review. Closing the window left both update groups available in Studio.
+
+### Find both buttons on a small panel
+
+![The calculator result and division indicator remain visible to the left of the two update buttons](../../assets/screenshots/vm/notice-calculator.png)
+
+*Studio 0.0.12.375 in a test VM · Windows scaling 125% · Front Panel zoom 100%.* The calculator is open before Run. The two counters show one system update and one extension update. Look for the pair in the free space beside the white indicator. The panel can move the buttons when you resize, zoom or scroll.
+
+![In the light theme, hovering over the arrow shows the current and offered Hub versions](../../assets/screenshots/vm/notice-hover-light.png)
+
+The arrow in this example offers Hub 0.3.0.37 → 0.3.0.38. Move the pointer away to dismiss the tooltip and read the values underneath. To see the other offer, hover over **Plugins**. If the document is larger than the window at 200% zoom, scroll to see the rest of the controls.
 
 ## Choose a module
 
