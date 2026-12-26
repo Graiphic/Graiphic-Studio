@@ -24,10 +24,12 @@ Once your distribution channel offers the new installer, use it for the first up
 1. Save your work, back up your projects and close Studio, Hub and Hardware Manager. Leave the existing installation in place.
 2. Connect to your distribution network. Download **GS Installer** from your usual channel and run it from a folder outside any offline kit.
 3. Check that the installer recognizes your existing Studio and modules. If it proposes a new installation instead, cancel and check the installer and the Windows account you used.
-4. Wait for the catalogue check. Review the selected modules, proposed versions, prerequisites and each requested change before choosing **Upgrade**. Raspberry Pi and Jetson share Hardware Manager.
+4. Wait for the catalogue check. Review the selected modules, proposed versions, prerequisites and each requested change before choosing **Upgrade**. Keep the hardware modules you use. Raspberry Pi and Jetson share Hardware Manager.
 5. Reopen Hub and compare the **Installed** versions with the plan you accepted. Open Hardware Manager if you use a board. Then open a saved example in Studio and run it.
 
-If your channel still provides only the old installer, keep your current installation and wait for the connected upgrade to become available.
+**If Upgrade stays disabled**, check for a separate **Update to** box under each installed module. Keeping the module selected and accepting a new version are separate choices. For example, when upgrading a fully equipped 0.0.12.227 installation with GS Installer 0.4.0.11, review WebAssembly, Windows application, LabVIEW Importer, ONNX Importer and CUDA individually. Confirm the plan only if you accept every required change. The Raspberry Pi and Jetson modules can keep their versions while Hardware Manager changes.
+
+If your channel still provides only the old installer, keep your current installation and wait for the connected upgrade to become available. After the upgrade, use **GS Update** for system components and **Graiphic Hub** for modules.
 
 ## Check an existing installation
 
@@ -45,7 +47,7 @@ The two views below come from a Windows 11 test VM. They illustrate a new instal
 
 ![GS Installer with an activity indicator in the lower left and Install unavailable](../../assets/screenshots/vm/installer-checking.png)
 
-*GS Installer 0.4.0.9 checks the signed catalogue.* On a new PC there is no previous selection to show. The indicator next to **Checking the server catalog…** moves while the check is in progress. Wait for the list and the proposed sizes before continuing.
+*GS Installer 0.4.0.9 checks the signed catalogue.* On a new PC there is no previous selection to show. The indicator next to **Checking the server catalog…** moves while the check is in progress. Wait for the list and the proposed sizes. Select your modules and review the prerequisites. In GS Installer 0.4.0.11, selecting either hardware module adds one **Hardware Manager** row. Choose **Install**. When verification finishes, choose **Open Studio**.
 
 ![Hub after installation with Hardware Manager installed and zero bytes to download](../../assets/screenshots/vm/hub-installed.png)
 
@@ -74,6 +76,12 @@ Choose **Plugins** to open Hub with **Updates** selected. In the example below, 
 ![The filtered Hub shows the installed importer and a separate checkbox for the offered update](../../assets/screenshots/vm/update-importer.png)
 
 Select the version checkbox and review the download size before choosing **Apply**. Use **Close** to leave the installation unchanged. This VM session ended at review. Closing the window left both update groups available in Studio.
+
+### Why does Hub show zero bytes with an update pending?
+
+![Filtered Hub showing one system update in the title bar and an unchecked LabVIEW Importer update](../../assets/screenshots/vm/hub-system-pending.png)
+
+*Windows 11 test VM · Studio 0.0.12.375 · Hub 0.3.0.37.* Read the top and bottom of the window together. **1 system update in GS Update** refers to a separate update for Hub itself. **Download 0 bytes** refers to the current selection in this window. The importer update is still unchecked. To review the system change first, close Hub and choose the download arrow in Studio. To review the importer first, tick **Update to 0.1.0.4** and check the new total.
 
 ### Find both buttons on a small panel
 

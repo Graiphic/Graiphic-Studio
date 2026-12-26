@@ -8,7 +8,7 @@ This walkthrough applies to virtual AI and AO in Studio 0.0.12.362 and later wit
 
 ## Define the task
 
-In the analog task editor, choose a virtual device, an input or output, and a distinct task name. Choose the electrical range **4–20 mA**, enable scaling and set the scale endpoints to **0** and **10**, unit **bar**. Save and reopen the task. Use the input task for the Pi and Nano exercises and the output task for NX.
+In Hardware Manager 0.1.0.17, select the virtual device and open **Analog I/O** under **I/O resources** in the device overview. Choose input (AI) or output (AO) and give the task a distinct name. Choose the electrical range **4–20 mA**, enable scaling and set the scale endpoints to **0** and **10**, unit **bar**. Choose **Create task** for a new definition or **Save** for an existing one. Reopen the task to verify the settings. Use the input task for the Pi and Nano exercises and the output task for NX.
 
 | Range | Low | High | Unit |
 | --- | ---: | ---: | --- |

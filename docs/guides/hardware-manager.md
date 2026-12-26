@@ -10,8 +10,10 @@ Graiphic Hardware Manager (GHM) maintains the devices and named tasks available 
 
 1. In [Hub](hub.md), install the matching hardware module. Choose **Open Hardware Manager** or use Studio's Tools menu.
 2. Select a virtual [Pi 5](raspberry-pi.md), [Orin NX or Orin Nano](jetson.md). Use a distinctive alias such as Bench A. Confirm the model and identity suffix if two devices share a name.
-3. Open the device test panel and select an input. Set a low level, then a high level. Confirm the state changes on this device. Restore the low level.
-4. On versions with the task editor, create an input or output task, name it and save. Close and reopen the device to check the definition. An input and output can be created independently on versions with single-task support.
+3. Select the device and open **Digital input** under **I/O resources**. Use **Set low**, then **Set high**. Confirm that the level changes on the selected device. Finish with **Set low**.
+4. To use the input in Studio, choose **Create task…** in the test panel or **New task** in the overview. Choose a digital input, give it a unique name and save. Reopen the device to check the definition.
+
+In Hardware Manager 0.1.0.17 you can save a digital input without creating an output. For an analog task, select the device and choose **Analog I/O** under **I/O resources** in the overview. **New task** opens the digital task wizard.
 
 ### If the device list is empty
 
