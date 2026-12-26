@@ -15,6 +15,20 @@ Use the installer provided for your distribution channel. Open **Graiphic Hub** 
 
 **Up to date** is relative to the catalogue and view you opened. A newer development build can exist outside that channel. If you opened a filtered extensions view from a notification, check the separate system notification as well.
 
+## When Hub 0.3.0.22 still says “Up to date”
+
+If **Studio on server** and **Installed** both say **0.0.12.227**, Hub has found the newest Studio in the catalogue it can read. A release that separates **GS Installer**, **Graiphic Hub** and **GS Update** uses a different catalogue. Reopening this version of Hub or selecting **Repair damaged files** will keep you on the original catalogue.
+
+Once your distribution channel offers the new installer, use it for the first upgrade.
+
+1. Save your work, back up your projects and close Studio, Hub and Hardware Manager. Leave the existing installation in place.
+2. Connect to your distribution network. Download **GS Installer** from your usual channel and run it from a folder outside any offline kit.
+3. Check that the installer recognizes your existing Studio and modules. If it proposes a new installation instead, cancel and check the installer and the Windows account you used.
+4. Wait for the catalogue check. Review the selected modules, proposed versions, prerequisites and each requested change before choosing **Upgrade**. Raspberry Pi and Jetson share Hardware Manager.
+5. Reopen Hub and compare the **Installed** versions with the plan you accepted. Open Hardware Manager if you use a board. Then open a saved example in Studio and run it.
+
+If your channel still provides only the old installer, keep your current installation and wait for the connected upgrade to become available.
+
 ## Check an existing installation
 
 ![GS Installer showing recorded versions, an activity indicator and a disabled Upgrade button](../../assets/screenshots/vm/installer-local-inventory.png)
