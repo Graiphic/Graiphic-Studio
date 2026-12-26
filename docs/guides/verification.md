@@ -108,4 +108,12 @@ Keep a copy of the exact entry document and its required dependencies. Record th
 
 ## Native library examples
 
-Nine examples use a Windows sample library. The download keeps the library and build files from the previous public edition. The CPU results above apply to the development installation. Verify the library on your own target before comparing results.
+Keep the example and its dependency in their original folders. For example, put the [signed 64-bit example](../examples/native_call.i64.exact_above_2pow53.md) in `Native/Connectivity/native_call.i64.exact_above_2pow53/main.frog` and the sample library in `Native/lib/frog-example-native-library.dll`. Run with the saved inputs. The result should be **9007199254740993** with error code **0**. Keep the result as an integer to preserve the last digit.
+
+The [missing library example](../examples/native_call.missing_library.md) deliberately requests an unavailable file. Expect a return value of **0**, error status **true** and code **7603**. Leave the shared library in place for the other examples.
+
+## Windows checks for 0.0.12.375
+
+The Windows package validator checked **1,215 files** from the [published examples](https://github.com/Graiphic/Graiphic-Studio/tree/8dee935bbc5e595a7ef86de5743db233efce76c1/assets/examples), including the existing sample library. All nine library examples produced their expected outcomes in both fast and debug modes.
+
+The full native check used local LLVM on the development PC. All **2,149 checks** passed, including 2,126 executions, 14 expected diagnostics, six expected stops and three save and reopen checks. The runs used the saved inputs. Interactive exercises, physical boards and GPU execution need separate checks.
