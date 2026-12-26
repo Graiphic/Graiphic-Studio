@@ -6,6 +6,17 @@ Use the installer provided for your distribution channel. Open **Graiphic Hub** 
 
 *Windows VM · Hub 0.3.0.22 · Studio 0.0.12.227. Versions in the screenshot belong to that installation.*
 
+## Which window should I use?
+
+| What you see | Where to go | What to check |
+| --- | --- | --- |
+| A new PC with no installed Studio | GS Installer → **Install** | Selected modules and their prerequisites |
+| Studio 0.0.12.227 and Hub 0.3.0.22, both current on the old catalogue | Connected GS Installer → **Upgrade**, once available | The existing installation and each required version change |
+| An arrow with a number in Studio | **GS Update** | System components and versions |
+| A **Plugins** counter in Studio | Graiphic Hub → **Updates** | The **Update to** checkbox under each offered module |
+
+If you see both counters, open one window at a time. Close it before reviewing the other group.
+
 ## Read the catalogue
 
 1. Wait for the catalogue check to finish. A blank list during **Checking the catalog…** on older clients is inconclusive. If a previous view is displayed while checking, wait for the refreshed plan before making decisions.
