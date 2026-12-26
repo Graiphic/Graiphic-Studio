@@ -26,11 +26,9 @@ No fixed inputs are declared in this binding profile. No connector is invented h
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| count `count` | `u32` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| count | `u32` |
 
 ## Types and Compatibility
 
@@ -70,11 +68,13 @@ Required provider: `frog.studio.timestamp.native@1`.
 Compiled instance-owned Timing service; steady monotonic clock from the C++ standard library and OS. Same native task scheduler in Run and static AOT host. Target admission and current execution/package evidence are separate.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| OUTPUT | `count` | `u32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| OUTPUT | `count` | `required` | `u32` | `exact` | `single` | — |
 
 </details>
 
@@ -91,4 +91,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.structures.tick_count`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/tick-count-ms.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

@@ -31,4 +31,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `structures.synchronization`.
 - This identity is retained for existing documents and is hidden from new palette placement.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

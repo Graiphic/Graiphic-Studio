@@ -28,20 +28,16 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| value `value` | `path` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| value | `path` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `string` | Required | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `string` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and Compatibility
 
@@ -91,15 +87,26 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `value` | `path` | `any_explicit` | `single` | `relative_path` |
-| OUTPUT | `result` | `string` | `any_explicit` | `single` | `platform_independent_string` |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `value` | `required` | `path` | `any_explicit` | `single` | `relative_path` |
+| OUTPUT | `result` | `required` | `string` | `any_explicit` | `single` | `platform_independent_string` |
+| OUTPUT | `error_out` | `required` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Relative Path To Portable String](../../../examples/string.conversion.relative_path_to_portable_string.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `string` | `"a/b/c"` | `exact` |
+| `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `{"code":0,"source":"","status":false}` | `exact` |
 
 ## Examples
 
@@ -115,4 +122,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.string.conversion.relative_path_to_portable_string`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/rel-path-to-platform-ind-string.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

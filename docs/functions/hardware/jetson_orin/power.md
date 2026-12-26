@@ -7,20 +7,22 @@
 
 Browse the Power Supply palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [List Power Rails](power/rails.md) | Lire les noms des voies mesurées sur le module. |
-| [Read Power Rail](power/read.md) | Puissance instantanée du rail sélectionné. |
-| [Read Rail Energy](power/energy.md) | Intégrale de la puissance du rail depuis le démarrage virtuel. |
-| [Read Power Mode](power/mode.md) | Budget du scénario virtuel, sans modification de la carte. |
-| [Read Supply Events](power/events.md) | État et nombre de fronts d’alerte depuis le démarrage. |
-| [Read Supply Current Limit](power/current_limit.md) | Lire la limite de courant |
-| [Read USB Power Status](power/usb.md) | Lire l’état de l’alimentation USB |
-| [Read Power Reset Event](power/reset.md) | Lire la cause du redémarrage |
+| [List Power Rails](power/rails.md) | List the power rail names available to the board monitor. |
+| [Read Power Rail](power/read.md) | Read voltage, current and instantaneous power on the selected rail. |
+| [Read Rail Energy](power/energy.md) | Read accumulated rail energy in joules since virtual startup. |
+| [Read Power Mode](power/mode.md) | Inspect the virtual scenario and its power budget without changing the board. |
+| [Read Supply Events](power/events.md) | Read the supply alert state and the number of alert transitions since startup. |
+| [Read Supply Current Limit](power/current_limit.md) | Read the supply current limit in amperes. |
+| [Read USB Power Status](power/usb.md) | Read the USB power and overcurrent flags. |
+| [Read Power Reset Event](power/reset.md) | Read the cause of the last restart. |
 
 ## Examples
 
@@ -31,4 +33,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.power`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

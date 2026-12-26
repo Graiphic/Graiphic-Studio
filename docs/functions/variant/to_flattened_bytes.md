@@ -5,7 +5,7 @@
 
 [Variant functions](index.md) · [All functions](../index.md)
 
-Diagram node for Variant To Flattened Bytes. Ports are available for authoring; execution requires target support.
+Serialize a Variant into a byte array and a type descriptor. Keep both outputs together so the value can be reconstructed.
 
 ## Product execution profiles
 
@@ -28,22 +28,18 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| variant `variant` | `variant` | Required | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| variant | `variant` | Required | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| bytes `bytes` | `array<u8,rank=1>` | Required | — | — |
-| type descriptor `type_descriptor` | `array<u16,rank=1>` | Required | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| bytes | `array<u8,rank=1>` |
+| type descriptor | `array<u16,rank=1>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and Compatibility
 
@@ -53,8 +49,6 @@ The notes below retain the reviewed help's original NI and Studio scopes. An NI 
 <summary>Retained binding and help statements</summary>
 
 These are source declarations, not the current measured product-execution assessment. Compare historical limitations with the separately dated native profiles above.
-
-Variant + error -&gt; U8 data[], U16 type descriptor[], error.
 
 Typed native to_flattened_bytes over the existing SDK Variant. Main payload, full schema and attributes are independent. Conversions and malformed binary inputs use explicit Error outputs; the active target must admit the exact signature.
 
@@ -101,17 +95,27 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `variant` | `variant` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `bytes` | `array<u8,rank=1>` | `exact` | `single` | — |
-| OUTPUT | `type_descriptor` | `array<u16,rank=1>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `variant` | `required` | `variant` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `bytes` | `required` | `array<u8,rank=1>` | `exact` | `single` | — |
+| OUTPUT | `type_descriptor` | `required` | `array<u16,rank=1>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `required` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Recover a typed value from flattened Variant bytes](../../examples/variant.binary-roundtrip.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `recovered` | `i32` | `42` | `exact` |
 
 ## Examples
 
@@ -126,4 +130,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.variant.to_flattened_bytes`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/variant-to-byte-array.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

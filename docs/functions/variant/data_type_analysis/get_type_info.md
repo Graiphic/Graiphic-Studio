@@ -37,24 +37,20 @@ Typed authoring connector for get type info. Port identities, metadata schemas a
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| variant `variant` | `variant` | Required | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| variant | `variant` | Required | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| type `type` | `enum<variant.analysis.data_type,u8>` | Required | — | — |
-| name `name` | `string` | Required | — | — |
-| type definition `type_definition` | `bool` | Required | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Required | — | — |
-| type definition info `type_definition_info` | `cluster<Name:string,Timestamp:u32>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| type | `enum<variant.analysis.data_type,u8>` |
+| name | `string` |
+| type definition | `bool` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
+| type definition info | `cluster<Name:string,Timestamp:u32>` |
 
 ## Types and connection rules
 
@@ -92,19 +88,31 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `variant` | `variant` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `type` | `enum<variant.analysis.data_type,u8>` | `exact` | `single` | — |
-| OUTPUT | `name` | `string` | `exact` | `single` | — |
-| OUTPUT | `type_definition` | `bool` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `type_definition_info` | `cluster<Name:string,Timestamp:u32>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `variant` | `required` | `variant` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `type` | `required` | `enum<variant.analysis.data_type,u8>` | `exact` | `single` | — |
+| OUTPUT | `name` | `required` | `string` | `exact` | `single` | — |
+| OUTPUT | `type_definition` | `required` | `bool` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `required` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `type_definition_info` | `required` | `cluster<Name:string,Timestamp:u32>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Get Type Information](../../../examples/variant.data_type_analysis.get_type_info.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `name` | `string` | `"f64"` | `exact` |
+| `type_definition` | `bool` | `false` | `exact` |
+| `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `{"code":0,"source":"","status":false}` | `exact` |
 
 ## Examples
 
@@ -125,4 +133,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/get-type-info.html).
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/programming/cluster/datatypeparsing-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

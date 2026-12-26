@@ -5,32 +5,39 @@
 
 [Hardware functions](../../index.md) · [All functions](../../../index.md)
 
+Read total, used and available RAM in MiB on the virtual board.
+
+[Jetson Orin](../../../../guides/jetson.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
+<details>
+<summary>Résumé français de l’aide Studio</summary>
+
 Mémoire de la machine virtuelle en Mio.
+
+</details>
 
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
+Mémoire de la machine virtuelle en Mio.
+
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| ref `ref` | `ref<"frog.jetson_orin.monitor">` | Required | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| ref | `ref<"frog.jetson_orin.monitor">` | Required | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| ref `ref_out` | `ref<"frog.jetson_orin.monitor">` | Recommended | — | — |
-| total mib `total_mib` | `u32` | Recommended | — | — |
-| used mib `used_mib` | `u32` | Recommended | — | — |
-| available mib `available_mib` | `u32` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| ref | `ref<"frog.jetson_orin.monitor">` |
+| total mib | `u32` |
+| used mib | `u32` |
+| available mib | `u32` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -59,23 +66,33 @@ Native admission requires a qualified provider.
 - Native FIR/runtime lowering of hardware operations is pending.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `ref` | `ref<"frog.jetson_orin.monitor">` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `ref_out` | `ref<"frog.jetson_orin.monitor">` | `exact` | `single` | — |
-| OUTPUT | `total_mib` | `u32` | `exact` | `single` | — |
-| OUTPUT | `used_mib` | `u32` | `exact` | `single` | — |
-| OUTPUT | `available_mib` | `u32` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `ref` | `required` | `ref<"frog.jetson_orin.monitor">` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `ref_out` | `recommended` | `ref<"frog.jetson_orin.monitor">` | `exact` | `single` | — |
+| OUTPUT | `total_mib` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `used_mib` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `available_mib` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
+## Virtual Orin NX example
+
+[Open Board Monitor](../monitor/open.md) → [Refresh Board Sample](../monitor/refresh.md) → **Read RAM** → [Close Board Monitor](../monitor/close.md)
+
+RAM totalled 16,384 MiB. Subtracting the 1,524 MiB in use leaves the reported 14,860 MiB available.
+
+Use the error terminals to order dependent operations. Reuse each resource reference until its close operation. These observations come from the virtual provider. Studio Run support depends on the selected target and operation.
+
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+[Open the Orin wiring exercises](../../../../examples/orin.md) and inspect `38-Orin-system-memory.frog`. The archive illustrates wiring. Numerical observations on this page refer to separate virtual provider exercises.
 
 ## Identity and references
 
@@ -84,4 +101,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.palette.hardware.jetson_orin.system.memory.v1`.
 - Definition: `frog.studio.hardware.jetson_orin.system.memory`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

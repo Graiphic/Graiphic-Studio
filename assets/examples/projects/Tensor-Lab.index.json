@@ -1,0 +1,1380 @@
+{
+  "exercises": [
+    {
+      "catalog_id": "array.tensor.acos",
+      "title": "Tensor Acos",
+      "file": "graphs/array.tensor.acos.frog",
+      "fixture": "test_acos_example",
+      "sha256": "ffb2b4d8372d4c4eb13fd08a2a4c5fd3c35cefe462ddd0571bc875c1928d4f22",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.acosh",
+      "title": "Tensor Acosh",
+      "file": "graphs/array.tensor.acosh.frog",
+      "fixture": "test_acosh_example",
+      "sha256": "abc09581d5206ba28bd808a251a0c03164c08717e29bc7e2a056e4fa22174616",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.affine-grid",
+      "title": "Affine Grid",
+      "file": "graphs/array.tensor.affine-grid.frog",
+      "fixture": "test_affine_grid_2d",
+      "sha256": "e9ef2f7ad48b67d9cf4cc783e6c111317ed22c4cf808b1874e501a922f101cf6",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.arg-max",
+      "title": "ArgMax",
+      "file": "graphs/array.tensor.arg-max.frog",
+      "fixture": "test_argmax_default_axis_example",
+      "sha256": "8f8defc4329f24b031eadd48c7286750e5cff61959b23f7d32861ee288d78655",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.arg-min",
+      "title": "ArgMin",
+      "file": "graphs/array.tensor.arg-min.frog",
+      "fixture": "test_argmin_default_axis_example",
+      "sha256": "8847277f43d782816d8fad9cabbce4562ee1b2d732553010f004e40dbccd2260",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.asin",
+      "title": "Tensor Asin",
+      "file": "graphs/array.tensor.asin.frog",
+      "fixture": "test_asin_example",
+      "sha256": "d2b28ccadf2692d29322163f7df7b5df8a03456ef6fe1f20ef3f8a92b18d84fb",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.asinh",
+      "title": "Tensor Asinh",
+      "file": "graphs/array.tensor.asinh.frog",
+      "fixture": "test_asinh_example",
+      "sha256": "d3f45d748a784d1b286f7bea4d0c3d1052cee1c9d6ba991a89dc6f56d9769b0e",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.atan",
+      "title": "Tensor Atan",
+      "file": "graphs/array.tensor.atan.frog",
+      "fixture": "test_atan_example",
+      "sha256": "27f3c235ea256c085602bdd4add8b1819833eed7cda7a87af4e6f72a7862bdcc",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.atanh",
+      "title": "Tensor Atanh",
+      "file": "graphs/array.tensor.atanh.frog",
+      "fixture": "test_atanh_example",
+      "sha256": "87677c2147b4c4c7af453849a4d0fdb1ec8c92eb85e8568430f13c341ca655fc",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.attention",
+      "title": "Attention",
+      "file": "graphs/array.tensor.attention.frog",
+      "fixture": "test_attention_bidirectional_window",
+      "sha256": "939c48730d9fb07700bc3a610606efe166e6ee2eae70070dbdce1385c2867351",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.average-pool",
+      "title": "Average Pool",
+      "file": "graphs/array.tensor.average-pool.frog",
+      "fixture": "test_averagepool_2d_ceil_last_window_starts_on_pad",
+      "sha256": "2ddd3e08b5e17171eb88c9f966719c7c2717575a4ac0f9ada91ff8c89d16cfaa",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.batch-normalization",
+      "title": "Batch Normalization",
+      "file": "graphs/array.tensor.batch-normalization.frog",
+      "fixture": "test_batchnorm_example",
+      "sha256": "61684901cb135872a6e07ccacd7a7674ffba54dc65786e7d11feed6cc100a48c",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.bernoulli",
+      "title": "Bernoulli",
+      "file": "graphs/array.tensor.bernoulli.frog",
+      "fixture": "test_bernoulli_seed",
+      "sha256": "2b0f199506583e0cd6418ebde884ea97999f693be890161a992a823800e8ed3c",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.bit-cast",
+      "title": "BitCast",
+      "file": "graphs/array.tensor.bit-cast.frog",
+      "fixture": "test_bitcast_int8_to_uint8",
+      "sha256": "ec582348efe0a9bd9fe110088b84e9e89d3ef3f1d32cf8b32038fe9cc6d3daa9",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.bit-shift",
+      "title": "BitShift",
+      "file": "graphs/array.tensor.bit-shift.frog",
+      "fixture": "test_bitshift_left_int8",
+      "sha256": "1aa031cc59cb4d84d1a1e69a0f75f8d929bbe78d02d7d49368ebb53309c0425d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.bitwise-and",
+      "title": "BitwiseAnd",
+      "file": "graphs/array.tensor.bitwise-and.frog",
+      "fixture": "test_bitwise_and_i32_2d",
+      "sha256": "78d481e133f9ef87ab0857e63c23ebdd200b116a87c89ed552a2404db9e949c1",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.bitwise-not",
+      "title": "BitwiseNot",
+      "file": "graphs/array.tensor.bitwise-not.frog",
+      "fixture": "test_bitwise_not_2d",
+      "sha256": "4603fbd3bf745f8982ad13b67f8143b9cc440626ab4f8e3d2aafe6aeb5ccd678",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.bitwise-or",
+      "title": "BitwiseOr",
+      "file": "graphs/array.tensor.bitwise-or.frog",
+      "fixture": "test_bitwise_or_i32_2d",
+      "sha256": "dea3ce5d774620648a473aa28a501d2f17da3e656bdd5d299dad1104f2c876bd",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.bitwise-xor",
+      "title": "BitwiseXor",
+      "file": "graphs/array.tensor.bitwise-xor.frog",
+      "fixture": "test_bitwise_xor_i32_2d",
+      "sha256": "826bc1908e548c6622dfd77e74509ff2a8a0b98aefe24ae9f7363fd85884ec65",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.blackman-window",
+      "title": "Blackman Window",
+      "file": "graphs/array.tensor.blackman-window.frog",
+      "fixture": "test_blackmanwindow",
+      "sha256": "a0a3eb0c817a78126cac129f26bfef64571f8369107515066dd717808d99a962",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.cast",
+      "title": "Cast",
+      "file": "graphs/array.tensor.cast.frog",
+      "fixture": "test_cast_DOUBLE_to_FLOAT",
+      "sha256": "74285731b2ec56d4bc8bc5a07319192bd140ee3768d67f65820be82d42b34b3a",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.cast-like",
+      "title": "CastLike",
+      "file": "graphs/array.tensor.cast-like.frog",
+      "fixture": "test_castlike_FLOAT_to_DOUBLE",
+      "sha256": "55c945aaffd5a3244138eaefd1211e20fef1c02188eed5e8d4f80f445dda9a06",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.causal-conv-with-state",
+      "title": "Causal Convolution with State",
+      "file": "graphs/array.tensor.causal-conv-with-state.frog",
+      "fixture": "test_causal_conv_with_state_b1_c1_degenerate",
+      "sha256": "9ab17a3121dbfcbc775d977547e417c0b6dd2a4b8c52118571769374907d73a3",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.celu",
+      "title": "Celu",
+      "file": "graphs/array.tensor.celu.frog",
+      "fixture": "test_celu_float16",
+      "sha256": "b59acbfad2f951e02f6558ba5a32ed14856f345563d660f530bac44318348862",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.center-crop-pad",
+      "title": "Center Crop or Pad",
+      "file": "graphs/array.tensor.center-crop-pad.frog",
+      "fixture": "test_center_crop_pad_crop_axes_chw",
+      "sha256": "2f2ffac09735a3ae1828dca373c5034f2f4fe32dd9b5f169233f49d17db9bd8d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.clip",
+      "title": "Tensor Clip",
+      "file": "graphs/array.tensor.clip.frog",
+      "fixture": "test_clip_example",
+      "sha256": "6594bc6fe3becc5ac470325a556ebe78ad5298b450e3b9dd96047971adefbf6d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.col2im",
+      "title": "Columns to Image",
+      "file": "graphs/array.tensor.col2im.frog",
+      "fixture": "test_col2im",
+      "sha256": "025e0a346b0c19480911d85568598a171e046536f53214271eb20e7a20a79041",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.compress",
+      "title": "Compress",
+      "file": "graphs/array.tensor.compress.frog",
+      "fixture": "test_compress_1",
+      "sha256": "c25fb391fceae9b4779b21d428b968937a45db909cddc2812513b8a8466f4d29",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.constant-of-shape",
+      "title": "ConstantOfShape",
+      "file": "graphs/array.tensor.constant-of-shape.frog",
+      "fixture": "test_constantofshape_float_ones",
+      "sha256": "d52deb85d7c2a73d52c56a3996b111e224b2a0834d7324cbfa348da6a5ad79e5",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.conv",
+      "title": "Tensor Convolution",
+      "file": "graphs/array.tensor.conv.frog",
+      "fixture": "test_basic_conv_without_padding",
+      "sha256": "3589a86d114eefa98edfa48adfc82ad32797d9bd34a21b5d9eb9b8cfb6f3daca",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.conv-integer",
+      "title": "ConvInteger",
+      "file": "graphs/array.tensor.conv-integer.frog",
+      "fixture": "test_convinteger_without_padding",
+      "sha256": "dd5ae66a8a6c5882f671ea57cd8d40f28755af2ad460aa4c46ca94c0b7e68520",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.conv-transpose",
+      "title": "ConvTranspose",
+      "file": "graphs/array.tensor.conv-transpose.frog",
+      "fixture": "test_convtranspose_1d",
+      "sha256": "3d6ef1b21795f692f23342686334eb6426c3f5b2c43786234aa5e328b9d31c60",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.cos",
+      "title": "Tensor Cos",
+      "file": "graphs/array.tensor.cos.frog",
+      "fixture": "test_cos_example",
+      "sha256": "21204ce430914dbc16d9bd146c8e6e7938d6de7509cc095143cf2d1a25c96511",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.cosh",
+      "title": "Tensor Cosh",
+      "file": "graphs/array.tensor.cosh.frog",
+      "fixture": "test_cosh_example",
+      "sha256": "0045dacb65e841ee5e88c763f2ee141ddd2d1e996af56d1c4d4629c079b0d888",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.cum-prod",
+      "title": "CumProd",
+      "file": "graphs/array.tensor.cum-prod.frog",
+      "fixture": "test_cumprod_1d",
+      "sha256": "b00ca02b7e076f9622412759f51b5c39416148aaaa80c714095364e876633f84",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.cum-sum",
+      "title": "CumSum",
+      "file": "graphs/array.tensor.cum-sum.frog",
+      "fixture": "test_cumsum_1d",
+      "sha256": "317a1a7c7f2bfa3844f3a8094b7ba1fd66d3e0f181b0cb3fb00fe8fb541c4f68",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.deform-conv",
+      "title": "DeformConv",
+      "file": "graphs/array.tensor.deform-conv.frog",
+      "fixture": "test_basic_deform_conv_without_padding",
+      "sha256": "c27b9b7a0e9c94f6bd2d342cd77176d299f2fb12597857a18f5e4c7d0881ba85",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.depth-to-space",
+      "title": "DepthToSpace",
+      "file": "graphs/array.tensor.depth-to-space.frog",
+      "fixture": "test_depthtospace_example",
+      "sha256": "8e802b2abc2e89bb1aa977cf3fc5391bd09f8fcffde81ad8092f76e863973d76",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.dequantize-linear",
+      "title": "DequantizeLinear",
+      "file": "graphs/array.tensor.dequantize-linear.frog",
+      "fixture": "test_dequantizelinear",
+      "sha256": "8a1301eaf8a7b6d587c798529b07d4d5472dec321134585e63a91392d4b3203e",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.det",
+      "title": "Determinant",
+      "file": "graphs/array.tensor.det.frog",
+      "fixture": "test_det_2d",
+      "sha256": "3b13589644ef0aba6e644f01b8fdaf5c38faa2d5f7aa098a2e54dd30892b6595",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.dft",
+      "title": "Discrete Fourier Transform",
+      "file": "graphs/array.tensor.dft.frog",
+      "fixture": "test_dft_rfft_opset19",
+      "sha256": "975eb21b3ac8eadcfea80420e00ccd1dd327c71739b95a609cf95cf1e5f1d666",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.div",
+      "title": "Tensor Div",
+      "file": "graphs/array.tensor.div.frog",
+      "fixture": "test_div_example",
+      "sha256": "d5bc48543abb44664734798c8844b4fbdcf69a03176cf9091d3e6b74ca5387c7",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.dropout",
+      "title": "Dropout",
+      "file": "graphs/array.tensor.dropout.frog",
+      "fixture": "test_dropout_default_old",
+      "sha256": "cd54efee3981ed9d13c3dc013f4411eaf1561952f8ceb7f3ee747e52831b4e84",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.dynamic-quantize-linear",
+      "title": "DynamicQuantizeLinear",
+      "file": "graphs/array.tensor.dynamic-quantize-linear.frog",
+      "fixture": "test_dynamicquantizelinear",
+      "sha256": "1092d2c2d268ea384cb09e807942187dfb7428f2d8f27ebf5b72b9eea63baca6",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.elu",
+      "title": "Tensor Elu",
+      "file": "graphs/array.tensor.elu.frog",
+      "fixture": "test_elu_example",
+      "sha256": "005e8f00057aaa4c7d6f18b770af100508c646ac035334b273312855ee77b228",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.equal",
+      "title": "Equal",
+      "file": "graphs/array.tensor.equal.frog",
+      "fixture": "test_equal_bcast",
+      "sha256": "62f2e6f35566b8bb71a1985e7b6adbe25b93abf23d1e0f17552b478090e9ff3c",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.erf",
+      "title": "Erf",
+      "file": "graphs/array.tensor.erf.frog",
+      "fixture": "test_erf",
+      "sha256": "03171de7ba1d62ebbee6171443ec94d327c60eb347c20857c3915450692a6c08",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.exp",
+      "title": "Tensor Exp",
+      "file": "graphs/array.tensor.exp.frog",
+      "fixture": "test_exp_example",
+      "sha256": "d3f431c16ab69aa1f3167e44a9c358c697b871cf89e680f827b8eee00d5841db",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.expand",
+      "title": "Tensor Expand",
+      "file": "graphs/array.tensor.expand.frog",
+      "fixture": "test_expand_dim_unchanged",
+      "sha256": "5229b84bb682f48ef377a7b5f12787375da8e8b54cdd4da0848ddbbba7b04afc",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.eye-like",
+      "title": "EyeLike",
+      "file": "graphs/array.tensor.eye-like.frog",
+      "fixture": "test_eyelike_with_dtype",
+      "sha256": "ab77ed14a3ce8453c567d7fc3e2404d52f8aa654c19c88f8d78bd35665b3f431",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.flatten",
+      "title": "Tensor Flatten",
+      "file": "graphs/array.tensor.flatten.frog",
+      "fixture": "test_flatten_default_axis",
+      "sha256": "f599d57da455d5c7196f50a5469b9b94c63b61506814d44b50e9395de8e2a94a",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.gather",
+      "title": "Tensor Gather",
+      "file": "graphs/array.tensor.gather.frog",
+      "fixture": "test_gather_negative_indices",
+      "sha256": "3739cb6dafa713670732b31c3b63197c7cb8603386222f0d8bef443ce22a811e",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.gather-elements",
+      "title": "GatherElements",
+      "file": "graphs/array.tensor.gather-elements.frog",
+      "fixture": "test_gather_elements_0",
+      "sha256": "8c18c9184768ae1c4447b87e2426137ed6caf9b665f5842f8c9ea0cbeeb86613",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.gather-nd",
+      "title": "GatherND",
+      "file": "graphs/array.tensor.gather-nd.frog",
+      "fixture": "test_gathernd_example_int32",
+      "sha256": "168635cff6d5632c79578957d77b3948e38f36a54a2a721dbd93d1aeef91a9f2",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.gelu",
+      "title": "Gelu",
+      "file": "graphs/array.tensor.gelu.frog",
+      "fixture": "test_gelu_default_1",
+      "sha256": "dba8077e93998d4852d0baa29a9512daad58308f1984a703923448e14285be87",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.gemm",
+      "title": "Gemm",
+      "file": "graphs/array.tensor.gemm.frog",
+      "fixture": "test_gemm_default_scalar_bias",
+      "sha256": "0a423daa7a9e27de8de43d18afa080bda98d646fee47d7c381a11cce2f926561",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.global-average-pool",
+      "title": "Global Average Pool",
+      "file": "graphs/array.tensor.global-average-pool.frog",
+      "fixture": "test_globalaveragepool_precomputed",
+      "sha256": "17bd49e715918f23e09dd6631246ae5abe173bfc4372559d55817a4287e72a06",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.global-max-pool",
+      "title": "Global Max Pool",
+      "file": "graphs/array.tensor.global-max-pool.frog",
+      "fixture": "test_globalmaxpool_precomputed",
+      "sha256": "501d28d38eadbb9f15b01e141d3738b3f9343dea78e667b0d870d4d60e8c961d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.greater",
+      "title": "Greater",
+      "file": "graphs/array.tensor.greater.frog",
+      "fixture": "test_greater_bcast",
+      "sha256": "e7a2e07b818c8f444c6313e2bd73f82b9cba609cee044b0169ec62e4e3f44a52",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.greater-or-equal",
+      "title": "GreaterOrEqual",
+      "file": "graphs/array.tensor.greater-or-equal.frog",
+      "fixture": "test_greater_equal_bcast",
+      "sha256": "1a6c6c26ea5b6e58903bfb36fe5a31a5da455100936df66fa859d5ffbff7c4bf",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.grid-sample",
+      "title": "Tensor Grid Sample",
+      "file": "graphs/array.tensor.grid-sample.frog",
+      "fixture": "test_gridsample_nearest",
+      "sha256": "7f2e7953992f8f449cb4ac11be4794831cb08aafbcc96435c4ddc717d870dbab",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.group-normalization",
+      "title": "GroupNormalization",
+      "file": "graphs/array.tensor.group-normalization.frog",
+      "fixture": "test_group_normalization_example",
+      "sha256": "718370ef4caad03704506ef16caf862c4b02a899b6e7920feeff5e462aaa912b",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.gru",
+      "title": "GRU",
+      "file": "graphs/array.tensor.gru.frog",
+      "fixture": "test_gru_with_initial_bias",
+      "sha256": "f1f2a046319a12c9b6b2dc423d8af23dc04c2ec415316d1f4554c373f89a342c",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.hamming-window",
+      "title": "Hamming Window",
+      "file": "graphs/array.tensor.hamming-window.frog",
+      "fixture": "test_hammingwindow",
+      "sha256": "c0eb6786132e68095677eec056f7641c03c0d87b8536b0f00fe554bd55b91893",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.hann-window",
+      "title": "Hann Window",
+      "file": "graphs/array.tensor.hann-window.frog",
+      "fixture": "test_hannwindow",
+      "sha256": "76484fa5bed6f4815d8515921fc0269a152649b818b64e725dc6bc628fd5d065",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.hard-sigmoid",
+      "title": "HardSigmoid",
+      "file": "graphs/array.tensor.hard-sigmoid.frog",
+      "fixture": "test_hardsigmoid_example",
+      "sha256": "fbf170c73d91ddf460834ecd9e20afb1bd4b8c70296b5c811d592d8cb3caa486",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.hard-swish",
+      "title": "HardSwish",
+      "file": "graphs/array.tensor.hard-swish.frog",
+      "fixture": "test_hardswish",
+      "sha256": "bdb105ea25847bc4ebff6b32a62330c77bae7e0fecec78f7f0f9a5e47f170c0d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.hardmax",
+      "title": "Hardmax",
+      "file": "graphs/array.tensor.hardmax.frog",
+      "fixture": "test_hardmax_one_hot",
+      "sha256": "f75f8fd34819b3198d5beb2387164b381e7c3781ca1b00d9c32dc50962f832ca",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.identity",
+      "title": "Identity",
+      "file": "graphs/array.tensor.identity.frog",
+      "fixture": "test_identity",
+      "sha256": "2293a95bb7303de04d1788042a7244b3630f8a655d1b82d4241d451ca4b44953",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.image-decoder",
+      "title": "Image Decoder",
+      "file": "graphs/array.tensor.image-decoder.frog",
+      "fixture": "test_image_decoder_decode_png_rgb",
+      "sha256": "971d5d512232e7e1f6daf3a956f4dcb2b1f08260df3ce19a895a4d82c8bc50d6",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.instance-normalization",
+      "title": "InstanceNormalization",
+      "file": "graphs/array.tensor.instance-normalization.frog",
+      "fixture": "test_instancenorm_example",
+      "sha256": "b4b070b936e8312ba70c55ba9b5f6aa470d94dcd6b8de472ab1fe4bdb50daf8f",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.is-inf",
+      "title": "IsInf",
+      "file": "graphs/array.tensor.is-inf.frog",
+      "fixture": "test_isinf",
+      "sha256": "513b17b856cf6c21b021dcd4d2ad597bef5ba78caf1e0713e40869d592ef196d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.is-nan",
+      "title": "IsNaN",
+      "file": "graphs/array.tensor.is-nan.frog",
+      "fixture": "test_isnan",
+      "sha256": "9491f340ff7613035e4a1a16c7c4ee6acabb9ee0f66885c8e1d748f6190c11e8",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.layer-normalization",
+      "title": "LayerNormalization",
+      "file": "graphs/array.tensor.layer-normalization.frog",
+      "fixture": "test_layer_normalization_2d_axis1",
+      "sha256": "a1e2865a03d5d48b4e7de3c1e3c9dc0cea6887d8fda5980da62edcb8e961626d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.less",
+      "title": "Less",
+      "file": "graphs/array.tensor.less.frog",
+      "fixture": "test_less_bcast",
+      "sha256": "d70230b98a80c67033f1b4d2669b58de3e74eefc960979ae75c2d6b5c48c0c7a",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.less-or-equal",
+      "title": "LessOrEqual",
+      "file": "graphs/array.tensor.less-or-equal.frog",
+      "fixture": "test_less_equal_bcast",
+      "sha256": "923f35d9fe094f5a4bfd9add57b08c3fe69c892c1b1cfad7f66aa106fd2ddb6c",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.linear-attention",
+      "title": "Linear Attention",
+      "file": "graphs/array.tensor.linear-attention.frog",
+      "fixture": "test_linear_attention_linear_t1_no_past",
+      "sha256": "6d658bbd27cbe94c4ccee63fc6ee8e6d05e5c4ee2ce5ef880dea996bf2090134",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.log",
+      "title": "Tensor Log",
+      "file": "graphs/array.tensor.log.frog",
+      "fixture": "test_log_example",
+      "sha256": "70f31a4d156c47ed15360887faafe08c964af2d7b660dfbe5b48225de67d46d6",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.log-softmax",
+      "title": "Log Softmax",
+      "file": "graphs/array.tensor.log-softmax.frog",
+      "fixture": "test_logsoftmax_example_1",
+      "sha256": "a35130931ac3006deae4a72a8847f09df3bfe953c60d497d4f1d1f474ab146c9",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.logical-and",
+      "title": "Logical AND",
+      "file": "graphs/array.tensor.logical-and.frog",
+      "fixture": "test_and2d",
+      "sha256": "9d1f2b87983b43b264200212e4631b2016c5b1f30d1c8391af6be761ec3490ba",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.logical-not",
+      "title": "Logical NOT",
+      "file": "graphs/array.tensor.logical-not.frog",
+      "fixture": "test_not_2d",
+      "sha256": "0ef7a48a4bb8b4b0306a2ad2b15aa4cfbae16e63840a3e7cf5e1529af1282fbf",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.logical-or",
+      "title": "Logical OR",
+      "file": "graphs/array.tensor.logical-or.frog",
+      "fixture": "test_or2d",
+      "sha256": "328b5a3fca369196a57040b388c8d37ef92065dd3641a84388597ddd4a5ad16e",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.logical-xor",
+      "title": "Logical XOR",
+      "file": "graphs/array.tensor.logical-xor.frog",
+      "fixture": "test_xor2d",
+      "sha256": "b9c82d75cb8f161b6675a476ab324d725622ca4a9abce57c4b5874baf7896eb8",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.lp-normalization",
+      "title": "LpNormalization",
+      "file": "graphs/array.tensor.lp-normalization.frog",
+      "fixture": "test_l1normalization_axis_0",
+      "sha256": "5feff2a6dee67d9481b6e016737a2ab69333740401a02ff0896f5cc796570b76",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.lp-pool",
+      "title": "Lp Pool",
+      "file": "graphs/array.tensor.lp-pool.frog",
+      "fixture": "test_lppool_2d_dilations",
+      "sha256": "7ba76944e76b89e8a0b37e6b2b5e5cdcc1881368023f361e14abb1f8e29b5428",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.lrn",
+      "title": "Local Response Normalization",
+      "file": "graphs/array.tensor.lrn.frog",
+      "fixture": "test_lrn_default",
+      "sha256": "b8c8d7da08f181d0704e2d3d36042aaeb5caaa8d473b109b5013043e02107fbb",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.lstm",
+      "title": "LSTM",
+      "file": "graphs/array.tensor.lstm.frog",
+      "fixture": "test_lstm_reverse",
+      "sha256": "9abb934626fb7b61d3e0c7c578865187ff1118d939c6059bee32cbfa24bc58a6",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.matmul",
+      "title": "MatMul",
+      "file": "graphs/array.tensor.matmul.frog",
+      "fixture": "test_matmul_1d_1d",
+      "sha256": "d90c6bce469770eff23d2fb896115d56edcef9878dbf933b135bc63c1e03e1d0",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.matmul-integer",
+      "title": "MatMulInteger",
+      "file": "graphs/array.tensor.matmul-integer.frog",
+      "fixture": "test_matmulinteger",
+      "sha256": "53b0678129fd06c2c51310fbeb3332540ef3b3b5d582a894443b16df35505a35",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.max-pool",
+      "title": "Max Pool",
+      "file": "graphs/array.tensor.max-pool.frog",
+      "fixture": "test_maxpool_2d_ceil_output_size_reduce_by_one",
+      "sha256": "ef27564bfbe0b761cc5a80842de74f72ee6addb2a6c6c6947f5a3500af5ccbdc",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.max-unpool",
+      "title": "Max Unpool",
+      "file": "graphs/array.tensor.max-unpool.frog",
+      "fixture": "test_maxunpool_export_without_output_shape",
+      "sha256": "8ee923545a5560da049794866dc98a5457b6b6ab70de4552dc439d25807ca329",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.mean-variance-normalization",
+      "title": "MeanVarianceNormalization",
+      "file": "graphs/array.tensor.mean-variance-normalization.frog",
+      "fixture": "test_mvn",
+      "sha256": "f776ef6f9285bab37e181c0986ca9773c843e73d850f792f6149526bb8c22339",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.mel-weight-matrix",
+      "title": "Mel Weight Matrix",
+      "file": "graphs/array.tensor.mel-weight-matrix.frog",
+      "fixture": "test_melweightmatrix",
+      "sha256": "582d734c48c3a1b22d6bb9561c8c08a93687829cc12694f9db9c3bcdc6e2a362",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.mish",
+      "title": "Mish",
+      "file": "graphs/array.tensor.mish.frog",
+      "fixture": "test_mish",
+      "sha256": "4a0a7c5489a7dce4426cd70f545ea86daab8fd63e97d49b35fb329fd15feafdd",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.mod",
+      "title": "Mod",
+      "file": "graphs/array.tensor.mod.frog",
+      "fixture": "test_mod_uint8",
+      "sha256": "e7e0145feac674df17bc10a60068d191480534c91ed15e288843d422c10b50c0",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.negative-log-likelihood-loss",
+      "title": "NegativeLogLikelihoodLoss",
+      "file": "graphs/array.tensor.negative-log-likelihood-loss.frog",
+      "fixture": "test_nllloss_NC",
+      "sha256": "c21e0fd09ba9260ce9cb14a68758d00214b15f49b90d8f2a41211bc88c86ca30",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.non-max-suppression",
+      "title": "NonMaxSuppression",
+      "file": "graphs/array.tensor.non-max-suppression.frog",
+      "fixture": "test_nonmaxsuppression_single_box",
+      "sha256": "8f7f86040606cf8f13770ed1999afdc49600dc7a03c259339c3baec815951767",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.nonzero",
+      "title": "NonZero",
+      "file": "graphs/array.tensor.nonzero.frog",
+      "fixture": "test_nonzero_example",
+      "sha256": "609f4b5b74d9036c66cd5636d712bd710a40c742293ed247444bd53791882765",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.one-hot",
+      "title": "OneHot",
+      "file": "graphs/array.tensor.one-hot.frog",
+      "fixture": "test_onehot_out_of_range_indices",
+      "sha256": "14bc22063200901f1af66195d68c9421a7f198e69d7bacaa2823290907fc89e0",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.optional-get",
+      "title": "Optional Get Element",
+      "file": "graphs/array.tensor.optional-get.frog",
+      "fixture": "test_optional_get_element_tensor",
+      "sha256": "76984b258a331681f8b47c3c1246e726a0ce114e9188639e3cde7a5359080d91",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.optional-has",
+      "title": "Optional Has Element",
+      "file": "graphs/array.tensor.optional-has.frog",
+      "fixture": "test_optional_has_element_tensor_input",
+      "sha256": "e0c07451dc7facbf87397351e45fa20fc7de9e4e880e6b177d15e3dcf920f997",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.pad",
+      "title": "Pad Tensor",
+      "file": "graphs/array.tensor.pad.frog",
+      "fixture": "test_edge_pad",
+      "sha256": "97ef164d721e1f61569b8e800fdcfc3ac2664ea37730668439268c8ecdb3cdbb",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.pow",
+      "title": "Tensor Pow",
+      "file": "graphs/array.tensor.pow.frog",
+      "fixture": "test_pow_bcast_scalar",
+      "sha256": "f800660784cdb8b6da55609ec61c851560908adca6e67b3bad21094e3c08cb4d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.prelu",
+      "title": "Tensor PRelu",
+      "file": "graphs/array.tensor.prelu.frog",
+      "fixture": "test_prelu_broadcast",
+      "sha256": "d45a651bd2c24bb7f88f1d62a38db5dd64d09560f16b819348356ef8465c3495",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.qlinear-conv",
+      "title": "QLinearConv",
+      "file": "graphs/array.tensor.qlinear-conv.frog",
+      "fixture": "test_qlinearconv",
+      "sha256": "87d487b8fa1b3e02af666252ba05e946225cf91c2d77fd9fb88d13929d30f163",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.qlinear-matmul",
+      "title": "QLinearMatMul",
+      "file": "graphs/array.tensor.qlinear-matmul.frog",
+      "fixture": "test_qlinearmatmul_2D_uint8_float16",
+      "sha256": "bb74796d3f89727fc27b44c19a113fd2063e5799f5ccd13af5ee9b85dda31773",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.quantize-linear",
+      "title": "QuantizeLinear",
+      "file": "graphs/array.tensor.quantize-linear.frog",
+      "fixture": "test_quantizelinear",
+      "sha256": "beb20420583875188b6110233fe55e8a5c9f3f56f0eb15f210501f0c7b02ca79",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.range",
+      "title": "Range",
+      "file": "graphs/array.tensor.range.frog",
+      "fixture": "test_range_int32_type_negative_delta",
+      "sha256": "0238d8dceb605327307dd8f167e5ff84fc7bf875447488d0fff2791cc184a999",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reciprocal",
+      "title": "Reciprocal",
+      "file": "graphs/array.tensor.reciprocal.frog",
+      "fixture": "test_reciprocal_example",
+      "sha256": "cdc86d35beeb84e6aa86a11a5bab27a8eac554064762dd8720ddad7847b30db6",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reducel1",
+      "title": "Tensor ReduceL1",
+      "file": "graphs/array.tensor.reducel1.frog",
+      "fixture": "test_reduce_l1_keep_dims_example",
+      "sha256": "9e931af5d8c0ea2d08599b25c44a0e4c500c18ff0e9dbd8f280bf461dab1790d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reducel2",
+      "title": "Tensor ReduceL2",
+      "file": "graphs/array.tensor.reducel2.frog",
+      "fixture": "test_reduce_l2_keep_dims_example",
+      "sha256": "d166ac8d389252b71d47e87ba67adb80c1232fa80f02f6d85245fbaf7c9c0f1b",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reducelogsum",
+      "title": "Tensor ReduceLogSum",
+      "file": "graphs/array.tensor.reducelogsum.frog",
+      "fixture": "test_reduce_log_sum_desc_axes",
+      "sha256": "0ef267d7e209005eaa7ad2fbe424bb519536cca11b74103db05b8a28f424b599",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reducelogsumexp",
+      "title": "Tensor ReduceLogSumExp",
+      "file": "graphs/array.tensor.reducelogsumexp.frog",
+      "fixture": "test_reduce_log_sum_exp_keepdims_example",
+      "sha256": "1c6a990866bda3ccb652c834fa9e4910a8dfa3d269bc6674dfd9d6095e3b4646",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reducemax",
+      "title": "Tensor ReduceMax",
+      "file": "graphs/array.tensor.reducemax.frog",
+      "fixture": "test_reduce_max_keepdims_example",
+      "sha256": "b92cc7e493995e8bb452c0f5fab5ce5beed2145dc948416bd636b61afa1f9995",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reducemean",
+      "title": "Tensor ReduceMean",
+      "file": "graphs/array.tensor.reducemean.frog",
+      "fixture": "test_reduce_mean_keepdims_example",
+      "sha256": "362d5c49c152edc37fdb22e2c969128c1294035e78a262c50cd58c80ef88b31b",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reducemin",
+      "title": "Tensor ReduceMin",
+      "file": "graphs/array.tensor.reducemin.frog",
+      "fixture": "test_reduce_min_keepdims_example",
+      "sha256": "94bb95db9ab7cc12e8be319be803f14708eaa4d3967aaf026e9570b673b64d3e",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reduceprod",
+      "title": "Tensor ReduceProd",
+      "file": "graphs/array.tensor.reduceprod.frog",
+      "fixture": "test_reduce_prod_default_axes_keepdims_example",
+      "sha256": "b471934fee0fa4d1b3d8748b30254f173293f5399d18ab9cb60244ae6f07305c",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reducesum",
+      "title": "Tensor ReduceSum",
+      "file": "graphs/array.tensor.reducesum.frog",
+      "fixture": "test_reduce_sum_keepdims_example",
+      "sha256": "a24895fc6e8020d59129df6f502e36ff2daf98db84c6c26877fd78bd179b66d0",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reducesumsquare",
+      "title": "Tensor ReduceSumSquare",
+      "file": "graphs/array.tensor.reducesumsquare.frog",
+      "fixture": "test_reduce_sum_square_keepdims_example",
+      "sha256": "7143ee148dab023a782292334aa45d010b9112243f9f8315c99da821c11fcd87",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.regex-full-match",
+      "title": "Regex Full Match",
+      "file": "graphs/array.tensor.regex-full-match.frog",
+      "fixture": "test_regex_full_match_basic",
+      "sha256": "fd292c1bd25fbc03fd8ab34f3c55bf6a5cab71a39a2c7b7aad345e8dc620d711",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.relu",
+      "title": "Tensor Relu",
+      "file": "graphs/array.tensor.relu.frog",
+      "fixture": "test_relu",
+      "sha256": "3a1577585dcf703c03e2a4ecb3c0b244bc11d217c278bbe305884d616893c1f8",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reshape",
+      "title": "Tensor Reshape",
+      "file": "graphs/array.tensor.reshape.frog",
+      "fixture": "test_reshape_one_dim",
+      "sha256": "05ae9a121d95ce0fd4f0e3b8157c62e3c6a798a0717a62fec08719eb180595f6",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reshape-literal-zero",
+      "title": "Tensor Reshape (Literal Zero)",
+      "file": "graphs/array.tensor.reshape-literal-zero.frog",
+      "fixture": "test_reshape_allowzero_reordered",
+      "sha256": "cc3f7ca9ba8be528199cf8e5892c0c3cb2b18746dbf9fa4ee399ec0165b079e5",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.resize",
+      "title": "Tensor Resize",
+      "file": "graphs/array.tensor.resize.frog",
+      "fixture": "test_resize_downsample_scales_linear_half_pixel_symmetric",
+      "sha256": "ef1b127020aaf644c4c8150f1922ddeb40a14487250a321262646f432e75afee",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.reverse-sequence",
+      "title": "ReverseSequence",
+      "file": "graphs/array.tensor.reverse-sequence.frog",
+      "fixture": "test_reversesequence_batch",
+      "sha256": "155d3f4e9f617a1af773b95e261ad9c866f11e252629261e7c1662ebd2adc3d7",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.rms-normalization",
+      "title": "RMSNormalization",
+      "file": "graphs/array.tensor.rms-normalization.frog",
+      "fixture": "test_rms_normalization_2d_axis1",
+      "sha256": "9c12937c02189a18da256c16f3397647dd5c32167f4efdd8c9dba96acbe12ac5",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.rnn",
+      "title": "RNN",
+      "file": "graphs/array.tensor.rnn.frog",
+      "fixture": "test_simple_rnn_reverse",
+      "sha256": "02727abe3630f7288c8cab9da013d3f30525cb23574ecefd8ff731fe5d4789a3",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.roi-align",
+      "title": "ROI Align",
+      "file": "graphs/array.tensor.roi-align.frog",
+      "fixture": "test_roialign_mode_max",
+      "sha256": "4428c7aa82ccc821d48c53bd870c882cceb713bb9f1b564bfc3f86b39df65f70",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.rotary-embedding",
+      "title": "Rotary Embedding",
+      "file": "graphs/array.tensor.rotary-embedding.frog",
+      "fixture": "test_rotary_embedding_no_position_ids_rotary_dim",
+      "sha256": "13e9b3e09f8ca18272499e7ba253b9d536afad489570ea168f326e21b9800f25",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.scatter",
+      "title": "Scatter",
+      "file": "graphs/array.tensor.scatter.frog",
+      "fixture": "test_scatter_with_axis",
+      "sha256": "6b32bcb0a827563cc093e8c5140498f18dd7e3d53364a4229f3115baf4153987",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.scatter-elements",
+      "title": "ScatterElements",
+      "file": "graphs/array.tensor.scatter-elements.frog",
+      "fixture": "test_scatter_elements_with_axis",
+      "sha256": "8083ff6695f7410e1399a2cfd9cd5b902d5aa6886e2ce3c94c90df5890fdf0d0",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.scatter-nd",
+      "title": "ScatterND",
+      "file": "graphs/array.tensor.scatter-nd.frog",
+      "fixture": "test_scatternd_max_with_element_indices",
+      "sha256": "922bcbffd88274368a44a1aea83fe1b4a5734b0043f7e176ab6924935f11ab4b",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.selu",
+      "title": "Tensor Selu",
+      "file": "graphs/array.tensor.selu.frog",
+      "fixture": "test_selu_example",
+      "sha256": "27503aa8e0a1f6896ecb992d9ebb13794dc6d5ca20d981f818edb69b3b5ebc30",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.sequence-empty",
+      "title": "SequenceEmpty",
+      "file": "graphs/array.tensor.sequence-empty.frog",
+      "fixture": "test_if_opt",
+      "sha256": "06b06856a342c26e9370c0a3807bd5289b6d388e10bb4b2a1da3c6e2bb8af76b",
+      "placement": "nested"
+    },
+    {
+      "catalog_id": "array.tensor.sequence-insert",
+      "title": "SequenceInsert",
+      "file": "graphs/array.tensor.sequence-insert.frog",
+      "fixture": "test_sequence_insert_at_back",
+      "sha256": "b446993bacfbcfa33554c4c4c6c00d7948cc2285223fd045df96c4485f99b7b1",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.sequence-split",
+      "title": "SplitToSequence",
+      "file": "graphs/array.tensor.sequence-split.frog",
+      "fixture": "test_split_to_sequence_1",
+      "sha256": "4bffdaf59f32eab3c41c0f73a162105eae881c2c92d4b4f02bb0a0a04bbeb66c",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.shape-of",
+      "title": "Shape",
+      "file": "graphs/array.tensor.shape-of.frog",
+      "fixture": "test_shape_example",
+      "sha256": "836f527baf40bfed7a4bc6968fda19c9662281059f5263baa6cdca5700e56f7a",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.shrink",
+      "title": "Shrink",
+      "file": "graphs/array.tensor.shrink.frog",
+      "fixture": "test_shrink_hard",
+      "sha256": "f43b7cb2d530060be109d019bcb410f52c8849b661af2d48df9412405186deaa",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.sigmoid",
+      "title": "Tensor Sigmoid",
+      "file": "graphs/array.tensor.sigmoid.frog",
+      "fixture": "test_sigmoid_example",
+      "sha256": "588f144b80c1fb149a03061dcf971cc3532cbcd3b6ffdd964da28df4d8f99f69",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.sin",
+      "title": "Tensor Sin",
+      "file": "graphs/array.tensor.sin.frog",
+      "fixture": "test_sin_example",
+      "sha256": "d8e5390c076330667085093ea3208fccad556be8ab115f1200d2dc19ee592587",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.sinh",
+      "title": "Tensor Sinh",
+      "file": "graphs/array.tensor.sinh.frog",
+      "fixture": "test_sinh_example",
+      "sha256": "2cfe4bc31d02446e3a13ef3c22e22b45543260c6b28312354bb009b3bc615c26",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.size-of",
+      "title": "Size",
+      "file": "graphs/array.tensor.size-of.frog",
+      "fixture": "test_size",
+      "sha256": "4ef40046d4bc8016de79c830ee6aea1f8af2717c22e60caf063bd3350556e702",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.slice",
+      "title": "Slice",
+      "file": "graphs/array.tensor.slice.frog",
+      "fixture": "test_slice_neg_steps",
+      "sha256": "19fea28a75adf4dc46002d205081ebf9c54604f614111aefd607200793c1fc22",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.softmax",
+      "title": "Softmax",
+      "file": "graphs/array.tensor.softmax.frog",
+      "fixture": "test_softmax_example",
+      "sha256": "ee42deda5e20af51033b423c3d4d9be97ecb67f73abd5a58e31aafbcad49308a",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.softmax-cross-entropy-loss",
+      "title": "SoftmaxCrossEntropyLoss",
+      "file": "graphs/array.tensor.softmax-cross-entropy-loss.frog",
+      "fixture": "test_sce_sum",
+      "sha256": "006d7a34420c8c1d6f4c467e0a45f3577865594bcd5710d354d099103ea05214",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.softplus",
+      "title": "Tensor Softplus",
+      "file": "graphs/array.tensor.softplus.frog",
+      "fixture": "test_softplus_example",
+      "sha256": "28236e445e774641912c9c1dd2b5ae58bc9699bd27d5bdf2a1d07cf1bb7bf9cb",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.softsign",
+      "title": "Tensor Softsign",
+      "file": "graphs/array.tensor.softsign.frog",
+      "fixture": "test_softsign_example",
+      "sha256": "c4abcbf851bcd7f4b3fe85e1710692890dc06b13dec967d8e422d1025d34a4a3",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.space-to-depth",
+      "title": "SpaceToDepth",
+      "file": "graphs/array.tensor.space-to-depth.frog",
+      "fixture": "test_spacetodepth_example",
+      "sha256": "6dc2a434012b1f73d3a2b0f02abe31ec716bffb73c57619c6f7b3504f4424397",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.sqrt",
+      "title": "Tensor Sqrt",
+      "file": "graphs/array.tensor.sqrt.frog",
+      "fixture": "test_sqrt_example",
+      "sha256": "f0bd4e22bbe0d2fad799db28553c8e34b9ce99df86e8a9999607f5864a99a527",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.squeeze",
+      "title": "Tensor Squeeze",
+      "file": "graphs/array.tensor.squeeze.frog",
+      "fixture": "test_squeeze_negative_axes",
+      "sha256": "9fa8ea26f0757bd6175bed79c0bd2a8a20ae51d0bb1a38a89b4b6646e431c362",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.stft",
+      "title": "Short-Time Fourier Transform",
+      "file": "graphs/array.tensor.stft.frog",
+      "fixture": "test_stft",
+      "sha256": "bf2f4970b3750d226ad668c7ce46c291dd934bdbd91f41e524ac4dabf4a0447f",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.string-concat",
+      "title": "StringConcat",
+      "file": "graphs/array.tensor.string-concat.frog",
+      "fixture": "test_string_concat",
+      "sha256": "a790eaec58e9686c9d64880a4403d37d34adff7e4cf61bdf2c50b43eb4de6ea1",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.string-normalize",
+      "title": "StringNormalizer",
+      "file": "graphs/array.tensor.string-normalize.frog",
+      "fixture": "test_strnormalizer_export_monday_casesensintive_lower",
+      "sha256": "b4d0dfeaa1d2c3a722b6a090b3079d29f3f739a894b2717476975b36b763aa75",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.string-split",
+      "title": "StringSplit",
+      "file": "graphs/array.tensor.string-split.frog",
+      "fixture": "test_string_split_basic",
+      "sha256": "5e905fa29d82972c0f61e9af55ab570a9ca00a310988fc28a3e7a5c6ad0ddbb5",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.swiglu",
+      "title": "SwiGLU",
+      "file": "graphs/array.tensor.swiglu.frog",
+      "fixture": "test_swiglu_float16",
+      "sha256": "dd4ab017041462111ebfa2195b68f705a95d9ccec409cc833a7ebcb81568562f",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.swish",
+      "title": "Swish",
+      "file": "graphs/array.tensor.swish.frog",
+      "fixture": "test_swish",
+      "sha256": "161de4fcb05d7e91a3a8c498ec55f0b4bd71a5be361a84ec8e792d341b12ab99",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.tan",
+      "title": "Tensor Tan",
+      "file": "graphs/array.tensor.tan.frog",
+      "fixture": "test_tan_example",
+      "sha256": "54b4696752fc49de2fd186da3fe15dd8a455b8d351360ae09d88343dd8d65097",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.tanh",
+      "title": "Tensor Tanh",
+      "file": "graphs/array.tensor.tanh.frog",
+      "fixture": "test_tanh_example",
+      "sha256": "324d0d22c0108abfe689ead9bfd44911e6e5acbbad393fdcf6bd86a1d9a9396f",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.tensor-scatter",
+      "title": "Tensor Scatter",
+      "file": "graphs/array.tensor.tensor-scatter.frog",
+      "fixture": "test_tensorscatter",
+      "sha256": "57f398f1c706bd224f0e91b7aaa6a5940611e9904f8f0d79e0265009650fa52f",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.tf-idf-vectorizer",
+      "title": "TfIdfVectorizer",
+      "file": "graphs/array.tensor.tf-idf-vectorizer.frog",
+      "fixture": "test_tfidfvectorizer_tf_onlybigrams_levelempty",
+      "sha256": "5962afa386dee1c140802279c4edc461af8afdbcc606038c055400899232a4ff",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.thresholdedrelu",
+      "title": "Tensor ThresholdedRelu",
+      "file": "graphs/array.tensor.thresholdedrelu.frog",
+      "fixture": "test_thresholdedrelu_example",
+      "sha256": "9e4864734075dea9db5fee744cd18713d63fe909e3fabb670a6f5f5812e89801",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.tile",
+      "title": "Tile",
+      "file": "graphs/array.tensor.tile.frog",
+      "fixture": "test_tile_precomputed",
+      "sha256": "bc58cfb4afe95e569c47e6dff379ad019c202d3d06e40b243e902380773729ea",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.top-k",
+      "title": "TopK",
+      "file": "graphs/array.tensor.top-k.frog",
+      "fixture": "test_top_k_same_values",
+      "sha256": "a3d6e201ff9400572f339500d7c65a8191c09444c97cea034d7347f4a2a150c2",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.transpose",
+      "title": "Tensor Transpose",
+      "file": "graphs/array.tensor.transpose.frog",
+      "fixture": "test_transpose_default",
+      "sha256": "6761e710a0006f8e2e4cbed761a78596e642685fc1a34a1cca60857c6299c991",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.trilu",
+      "title": "Trilu",
+      "file": "graphs/array.tensor.trilu.frog",
+      "fixture": "test_tril_one_row_neg",
+      "sha256": "0a7b049561569fdbf0e5c136e6c1e2c79306f3de67855e3b2fd54c998d502b94",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.unique",
+      "title": "Unique",
+      "file": "graphs/array.tensor.unique.frog",
+      "fixture": "test_unique_sorted_without_axis",
+      "sha256": "408e760d2195ebd14c3fb2f89a67c4f0440d55914d237be13ad54b2f98a927c3",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.unsqueeze",
+      "title": "Tensor Unsqueeze",
+      "file": "graphs/array.tensor.unsqueeze.frog",
+      "fixture": "test_unsqueeze_negative_axes",
+      "sha256": "ef916788623cc20f99afcd1b0612142dc553e2a8ea0b4e1ebc6d8f779f11b440",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.upsample",
+      "title": "Upsample",
+      "file": "graphs/array.tensor.upsample.frog",
+      "fixture": "test_upsample_nearest",
+      "sha256": "d71522a201360d853645482d95c426673f1538a47fc78e234d697d54ef6e7a71",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.where",
+      "title": "Where",
+      "file": "graphs/array.tensor.where.frog",
+      "fixture": "test_where_long_example",
+      "sha256": "7f48a8dea0f88d4592cc967e702cfccfd3e7858c3a936688df68c8b062781a07",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "numeric.add.onnx-multidirectional",
+      "title": "Tensor Add",
+      "file": "graphs/numeric.add.onnx-multidirectional.frog",
+      "fixture": "test_add_bcast",
+      "sha256": "cce1bad5ca037b7b1023a1790619c6160cafac8fb8f69574cfa8bec4ee7ab386",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "numeric.mul.onnx-multidirectional",
+      "title": "Tensor Multiply",
+      "file": "graphs/numeric.mul.onnx-multidirectional.frog",
+      "fixture": "test_mul_bcast",
+      "sha256": "f40357d95e75349b6579cae238134bcec28351f00278474c6e0d94f72e2565fd",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "numeric.sub.onnx-multidirectional",
+      "title": "Tensor Subtract",
+      "file": "graphs/numeric.sub.onnx-multidirectional.frog",
+      "fixture": "test_sub_bcast",
+      "sha256": "6c0aa1fcbd7cb2533ea7c9bea2db8128906a4b58b5c41b6e7c54960e65e1865e",
+      "placement": "top"
+    }
+  ]
+}

@@ -28,20 +28,16 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x `a` | `T:logical_tree` | Required | Not specified | — |
-| y `b` | `T:logical_tree` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| x | `T:logical_tree` | Required | Not specified |
+| y | `T:logical_tree` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| not (x or y)? `result` | `T:any` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| not (x or y)? | `T:any` |
 
 Additional input IDs: `input_N`, starting at 3.
 
@@ -107,15 +103,25 @@ These declarations belong to the binding snapshot. Compare them with the separat
 **Private Studio Run/Highlight:** the local function evaluator dispatches this catalogue identity. Inputs and output types must be resolved; unsupported value operations or representations fail explicitly. This local dispatch is separate from the public target Runtime declaration above.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `a` | `bool` | `any_explicit` | `single` | — |
-| INPUT | `b` | `bool` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `bool` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `a` | `required` | `bool` | `any_explicit` | `single` | — |
+| INPUT | `b` | `required` | `bool` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` (help `recommended`) | `bool` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [NOR — truth 00](../../examples/boolean.nor.truth_00.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `output-result` | `bool` | `true` | `exact` |
 
 ## Examples
 
@@ -133,4 +139,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.boolean.nor`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/not-or.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

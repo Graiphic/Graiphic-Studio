@@ -7,19 +7,21 @@
 
 Browse the UART palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open UART](uart/open.md) | Boucle locale 8N1 à 9600 ou 115200 bauds déclarés. |
-| [Write UART Bytes](uart/write.md) | Écriture partielle si le tampon de 4096 octets est plein. |
-| [UART Bytes Available](uart/available.md) | Nombre d’octets en attente. |
-| [Read UART Bytes](uart/read.md) | Lire les octets disponibles, dans l’ordre. |
-| [Read UART Until Delimiter](uart/read_until.md) | Conserver les fragments jusqu’au délimiteur, inclus dans la réponse. |
-| [Configure UART](setup/uart.md) | Régler le port UART |
-| [Close UART](uart/close.md) | Libérer le port et son tampon. |
+| [Open UART](uart/open.md) | Open the virtual 8N1 serial loopback at 9,600 or 115,200 baud. |
+| [Write UART Bytes](uart/write.md) | Queue bytes for transmission. Check the accepted count because the 4,096-byte buffer can fill during a write. |
+| [UART Bytes Available](uart/available.md) | Count the bytes currently waiting in the receive buffer. |
+| [Read UART Bytes](uart/read.md) | Read queued bytes in order and check whether the requested count was available. |
+| [Read UART Until Delimiter](uart/read_until.md) | Retain fragments until the delimiter arrives. The result includes the delimiter. |
+| [Configure UART](setup/uart.md) | Set the baud rate, frame format and flow control of the open serial port. |
+| [Close UART](uart/close.md) | Release the serial port and its buffer. |
 
 ## Examples
 
@@ -30,4 +32,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.uart`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

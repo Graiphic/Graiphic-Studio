@@ -13,20 +13,16 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x `x` | `f64` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| x | `f64` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Ai(x) `ai` | `f64` | Recommended | — | — |
-| Bi(x) `bi` | `f64` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Ai(x) | `f64` |
+| Bi(x) | `f64` |
 
 ## Types and connection rules
 
@@ -53,15 +49,23 @@ LabVIEW GMath compatibility. No implicit scalar promotion.
 - Only the declared input types and ranks are supported.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `f64` | `exact` | `single` | — |
-| OUTPUT | `ai` | `f64` | `exact` | `single` | — |
-| OUTPUT | `bi` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `f64` | `exact` | `single` | — |
+| OUTPUT | `ai` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `bi` | `recommended` | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Use x = 0. Compare Ai with 0.355028 and Bi with 0.614927. Separate indicators make the two branches easy to distinguish.
 
 ## Examples
 
@@ -75,4 +79,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Definition: `frog.studio.math.labview.airy_ai_bi`.
 - This identity is retained for existing documents and is hidden from new palette placement.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

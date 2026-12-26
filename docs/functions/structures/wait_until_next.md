@@ -22,19 +22,15 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| millisecond multiple `millisecond_multiple` | `T:integer` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| millisecond multiple | `T:integer` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| millisecond timer value `millisecond_timer_value` | `u32` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| millisecond timer value | `u32` |
 
 ## Types and Compatibility
 
@@ -74,12 +70,14 @@ Required provider: `frog.studio.timestamp.native@1`.
 Compiled instance-owned Timing service; steady monotonic clock from the C++ standard library and OS. Same native task scheduler in Run and static AOT host. Target admission and current execution/package evidence are separate.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `millisecond_multiple` | `u32` | `numeric_implicit` | `single` | — |
-| OUTPUT | `millisecond_timer_value` | `u32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `millisecond_multiple` | `required` | `u32` | `numeric_implicit` | `single` | — |
+| OUTPUT | `millisecond_timer_value` | `optional` | `u32` | `exact` | `single` | — |
 
 </details>
 
@@ -96,4 +94,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.structures.wait_until_next`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/wait-until-next-multiple-ms.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

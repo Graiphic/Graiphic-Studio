@@ -28,27 +28,23 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x `x` | `f64` | Required | Not specified | — |
-| y `y` | `f64` | Required | Not specified | — |
-| d1 in `d1_in` | `f64` | Required | Not specified | — |
-| d2 in `d2_in` | `f64` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| x | `f64` | Required | Not specified |
+| y | `f64` | Required | Not specified |
+| d1 in | `f64` | Required | Not specified |
+| d2 in | `f64` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| r `r` | `f64` | Recommended | — | — |
-| d1 out `d1_out` | `f64` | Recommended | — | — |
-| d2 out `d2_out` | `f64` | Recommended | — | — |
-| Rotation Matrix `rotation_matrix` | `array<f64,rank=2>` | Recommended | — | — |
-| Rotation Matrix flag `rotation_matrix_flag` | `i32` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| r | `f64` |
+| d1 out | `f64` |
+| d2 out | `f64` |
+| Rotation Matrix | `array<f64,rank=2>` |
+| Rotation Matrix flag | `i32` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -94,22 +90,33 @@ Required provider: `frog.studio.blas.native@1`.
 Declared native provider capability; admission and execution require the complete graph, exact provider dependencies and compatible BLAS options.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `y` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `d1_in` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `d2_in` | `f64` | `numeric_implicit` | `single` | — |
-| OUTPUT | `r` | `f64` | `exact` | `single` | — |
-| OUTPUT | `d1_out` | `f64` | `exact` | `single` | — |
-| OUTPUT | `d2_out` | `f64` | `exact` | `single` | — |
-| OUTPUT | `rotation_matrix` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `rotation_matrix_flag` | `i32` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `y` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `d1_in` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `d2_in` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| OUTPUT | `r` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `d1_out` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `d2_out` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `rotation_matrix` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `rotation_matrix_flag` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [drotmg](../../../../examples/math.linear_algebra.blas.drotmg.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `r` | `f64` | `6.25` | `float` (absolute `2e-12`, relative `2e-12`) |
+| `rotation_matrix_flag` | `i32` | `1` | `exact` |
 
 ## Examples
 
@@ -125,4 +132,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.linear_algebra.blas.drotmg`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/blas-llb/drotmg-fast-givens-rotation-parameters-dbl-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

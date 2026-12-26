@@ -35,27 +35,23 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| X `x` | `array<f64>` | Required | Not specified | — |
-| Y `y` | `array<f64>` | Required | Not specified | — |
-| type `type` | `u16` | Optional | Not specified | — |
-| significance level `alpha` | `f64` | Optional | Not specified | — |
-| alternative hypothesis `alternative` | `i32` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| X | `array<f64>` | Required | Not specified |
+| Y | `array<f64>` | Required | Not specified |
+| type | `u16` | Optional | Not specified |
+| significance level | `f64` | Optional | Not specified |
+| alternative hypothesis | `i32` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| reject H0? `reject` | `bool` | Recommended | — | — |
-| p value `p_value` | `f64` | Recommended | — | — |
-| rsig `critical` | `f64` | Recommended | — | — |
-| r `r` | `f64` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| reject H0? | `bool` |
+| p value | `f64` |
+| rsig | `f64` |
+| r | `f64` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -85,22 +81,36 @@ Required provider: `frog.studio.math.statistics.owned@1`.
 Per selected exact signature; complete-graph target admission, native execution and AOT qualification are separate. Source implementation is not a passing product test. Type 0 Pearson, 1 Spearman, 2 Kendall tau-b. Alternative -1 greater, 0 different, +1 less; other hypothesis functions use -1 less/+1 greater.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `y` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `type` | `u16` | `numeric_implicit` | `single` | — |
-| INPUT | `alpha` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `alternative` | `i32` | `numeric_implicit` | `single` | — |
-| OUTPUT | `reject` | `bool` | `exact` | `single` | — |
-| OUTPUT | `p_value` | `f64` | `exact` | `single` | — |
-| OUTPUT | `critical` | `f64` | `exact` | `single` | — |
-| OUTPUT | `r` | `f64` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `y` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `type` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| INPUT | `alpha` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `alternative` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| OUTPUT | `reject` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `p_value` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `critical` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `r` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Correlation Test](../../../../examples/math.statistics.hypothesis.correlation_test.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `r` | `f64` | `0.5` | `float` (absolute `2e-10`, relative `2e-10`) |
+| `p_value` | `f64` | `0.39100221895577025` | `float` (absolute `2e-10`, relative `2e-10`) |
+| `reject` | `bool` | `false` | `exact` |
+| `critical` | `f64` | `0.8783394481598046` | `float` (absolute `2e-10`, relative `2e-10`) |
+| `error` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -116,4 +126,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.statistics.hypothesis.correlation_test`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/statdist-llb/correlation-test-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

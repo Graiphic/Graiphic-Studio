@@ -35,26 +35,22 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| numerator `numerator` | `array<f64>` | Required | Not specified | — |
-| denominator `denominator` | `array<f64>` | Required | Not specified | — |
-| tolerance `tolerance` | `f64` | Optional | Not specified | — |
-| option `option` | `u16` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| numerator | `array<f64>` | Required | Not specified |
+| denominator | `array<f64>` | Required | Not specified |
+| tolerance | `f64` | Optional | Not specified |
+| option | `u16` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| residues `residues` | `array<c64,rank=2>` | Recommended | — | — |
-| poles `poles` | `array<c64>` | Recommended | — | — |
-| multiplicity `multiplicity` | `array<i32>` | Recommended | — | — |
-| polynomial `polynomial` | `array<c64>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| residues | `array<c64,rank=2>` |
+| poles | `array<c64>` |
+| multiplicity | `array<i32>` |
+| polynomial | `array<c64>` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -84,21 +80,32 @@ Required provider: `frog.studio.linear-algebra.native@1`.
 Declared native provider capability; actual admission, compilation and execution require the complete typed graph and its explicit provider dependencies.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `numerator` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `denominator` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `tolerance` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `option` | `u16` | `numeric_implicit` | `single` | — |
-| OUTPUT | `residues` | `array<c64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `poles` | `array<c64>` | `exact` | `single` | — |
-| OUTPUT | `multiplicity` | `array<i32>` | `exact` | `single` | — |
-| OUTPUT | `polynomial` | `array<c64>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `numerator` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `denominator` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `tolerance` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `option` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| OUTPUT | `residues` | `recommended` | `array<c64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `poles` | `recommended` | `array<c64>` | `exact` | `single` | — |
+| OUTPUT | `multiplicity` | `recommended` | `array<i32>` | `exact` | `single` | — |
+| OUTPUT | `polynomial` | `recommended` | `array<c64>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [PFE](../../../examples/math.polynomial.pfe.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `poles` | `array<c64>` | `[{"imaginary":0.0,"real":-2.0},{"imaginary":0.0,"real":-1.0}]` | `float` (absolute `1e-12`, relative `1e-12`) |
+| `multiplicity` | `array<i32>` | `[1,1]` | `float` (absolute `0`, relative `0`) |
 
 ## Examples
 
@@ -114,4 +121,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.polynomial.pfe`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/anpolynomial-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

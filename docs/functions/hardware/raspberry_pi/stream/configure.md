@@ -7,6 +7,8 @@
 
 Direction 1 acquires, 2 generates. Timing 1 is software; timing 2 requires qualified hardware. Policy 1 drops the oldest block, 2 stops acquisition when full, 3 holds the last generated value.
 
+[Raspberry Pi](../../../../guides/raspberry-pi.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
@@ -24,27 +26,23 @@ Configures a buffered U32 acquisition or generation task on the selected Raspber
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| direction `direction` | `u32` | Required | Not specified | — |
-| timing mode `timing` | `u32` | Required | Not specified | — |
-| block period (ms) `block_period_ms` | `u32` | Required | Not specified | — |
-| samples per block `samples_per_block` | `u32` | Required | Not specified | — |
-| capacity (blocks) `capacity_blocks` | `u32` | Required | Not specified | — |
-| buffer policy `policy` | `u32` | Required | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| direction | `u32` | Required | Not specified |
+| timing mode | `u32` | Required | Not specified |
+| block period (ms) | `u32` | Required | Not specified |
+| samples per block | `u32` | Required | Not specified |
+| capacity (blocks) | `u32` | Required | Not specified |
+| buffer policy | `u32` | Required | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| stream task out `task_out` | `ref<"frog.pi.stream.task">` | Recommended | — | — |
-| task status `status` | `cluster<"state":u32,"queuedBlocks":u32,"queuedBytes":u32,"lastValue":u32,"nextSample":u64,"produced":u64,"read":u64,"accepted":u64,"consumed":u64,"overrun":u64,"underrun":u64,"rejectedWrites":u64,"missedPeriods":u64,"discarded":u64,"lastConsumeNs":u64,"lastConsumedFirstSample":u64>` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| stream task out | `ref<"frog.pi.stream.task">` |
+| task status | <details><summary>Cluster · full type</summary><code>cluster&lt;"state":u32,"queuedBlocks":u32,"queuedBytes":u32,"lastValue":u32,"nextSample":u64,"produced":u64,"read":u64,"accepted":u64,"consumed":u64,"overrun":u64,"underrun":u64,"rejectedWrites":u64,"missedPeriods":u64,"discarded":u64,"lastConsumeNs":u64,"lastConsumedFirstSample":u64&gt;</code></details> |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -75,20 +73,22 @@ Requires the Raspberry Pi stream service in the target profile.
 - The Studio and Raspberry Pi delivery of the stream capability still requires qualification.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `direction` | `u32` | `exact` | `single` | — |
-| INPUT | `timing` | `u32` | `exact` | `single` | — |
-| INPUT | `block_period_ms` | `u32` | `exact` | `single` | — |
-| INPUT | `samples_per_block` | `u32` | `exact` | `single` | — |
-| INPUT | `capacity_blocks` | `u32` | `exact` | `single` | — |
-| INPUT | `policy` | `u32` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `task_out` | `ref<"frog.pi.stream.task">` | `exact` | `single` | — |
-| OUTPUT | `status` | `cluster<"state":u32,"queuedBlocks":u32,"queuedBytes":u32,"lastValue":u32,"nextSample":u64,"produced":u64,"read":u64,"accepted":u64,"consumed":u64,"overrun":u64,"underrun":u64,"rejectedWrites":u64,"missedPeriods":u64,"discarded":u64,"lastConsumeNs":u64,"lastConsumedFirstSample":u64>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `direction` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `timing` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `block_period_ms` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `samples_per_block` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `capacity_blocks` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `policy` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `task_out` | `recommended` | `ref<"frog.pi.stream.task">` | `exact` | `single` | — |
+| OUTPUT | `status` | `recommended` | `cluster<"state":u32,"queuedBlocks":u32,"queuedBytes":u32,"lastValue":u32,"nextSample":u64,"produced":u64,"read":u64,"accepted":u64,"consumed":u64,"overrun":u64,"underrun":u64,"rejectedWrites":u64,"missedPeriods":u64,"discarded":u64,"lastConsumeNs":u64,"lastConsumedFirstSample":u64>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
@@ -103,8 +103,8 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 ## Identity and references
 
 - Catalogue ID: `hardware.raspberry_pi.stream.configure`.
-- Parent palette: [Raspberry Pi](../../raspberry_pi.md).
+- Parent palette: [Tasks and Streaming](../stream.md).
 - Profile: `frog.studio.palette.hardware.raspberry_pi.stream.configure.v1`.
 - Definition: `frog.studio.hardware.raspberry_pi.stream.configure`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

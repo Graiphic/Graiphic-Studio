@@ -24,19 +24,15 @@ Uniformly shuffles all values of a rank-one or rank-two Array and preserves the 
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| array `array` | `array<T:any,rank>=1>` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| array | `array<T:any,rank>=1>` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `array<T:any,rank>=1>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `array<T:any,rank>=1>` |
 
 ## Types and connection rules
 
@@ -65,14 +61,22 @@ Conditional exact owned-value implementation selected by the current Source/FIR/
 - The owned runtime supports ranks one and two. The LabVIEW importer admits only the saved Shuffle signatures it verifies.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `array` | `unknown` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `unknown` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `array` | `required` | `unknown` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` | `unknown` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Start with a 2 × 2 array holding 1, 2, 3 and 4. Check the two extents and the count of each value. A shuffle may leave the original order unchanged.
 
 ## Examples
 
@@ -87,4 +91,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/array/shuffle-1d-array-vim.html).
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/array/shuffle-2d-array-vim.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

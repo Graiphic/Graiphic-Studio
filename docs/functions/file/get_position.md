@@ -22,22 +22,18 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| file refnum `file_ref` | `ref<file>` | Required | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| file refnum | `ref<file>` | Required | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| position (bytes) `position` | `i64` | Recommended | — | — |
-| file refnum out `file_ref_out` | `ref<file>` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| position (bytes) | `i64` |
+| file refnum out | `ref<file>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -70,17 +66,30 @@ The Windows File service operates on an existing runtime-owned file reference.
 - The selected target must admit the native File operation and the exact file-reference connector types.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `file_ref` | `ref<file>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `position` | `i64` | `exact` | `single` | — |
-| OUTPUT | `file_ref_out` | `ref<file>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `file_ref` | `required` | `ref<file>` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `position` | `recommended` | `i64` | `exact` | `single` | — |
+| OUTPUT | `file_ref_out` | `recommended` | `ref<file>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Read file position and size](../../examples/file.readonly.inspection.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `position` | `i64` | `1` | `exact` |
+| `nonempty-result` | `bool` | `true` | `exact` |
+| `directory` | `bool` | `false` | `exact` |
+| `error-out` | `cluster<"status":bool,"code":i32,"source":string>` | `{"status":false,"code":0,"source":""}` | `exact` |
 
 ## Examples
 
@@ -96,4 +105,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.file.get_position`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/get-file-position.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

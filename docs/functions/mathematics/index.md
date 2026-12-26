@@ -2,7 +2,9 @@
 
 [All functions](../index.md)
 
-446 operations or editor elements; 37 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+This family contains 449 operations or editor elements and 37 palette folders. Open an entry to review its terminals, types and execution limits.
+
+[Tensor](../array/tensor/arithmetic.md)
 
 ## Operations and editor elements
 
@@ -201,7 +203,9 @@
 | [Fresnel](../math/special/error_functions/fresnel.md) | Computes normalized integrals of cos(pi*t*t/2) and sin(pi*t*t/2). Two outputs: cosine_integral C(x) above sine_integral S(x). C(1)=0.7798934003768228; S(1)=0.4382591473903548. Required x:f64, no default. ni_documented_real_v1 uses q=abs(x), never abs(result); the separate standard_real_v1 kernel uses signed x. NI-G documentation, not measured NI/NXG parity. See Detailed Help for domains, limits and FROG extensions. |
 | [Gamma](../math/gamma/complete.md) | Gamma(x), the real extension of factorial. x is required; nonpositive integers are poles; negative nonintegers retain their sign. Complete is the default instance. Formula: Gamma(x). Example: Gamma(5)=24. |
 | [Gamma — Regularized Incomplete](../math/gamma/regularized_lower.md) | Explicit Regularized Incomplete instance: P(shape=x,limit=a), x&gt;0 and a&gt;=0. x is required; optional a defaults to +Infinity and returns 1, never Gamma(x). The x/shape and a/limit mapping is an explicit FROG adaptation; NI graphic indexing was not verified. Formula: P(x,a). Example: P(2,3)=0.8008517265285442. |
+| [Gamma — Regularized Incomplete](../math/labview/gamma_p.md) | LabVIEW scalar import compatibility. Regularized Gamma P evaluated at signed x with the imported positive infinite shape convention. |
 | [GammaC](../math/gamma/regularized_upper.md) | Regularized upper Gamma Q(shape=abs(x),limit=a). Both real f64 inputs are required; abs(x)&gt;0 and a&gt;=0, including +Infinity. Q is evaluated directly to preserve small tails, rather than 1-P. The x/shape and a/limit mapping is an explicit FROG adaptation; NI graphic indexing was not verified. Formula: Q(abs(x),a). Example: GammaC(2,3)=0.19914827347145578. |
+| [GammaC](../math/labview/gamma_q.md) | LabVIEW scalar import compatibility. Regularized Gamma Q evaluated at signed x with the imported positive infinite shape convention. |
 | [Gauss](../math/hypergeometric/gauss.md) | Evaluates ordinary Gauss hypergeometric 2F1, not a Gaussian density or regularized 2F1/Gamma(c). Reject c=0,-1,-2,... before shortcuts. A terminating numerator polynomial permits r&gt;=1. Otherwise require r&lt;1, or r=1 with c-a-b&gt;0; r&gt;1 is outside the real profile and a divergent unit boundary is singular. |
 | [Gauss Fit Coef](../math/fitting/gaussian_fit_coefficients.md) | Estimates amplitude/center/standard_deviation only; initial_guess has exactly these three fields, with typed NaN automatic estimates. No offset, curve or residue output is invented. Variants: default. |
 | [Gauss Fit Intvl](../math/fitting/gaussian_fit_intervals.md) | Computes confidence or prediction intervals for supplied amplitude/center/standard_deviation, without offset. Standard deviation is not variance or FWHM. Confidence alone returns three parameter half-widths. Variants: confidence, prediction. |
@@ -324,6 +328,7 @@
 | [Order of Poly](../math/polynomial/order.md) | Order of Polynomial. Effective degree after exact trailing zero removal. GS explicit zero-polynomial sentinel: -1. Empty coefficients are an error, not a zero polynomial. Coefficients are ascending powers. DBL/CDB promotion is explicit; input arrays are immutable. Empty coefficient vectors are errors unless explicitly documented. |
 | [Outer Product](../math/linear_algebra/outer_product.md) | Computes x*y^T WITHOUT conjugation, with output dimensions len(x) by len(y). Empty vectors produce the corresponding empty matrix. Inputs calculate in DBL/CDB with explicit numeric promotion; 64-bit integers above 2^53 may round. No broadcasting, no private Matrix reinterpretation. error is I32 and never an automatic dialog. Optional unwired defaults: none. |
 | [Pade Approximation](../math/polynomial/pade.md) | Pade Approximation. Pade [m/n] about zero from raw derivatives f^(k)(0), divided by k! exactly once. D(0)=1; singular systems are diagnosed. Coefficients are ascending powers. DBL/CDB promotion is explicit; input arrays are immutable. Empty coefficient vectors are errors unless explicitly documented. |
+| [Parabolic Cylinder](../math/labview/parabolic_cylinder.md) | LabVIEW scalar import compatibility. D(v,x) evaluated at signed x on the standard real branch. |
 | [Parabolic Cylinder](../math/special/elliptic_parabolic_functions/parabolic_cylinder.md) | Evaluates the normalized parabolic cylinder function Dv(x), the Weber solution with Dv(z)~z^v exp(-z*z/4) at positive infinity. v is a real order: negative and fractional values are accepted without rounding or abs(v). Exactly one output Dv(x), no derivative. D0(1)=D1(1)=.778800783071405; D2(0)=-1 and D2(1)=0; D0.5(1)=.842203244069840. Finite x and v define a real function; machine limits are diagnosed separately. Both inputs f64 required without defaults. ni_documented_real_v1 uses u=abs(x), never abs(k), abs(v) or abs(result); standard_real_v1 keeps signed x. NI-G documentation; NI/NXG runtime parity unmeasured. |
 | [Parse Formula Node](../math/formula/parse_node_table.md) | Parse LabVIEW formula statements into rectangular tables, operands and ordered variable identifiers. |
 | [Parse Formula String](../math/formula/parse_table.md) | Parse a LabVIEW expression into its numeric table and operand values. |

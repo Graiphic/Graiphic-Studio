@@ -43,25 +43,21 @@ Queue&lt;T&gt; is a nominal execution-resource access reference. The complete T 
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| element data type `element_type` | `T:any` | Optional | Not specified | — |
-| name `name` | `string` | Optional | `""` | — |
-| max queue size (-1) `max_size` | `i32` | Optional | `-1` | — |
-| create if not found? (true) `create_if_not_found` | `bool` | Optional | `true` | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| element data type | `T:any` | Optional | Not specified |
+| name | `string` | Optional | `""` |
+| max queue size (-1) | `i32` | Optional | `-1` |
+| create if not found? (true) | `bool` | Optional | `true` |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| queue out `queue_out` | `ref<frog.sync.queue>` | Recommended | — | — |
-| created new? `created_new` | `bool` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| queue out | `ref<frog.sync.queue>` |
+| created new? | `bool` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -97,20 +93,33 @@ These declarations belong to the binding snapshot. Compare them with the separat
 **Private Studio Run/Highlight:** the local Queue execution provider implements this operation. It does not establish public FROG lowering or a target provider.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `element_type` | `f64` | `exact` | `single` | — |
-| INPUT | `name` | `string` | `exact` | `single` | — |
-| INPUT | `max_size` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `create_if_not_found` | `bool` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `queue_out` | `ref<frog.sync.queue>` | `exact` | `single` | — |
-| OUTPUT | `created_new` | `bool` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `element_type` | `optional` | `f64` | `exact` | `single` | — |
+| INPUT | `name` | `optional` | `string` | `exact` | `single` | — |
+| INPUT | `max_size` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `create_if_not_found` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `queue_out` | `recommended` | `ref<frog.sync.queue>` | `exact` | `single` | — |
+| OUTPUT | `created_new` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Send a value through a queue](../../../examples/sync.queue.publish_receive.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `received` | `f64` | `42` | `exact` |
+| `timed_out` | `bool` | `false` | `exact` |
+| `error_status` | `bool` | `false` | `exact` |
+| `error_code` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -127,4 +136,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.synchronization.queue.obtain`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/obtain-queue.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

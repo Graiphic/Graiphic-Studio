@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" data-frog-visual-standard="string-constant-family">
+  <rect x="4" y="16" width="40" height="17" rx="4" fill="#F017F0"/>
+  <text x="24" y="25.25" fill="#FFFFFF" font-family="Arial, Segoe UI, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" dominant-baseline="middle">abc</text>
+</svg>

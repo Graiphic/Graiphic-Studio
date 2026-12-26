@@ -7,17 +7,19 @@
 
 Browse the Thermal and Fan palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [List Thermal Zones](thermal/zones.md) | Lire les noms de zones disponibles. |
-| [Read Temperature](thermal/read.md) | Lire la température de la zone sélectionnée. |
-| [Read Fan](thermal/fan.md) | Vitesse, consigne PWM et défaut de rotation. |
-| [Read Throttling Status](thermal/limits.md) | Distinguer les réductions de fréquence thermiques et électriques. |
-| [Read PMIC Temperature](thermal/pmic.md) | Lire la température du PMIC |
+| [List Thermal Zones](thermal/zones.md) | List the thermal zones available on this module. |
+| [Read Temperature](thermal/read.md) | Read the temperature of a named thermal zone. |
+| [Read Fan](thermal/fan.md) | Read fan speed, commanded duty cycle and stall status. |
+| [Read Throttling Status](thermal/limits.md) | Check separately for thermal and electrical throttling. |
+| [Read PMIC Temperature](thermal/pmic.md) | Read the power-management IC temperature in degrees Celsius. |
 
 ## Examples
 
@@ -28,4 +30,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.thermal`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

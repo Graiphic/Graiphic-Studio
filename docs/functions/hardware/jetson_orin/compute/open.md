@@ -5,31 +5,38 @@
 
 [Hardware functions](../../index.md) · [All functions](../../../index.md)
 
+Reserve a double-precision vector on the reference CPU backend. CUDA requires a separately qualified provider.
+
+[Jetson Orin](../../../../guides/jetson.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
+<details>
+<summary>Résumé français de l’aide Studio</summary>
+
 Buffer DBL du fournisseur reference-cpu. CUDA exige un fournisseur qualifié.
+
+</details>
 
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
+Buffer DBL du fournisseur reference-cpu. CUDA exige un fournisseur qualifié.
+
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| alias `alias` | `string` | Required | Not specified | — |
-| length `length` | `u32` | Required | Not specified | — |
-| backend `backend` | `string` | Required | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| alias | `string` | Required | Not specified |
+| length | `u32` | Required | Not specified |
+| backend | `string` | Required | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| ref `ref` | `ref<"frog.jetson_orin.compute">` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| ref | `ref<"frog.jetson_orin.compute">` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -58,22 +65,32 @@ Native admission requires a qualified provider.
 - Native FIR/runtime lowering of hardware operations is pending.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `alias` | `string` | `exact` | `single` | — |
-| INPUT | `length` | `u32` | `exact` | `single` | — |
-| INPUT | `backend` | `string` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `ref` | `ref<"frog.jetson_orin.compute">` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `alias` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `length` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `backend` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `ref` | `recommended` | `ref<"frog.jetson_orin.compute">` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
+## Virtual Orin NX example
+
+**Reserve Buffer** → [Upload Vector](upload.md) → [Submit Scale](submit.md) → [Wait for Result](wait.md) → [Download Vector](download.md) → [Release Buffer](close.md)
+
+Reserve four elements on `buffer.cpu` with backend `reference-cpu`. Upload `[-2, 0, 1.5, 4]`, submit factor 2 and wire the returned ticket into Wait for Result. Downloading after the wait returned `[-4, 0, 3, 8]`.
+
+Use the error terminals to order dependent operations. Reuse each resource reference until its close operation. These observations come from the virtual provider. Studio Run support depends on the selected target and operation.
+
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+[Open the Orin wiring exercises](../../../../examples/orin.md) and inspect `05-Compute-vector.frog`. The archive illustrates wiring. Numerical observations on this page refer to separate virtual provider exercises.
 
 ## Identity and references
 
@@ -82,4 +99,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.palette.hardware.jetson_orin.compute.open.v1`.
 - Definition: `frog.studio.hardware.jetson_orin.compute.open`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

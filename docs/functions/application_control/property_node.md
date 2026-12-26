@@ -39,21 +39,17 @@ Private Studio authoring configuration with fixed reference/error ports. Propert
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| reference_in `reference_in` | `ref<"frog.object">` | Required | Not specified | — |
-| error_in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| reference_in | `ref<"frog.object">` | Required | Not specified |
+| error_in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| reference_out `reference_out` | `ref<"frog.object">` | Required | — | — |
-| error_out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| reference_out | `ref<"frog.object">` |
+| error_out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -87,16 +83,26 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `reference_in` | `ref<"frog.object">` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `reference_out` | `ref<"frog.object">` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `reference_in` | `required` | `ref<"frog.object">` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `reference_out` | `required` | `ref<"frog.object">` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `required` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Read a control by reference](../../examples/application_control.read_value.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `bool` | `true` | `exact` |
 
 ## Examples
 
@@ -112,4 +118,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Profile: `frog.studio.application_control.property_node.v1`.
 - Definition: `frog.studio.application_control.property_node`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

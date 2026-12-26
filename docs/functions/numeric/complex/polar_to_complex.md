@@ -28,20 +28,16 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| r `r` | `T:numeric_tree` | Required | Not specified | — |
-| theta `theta` | `T:numeric_tree` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| r | `T:numeric_tree` | Required | Not specified |
+| theta | `T:numeric_tree` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| r * e^(i*theta) `z` | `T:numeric_tree` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| r * e^(i*theta) | `T:numeric_tree` |
 
 ## Types and Compatibility
 
@@ -98,15 +94,25 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `r` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `theta` | `f64` | `any_explicit` | `single` | — |
-| OUTPUT | `z` | `c64` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `r` | `required` | `f64` | `any_explicit` | `single` | — |
+| INPUT | `theta` | `required` | `f64` | `any_explicit` | `single` | — |
+| OUTPUT | `z` | `required` (help `recommended`) | `c64` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Polar To Complex](../../../examples/numeric.complex.polar_to_complex.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `z` | `c64` | `{"imaginary":0,"real":3}` | `exact` |
 
 ## Examples
 
@@ -122,4 +128,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.numeric.complex.polar_to_complex`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/polar-to-complex.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -24,22 +24,18 @@ Resolve a packed color and return its unsigned red, green and blue components.
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Color `color` | `u32` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| Color | `u32` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Resolved Color `resolved_color` | `u32` | Required | — | — |
-| R `red` | `u8` | Required | — | — |
-| G `green` | `u8` | Required | — | — |
-| B `blue` | `u8` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Resolved Color | `u32` |
+| R | `u8` |
+| G | `u8` |
+| B | `u8` |
 
 ## Types and connection rules
 
@@ -70,17 +66,25 @@ The Windows provider reads system colors at execution time.
 - System color resolution requires the Windows host palette.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `color` | `u32` | `exact` | `single` | — |
-| OUTPUT | `resolved_color` | `u32` | `exact` | `single` | — |
-| OUTPUT | `red` | `u8` | `exact` | `single` | — |
-| OUTPUT | `green` | `u8` | `exact` | `single` | — |
-| OUTPUT | `blue` | `u8` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `color` | `required` | `u32` | `exact` | `single` | — |
+| OUTPUT | `resolved_color` | `required` | `u32` | `exact` | `single` | — |
+| OUTPUT | `red` | `required` | `u8` | `exact` | `single` | — |
+| OUTPUT | `green` | `required` | `u8` | `exact` | `single` | — |
+| OUTPUT | `blue` | `required` | `u8` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Use a grayscale packed color with three bytes equal to 128. Inspect `red`, `green` and `blue` separately. All three are U8 values equal to 128.
 
 ## Examples
 
@@ -94,4 +98,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - This identity is retained for existing documents and is hidden from new palette placement.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/utility/colorconv-llb/color-to-rgb-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

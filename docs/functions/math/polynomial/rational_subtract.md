@@ -37,26 +37,22 @@ Subtract Rational Polynomials. G1-G2. Coefficients are in ascending powers. With
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| numerator `numerator` | `array<f64>` | Required | Not specified | — |
-| denominator `denominator` | `array<f64>` | Required | Not specified | — |
-| numerator2 `numerator2` | `array<f64>` | Required | Not specified | — |
-| denominator2 `denominator2` | `array<f64>` | Required | Not specified | — |
-| threshold `threshold` | `f64` | Optional | Not specified | — |
-| threshold type `threshold_type` | `u16` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| numerator | `array<f64>` | Required | Not specified |
+| denominator | `array<f64>` | Required | Not specified |
+| numerator2 | `array<f64>` | Required | Not specified |
+| denominator2 | `array<f64>` | Required | Not specified |
+| threshold | `f64` | Optional | Not specified |
+| threshold type | `u16` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| numerator out `numerator_out` | `array<f64>` | Recommended | — | — |
-| denominator out `denominator_out` | `array<f64>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| numerator out | `array<f64>` |
+| denominator out | `array<f64>` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -86,21 +82,33 @@ Required provider: `frog.studio.linear-algebra.native@1`.
 Declared native provider capability; actual admission, compilation and execution require the complete typed graph and its explicit provider dependencies.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `numerator` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `denominator` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `numerator2` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `denominator2` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `threshold` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `threshold_type` | `u16` | `numeric_implicit` | `single` | — |
-| OUTPUT | `numerator_out` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `denominator_out` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `numerator` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `denominator` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `numerator2` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `denominator2` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `threshold` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `threshold_type` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| OUTPUT | `numerator_out` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `denominator_out` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Subtract Rational Polynomials](../../../examples/math.polynomial.rational_subtract.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `numerator_out` | `array<f64>` | `[-1,2,1]` | `exact` |
+| `denominator_out` | `array<f64>` | `[6,5,1]` | `exact` |
+| `error` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -116,4 +124,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.polynomial.rational_subtract`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/anpolynomial-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

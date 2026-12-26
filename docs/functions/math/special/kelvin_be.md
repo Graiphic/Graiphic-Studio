@@ -22,20 +22,16 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x `x` | `T:real_tree` | Required | Not specified | — |
-| n `n` | `i32` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| x | `T:real_tree` | Required | Not specified |
+| n | `i32` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| ber + i bei `value` | `T:complex_tree` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| ber + i bei | `T:complex_tree` |
 
 ## Types and Compatibility
 
@@ -79,15 +75,25 @@ Generic authoring metadata does not imply universal target support. The selected
 - Universal target capability is not implied by the authoring profile.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `n` | `i32` | `exact` | `single` | — |
-| OUTPUT | `value` | `c64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `f64` | `any_explicit` | `single` | — |
+| INPUT | `n` | `optional` | `i32` | `exact` | `single` | — |
+| OUTPUT | `value` | `recommended` | `c64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Inspect the Kelvin functions ber and bei](../../../examples/math.special.kelvin_be.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `value` | `c64` | `{"imaginary":0.9722916273066614,"real":0.7517341827138082}` | `float` (absolute `1e-07`, relative `2e-07`) |
 
 ## Examples
 
@@ -103,4 +109,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.special.kelvin_be`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/specialfunctions-llb/kelvin-functions-be-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -28,29 +28,25 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| value `value` | `string` | Required | Not specified | — |
-| regular expression `regular_expression` | `string` | Required | Not specified | — |
-| offset `offset` | `T:numeric` | Optional | Not specified | — |
-| multiline `multiline` | `bool` | Optional | Not specified | — |
-| ignore case `ignore_case` | `bool` | Optional | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| value | `string` | Required | Not specified |
+| regular expression | `string` | Required | Not specified |
+| offset | `T:numeric` | Optional | Not specified |
+| multiline | `bool` | Optional | Not specified |
+| ignore case | `bool` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| before match `before_match` | `string` | Required | — | — |
-| whole match `whole_match` | `string` | Required | — | — |
-| after match `after_match` | `string` | Required | — | — |
-| offset past match `offset_past_match` | `i32` | Required | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Required | — | — |
-| submatch `submatch` | `string` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| before match | `string` |
+| whole match | `string` |
+| after match | `string` |
+| offset past match | `i32` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
+| submatch | `string` |
 
 ## Types and Compatibility
 
@@ -100,24 +96,39 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `value` | `string` | `any_explicit` | `single` | `input_string` |
-| INPUT | `regular_expression` | `string` | `any_explicit` | `single` | `pattern` |
-| INPUT | `offset` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `multiline` | `bool` | `any_explicit` | `single` | — |
-| INPUT | `ignore_case` | `bool` | `any_explicit` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
-| OUTPUT | `before_match` | `string` | `any_explicit` | `single` | — |
-| OUTPUT | `whole_match` | `string` | `any_explicit` | `single` | `result` |
-| OUTPUT | `after_match` | `string` | `any_explicit` | `single` | — |
-| OUTPUT | `offset_past_match` | `i32` | `any_explicit` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
-| OUTPUT | `submatch` | `string` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `value` | `required` | `string` | `any_explicit` | `single` | `input_string` |
+| INPUT | `regular_expression` | `required` | `string` | `any_explicit` | `single` | `pattern` |
+| INPUT | `offset` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `multiline` | `optional` | `bool` | `any_explicit` | `single` | — |
+| INPUT | `ignore_case` | `optional` | `bool` | `any_explicit` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
+| OUTPUT | `before_match` | `required` | `string` | `any_explicit` | `single` | — |
+| OUTPUT | `whole_match` | `required` | `string` | `any_explicit` | `single` | `result` |
+| OUTPUT | `after_match` | `required` | `string` | `any_explicit` | `single` | — |
+| OUTPUT | `offset_past_match` | `required` | `i32` | `any_explicit` | `single` | — |
+| OUTPUT | `error_out` | `required` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
+| OUTPUT | `submatch` | `required` | `string` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Match Regular Expression](../../examples/string.match_regular_expression.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `before_match` | `string` | `"abc"` | `exact` |
+| `whole_match` | `string` | `""` | `exact` |
+| `after_match` | `string` | `""` | `exact` |
+| `offset_past_match` | `i32` | `-1` | `exact` |
+| `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `{"code":0,"source":"","status":false}` | `exact` |
+| `submatch` | `string` | `""` | `exact` |
 
 ## Examples
 
@@ -132,4 +143,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.string.match_regular_expression`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/regexp/match-regular-expression-xnode.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

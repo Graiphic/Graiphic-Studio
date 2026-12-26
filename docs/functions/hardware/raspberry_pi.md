@@ -7,61 +7,24 @@
 
 Browse the Raspberry Pi palette.
 
+[Raspberry Pi](../../guides/raspberry-pi.md) · [Hardware Manager](../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open GPIO](raspberry_pi/gpio/open.md) | Reserves a line by its target alias. The Boolean output input selects output mode. |
-| [Read GPIO](raspberry_pi/gpio/read.md) | Returns the current logical level of the reserved line. |
-| [Write GPIO](raspberry_pi/gpio/write.md) | Writes a logical level to a reserved output line. |
-| [Read GPIO Edge](raspberry_pi/gpio/poll_edge.md) | Reads one pending edge without waiting. The event reports whether an edge was available. |
-| [Close GPIO](raspberry_pi/gpio/close.md) | Releases the line and invalidates its reference, even if an incoming error is set. |
-| [Configure Stream](raspberry_pi/stream/configure.md) | Direction 1 acquires, 2 generates. Timing 1 is software; timing 2 requires qualified hardware. Policy 1 drops the oldest block, 2 stops acquisition when full, 3 holds the last generated value. |
-| [Start Stream](raspberry_pi/stream/start.md) | Starts an already configured stream task on the target. |
-| [Read Stream](raspberry_pi/stream/read.md) | Reads the next U32 block without waiting. An empty array means no block is available. |
-| [Write Stream](raspberry_pi/stream/write.md) | Queues one U32 block for generation. The count reports acceptance, independent of consumption. |
-| [Stream Status](raspberry_pi/stream/status.md) | Returns the current state, buffer usage and counters for a stream task. |
-| [Stop Stream](raspberry_pi/stream/stop.md) | Stops a stream task and retains its reference for inspection or release. |
-| [Release Stream](raspberry_pi/stream/release.md) | Releases the task and invalidates its reference, even if an incoming error is set. |
-| [Read Board Information](raspberry_pi/board/info.md) | Read the board model and the revision code from the device tree. |
-| [Read Supply Voltage](raspberry_pi/board/supply.md) | Read the measured external 5 V input in volts. |
-| [Read Supply Current Limit](raspberry_pi/board/power_limit.md) | Read the bootloader supply current limit in mA. This is a rating, not a current measurement. |
-| [Read USB Power Status](raspberry_pi/board/usb_power.md) | Read the USB current limit setting and the overcurrent flag recorded during boot. |
-| [Read Power Reset Event](raspberry_pi/board/reset.md) | Read the raw PMIC reset reason recorded at boot. |
-| [Read Power Rail](raspberry_pi/board/rail.md) | Read voltage, current and their product for a named PMIC rail such as VDD_CORE. USB and direct 5 V loads bypass the PMIC. |
-| [Read Board Alerts](raspberry_pi/board/alerts.md) | Read active power and thermal flags separately from events recorded since boot. |
-| [Read SoC Temperature](raspberry_pi/board/soc.md) | Read the internal processor temperature in degrees Celsius. |
-| [Read PMIC Temperature](raspberry_pi/board/pmic.md) | Read the power controller temperature in degrees Celsius. |
-| [Read Clock Frequency](raspberry_pi/board/clock.md) | Read a supported clock in Hz, for example arm, core, v3d or isp. |
-| [Read Cooling Fan Speed](raspberry_pi/board/fan.md) | Read the board PWM fan tachometer. An absent sensor returns an error. |
-| [Read RTC Battery Voltage](raspberry_pi/board/battery.md) | Read the backup battery input voltage. The reading alone does not establish battery presence. |
-| [Read Hardware Clock](raspberry_pi/board/rtc.md) | Read RTC0 in whole seconds since the Unix epoch. |
-| [Read System Status](raspberry_pi/board/system.md) | Read Linux uptime, total RAM and available RAM on the target. |
-| [Open UART](raspberry_pi/serial/open.md) | Parity 0 none, 1 even, 2 odd. Flow control 0 none, 1 XON/XOFF, 2 RTS/CTS. |
-| [Configure UART](raspberry_pi/serial/configure.md) | Parity 0 none, 1 even, 2 odd. Flow control 0 none, 1 XON/XOFF, 2 RTS/CTS. |
-| [Read UART](raspberry_pi/serial/read.md) | The byte limit is from 1 to 65536. A free delimiter input reads by size. A 0 ms timeout attempts an immediate read. |
-| [Write UART](raspberry_pi/serial/write.md) | Writes a U8 array and reports the number of bytes accepted, including on partial writes. |
-| [UART Bytes Available](raspberry_pi/serial/available.md) | Counts the bytes ready to read. |
-| [Close UART](raspberry_pi/serial/close.md) | Closes the port and invalidates every copy of its reference, even if an incoming error is set. |
-| [Open I2C Device](raspberry_pi/i2c/open.md) | Opens a device at the given address on an authorized target bus. |
-| [I2C Transfer](raspberry_pi/i2c/transfer.md) | Executes the ordered read and write messages as one I2C transaction. |
-| [Close I2C Device](raspberry_pi/i2c/close.md) | Closes the device and invalidates every copy of its reference, even if an incoming error is set. |
-| [Open SPI Device](raspberry_pi/spi/open.md) | Opens the SPI device identified by its alias on the target. |
-| [Configure SPI Device](raspberry_pi/spi/configure.md) | Applies and reads back the speed, mode, word size and bit order. |
-| [SPI Transfer](raspberry_pi/spi/transfer.md) | Executes the ordered write, read and duplex segments as one SPI transaction. |
-| [Close SPI Device](raspberry_pi/spi/close.md) | Closes the device and invalidates every copy of its reference, even if an incoming error is set. |
-| [Open PWM Channel](raspberry_pi/pwm/open.md) | Reserves the PWM channel identified by its alias on the target. Mode 1 selects hardware PWM. |
-| [Configure PWM Channel](raspberry_pi/pwm/configure.md) | Sets and verifies period, pulse width in nanoseconds, and polarity while the channel is stopped. |
-| [Start PWM](raspberry_pi/pwm/start.md) | Enables the configured PWM channel and reads its state. |
-| [Modify PWM Pulse Width](raspberry_pi/pwm/modify.md) | Changes only the pulse width in nanoseconds while PWM is running. |
-| [Read PWM Configuration](raspberry_pi/pwm/read_configuration.md) | Reads back period, pulse width, polarity and whether the channel is configured and enabled. |
-| [Stop PWM](raspberry_pi/pwm/stop.md) | Disables the PWM output and keeps the channel reserved for another start or configuration. |
-| [Close PWM Channel](raspberry_pi/pwm/close.md) | Disables and releases the PWM channel. The channel reference cannot be used again. |
-| [Configure ADC Stream](raspberry_pi/adc/configure.md) | Configure an ADS1115 channel, converter rate, block period and bounded queue. Use Start Stream to begin acquisition. |
-| [Read ADC Stream](raspberry_pi/adc/read.md) | Read one available block of signed ADC codes with one observation time in nanoseconds per sample. An empty queue returns empty arrays. |
-| [ADC Stream Status](raspberry_pi/adc/status.md) | Read the state, queue occupancy and acquisition counters of the ADS1115 task. |
+| [GPIO](raspberry_pi/gpio.md) | Browse the GPIO palette. |
+| [I2C](raspberry_pi/i2c.md) | Browse the I2C palette. |
+| [SPI](raspberry_pi/spi.md) | Browse the SPI palette. |
+| [UART](raspberry_pi/uart.md) | Browse the UART palette. |
+| [PWM](raspberry_pi/pwm.md) | Browse the PWM palette. |
+| [Tasks and Streaming](raspberry_pi/stream.md) | Browse the Tasks and Streaming palette. |
+| [Board Monitor](raspberry_pi/monitor.md) | Browse the Board Monitor palette. |
+| [Power Supply](raspberry_pi/power.md) | Browse the Power Supply palette. |
+| [Thermal and Fan](raspberry_pi/thermal.md) | Browse the Thermal and Fan palette. |
+| [Performance](raspberry_pi/performance.md) | Browse the Performance palette. |
 
 ## Examples
 
@@ -71,4 +34,4 @@ No example for this object is currently declared in the shared index. [Browse th
 
 - Catalogue ID: `hardware.raspberry_pi`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

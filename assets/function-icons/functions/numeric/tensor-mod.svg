@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" data-frog-shape-standard="square" role="img">
+  <title>Tensor Mod</title>
+  <rect x="1" y="1" width="46" height="46" rx="4.5" fill="#FFFCC8" stroke="#9A914D" stroke-width="1.8"/>
+  <g data-role="glyph"><text x="24" y="24.5" fill="#4C4B3B" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" dominant-baseline="middle">mod</text></g>
+</svg>

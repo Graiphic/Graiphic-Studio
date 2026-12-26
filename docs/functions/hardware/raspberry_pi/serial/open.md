@@ -7,6 +7,8 @@
 
 Parity 0 none, 1 even, 2 odd. Flow control 0 none, 1 XON/XOFF, 2 RTS/CTS.
 
+[Raspberry Pi](../../../../guides/raspberry-pi.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
@@ -24,28 +26,24 @@ Opens a serial port by its target alias and applies the line settings.
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| target alias `alias` | `string` | Required | Not specified | — |
-| baud rate `baud` | `u32` | Required | Not specified | — |
-| data bits `data_bits` | `u32` | Required | Not specified | — |
-| parity `parity` | `u32` | Required | Not specified | — |
-| stop bits `stop_bits` | `u32` | Required | Not specified | — |
-| flow control `flow_control` | `u32` | Required | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| target alias | `string` | Required | Not specified |
+| baud rate | `u32` | Required | Not specified |
+| data bits | `u32` | Required | Not specified |
+| parity | `u32` | Required | Not specified |
+| stop bits | `u32` | Required | Not specified |
+| flow control | `u32` | Required | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| UART port out `port_out` | `ref<"frog.pi.serial.port">` | Recommended | — | — |
-| UART status `status` | `u32` | Recommended | — | — |
-| native error number `native_errno` | `i32` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| UART port out | `ref<"frog.pi.serial.port">` |
+| UART status | `u32` |
+| native error number | `i32` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -76,21 +74,23 @@ Requires the Raspberry Pi serial service.
 - Requires a Raspberry Pi serial capability and qualification on the target.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `alias` | `string` | `exact` | `single` | — |
-| INPUT | `baud` | `u32` | `exact` | `single` | — |
-| INPUT | `data_bits` | `u32` | `exact` | `single` | — |
-| INPUT | `parity` | `u32` | `exact` | `single` | — |
-| INPUT | `stop_bits` | `u32` | `exact` | `single` | — |
-| INPUT | `flow_control` | `u32` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `port_out` | `ref<"frog.pi.serial.port">` | `exact` | `single` | — |
-| OUTPUT | `status` | `u32` | `exact` | `single` | — |
-| OUTPUT | `native_errno` | `i32` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `alias` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `baud` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `data_bits` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `parity` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `stop_bits` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `flow_control` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `port_out` | `recommended` | `ref<"frog.pi.serial.port">` | `exact` | `single` | — |
+| OUTPUT | `status` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `native_errno` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
@@ -103,8 +103,8 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 ## Identity and references
 
 - Catalogue ID: `hardware.raspberry_pi.serial.open`.
-- Parent palette: [Raspberry Pi](../../raspberry_pi.md).
+- Parent palette: [UART](../uart.md).
 - Profile: `frog.studio.palette.hardware.raspberry_pi.serial.open.v1`.
 - Definition: `frog.studio.hardware.raspberry_pi.serial.open`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

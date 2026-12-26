@@ -5,14 +5,14 @@
 
 [File functions](index.md) · [All functions](../index.md)
 
-Reads a PNG, JPEG or BMP from image path by file content. Wire pixels directly to Picture Display. The U32 matrix is [height, width] from the top left. Each pixel is 0x00RRGGBB with transparency composited over black. A read error returns an empty 2D matrix and error out. An incoming error skips access to the file.
+Reads a PNG, JPEG or BMP by content. An unwired or empty image path opens a file picker at Run. Cancel returns error 43. Wire pixels directly to Picture Display. The U32 matrix is [height, width] from the top left. Each pixel is 0x00RRGGBB with transparency composited over black. A read error returns an empty 2D matrix and error out. An incoming error skips access to the file.
 
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
 **Lire un fichier image**
 
-Lit un PNG, JPEG ou BMP selon le contenu du fichier. Reliez pixels directement à Picture Display. La matrice U32 [hauteur, largeur] commence en haut à gauche. Chaque pixel vaut 0x00RRGGBB après composition de la transparence sur noir. Une erreur de lecture produit une matrice 2D vide et renseigne error out. Une erreur entrante empêche la lecture.
+Lit un PNG, JPEG ou BMP selon son contenu. Si le chemin est vide ou non câblé, choisissez une image à l’exécution. Annuler renvoie l’erreur 43. Reliez pixels directement à Picture Display. La matrice U32 [hauteur, largeur] commence en haut à gauche. Chaque pixel vaut 0x00RRGGBB après composition de la transparence sur noir. Une erreur de lecture produit une matrice 2D vide et renseigne error out. Une erreur entrante empêche la lecture.
 
 </details>
 
@@ -24,21 +24,17 @@ Reads PNG, JPEG or BMP by content. Wire pixels directly to Picture Display. Each
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| image path `path` | `path` | Required | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| image path | `path` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| pixels `pixels` | `array<u32,rank=2>` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| pixels | `array<u32,rank=2>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -65,16 +61,24 @@ Native Windows x64 File service for Studio and exported applications.
 - Requires the Windows File service.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `path` | `path` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `pixels` | `array<u32,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `path` | `optional` | `path` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `pixels` | `recommended` | `array<u32,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example to predict what to inspect on a compatible target.
+
+Open a small PNG with a red top-left pixel. Wire `pixels` to Picture Display. The first U32 in the first row is `0x00FF0000`.
 
 ## Examples
 
@@ -86,4 +90,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.palette.file.read_image.v1`.
 - Definition: `frog.studio.file.read_image`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

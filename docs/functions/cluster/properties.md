@@ -5,7 +5,7 @@
 
 [Cluster functions](index.md) · [All functions](../index.md)
 
-Diagram node for cluster properties. Ports are available for authoring; execution requires target support.
+Read a named field from the input cluster. Choose the field before checking the output type.
 
 <details>
 <summary>Résumé français de l’aide Studio</summary>
@@ -22,25 +22,19 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| cluster `cluster` | `T:cluster` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| cluster | `T:cluster` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| value `value` | `T:any` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| value | `T:any` |
 
 ## Types and Compatibility
 
 The notes below retain the reviewed help's original NI and Studio scopes. An NI overload is not a claim of Studio runtime support; the authoring profile and execution limits remain separate.
-
-Cluster schema -&gt; selected field type; NI also exposes cluster pass-through and configurable field writes. Studio: Studio currently exposes one selected field read, not the full NI read/write property list.
 
 Cluster field access. The selected field name is stored in the node text; an unconfigured field remains unresolved.
 
@@ -74,14 +68,22 @@ Authoring support is not an execution capability.
 - Execution requires explicit support by the active target.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `cluster` | `cluster<>` | `any_explicit` | `single` | — |
-| OUTPUT | `value` | `unknown` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `cluster` | `required` | `cluster<>` | `any_explicit` | `single` | — |
+| OUTPUT | `value` | `required` | `unknown` | `any_explicit` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Select a field named `temperature` from a cluster that contains a DBL temperature and a Boolean alarm. The value terminal should resolve to DBL. An unselected field remains unresolved.
 
 ## Examples
 
@@ -95,4 +97,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - This identity is retained for existing documents and is hidden from new palette placement.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/cluster-properties.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

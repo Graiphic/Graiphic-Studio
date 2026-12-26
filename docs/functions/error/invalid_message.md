@@ -24,20 +24,16 @@ Builds the qualified imported LabVIEW invalid-message error with code 1 and its 
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| message `message` | `string` | Required | Not specified | — |
-| call chain `call_chain` | `string` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| message | `string` | Required | Not specified |
+| call chain | `string` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -66,15 +62,23 @@ Local compiled Error value/service realization on complete immutable SDK carrier
 - Only the qualified saved LabVIEW expansion is imported. The execution projection provides the call chain.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `message` | `string` | `exact` | `single` | — |
-| INPUT | `call_chain` | `string` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `message` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `call_chain` | `optional` | `string` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `required` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Supply the message `Unknown command` and a caller chain. Inspect `error_out` for code 1. Keep the chain available to identify the calling diagram.
 
 ## Examples
 
@@ -88,4 +92,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - This identity is retained for existing documents and is hidden from new palette placement.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/utility/error-llb/error-cluster-from-error-code-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

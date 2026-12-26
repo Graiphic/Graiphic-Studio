@@ -28,25 +28,21 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| X `x` | `array<f64>` | Required | Not specified | — |
-| n `n` | `i32` | Required | Not specified | — |
-| dt in `dt_in` | `f64` | Optional | Not specified | — |
-| type `type` | `u16` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| X | `array<f64>` | Required | Not specified |
+| n | `i32` | Required | Not specified |
+| dt in | `f64` | Optional | Not specified |
+| type | `u16` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Y `y` | `array<f64>` | Recommended | — | — |
-| interpolation size `interpolation_size` | `i32` | Recommended | — | — |
-| dt out `dt_out` | `f64` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Y | `array<f64>` |
+| interpolation size | `i32` |
+| dt out | `f64` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -94,20 +90,33 @@ Required provider: `frog.studio.math.interpolation.owned@1`.
 Declared per selected exact native variant. Complete-graph admission and attributed runtime execution are separate; malformed data receives mathematical diagnostics rather than a document-corruption classification.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `n` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `dt_in` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `type` | `u16` | `numeric_implicit` | `single` | — |
-| OUTPUT | `y` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `interpolation_size` | `i32` | `exact` | `single` | — |
-| OUTPUT | `dt_out` | `f64` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `n` | `required` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `dt_in` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `type` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| OUTPUT | `y` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `interpolation_size` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `dt_out` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Interpolate 1D Fourier](../../../examples/math.interpolation.interpolate_1d_fourier.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `y` | `array<f64>` | `[3,-2,7,1,9]` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `interpolation_size` | `i32` | `5` | `exact` |
+| `dt_out` | `f64` | `0.4` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `error` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -123,4 +132,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.interpolation.interpolate_1d_fourier`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/interp-llb/interpolate-1d-fourier-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

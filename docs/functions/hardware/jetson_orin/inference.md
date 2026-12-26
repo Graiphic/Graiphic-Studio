@@ -7,15 +7,17 @@
 
 Browse the Inference palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open Model](inference/open.md) | Seul le modèle de référence moyenne-v1 est exécutable avec reference-cpu. |
-| [Run Inference](inference/run.md) | Calculer sur CPU la moyenne du tenseur de référence. |
-| [Close Model](inference/close.md) | Libérer la session de calcul. |
+| [Open Model](inference/open.md) | Open the reference model moyenne-v1 with the reference-cpu backend. This is the supported model and backend pair for the virtual profile. |
+| [Run Inference](inference/run.md) | Compute the mean of the input tensor on the CPU with the reference model. |
+| [Close Model](inference/close.md) | Release the model session. |
 
 ## Examples
 
@@ -26,4 +28,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.inference`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

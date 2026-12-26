@@ -28,22 +28,18 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| A `a` | `array<T:numeric,rank=2>` | Required | Not specified | — |
-| matrix type `matrix_type` | `i32` | Optional | Not specified | — |
-| tolerance `tolerance` | `f64` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| A | `array<T:numeric,rank=2>` | Required | Not specified |
+| matrix type | `i32` | Optional | Not specified |
+| tolerance | `f64` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Test Matrix Type `result` | `bool` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Test Matrix Type | `bool` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -89,17 +85,27 @@ Required provider: `frog.studio.linear-algebra.native@1`.
 Declared native provider capability; actual admission, compilation and execution require the complete typed graph and its explicit provider dependencies.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `a` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `matrix_type` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `tolerance` | `f64` | `numeric_implicit` | `single` | — |
-| OUTPUT | `result` | `bool` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `a` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `matrix_type` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `tolerance` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| OUTPUT | `result` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Test Matrix Type](../../../examples/math.linear_algebra.test_matrix_type.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `bool` | `true` | `exact` |
 
 ## Examples
 
@@ -115,4 +121,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.linear_algebra.test_matrix_type`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/algsub-llb/test-real-matrix-type-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

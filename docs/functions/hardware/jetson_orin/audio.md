@@ -7,16 +7,18 @@
 
 Browse the Audio and I2S palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open Audio Codec](audio/open.md) | Codec externe virtuel mono PCM I16 à 48 kHz, en boucle. |
-| [Write PCM Block](audio/write.md) | Déposer un bloc PCM borné. |
-| [Read PCM Block](audio/read.md) | Lire dans l’ordre les échantillons disponibles. |
-| [Close Audio Codec](audio/close.md) | Libérer le périphérique audio. |
+| [Open Audio Codec](audio/open.md) | Reserve the virtual mono codec for 48 kHz signed 16-bit PCM loopback. |
+| [Write PCM Block](audio/write.md) | Queue a block of signed PCM samples and report how many were accepted. |
+| [Read PCM Block](audio/read.md) | Read available PCM samples in the order they were written. |
+| [Close Audio Codec](audio/close.md) | Release the external audio codec after the last block. |
 
 ## Examples
 
@@ -27,4 +29,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.audio`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

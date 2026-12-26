@@ -3,7 +3,7 @@
 
 ![Cursor function icon](../../../assets/function-icons/functions/dialog/cursor/cursor-palette.svg)
 
-[DialogUserInterface functions](../dialoguserinterface/index.md) · [All functions](../index.md)
+[Dialog and User Interface functions](../dialoguserinterface/index.md) · [All functions](../index.md)
 
 Control the mouse pointer on a running Front Panel.
 
@@ -36,4 +36,4 @@ No example for this object is currently declared in the shared index. [Browse th
 
 - Catalogue ID: `dialog.cursor`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

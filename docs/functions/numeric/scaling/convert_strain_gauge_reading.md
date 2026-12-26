@@ -28,26 +28,22 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| voltage `voltage` | `T:numeric_tree` | Recommended (help); Required (binding) | Not specified | — |
-| Rg `Rg` | `f64` | Optional | Not specified | — |
-| GF `GF` | `f64` | Optional | Not specified | — |
-| v `v` | `f64` | Optional | Not specified | — |
-| Vex `Vex` | `f64` | Optional | Not specified | — |
-| Vinit `Vinit` | `f64` | Optional | Not specified | — |
-| Rl `Rl` | `f64` | Optional | Not specified | — |
-| bridge configuration `bridge_configuration` | `i32` | Recommended (help); Optional (binding) | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| voltage | `T:numeric_tree` | Recommended (help); Required (binding) | Not specified |
+| Rg | `f64` | Optional | Not specified |
+| GF | `f64` | Optional | Not specified |
+| v | `f64` | Optional | Not specified |
+| Vex | `f64` | Optional | Not specified |
+| Vinit | `f64` | Optional | Not specified |
+| Rl | `f64` | Optional | Not specified |
+| bridge configuration | `i32` | Recommended (help); Optional (binding) | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| strain `strain` | `T:numeric_tree` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| strain | `T:numeric_tree` |
 
 ## Types and Compatibility
 
@@ -104,21 +100,31 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `voltage` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `Rg` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `GF` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `v` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `Vex` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `Vinit` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `Rl` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `bridge_configuration` | `i32` | `any_explicit` | `single` | — |
-| OUTPUT | `strain` | `f64` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `voltage` | `required` (help `recommended`) | `f64` | `any_explicit` | `single` | — |
+| INPUT | `Rg` | `optional` | `f64` | `any_explicit` | `single` | — |
+| INPUT | `GF` | `optional` | `f64` | `any_explicit` | `single` | — |
+| INPUT | `v` | `optional` | `f64` | `any_explicit` | `single` | — |
+| INPUT | `Vex` | `optional` | `f64` | `any_explicit` | `single` | — |
+| INPUT | `Vinit` | `optional` | `f64` | `any_explicit` | `single` | — |
+| INPUT | `Rl` | `optional` | `f64` | `any_explicit` | `single` | — |
+| INPUT | `bridge_configuration` | `optional` (help `recommended`) | `i32` | `any_explicit` | `single` | — |
+| OUTPUT | `strain` | `required` (help `recommended`) | `f64` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Convert Strain Gauge Reading](../../../examples/numeric.scaling.convert_strain_gauge_reading.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `strain` | `f64` | `0.001` | `float` (absolute `1e-11`, relative `1e-11`) |
 
 ## Examples
 
@@ -134,4 +140,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.numeric.scaling.convert_strain_gauge_reading`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/convert-strain-gauge-reading.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

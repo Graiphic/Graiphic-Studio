@@ -35,31 +35,27 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Reset `reset` | `bool` | Optional | Not specified | — |
-| Signal `signal` | `array<f64>` | Required | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-| Enable `enable` | `bool` | Optional | Not specified | — |
-| Bins `intervals` | `i32` | Optional | Not specified | — |
-| Automatic range `auto_range` | `bool` | Optional | Not specified | — |
-| Minimum `minimum` | `f64` | Optional | Not specified | — |
-| Maximum `maximum` | `f64` | Optional | Not specified | — |
-| Explicit bins `bins` | `array<cluster<lower:f64,upper:f64,inclusion:u16>>` | Optional | Not specified | — |
-| inclusion `inclusion` | `u16` | Optional | Not specified | — |
-| cumulative `cumulative` | `bool` | Optional | Not specified | — |
-| normalization `normalization` | `u16` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| Reset | `bool` | Optional | Not specified |
+| Signal | `array<f64>` | Required | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
+| Enable | `bool` | Optional | Not specified |
+| Bins | `i32` | Optional | Not specified |
+| Automatic range | `bool` | Optional | Not specified |
+| Minimum | `f64` | Optional | Not specified |
+| Maximum | `f64` | Optional | Not specified |
+| Explicit bins | `array<cluster<lower:f64,upper:f64,inclusion:u16>>` | Optional | Not specified |
+| inclusion | `u16` | Optional | Not specified |
+| cumulative | `bool` | Optional | Not specified |
+| normalization | `u16` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| histogram `histogram` | `cluster<x:array<f64>,y:array<f64>>` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| histogram | `cluster<x:array<f64>,y:array<f64>>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -89,26 +85,36 @@ Required provider: `frog.studio.math.statistics.owned@1`.
 Per selected exact signature; complete-graph target admission, native execution and AOT qualification are separate. Source implementation is not a passing product test. Express node distinct from the ordinary Histogram VI. GS range defaults [-3,3), 10 bins; cumulative/Reset/Enable use per-instance transactional state. Normalization 0 counts, 1 probability over accepted samples, 2 density. Waveform arrays use the first signal, an explicit GS adaptation.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `reset` | `bool` | `exact` | `single` | — |
-| INPUT | `signal` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| INPUT | `enable` | `bool` | `exact` | `single` | — |
-| INPUT | `intervals` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `auto_range` | `bool` | `exact` | `single` | — |
-| INPUT | `minimum` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `maximum` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `bins` | `array<cluster<lower:f64,upper:f64,inclusion:u16>>` | `exact` | `single` | — |
-| INPUT | `inclusion` | `u16` | `numeric_implicit` | `single` | — |
-| INPUT | `cumulative` | `bool` | `exact` | `single` | — |
-| INPUT | `normalization` | `u16` | `numeric_implicit` | `single` | — |
-| OUTPUT | `histogram` | `cluster<x:array<f64>,y:array<f64>>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `reset` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `signal` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| INPUT | `enable` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `intervals` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `auto_range` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `minimum` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `maximum` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `bins` | `optional` | `array<cluster<lower:f64,upper:f64,inclusion:u16>>` | `exact` | `single` | — |
+| INPUT | `inclusion` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| INPUT | `cumulative` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `normalization` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| OUTPUT | `histogram` | `recommended` | `cluster<x:array<f64>,y:array<f64>>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Histogram (Express)](../../../examples/math.statistics.histogram_express.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `histogram` | `cluster<"x":array<f64>,"y":array<f64>>` | `{"x":[-1.5,1.5],"y":[2.0,2.0]}` | `float` (absolute `0`, relative `0`) |
 
 ## Examples
 
@@ -124,4 +130,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.statistics.histogram_express`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/express/express-analysis/histogramblock-llb/ex-inst-histogram-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

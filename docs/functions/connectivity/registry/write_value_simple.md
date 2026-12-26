@@ -24,24 +24,20 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| String/Binary data `string_binary_data` | `string` | Recommended; NI flag unverified | Not specified | String or binary registry data represented as a LabVIEW string for this instance. |
-| refnum `refnum` | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | Not specified | DLL refnum identifying the open registry key used by this operation. |
-| value `value` | `string` | Recommended; NI flag unverified | Not specified | Name of the registry value to read, write or delete under the referenced key. |
-| simple data type `simple_data_type` | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | Recommended; NI flag unverified | Not specified | Simplified Windows registry type associated with the value being read or written. |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| String/Binary data | `string` | Recommended; NI flag unverified | Not specified | String or binary registry data represented as a LabVIEW string for this instance. |
+| refnum | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | Not specified | DLL refnum identifying the open registry key used by this operation. |
+| value | `string` | Recommended; NI flag unverified | Not specified | Name of the registry value to read, write or delete under the referenced key. |
+| simple data type | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | Recommended; NI flag unverified | Not specified | Simplified Windows registry type associated with the value being read or written. |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| refnum out `refnum_out` | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | — | The open registry key refnum forwarded by this operation. |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | — | Error information from this node using the shared status, code and source cluster. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| refnum out | `ref<connectivity.registry.key>` | The open registry key refnum forwarded by this operation. |
+| error out | `cluster<status:bool,code:i32,source:string>` | Error information from this node using the shared status, code and source cluster. |
 
 ## Types and connection rules
 
@@ -61,7 +57,7 @@ The selected instance supplies its own connector. Requirements and defaults are 
 
 Instance: `str`.
 
-| Direction | Terminal / ID | Type | Requirement evidence | Default |
+| Direction | Terminal / ID | Type | Connector flag | Default |
 | --- | --- | --- | --- | --- |
 | INPUT | String/Binary data `string_binary_data` | `string` | unverified | Not specified |
 | INPUT | refnum `refnum` | `ref<connectivity.registry.key>` | unverified | Not specified |
@@ -71,11 +67,13 @@ Instance: `str`.
 | OUTPUT | refnum out `refnum_out` | `ref<connectivity.registry.key>` | unverified | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | unverified | Not specified |
 
+Only input flags describe wiring requirements. An output flag describes the instance's result.
+
 ### Write Registry Value Simple U32 VI
 
 Instance: `u32`.
 
-| Direction | Terminal / ID | Type | Requirement evidence | Default |
+| Direction | Terminal / ID | Type | Connector flag | Default |
 | --- | --- | --- | --- | --- |
 | INPUT | DWORD data `dword_data` | `u32` | unverified | Not specified |
 | INPUT | refnum `refnum` | `ref<connectivity.registry.key>` | unverified | Not specified |
@@ -84,6 +82,8 @@ Instance: `u32`.
 | INPUT | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | unverified | `no error` |
 | OUTPUT | refnum out `refnum_out` | `ref<connectivity.registry.key>` | unverified | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | unverified | Not specified |
+
+Only input flags describe wiring requirements. An output flag describes the instance's result.
 
 ## Execution and limits
 
@@ -109,19 +109,30 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `string_binary_data` | `string` | `exact` | `single` | — |
-| INPUT | `refnum` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
-| INPUT | `value` | `string` | `exact` | `single` | — |
-| INPUT | `simple_data_type` | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `refnum_out` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `string_binary_data` | `recommended` | `string` | `exact` | `single` | — |
+| INPUT | `refnum` | `recommended` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
+| INPUT | `value` | `recommended` | `string` | `exact` | `single` | — |
+| INPUT | `simple_data_type` | `recommended` | `enum<"labview.enum.32f3f9705f6921189a265594",u16>` | `exact` | `single` | — |
+| INPUT | `error_in` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `refnum_out` | `recommended` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [List registry values](../../../examples/connectivity.registry.enum_values_simple.editable.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `outgoing` | `cluster<"status":bool,"code":i32,"source":string>` | `{"status":false,"code":0,"source":""}` | `exact` |
+| `reading` | `array<string>` | `["Unité"]` | `exact` |
 
 ## Examples
 
@@ -141,4 +152,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.connectivity.registry.write_value_simple`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/registry/registry-llb/write-registry-value-simple-str-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

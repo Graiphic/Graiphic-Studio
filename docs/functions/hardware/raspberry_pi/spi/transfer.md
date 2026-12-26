@@ -7,10 +7,14 @@
 
 Executes the ordered write, read and duplex segments as one SPI transaction.
 
+[Raspberry Pi](../../../../guides/raspberry-pi.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
 **Transfert SPI**
+
+Exécute les segments d’écriture, de lecture et duplex en une transaction SPI.
 
 </details>
 
@@ -20,29 +24,25 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| SPI device `device` | `ref<"frog.pi.spi.device">` | Required | Not specified | — |
-| segments `segments` | `array<cluster<"length":u32,"transmit":bool,"receive":bool,"speed_hz":u32,"delay_us":u16,"cs_change":bool>>` | Required | Not specified | — |
-| bytes to write `data_in` | `array<u8>` | Optional | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| SPI device | `ref<"frog.pi.spi.device">` | Required | Not specified |
+| segments | `array<cluster<"length":u32,"transmit":bool,"receive":bool,"speed_hz":u32,"delay_us":u16,"cs_change":bool>>` | Required | Not specified |
+| bytes to write | `array<u8>` | Optional | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| bytes read `data_out` | `array<u8>` | Recommended | — | — |
-| SPI device out `device_out` | `ref<"frog.pi.spi.device">` | Recommended | — | — |
-| SPI status `status` | `u32` | Recommended | — | — |
-| native error number `native_errno` | `i32` | Recommended | — | — |
-| bytes completed `completed_bytes` | `u32` | Recommended | — | — |
-| completion known? `completed_known` | `bool` | Recommended | — | — |
-| effects possible? `effects_possible` | `bool` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| bytes read | `array<u8>` |
+| SPI device out | `ref<"frog.pi.spi.device">` |
+| SPI status | `u32` |
+| native error number | `i32` |
+| bytes completed | `u32` |
+| completion known? | `bool` |
+| effects possible? | `bool` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -73,22 +73,24 @@ Requires spi.v1, an authorized device alias and a compatible target profile.
 - Requires an authorized SPI device on the target and electrical qualification.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `device` | `ref<"frog.pi.spi.device">` | `exact` | `single` | — |
-| INPUT | `segments` | `array<cluster<"length":u32,"transmit":bool,"receive":bool,"speed_hz":u32,"delay_us":u16,"cs_change":bool>>` | `exact` | `single` | — |
-| INPUT | `data_in` | `array<u8>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `data_out` | `array<u8>` | `exact` | `single` | — |
-| OUTPUT | `device_out` | `ref<"frog.pi.spi.device">` | `exact` | `single` | — |
-| OUTPUT | `status` | `u32` | `exact` | `single` | — |
-| OUTPUT | `native_errno` | `i32` | `exact` | `single` | — |
-| OUTPUT | `completed_bytes` | `u32` | `exact` | `single` | — |
-| OUTPUT | `completed_known` | `bool` | `exact` | `single` | — |
-| OUTPUT | `effects_possible` | `bool` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `device` | `required` | `ref<"frog.pi.spi.device">` | `exact` | `single` | — |
+| INPUT | `segments` | `required` | `array<cluster<"length":u32,"transmit":bool,"receive":bool,"speed_hz":u32,"delay_us":u16,"cs_change":bool>>` | `exact` | `single` | — |
+| INPUT | `data_in` | `optional` | `array<u8>` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `data_out` | `recommended` | `array<u8>` | `exact` | `single` | — |
+| OUTPUT | `device_out` | `recommended` | `ref<"frog.pi.spi.device">` | `exact` | `single` | — |
+| OUTPUT | `status` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `native_errno` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `completed_bytes` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `completed_known` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `effects_possible` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
@@ -101,8 +103,8 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 ## Identity and references
 
 - Catalogue ID: `hardware.raspberry_pi.spi.transfer`.
-- Parent palette: [Raspberry Pi](../../raspberry_pi.md).
+- Parent palette: [SPI](../spi.md).
 - Profile: `frog.studio.palette.hardware.raspberry_pi.spi.transfer.v1`.
 - Definition: `frog.studio.hardware.raspberry_pi.spi.transfer`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

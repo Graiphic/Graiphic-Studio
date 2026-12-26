@@ -24,6 +24,7 @@ This entry opens a palette folder; it is not an executable dataflow function.
 | --- | --- |
 | [Jacobi Elliptic](../../math/special/elliptic_parabolic_functions/jacobi_elliptic.md) | Evaluates Jacobi cn, dn, sn and continuous amplitude phi for real x and parameter m=k (not k squared and not the modulus). Domain 0&lt;=k&lt;=1. phi is in radians and retains its periods: phi(u+2K)=phi(u)+pi. At k=0: cos(u),1,sin(u),u; at k=1: sech(u),sech(u),tanh(u),2 atan(tanh(u/2)). At x=1,k=.25: cn=.568568998095171, dn=.911492005669132, sn=.822635578129862, phi=.966031052636614. Both inputs f64 required without defaults. ni_documented_real_v1 uses u=abs(x), never abs(k), abs(v) or abs(result); standard_real_v1 keeps signed x. NI-G documentation; NI/NXG runtime parity unmeasured. |
 | [Jacobi Elliptic](../../math/labview/jacobi_elliptic.md) | Signed real argument. At parameter one, LabVIEW 2020 uses sech(x) as its amplitude. |
+| [Parabolic Cylinder](../../math/labview/parabolic_cylinder.md) | LabVIEW scalar import compatibility. D(v,x) evaluated at signed x on the standard real branch. |
 | [Parabolic Cylinder](../../math/special/elliptic_parabolic_functions/parabolic_cylinder.md) | Evaluates the normalized parabolic cylinder function Dv(x), the Weber solution with Dv(z)~z^v exp(-z*z/4) at positive infinity. v is a real order: negative and fractional values are accepted without rounding or abs(v). Exactly one output Dv(x), no derivative. D0(1)=D1(1)=.778800783071405; D2(0)=-1 and D2(1)=0; D0.5(1)=.842203244069840. Finite x and v define a real function; machine limits are diagnosed separately. Both inputs f64 required without defaults. ni_documented_real_v1 uses u=abs(x), never abs(k), abs(v) or abs(result); standard_real_v1 keeps signed x. NI-G documentation; NI/NXG runtime parity unmeasured. |
 
 ## Examples
@@ -36,4 +37,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Parent palette: [Elementary](../elementary.md).
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/elementary/elliptic-and-parabolic-functions-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

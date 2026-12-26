@@ -57,4 +57,4 @@ No example for this object is currently declared in the shared index. [Browse th
 
 - Catalogue ID: `file.operation`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

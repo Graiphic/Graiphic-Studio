@@ -35,21 +35,17 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| a `a` | `array<f64>` | Required | Not specified | — |
-| b `b` | `array<f64>` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| a | `array<f64>` | Required | Not specified |
+| b | `array<f64>` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| cross `cross` | `array<f64>` | Optional | — | — |
-| error `error` | `i32` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| cross | `array<f64>` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -79,16 +75,27 @@ Required provider: `frog.studio.math.geometry.owned@1`.
 Exact selected variant; native JIT Run only. AOT is explicitly unqualified, never inferred from source implementation.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `a` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `b` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| OUTPUT | `cross` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `a` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `b` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| OUTPUT | `cross` | `optional` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `error` | `optional` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Cross Product](../../../examples/math.geometry.cross_product.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `cross` | `array<f64>` | `[0,0,1]` | `exact` |
+| `error` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -104,4 +111,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.geometry.cross_product.default.owned.v1`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/angeometry-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

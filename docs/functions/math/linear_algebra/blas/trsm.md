@@ -28,26 +28,22 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| A `a` | `array<T:numeric,rank=2>` | Required | Not specified | — |
-| x `x` | `array<T:numeric,rank=2>` | Required | Not specified | — |
-| alpha `alpha` | `T:numeric` | Optional | Not specified | — |
-| side `side` | `i32` | Optional | Not specified | — |
-| operation a `operation_a` | `i32` | Optional | Not specified | — |
-| matrix a type `matrix_a_type` | `i32` | Optional | Not specified | — |
-| diagonal `diagonal` | `i32` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| A | `array<T:numeric,rank=2>` | Required | Not specified |
+| x | `array<T:numeric,rank=2>` | Required | Not specified |
+| alpha | `T:numeric` | Optional | Not specified |
+| side | `i32` | Optional | Not specified |
+| operation a | `i32` | Optional | Not specified |
+| matrix a type | `i32` | Optional | Not specified |
+| diagonal | `i32` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `array<T:numeric,rank=2>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `array<T:numeric,rank=2>` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -93,21 +89,31 @@ Required provider: `frog.studio.blas.native@1`.
 Declared native provider capability; admission and execution require the complete graph, exact provider dependencies and compatible BLAS options.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `a` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `x` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `alpha` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `side` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `operation_a` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `matrix_a_type` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `diagonal` | `i32` | `numeric_implicit` | `single` | — |
-| OUTPUT | `result` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `a` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `x` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `alpha` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `side` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `operation_a` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `matrix_a_type` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `diagonal` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| OUTPUT | `result` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [trsm](../../../../examples/math.linear_algebra.blas.trsm.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `array<f64,rank=2>` | `{"elements":[1,0,0,1],"shape":[2,2]}` | `float` (absolute `2e-12`, relative `2e-12`) |
 
 ## Examples
 
@@ -123,4 +129,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.linear_algebra.blas.trsm`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/blas-llb/trsm-solve-linear-eqs-triangle-multiple-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

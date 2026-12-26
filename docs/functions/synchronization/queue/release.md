@@ -43,23 +43,19 @@ Queue&lt;T&gt; is a nominal execution-resource access reference. The complete T 
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| queue `queue` | `ref<frog.sync.queue>` | Required | Not specified | — |
-| force destroy? (false) `force_destroy` | `bool` | Optional | `false` | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| queue | `ref<frog.sync.queue>` | Required | Not specified |
+| force destroy? (false) | `bool` | Optional | `false` |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| name `name` | `string` | Recommended | — | — |
-| remaining elements `remaining_elements` | `array<T:any,rank=1>` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| name | `string` |
+| remaining elements | `array<T:any,rank=1>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -95,18 +91,31 @@ These declarations belong to the binding snapshot. Compare them with the separat
 **Private Studio Run/Highlight:** the local Queue execution provider implements this operation. It does not establish public FROG lowering or a target provider.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `queue` | `ref<frog.sync.queue>` | `exact` | `single` | — |
-| INPUT | `force_destroy` | `bool` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `name` | `string` | `exact` | `single` | — |
-| OUTPUT | `remaining_elements` | `array<f64,rank=1>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `queue` | `required` | `ref<frog.sync.queue>` | `exact` | `single` | — |
+| INPUT | `force_destroy` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `name` | `recommended` | `string` | `exact` | `single` | — |
+| OUTPUT | `remaining_elements` | `recommended` | `array<f64,rank=1>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Send a value through a queue](../../../examples/sync.queue.publish_receive.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `received` | `f64` | `42` | `exact` |
+| `timed_out` | `bool` | `false` | `exact` |
+| `error_status` | `bool` | `false` | `exact` |
+| `error_code` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -123,4 +132,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.synchronization.queue.release`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/release-queue.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -13,25 +13,21 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| source control reference in `source_control_reference_in` | `ref<connectivity.source_control>` | Required | Not specified | Identifies the source control project opened by SCC Open SCC Project. |
-| files `files` | `array<path,rank=1>` | Required | Not specified | Paths of files targeted by this source control operation. |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended | `{status:false,code:0,source:""}` | Carries error information from earlier diagram operations. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| source control reference in | `ref<connectivity.source_control>` | Required | Not specified | Identifies the source control project opened by SCC Open SCC Project. |
+| files | `array<path,rank=1>` | Required | Not specified | Paths of files targeted by this source control operation. |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended | `{status:false,code:0,source:""}` | Carries error information from earlier diagram operations. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| source control reference out `source_control_reference_out` | `ref<connectivity.source_control>` | Recommended | — | Returns the source control project reference for later SCC operations. |
-| status message `status_message` | `string` | Recommended | — | Returns provider-specific information about this source control operation. |
-| file status `file_status` | `array<cluster<"in source control?":bool,"checked out by user?":bool,"checked out by other?":bool,"out of date?":bool,"deleted?":bool>,rank=1>` | Recommended | — | Per-file cluster of source control and check-out status Boolean values. |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | Returns error status, numeric code and source text. |
-| files status flags `files_status_flags` | `array<i32,rank=1>` | Recommended | — | Per-file provider bit flags represented as signed 32-bit integers. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| source control reference out | `ref<connectivity.source_control>` | Returns the source control project reference for later SCC operations. |
+| status message | `string` | Returns provider-specific information about this source control operation. |
+| file status | `array<cluster<"in source control?":bool,"checked out by user?":bool,"checked out by other?":bool,"out of date?":bool,"deleted?":bool>,rank=1>` | Per-file cluster of source control and check-out status Boolean values. |
+| error out | `cluster<status:bool,code:i32,source:string>` | Returns error status, numeric code and source text. |
+| files status flags | `array<i32,rank=1>` | Per-file provider bit flags represented as signed 32-bit integers. |
 
 ## Types and connection rules
 
@@ -58,18 +54,20 @@ Authoring only; no new function runtime is implemented.
 - Connectivity execution and FIR lowering require an explicit provider.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `source_control_reference_in` | `ref<connectivity.source_control>` | `exact` | `single` | — |
-| INPUT | `files` | `array<path,rank=1>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `source_control_reference_out` | `ref<connectivity.source_control>` | `exact` | `single` | — |
-| OUTPUT | `status_message` | `string` | `exact` | `single` | — |
-| OUTPUT | `file_status` | `array<cluster<"in source control?":bool,"checked out by user?":bool,"checked out by other?":bool,"out of date?":bool,"deleted?":bool>,rank=1>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `files_status_flags` | `array<i32,rank=1>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `source_control_reference_in` | `required` | `ref<connectivity.source_control>` | `exact` | `single` | — |
+| INPUT | `files` | `required` | `array<path,rank=1>` | `exact` | `single` | — |
+| INPUT | `error_in` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `source_control_reference_out` | `recommended` | `ref<connectivity.source_control>` | `exact` | `single` | — |
+| OUTPUT | `status_message` | `recommended` | `string` | `exact` | `single` | — |
+| OUTPUT | `file_status` | `recommended` | `array<cluster<"in source control?":bool,"checked out by user?":bool,"checked out by other?":bool,"out of date?":bool,"deleted?":bool>,rank=1>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `files_status_flags` | `recommended` | `array<i32,rank=1>` | `exact` | `single` | — |
 
 </details>
 
@@ -87,4 +85,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.connectivity.source_control.file_status`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/sourcecontrol/sccapi/scc-file-status-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

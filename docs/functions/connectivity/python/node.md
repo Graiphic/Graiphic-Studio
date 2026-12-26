@@ -13,27 +13,23 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| session in `session_in` | `ref<connectivity.python.session>` | Recommended; NI flag unverified | Not specified | Reference to the Python session in which the configured function is called. |
-| module path `module_path` | `path` | Recommended; NI flag unverified | Not specified | Path to the Python module containing the configured function. |
-| function name `function_name` | `string` | Recommended; NI flag unverified | Not specified | Name of the Python function to call within the configured module. |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
-| return type `return_type` | `unknown` | Recommended; NI flag unverified | Not specified | Concrete type specimen defining return value; leave unwired for a function without a return value. |
-| input parameter 1 `parameter_1` | `unknown` | Recommended; NI flag unverified | Not specified | Argument 1 passed to the configured Python function; further arguments can be added without a two-parameter limit. |
-| input parameter 2 `parameter_2` | `unknown` | Recommended; NI flag unverified | Not specified | Argument 2 passed to the configured Python function; further arguments can be added without a two-parameter limit. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| session in | `ref<connectivity.python.session>` | Recommended; NI flag unverified | Not specified | Reference to the Python session in which the configured function is called. |
+| module path | `path` | Recommended; NI flag unverified | Not specified | Path to the Python module containing the configured function. |
+| function name | `string` | Recommended; NI flag unverified | Not specified | Name of the Python function to call within the configured module. |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
+| return type | `unknown` | Recommended; NI flag unverified | Not specified | Concrete type specimen defining return value; leave unwired for a function without a return value. |
+| input parameter 1 | `unknown` | Recommended; NI flag unverified | Not specified | Argument 1 passed to the configured Python function; further arguments can be added without a two-parameter limit. |
+| input parameter 2 | `unknown` | Recommended; NI flag unverified | Not specified | Argument 2 passed to the configured Python function; further arguments can be added without a two-parameter limit. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| session out `session_out` | `ref<connectivity.python.session>` | Recommended; NI flag unverified | — | Python session reference returned for subsequent Python Nodes. |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | — | Error information from this node using the shared status, code and source cluster. |
-| return value `return_value` | `unknown` | Recommended; NI flag unverified | — | Return data with exactly the complete schema supplied to return type. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| session out | `ref<connectivity.python.session>` | Python session reference returned for subsequent Python Nodes. |
+| error out | `cluster<status:bool,code:i32,source:string>` | Error information from this node using the shared status, code and source cluster. |
+| return value | `unknown` | Return data with exactly the complete schema supplied to return type. |
 
 ## Types and connection rules
 
@@ -63,20 +59,22 @@ Authoring only; no new function runtime is implemented.
 - NI text extraction misassociates return descriptions with error terminals; help here follows the documented terminal names and type icons.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `session_in` | `ref<connectivity.python.session>` | `exact` | `single` | — |
-| INPUT | `module_path` | `path` | `exact` | `single` | — |
-| INPUT | `function_name` | `string` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| INPUT | `return_type` | `unknown` | `exact` | `single` | — |
-| INPUT | `parameter_1` | `unknown` | `exact` | `single` | — |
-| INPUT | `parameter_2` | `unknown` | `exact` | `single` | — |
-| OUTPUT | `session_out` | `ref<connectivity.python.session>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `return_value` | `unknown` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `session_in` | `recommended` | `ref<connectivity.python.session>` | `exact` | `single` | — |
+| INPUT | `module_path` | `recommended` | `path` | `exact` | `single` | — |
+| INPUT | `function_name` | `recommended` | `string` | `exact` | `single` | — |
+| INPUT | `error_in` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| INPUT | `return_type` | `recommended` | `unknown` | `exact` | `single` | — |
+| INPUT | `parameter_1` | `recommended` | `unknown` | `exact` | `single` | — |
+| INPUT | `parameter_2` | `recommended` | `unknown` | `exact` | `single` | — |
+| OUTPUT | `session_out` | `recommended` | `ref<connectivity.python.session>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `return_value` | `recommended` | `unknown` | `exact` | `single` | — |
 
 </details>
 
@@ -94,4 +92,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.connectivity.python.node`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/python-node.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -5,6 +5,10 @@ then choose **Build**. Run, Highlight and a standalone executable use the native
 program path for admitted graphs; the chosen target must support the actual
 types, operations and required providers.
 
+![Operate menu showing the native Windows build command](../../assets/screenshots/vm/build-windows.png)
+
+*Windows VM · Studio 0.0.12.227. Look for Build native application under Operate. If the menu offers Build HTML, check the selected execution target.*
+
 ## Destination and options
 
 - A saved document defaults to `build/<document>/<document>.exe` beside its source.

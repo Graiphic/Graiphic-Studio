@@ -28,28 +28,24 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| method `method` | `i32` | Optional | Not specified | — |
-| Z `z` | `array<f64,rank=2>` | Required | Not specified | — |
-| X `x` | `array<f64>` | Optional | Not specified | — |
-| Y `y` | `array<f64>` | Optional | Not specified | — |
-| xi `xi` | `array<f64,rank=2>` | Optional | Not specified | — |
-| yi `yi` | `array<f64,rank=2>` | Optional | Not specified | — |
-| ntimes `ntimes` | `i32` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| method | `i32` | Optional | Not specified |
+| Z | `array<f64,rank=2>` | Required | Not specified |
+| X | `array<f64>` | Optional | Not specified |
+| Y | `array<f64>` | Optional | Not specified |
+| xi | `array<f64,rank=2>` | Optional | Not specified |
+| yi | `array<f64,rank=2>` | Optional | Not specified |
+| ntimes | `i32` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| zi `zi` | `array<f64,rank=2>` | Recommended | — | — |
-| xi used `xi_used` | `array<f64,rank=2>` | Recommended | — | — |
-| yi used `yi_used` | `array<f64,rank=2>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| zi | `array<f64,rank=2>` |
+| xi used | `array<f64,rank=2>` |
+| yi used | `array<f64,rank=2>` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -97,23 +93,36 @@ Required provider: `frog.studio.math.interpolation.owned@1`.
 Declared per selected exact native variant. Complete-graph admission and attributed runtime execution are separate; malformed data receives mathematical diagnostics rather than a document-corruption classification.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `method` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `z` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `y` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `xi` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `yi` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `ntimes` | `i32` | `numeric_implicit` | `single` | — |
-| OUTPUT | `zi` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `xi_used` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `yi_used` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `method` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `z` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `x` | `optional` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `y` | `optional` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `xi` | `optional` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `yi` | `optional` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `ntimes` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| OUTPUT | `zi` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `xi_used` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `yi_used` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Interpolate 2D](../../../examples/math.interpolation.interpolate_2d.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `zi` | `array<f64,rank=2>` | `{"elements":[1,3,5,21,23,25,41,43,45],"shape":[3,3]}` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `xi_used` | `array<f64,rank=2>` | `{"elements":[0,1,2,0,1,2,0,1,2],"shape":[3,3]}` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `yi_used` | `array<f64,rank=2>` | `{"elements":[0,0,0,2,2,2,4,4,4],"shape":[3,3]}` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `error` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -129,4 +138,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.interpolation.interpolate_2d`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/interp-llb/interpolate-2d-1d-x-y-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

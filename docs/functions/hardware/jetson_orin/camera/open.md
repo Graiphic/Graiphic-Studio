@@ -5,31 +5,38 @@
 
 [Hardware functions](../../index.md) · [All functions](../../../index.md)
 
+Open the deterministic GRAY8 test pattern. Set each dimension to a value from 1 to 64 pixels.
+
+[Jetson Orin](../../../../guides/jetson.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
+<details>
+<summary>Résumé français de l’aide Studio</summary>
+
 Mire GRAY8 déterministe, 1 à 64 pixels par dimension.
+
+</details>
 
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
+Mire GRAY8 déterministe, 1 à 64 pixels par dimension.
+
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| alias `alias` | `string` | Required | Not specified | — |
-| width `width` | `u32` | Required | Not specified | — |
-| height `height` | `u32` | Required | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| alias | `string` | Required | Not specified |
+| width | `u32` | Required | Not specified |
+| height | `u32` | Required | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| ref `ref` | `ref<"frog.jetson_orin.camera">` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| ref | `ref<"frog.jetson_orin.camera">` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -58,22 +65,32 @@ Native admission requires a qualified provider.
 - Native FIR/runtime lowering of hardware operations is pending.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `alias` | `string` | `exact` | `single` | — |
-| INPUT | `width` | `u32` | `exact` | `single` | — |
-| INPUT | `height` | `u32` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `ref` | `ref<"frog.jetson_orin.camera">` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `alias` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `width` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `height` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `ref` | `recommended` | `ref<"frog.jetson_orin.camera">` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
+## Virtual Orin NX example
+
+**Open Camera** → [Capture Frame](capture.md) → [Threshold Image](../vision/threshold.md) → [Image to Tensor](../vision/to_tensor.md) → [Close Camera](close.md)
+
+Open `camera.pattern` with width 4 and height 2. The first frame contained bytes 0 through 7 in order. With level 4, the first row became 0 and the second 255. Converting that frame produced a 2 × 4 tensor with rows of zeroes and ones.
+
+Use the error terminals to order dependent operations. Reuse each resource reference until its close operation. These observations come from the virtual provider. Studio Run support depends on the selected target and operation.
+
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+[Open the Orin wiring exercises](../../../../examples/orin.md) and inspect `04-Camera-threshold-inference.frog`. The archive illustrates wiring. Numerical observations on this page refer to separate virtual provider exercises.
 
 ## Identity and references
 
@@ -82,4 +99,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.palette.hardware.jetson_orin.camera.open.v1`.
 - Definition: `frog.studio.hardware.jetson_orin.camera.open`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

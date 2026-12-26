@@ -35,30 +35,26 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| accuracy `accuracy` | `f64` | Optional | Not specified | — |
-| algorithm `algorithm` | `i32` | Optional | Not specified | — |
-| gradient method `gradient_method` | `i32` | Optional | Not specified | — |
-| line minimum `line_minimization` | `i32` | Optional | Not specified | — |
-| number of trials `trials` | `i32` | Optional | Not specified | — |
-| Start `start` | `array<f64>` | Required | Not specified | — |
-| End `end` | `array<f64>` | Required | Not specified | — |
-| X `variables` | `array<string>` | Required | Not specified | — |
-| F(X) `formula` | `string` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| accuracy | `f64` | Optional | Not specified |
+| algorithm | `i32` | Optional | Not specified |
+| gradient method | `i32` | Optional | Not specified |
+| line minimum | `i32` | Optional | Not specified |
+| number of trials | `i32` | Optional | Not specified |
+| Start | `array<f64>` | Required | Not specified |
+| End | `array<f64>` | Required | Not specified |
+| X | `array<string>` | Required | Not specified |
+| F(X) | `string` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| X Values `minima` | `array<f64,rank=2>` | Optional | — | — |
-| F Values `costs` | `array<f64>` | Optional | — | — |
-| ticks `ticks` | `u32` | Optional | — | — |
-| error `error` | `i32` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| X Values | `array<f64,rank=2>` |
+| F Values | `array<f64>` |
+| ticks | `u32` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -88,25 +84,36 @@ Required provider: `frog.studio.math.optimization.owned@1`.
 Exact owned native service; target admission and end-to-end qualification remain separately attributed.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `accuracy` | `f64` | `exact` | `single` | — |
-| INPUT | `algorithm` | `i32` | `exact` | `single` | — |
-| INPUT | `gradient_method` | `i32` | `exact` | `single` | — |
-| INPUT | `line_minimization` | `i32` | `exact` | `single` | — |
-| INPUT | `trials` | `i32` | `exact` | `single` | — |
-| INPUT | `start` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `end` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `variables` | `array<string>` | `exact` | `single` | — |
-| INPUT | `formula` | `string` | `exact` | `single` | — |
-| OUTPUT | `minima` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `costs` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `ticks` | `u32` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `accuracy` | `optional` | `f64` | `exact` | `single` | — |
+| INPUT | `algorithm` | `optional` | `i32` | `exact` | `single` | — |
+| INPUT | `gradient_method` | `optional` | `i32` | `exact` | `single` | — |
+| INPUT | `line_minimization` | `optional` | `i32` | `exact` | `single` | — |
+| INPUT | `trials` | `optional` | `i32` | `exact` | `single` | — |
+| INPUT | `start` | `required` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `end` | `required` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `variables` | `required` | `array<string>` | `exact` | `single` | — |
+| INPUT | `formula` | `required` | `string` | `exact` | `single` | — |
+| OUTPUT | `minima` | `optional` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `costs` | `optional` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `ticks` | `optional` | `u32` | `exact` | `single` | — |
+| OUTPUT | `error` | `optional` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Locate the minimum of a paraboloid](../../../examples/math.optimization.minima_nd.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `minima` | `array<f64,rank=2>` | `{"elements":[2,1],"shape":[1,2]}` | `exact` |
+| `costs` | `array<f64>` | `[0]` | `exact` |
 
 ## Examples
 
@@ -122,4 +129,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.optimization.minima_nd`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/opti-llb/find-all-minima-nd-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

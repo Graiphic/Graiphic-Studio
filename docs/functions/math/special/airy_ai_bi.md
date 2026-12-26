@@ -28,20 +28,16 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x `x` | `T:real_tree` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| x | `T:real_tree` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Ai(x) `ai` | `T:real_tree` | Recommended | — | — |
-| Bi(x) `bi` | `T:real_tree` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Ai(x) | `T:real_tree` |
+| Bi(x) | `T:real_tree` |
 
 ## Types and Compatibility
 
@@ -99,15 +95,26 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `f64` | `any_explicit` | `single` | — |
-| OUTPUT | `ai` | `f64` | `exact` | `single` | — |
-| OUTPUT | `bi` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `f64` | `any_explicit` | `single` | — |
+| OUTPUT | `ai` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `bi` | `recommended` | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Airy Ai, Bi — reference 1](../../../examples/math.special.airy_ai_bi.reference_1.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `output-ai` | `f64` | `0.3292031299435381` | `float` (absolute `5e-11`, relative `5e-11`) |
+| `output-bi` | `f64` | `0.6598616901941893` | `float` (absolute `5e-11`, relative `5e-11`) |
 
 ## Examples
 
@@ -125,4 +132,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.special.airy_ai_bi`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/specialfunctions-llb/airy-functions-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

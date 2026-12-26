@@ -13,27 +13,23 @@ Contract status: **defined**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| formula `formula` | `string` | Required | Not specified | — |
-| start `start` | `f64` | Required | Not specified | — |
-| end `end` | `f64` | Required | Not specified | — |
-| accuracy `accuracy` | `f64` | Required | Not specified | — |
-| algorithm `algorithm` | `u16` | Required | Not specified | — |
-| step type `step_type` | `u16` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| formula | `string` | Required | Not specified |
+| start | `f64` | Required | Not specified |
+| end | `f64` | Required | Not specified |
+| accuracy | `f64` | Required | Not specified |
+| algorithm | `u16` | Required | Not specified |
+| step type | `u16` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Zeros `zeros` | `array<f64>` | Recommended | — | — |
-| f(Zeros) `values` | `array<f64>` | Recommended | — | — |
-| ticks `ticks` | `u32` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Zeros | `array<f64>` |
+| f(Zeros) | `array<f64>` |
+| ticks | `u32` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -65,22 +61,30 @@ Required provider: `frog.studio.formula.evaluation@1`.
 Requires the imported NI formula profile and its exact original member identity.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `formula` | `string` | `exact` | `single` | — |
-| INPUT | `start` | `f64` | `exact` | `single` | — |
-| INPUT | `end` | `f64` | `exact` | `single` | — |
-| INPUT | `accuracy` | `f64` | `exact` | `single` | — |
-| INPUT | `algorithm` | `u16` | `exact` | `single` | — |
-| INPUT | `step_type` | `u16` | `exact` | `single` | — |
-| OUTPUT | `zeros` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `values` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `ticks` | `u32` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `formula` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `start` | `required` | `f64` | `exact` | `single` | — |
+| INPUT | `end` | `required` | `f64` | `exact` | `single` | — |
+| INPUT | `accuracy` | `required` | `f64` | `exact` | `single` | — |
+| INPUT | `algorithm` | `required` | `u16` | `exact` | `single` | — |
+| INPUT | `step_type` | `required` | `u16` | `exact` | `single` | — |
+| OUTPUT | `zeros` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `values` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `ticks` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Search for the zeros of `x*x - 1` from −2 to 2. Compare the ordered roots with [−1, 1] and the corresponding residuals with zero.
 
 ## Examples
 
@@ -94,4 +98,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Definition: `frog.studio.math.formula.all_zeros`.
 - This identity is retained for existing documents and is hidden from new palette placement.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

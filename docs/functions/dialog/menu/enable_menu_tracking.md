@@ -3,7 +3,7 @@
 
 ![Enable Menu Tracking function icon](../../../../assets/function-icons/functions/dialog/menu/enable-menu-tracking.svg)
 
-[DialogUserInterface functions](../../dialoguserinterface/index.md) · [All functions](../../index.md)
+[Dialog and User Interface functions](../../dialoguserinterface/index.md) · [All functions](../../index.md)
 
 Enable interaction by default, or suspend it until re-enabled.
 
@@ -13,22 +13,18 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| menu `menu` | `ref<frog.menu>` | Required | Not specified | — |
-| enabled `enabled` | `bool` | Optional | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| menu | `ref<frog.menu>` | Required | Not specified |
+| enabled | `bool` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| menu out `menu_out` | `ref<frog.menu>` | Required | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| menu out | `ref<frog.menu>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -55,21 +51,23 @@ Required provider: `graphical_front_panel`.
 Requires a running graphical Front Panel.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `menu` | `ref<frog.menu>` | `exact` | `single` | — |
-| INPUT | `enabled` | `bool` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `menu_out` | `ref<frog.menu>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `menu` | `required` | `ref<frog.menu>` | `exact` | `single` | — |
+| INPUT | `enabled` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `menu_out` | `required` | `ref<frog.menu>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `required` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
 
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../examples/index.md).
+[Open the Windows menu and cursor exercises](../../../examples/windows-ui.md) to trace the reference and error wires on a live Front Panel.
 
 ## Identity and references
 
@@ -79,4 +77,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Definition: `frog.studio.dialog.menu.enable_menu_tracking`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/enable-menu-tracking.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

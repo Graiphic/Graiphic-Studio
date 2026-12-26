@@ -24,20 +24,16 @@ Encode an imported LabVIEW Variant payload as an I16 type descriptor and binary 
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| variant `variant` | `variant` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| variant | `variant` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| type string `type_string` | `array<i16,rank=1>` | Required | — | — |
-| data string `data_string` | `string` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| type string | `array<i16,rank=1>` |
+| data string | `string` |
 
 ## Types and connection rules
 
@@ -66,15 +62,23 @@ Available only for signatures admitted by the native target. The two connectors 
 - Payloads outside the admitted LabVIEW binary format require an explicit implementation.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `variant` | `variant` | `exact` | `single` | — |
-| OUTPUT | `type_string` | `array<i16,rank=1>` | `exact` | `single` | — |
-| OUTPUT | `data_string` | `string` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `variant` | `required` | `variant` | `exact` | `single` | — |
+| OUTPUT | `type_string` | `required` | `array<i16,rank=1>` | `exact` | `single` | — |
+| OUTPUT | `data_string` | `required` | `string` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Encode a numeric Variant. Keep its I16 type descriptor and binary data string together for a decode round trip. Preserve embedded zero bytes in the binary string.
 
 ## Examples
 
@@ -87,4 +91,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Definition: `frog.studio.variant.labview.to_flattened_string`.
 - This identity is retained for existing documents and is hidden from new palette placement.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -5,33 +5,40 @@
 
 [Hardware functions](../../index.md) · [All functions](../../../index.md)
 
+Read load and frequency for a zero-based CPU core index.
+
+[Jetson Orin](../../../../guides/jetson.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
+<details>
+<summary>Résumé français de l’aide Studio</summary>
+
 Charge et fréquence d’un cœur numéroté à partir de zéro.
+
+</details>
 
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
+Charge et fréquence d’un cœur numéroté à partir de zéro.
+
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| ref `ref` | `ref<"frog.jetson_orin.monitor">` | Required | Not specified | — |
-| core `core` | `u32` | Required | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| ref | `ref<"frog.jetson_orin.monitor">` | Required | Not specified |
+| core | `u32` | Required | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| ref `ref_out` | `ref<"frog.jetson_orin.monitor">` | Recommended | — | — |
-| online `online` | `bool` | Recommended | — | — |
-| load percent `load_percent` | `f64` | Recommended | — | — |
-| clock mhz `clock_mhz` | `f64` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| ref | `ref<"frog.jetson_orin.monitor">` |
+| online | `bool` |
+| load percent | `f64` |
+| clock mhz | `f64` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -60,24 +67,34 @@ Native admission requires a qualified provider.
 - Native FIR/runtime lowering of hardware operations is pending.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `ref` | `ref<"frog.jetson_orin.monitor">` | `exact` | `single` | — |
-| INPUT | `core` | `u32` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `ref_out` | `ref<"frog.jetson_orin.monitor">` | `exact` | `single` | — |
-| OUTPUT | `online` | `bool` | `exact` | `single` | — |
-| OUTPUT | `load_percent` | `f64` | `exact` | `single` | — |
-| OUTPUT | `clock_mhz` | `f64` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `ref` | `required` | `ref<"frog.jetson_orin.monitor">` | `exact` | `single` | — |
+| INPUT | `core` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `ref_out` | `recommended` | `ref<"frog.jetson_orin.monitor">` | `exact` | `single` | — |
+| OUTPUT | `online` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `load_percent` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `clock_mhz` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
+## Virtual Orin NX example
+
+[Open Board Monitor](../monitor/open.md) → [Refresh Board Sample](../monitor/refresh.md) → **Read CPU Core** → [Close Board Monitor](../monitor/close.md)
+
+Core 7 was online at 900 MHz with a load of 25%. Check the core count before reusing this index on another profile.
+
+Use the error terminals to order dependent operations. Reuse each resource reference until its close operation. These observations come from the virtual provider. Studio Run support depends on the selected target and operation.
+
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+[Open the Orin wiring exercises](../../../../examples/orin.md) and inspect `28-Orin-performance-cpu.frog`, `52-Orin-performance-cpu.frog`. The archive illustrates wiring. Numerical observations on this page refer to separate virtual provider exercises.
 
 ## Identity and references
 
@@ -86,4 +103,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.palette.hardware.jetson_orin.performance.cpu.v1`.
 - Definition: `frog.studio.hardware.jetson_orin.performance.cpu`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

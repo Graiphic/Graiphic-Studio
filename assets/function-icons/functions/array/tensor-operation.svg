@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" data-frog-shape-standard="square" role="img">
+  <title>Tensor</title>
+  <rect x="1" y="1" width="46" height="46" rx="4.5" fill="#FFFCC8" stroke="#9A914D" stroke-width="1.8"/>
+  <g data-role="glyph"><path d="M17 10H38V31 M10 17H31V38H10Z M20.5 17V38 M10 27.5H31" fill="none" stroke="#4C4B3B" stroke-width="2.3" stroke-linejoin="round"/></g>
+</svg>

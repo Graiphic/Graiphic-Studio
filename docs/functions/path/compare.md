@@ -28,24 +28,20 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| path 1 `path_1` | `path` | Required | Not specified | — |
-| path 2 `path_2` | `path` | Required | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Optional (binding) | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| path 1 | `path` | Required | Not specified |
+| path 2 | `path` | Required | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Optional (binding) | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| relative path `relative_path` | `path` | Recommended (help); Required (binding) | — | — |
-| common path `common_path` | `path` | Recommended (help); Required (binding) | — | — |
-| path 2 relative to path 1 `path_2_relative_to_path_1` | `bool` | Recommended (help); Required (binding) | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| relative path | `path` |
+| common path | `path` |
+| path 2 relative to path 1 | `bool` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and Compatibility
 
@@ -95,19 +91,31 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `path_1` | `path` | `any_explicit` | `single` | — |
-| INPUT | `path_2` | `path` | `any_explicit` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
-| OUTPUT | `relative_path` | `path` | `any_explicit` | `single` | — |
-| OUTPUT | `common_path` | `path` | `any_explicit` | `single` | — |
-| OUTPUT | `path_2_relative_to_path_1` | `bool` | `any_explicit` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `path_1` | `required` | `path` | `any_explicit` | `single` | — |
+| INPUT | `path_2` | `required` | `path` | `any_explicit` | `single` | — |
+| INPUT | `error_in` | `optional` (help `recommended`) | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
+| OUTPUT | `relative_path` | `required` (help `recommended`) | `path` | `any_explicit` | `single` | — |
+| OUTPUT | `common_path` | `required` (help `recommended`) | `path` | `any_explicit` | `single` | — |
+| OUTPUT | `path_2_relative_to_path_1` | `required` (help `recommended`) | `bool` | `any_explicit` | `single` | — |
+| OUTPUT | `error_out` | `required` (help `recommended`) | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Compare Paths](../../examples/path.compare.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `relative_path` | `path` | `"logs"` | `exact` |
+| `path_2_relative_to_path_1` | `bool` | `true` | `exact` |
+| `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `{"code":0,"source":"","status":false}` | `exact` |
 
 ## Examples
 
@@ -122,4 +130,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.path.compare`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/utility/libraryn-llb/compare-two-paths-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

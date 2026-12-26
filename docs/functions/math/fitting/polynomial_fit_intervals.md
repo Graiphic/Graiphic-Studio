@@ -28,26 +28,22 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| confidence level `confidence_level` | `f64` | Optional | Not specified | — |
-| Y `y` | `array<f64>` | Required | Not specified | — |
-| X `x` | `array<f64>` | Required | Not specified | — |
-| Weight `weight` | `array<f64>` | Optional | Not specified | — |
-| Polynomial Coefficients `coefficients` | `array<f64>` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| confidence level | `f64` | Optional | Not specified |
+| Y | `array<f64>` | Required | Not specified |
+| X | `array<f64>` | Required | Not specified |
+| Weight | `array<f64>` | Optional | Not specified |
+| Polynomial Coefficients | `array<f64>` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Upper Bound `upper_bound` | `array<f64>` | Recommended | — | — |
-| Lower Bound `lower_bound` | `array<f64>` | Recommended | — | — |
-| Delta Polynomial Coefficients `delta_coefficients` | `array<f64>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Upper Bound | `array<f64>` |
+| Lower Bound | `array<f64>` |
+| Delta Polynomial Coefficients | `array<f64>` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -97,21 +93,32 @@ Required provider: `frog.studio.math.fitting.owned@1`.
 Each selected variant has its own exact public native operation identity and signature. A strict model callback must be admitted and compiled through the same prepared native graph; no historical Highlight or text substitution fallback.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `confidence_level` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `y` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `weight` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `coefficients` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| OUTPUT | `upper_bound` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `lower_bound` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `delta_coefficients` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `confidence_level` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `y` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `x` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `weight` | `optional` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `coefficients` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| OUTPUT | `upper_bound` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `lower_bound` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `delta_coefficients` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Poly Fit Intvl](../../../examples/math.fitting.polynomial_fit_intervals.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `lower_bound` | `array<f64>` | `[6,17,34,57,86,121]` | `float` (absolute `2e-10`, relative `2e-10`) |
+| `upper_bound` | `array<f64>` | `[6,17,34,57,86,121]` | `float` (absolute `2e-10`, relative `2e-10`) |
 
 ## Examples
 
@@ -128,4 +135,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/6fits-llb/confidence-interval-polynomial-vi.html).
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/6fits-llb/prediction-interval-polynomial-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

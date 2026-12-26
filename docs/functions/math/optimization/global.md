@@ -22,30 +22,26 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| function data `data` | `variant` | Optional | Not specified | — |
-| objective function `function` | `ref<connectivity.document.strict,cluster<in_parameters:array<f64>,in_data:variant,out_value:array<f64>,out_equalities:array<f64>,out_inequalities:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | Required | Not specified | — |
-| parameter bounds `bounds` | `cluster<minimum:array<f64>,maximum:array<f64>>` | Required | Not specified | — |
-| initial parameters `initial_parameters` | `array<f64,rank=2>` | Optional | Not specified | — |
-| beginning state `beginning_state` | `cluster<population:cluster<parameters:array<f64,rank=2>,objectives:array<f64,rank=2>,equalities:array<f64,rank=2>,inequalities:array<f64,rank=2>,base_index:i32>,pareto:array<i32>>` | Optional | Not specified | — |
-| evolution settings `evolution` | `cluster<population_size:i32,scale:f64,crossover_rate:f64,mutation:i32,crossover:i32,bound_mapping:i32,seed:u64>` | Optional | Not specified | — |
-| stopping criteria `criteria` | `cluster<max_iterations:i32,max_function_calls:i32,max_time:f64>` | Optional | Not specified | — |
-| error in (no error) `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| function data | `variant` | Optional | Not specified |
+| objective function | <details><summary>Ref · full type</summary><code>ref&lt;connectivity.document.strict,cluster&lt;in_parameters:array&lt;f64&gt;,in_data:variant,out_value:array&lt;f64&gt;,out_equalities:array&lt;f64&gt;,out_inequalities:array&lt;f64&gt;,out_diagnostic:cluster&lt;status:bool,code:i32,source:string&gt;&gt;&gt;</code></details> | Required | Not specified |
+| parameter bounds | `cluster<minimum:array<f64>,maximum:array<f64>>` | Required | Not specified |
+| initial parameters | `array<f64,rank=2>` | Optional | Not specified |
+| beginning state | <details><summary>Cluster · full type</summary><code>cluster&lt;population:cluster&lt;parameters:array&lt;f64,rank=2&gt;,objectives:array&lt;f64,rank=2&gt;,equalities:array&lt;f64,rank=2&gt;,inequalities:array&lt;f64,rank=2&gt;,base_index:i32&gt;,pareto:array&lt;i32&gt;&gt;</code></details> | Optional | Not specified |
+| evolution settings | `cluster<population_size:i32,scale:f64,crossover_rate:f64,mutation:i32,crossover:i32,bound_mapping:i32,seed:u64>` | Optional | Not specified |
+| stopping criteria | `cluster<max_iterations:i32,max_function_calls:i32,max_time:f64>` | Optional | Not specified |
+| error in (no error) | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| minimum `minimum` | `array<f64>` | Optional | — | — |
-| f(minimum) `cost` | `array<f64>` | Optional | — | — |
-| ending state `ending_state` | `cluster<population:cluster<parameters:array<f64,rank=2>,objectives:array<f64,rank=2>,equalities:array<f64,rank=2>,inequalities:array<f64,rank=2>,base_index:i32>,pareto:array<i32>>` | Optional | — | — |
-| number of function evaluations `evaluations` | `i32` | Optional | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| minimum | `array<f64>` |
+| f(minimum) | `array<f64>` |
+| ending state | <details><summary>Cluster · full type</summary><code>cluster&lt;population:cluster&lt;parameters:array&lt;f64,rank=2&gt;,objectives:array&lt;f64,rank=2&gt;,equalities:array&lt;f64,rank=2&gt;,inequalities:array&lt;f64,rank=2&gt;,base_index:i32&gt;,pareto:array&lt;i32&gt;&gt;</code></details> |
+| number of function evaluations | `i32` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -75,23 +71,25 @@ Required provider: `frog.studio.math.optimization.owned@1`.
 Exact owned native service; target admission and end-to-end qualification remain separately attributed.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `data` | `variant` | `exact` | `single` | — |
-| INPUT | `function` | `ref<connectivity.document.strict,cluster<in_parameters:array<f64>,in_data:variant,out_value:array<f64>,out_equalities:array<f64>,out_inequalities:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | `exact` | `single` | — |
-| INPUT | `bounds` | `cluster<minimum:array<f64>,maximum:array<f64>>` | `exact` | `single` | — |
-| INPUT | `initial_parameters` | `array<f64,rank=2>` | `exact` | `single` | — |
-| INPUT | `beginning_state` | `cluster<population:cluster<parameters:array<f64,rank=2>,objectives:array<f64,rank=2>,equalities:array<f64,rank=2>,inequalities:array<f64,rank=2>,base_index:i32>,pareto:array<i32>>` | `exact` | `single` | — |
-| INPUT | `evolution` | `cluster<population_size:i32,scale:f64,crossover_rate:f64,mutation:i32,crossover:i32,bound_mapping:i32,seed:u64>` | `exact` | `single` | — |
-| INPUT | `criteria` | `cluster<max_iterations:i32,max_function_calls:i32,max_time:f64>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `minimum` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `cost` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `ending_state` | `cluster<population:cluster<parameters:array<f64,rank=2>,objectives:array<f64,rank=2>,equalities:array<f64,rank=2>,inequalities:array<f64,rank=2>,base_index:i32>,pareto:array<i32>>` | `exact` | `single` | — |
-| OUTPUT | `evaluations` | `i32` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `data` | `optional` | `variant` | `exact` | `single` | — |
+| INPUT | `function` | `required` | `ref<connectivity.document.strict,cluster<in_parameters:array<f64>,in_data:variant,out_value:array<f64>,out_equalities:array<f64>,out_inequalities:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | `exact` | `single` | — |
+| INPUT | `bounds` | `required` | `cluster<minimum:array<f64>,maximum:array<f64>>` | `exact` | `single` | — |
+| INPUT | `initial_parameters` | `optional` | `array<f64,rank=2>` | `exact` | `single` | — |
+| INPUT | `beginning_state` | `optional` | `cluster<population:cluster<parameters:array<f64,rank=2>,objectives:array<f64,rank=2>,equalities:array<f64,rank=2>,inequalities:array<f64,rank=2>,base_index:i32>,pareto:array<i32>>` | `exact` | `single` | — |
+| INPUT | `evolution` | `optional` | `cluster<population_size:i32,scale:f64,crossover_rate:f64,mutation:i32,crossover:i32,bound_mapping:i32,seed:u64>` | `exact` | `single` | — |
+| INPUT | `criteria` | `optional` | `cluster<max_iterations:i32,max_function_calls:i32,max_time:f64>` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `minimum` | `optional` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `cost` | `optional` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `ending_state` | `optional` | `cluster<population:cluster<parameters:array<f64,rank=2>,objectives:array<f64,rank=2>,equalities:array<f64,rank=2>,inequalities:array<f64,rank=2>,base_index:i32>,pareto:array<i32>>` | `exact` | `single` | — |
+| OUTPUT | `evaluations` | `optional` | `i32` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
 
@@ -109,4 +107,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.optimization.global`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/numericaloptimization/global-optimization-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

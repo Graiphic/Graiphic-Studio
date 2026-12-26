@@ -3,7 +3,7 @@
 
 ![Events function icon](../../../assets/function-icons/functions/dialog/events/00_Events.svg)
 
-[DialogUserInterface functions](../dialoguserinterface/index.md) · [All functions](../index.md)
+[Dialog and User Interface functions](../dialoguserinterface/index.md) · [All functions](../index.md)
 
 Typed event sources and dynamic subscriptions. Event Structure is another access to the existing structure. Independent registrations each receive a copy; sharing a registration shares one queue. Local Studio execution resources are not persisted as live handles.
 
@@ -38,4 +38,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `dialog.events`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview/page/dynamically-registering-for-events.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

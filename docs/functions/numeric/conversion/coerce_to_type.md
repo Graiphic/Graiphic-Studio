@@ -24,20 +24,16 @@ The type model determines the scalar representation of the value input and resul
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x `data_in` | `T:numeric` | Required | Not specified | — |
-| type `type` | `T:numeric` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| x | `T:numeric` | Required | Not specified |
+| type | `T:numeric` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| coerced x `data_out` | `T:numeric` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| coerced x | `T:numeric` |
 
 ## Types and connection rules
 
@@ -66,15 +62,23 @@ Required provider: `frog.studio.numeric.aggregate-left-fold@1`.
 The compiled receiver performs numeric coercion to the wired model, then transfers the value at that representation.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `data_in` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `type` | `f64` | `any_explicit` | `single` | — |
-| OUTPUT | `data_out` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `data_in` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `type` | `required` | `f64` | `any_explicit` | `single` | — |
+| OUTPUT | `data_out` | `required` | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example to predict what to inspect on a compatible target.
+
+Use integer 7 for the input value and a DBL model containing 99. Expect a DBL 7. Replacing the model with DBL 0 leaves that result unchanged.
 
 ## Examples
 
@@ -88,4 +92,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Definition: `frog.studio.numeric.conversion.coerce_to_type`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview/page/numeric-conversion.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

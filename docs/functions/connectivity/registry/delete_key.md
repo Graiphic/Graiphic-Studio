@@ -24,23 +24,19 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| refnum `refnum` | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | Not specified | DLL refnum identifying the open registry key used by this operation. |
-| subkey `subkey` | `string` | Recommended; NI flag unverified | Not specified | Name of the child registry key relative to the chosen root or key reference. |
-| registry view `registry_view` | `u16` | Recommended; NI flag unverified | Not specified | Selects the default, 32-bit or 64-bit registry view on a 64-bit operating system. |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| refnum | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | Not specified | DLL refnum identifying the open registry key used by this operation. |
+| subkey | `string` | Recommended; NI flag unverified | Not specified | Name of the child registry key relative to the chosen root or key reference. |
+| registry view | `u16` | Recommended; NI flag unverified | Not specified | Selects the default, 32-bit or 64-bit registry view on a 64-bit operating system. |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| refnum out `refnum_out` | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | — | The open registry key refnum forwarded by this operation. |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | — | Error information from this node using the shared status, code and source cluster. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| refnum out | `ref<connectivity.registry.key>` | The open registry key refnum forwarded by this operation. |
+| error out | `cluster<status:bool,code:i32,source:string>` | Error information from this node using the shared status, code and source cluster. |
 
 ## Types and connection rules
 
@@ -75,18 +71,28 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `refnum` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
-| INPUT | `subkey` | `string` | `exact` | `single` | — |
-| INPUT | `registry_view` | `u16` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `refnum_out` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `refnum` | `recommended` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
+| INPUT | `subkey` | `recommended` | `string` | `exact` | `single` | — |
+| INPUT | `registry_view` | `recommended` | `u16` | `exact` | `single` | — |
+| INPUT | `error_in` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `refnum_out` | `recommended` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Delete a sample registry subkey](../../../examples/connectivity.registry.delete_key.editable.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `outgoing` | `cluster<"status":bool,"code":i32,"source":string>` | `{"status":false,"code":0,"source":""}` | `exact` |
 
 ## Examples
 
@@ -103,4 +109,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.connectivity.registry.delete_key`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/registry/registry-llb/delete-registry-key-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

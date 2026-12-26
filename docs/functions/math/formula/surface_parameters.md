@@ -28,28 +28,24 @@ Contract status: **defined**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| formula `formula` | `string` | Required | Not specified | — |
-| Parameters `parameters` | `array<cluster<name:string,value:f64>>` | Optional | Not specified | — |
-| Variables `variables` | `array<string>` | Optional | Not specified | — |
-| Start `start` | `array<f64>` | Optional | Not specified | — |
-| End `end` | `array<f64>` | Optional | Not specified | — |
-| number of points `points` | `u32` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| formula | `string` | Required | Not specified |
+| Parameters | `array<cluster<name:string,value:f64>>` | Optional | Not specified |
+| Variables | `array<string>` | Optional | Not specified |
+| Start | `array<f64>` | Optional | Not specified |
+| End | `array<f64>` | Optional | Not specified |
+| number of points | `u32` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| X1 Values `x1_values` | `array<f64>` | Recommended | — | — |
-| X2 Values `x2_values` | `array<f64>` | Recommended | — | — |
-| Y Values `y_values` | `array<f64,rank=2>` | Recommended | — | — |
-| ticks `ticks` | `u32` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| X1 Values | `array<f64>` |
+| X2 Values | `array<f64>` |
+| Y Values | `array<f64,rank=2>` |
+| ticks | `u32` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -97,23 +93,36 @@ Required provider: `frog.studio.formula.evaluation@1`.
 Local typed Studio formula service; actual native backend admission is required. Palette declaration alone is not a compilation or deployment proof.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `formula` | `string` | `exact` | `single` | — |
-| INPUT | `parameters` | `array<cluster<name:string,value:f64>>` | `exact` | `single` | — |
-| INPUT | `variables` | `array<string>` | `exact` | `single` | — |
-| INPUT | `start` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `end` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `points` | `u32` | `exact` | `single` | — |
-| OUTPUT | `x1_values` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `x2_values` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `y_values` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `ticks` | `u32` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `formula` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `parameters` | `optional` | `array<cluster<name:string,value:f64>>` | `exact` | `single` | — |
+| INPUT | `variables` | `optional` | `array<string>` | `exact` | `single` | — |
+| INPUT | `start` | `optional` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `end` | `optional` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `points` | `optional` | `u32` | `exact` | `single` | — |
+| OUTPUT | `x1_values` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `x2_values` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `y_values` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `ticks` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Sample a surface with parameters](../../../examples/math.formula.surface_parameters.weighted-grid.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `output-x1_values` | `array<f64>` | `[0,1]` | `float` (absolute `1e-12`, relative `1e-12`) |
+| `output-x2_values` | `array<f64>` | `[0,2]` | `float` (absolute `1e-12`, relative `1e-12`) |
+| `output-y_values` | `array<f64,rank=2>` | `{"shape":[2,2],"elements":[0,2,6,8]}` | `float` (absolute `1e-12`, relative `1e-12`) |
+| `output-error` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -130,4 +139,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/2dexplo-llb/eval-x-y-z-t1-t2-vi.html).
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/2dexplo-llb/eval-y-f-a-x1-x2-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

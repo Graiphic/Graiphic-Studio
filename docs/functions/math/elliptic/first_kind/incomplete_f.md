@@ -28,20 +28,16 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| k `k` | `f64` | Required | Not specified | — |
-| a `a` | `f64` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| k | `f64` | Required | Not specified |
+| a | `f64` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| F `value` | `f64` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| F | `f64` |
 
 ## Types and Compatibility
 
@@ -98,15 +94,25 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `k` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `a` | `f64` | `numeric_implicit` | `single` | — |
-| OUTPUT | `value` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `k` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `a` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| OUTPUT | `value` | `recommended` | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Elliptic 1 — reference 1](../../../../examples/math.elliptic.first_kind.incomplete_f.reference_1.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `output-value` | `f64` | `-7.0` | `float` (absolute `5e-13`, relative `5e-13`) |
 
 ## Examples
 
@@ -124,4 +130,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.elliptic.first_kind.incomplete_f`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/specialfunctions-llb/incomplete-elliptic-integral-f-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

@@ -7,16 +7,18 @@
 
 Browse the System Resources palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Read RAM](system/memory.md) | Mémoire de la machine virtuelle en Mio. |
-| [Read Swap](system/swap.md) | Occupation de la mémoire d’échange en Mio. |
-| [Read System Storage](system/storage.md) | État du volume système simulé. |
-| [Read Network Link](system/network.md) | État de la liaison réseau simulée et débit négocié. |
+| [Read RAM](system/memory.md) | Read total, used and available RAM in MiB on the virtual board. |
+| [Read Swap](system/swap.md) | Read total and used swap space in MiB. |
+| [Read System Storage](system/storage.md) | Read total and available system volume space and the read-only flag. |
+| [Read Network Link](system/network.md) | Check the simulated network link and negotiated speed. |
 
 ## Examples
 
@@ -27,4 +29,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.system`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

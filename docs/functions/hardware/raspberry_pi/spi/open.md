@@ -7,10 +7,14 @@
 
 Opens the SPI device identified by its alias on the target.
 
+[Raspberry Pi](../../../../guides/raspberry-pi.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
 **Ouvrir un périphérique SPI**
+
+Ouvre le périphérique SPI désigné par son alias sur la cible.
 
 </details>
 
@@ -20,23 +24,19 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| device alias `alias` | `string` | Required | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| device alias | `string` | Required | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| SPI device out `device_out` | `ref<"frog.pi.spi.device">` | Recommended | — | — |
-| SPI status `status` | `u32` | Recommended | — | — |
-| native error number `native_errno` | `i32` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| SPI device out | `ref<"frog.pi.spi.device">` |
+| SPI status | `u32` |
+| native error number | `i32` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -67,16 +67,18 @@ Requires spi.v1, an authorized device alias and a compatible target profile.
 - Requires an authorized SPI device on the target and electrical qualification.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `alias` | `string` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `device_out` | `ref<"frog.pi.spi.device">` | `exact` | `single` | — |
-| OUTPUT | `status` | `u32` | `exact` | `single` | — |
-| OUTPUT | `native_errno` | `i32` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `alias` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `device_out` | `recommended` | `ref<"frog.pi.spi.device">` | `exact` | `single` | — |
+| OUTPUT | `status` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `native_errno` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
@@ -89,8 +91,8 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 ## Identity and references
 
 - Catalogue ID: `hardware.raspberry_pi.spi.open`.
-- Parent palette: [Raspberry Pi](../../raspberry_pi.md).
+- Parent palette: [SPI](../spi.md).
 - Profile: `frog.studio.palette.hardware.raspberry_pi.spi.open.v1`.
 - Definition: `frog.studio.hardware.raspberry_pi.spi.open`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

@@ -28,23 +28,19 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Y `y` | `array<f64>` | Required | Not specified | — |
-| X `x` | `array<f64>` | Required | Not specified | — |
-| x value `x_value` | `f64` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| Y | `array<f64>` | Required | Not specified |
+| X | `array<f64>` | Required | Not specified |
+| x value | `f64` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| interpolation value `interpolation_value` | `f64` | Recommended | — | — |
-| interpolation error `interpolation_error` | `f64` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| interpolation value | `f64` |
+| interpolation error | `f64` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -92,18 +88,30 @@ Required provider: `frog.studio.math.interpolation.owned@1`.
 Declared per selected exact native variant. Complete-graph admission and attributed runtime execution are separate; malformed data receives mathematical diagnostics rather than a document-corruption classification.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `y` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `x_value` | `f64` | `numeric_implicit` | `single` | — |
-| OUTPUT | `interpolation_value` | `f64` | `exact` | `single` | — |
-| OUTPUT | `interpolation_error` | `f64` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `y` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `x` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `x_value` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| OUTPUT | `interpolation_value` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `interpolation_error` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Rational Interpolation](../../../examples/math.interpolation.rational_interpolation.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `interpolation_value` | `f64` | `1.4` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `interpolation_error` | `f64` | `0.06666666666666667` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `error` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -119,4 +127,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.interpolation.rational_interpolation`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/5stat-llb/rational-interpolation-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

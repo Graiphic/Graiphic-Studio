@@ -1,6 +1,10 @@
 # Current capabilities and limits
 
-**25 November 2026.** The [November Studio update](studio-update-2026-11-25.md) lists recent workflows and their tested application versions. The current example catalogue contains 1,169 documents. The run counts below apply to the October set identified here.
+**26 December 2026.** The [function reference](../functions/index.md) covers 19 families. The [example catalogue](../examples/index.md) now lists 1,189 documents. See [versions and verification](../guides/verification.md) for the installed versions in the screenshots and the latest measurements. Availability depends on your Studio version, installed modules and target.
+
+## Earlier measurements
+
+**25 November 2026.** The [November Studio update](studio-update-2026-11-25.md) lists recent workflows and their tested application versions. The November example catalogue contained 1,169 documents. The run counts below apply to the October set identified here.
 
 **Documentation reconciliation: 26 October 2026.** See the [refresh and evidence boundaries](documentation-refresh-2026-10-26.md) for current guides, retained declarations and icon provenance.
 

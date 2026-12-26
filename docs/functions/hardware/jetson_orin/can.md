@@ -7,16 +7,18 @@
 
 Browse the CAN palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open CAN](can/open.md) | Boucle CAN classique, identifiant standard sur 11 bits. |
-| [Send CAN Frame](can/send.md) | Accepter jusqu’à 8 octets par trame. |
-| [Receive CAN Frame](can/receive.md) | Lire la plus ancienne trame ou signaler une file vide. |
-| [Close CAN](can/close.md) | Libérer le contrôleur. |
+| [Open CAN](can/open.md) | Open a classic CAN loopback channel with standard 11-bit identifiers. |
+| [Send CAN Frame](can/send.md) | Send up to eight bytes with a standard CAN identifier. |
+| [Receive CAN Frame](can/receive.md) | Read the oldest CAN frame and check the presence flag before using the payload. |
+| [Close CAN](can/close.md) | Release the virtual CAN controller. |
 
 ## Examples
 
@@ -27,4 +29,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.can`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

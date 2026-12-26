@@ -28,21 +28,17 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| ordered x array `ordered_x_array` | `array<f64>` | Required | Not specified | — |
-| x value `x_value` | `f64` | Required | Not specified | — |
-| starting index `starting_index` | `i32` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| ordered x array | `array<f64>` | Required | Not specified |
+| x value | `f64` | Required | Not specified |
+| starting index | `i32` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| fractional index `fractional_index` | `f64` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| fractional index | `f64` |
 
 ## Types and Compatibility
 
@@ -90,16 +86,26 @@ Required provider: `frog.studio.math.interpolation.owned@1`.
 Declared per selected exact native variant. Complete-graph admission and attributed runtime execution are separate; malformed data receives mathematical diagnostics rather than a document-corruption classification.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `ordered_x_array` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `x_value` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `starting_index` | `i32` | `numeric_implicit` | `single` | — |
-| OUTPUT | `fractional_index` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `ordered_x_array` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `x_value` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `starting_index` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| OUTPUT | `fractional_index` | `recommended` | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Search Ordered Table](../../../examples/math.interpolation.search_ordered_table.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `fractional_index` | `f64` | `1.5` | `float` (absolute `2e-12`, relative `2e-12`) |
 
 ## Examples
 
@@ -115,4 +121,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.interpolation.search_ordered_table`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/interp-llb/search-ordered-table-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -5,7 +5,7 @@
 
 [Cluster functions](index.md) · [All functions](../index.md)
 
-Diagram node for building a cluster. Ports are available for authoring; execution requires target support.
+Combine the wired values in terminal order to form one record. Each field keeps its own data type.
 
 <details>
 <summary>Résumé français de l’aide Studio</summary>
@@ -22,28 +22,22 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| element1 `element1` | `T:any` | Required | Not specified | — |
-| element2 `element2` | `T:any` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| element1 | `T:any` | Required | Not specified |
+| element2 | `T:any` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| cluster `cluster` | `T:cluster` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| cluster | `T:cluster` |
 
 Additional input IDs: `elementN`, starting at 3.
 
 ## Types and Compatibility
 
 The notes below retain the reviewed help's original NI and Studio scopes. An NI overload is not a claim of Studio runtime support; the authoring profile and execution limits remain separate.
-
-Inputs of any types T1..Tn -&gt; Cluster&lt;T1..Tn&gt; in connector order.
 
 Studio authoring ports for cluster.build.
 
@@ -79,15 +73,23 @@ Authoring support is not an execution capability.
 - Execution requires explicit support by the active target.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `element1` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `element2` | `f64` | `any_explicit` | `single` | — |
-| OUTPUT | `cluster` | `cluster<>` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `element1` | `required` | `f64` | `any_explicit` | `single` | — |
+| INPUT | `element2` | `required` | `f64` | `any_explicit` | `single` | — |
+| OUTPUT | `cluster` | `required` | `cluster<>` | `any_explicit` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Connect an I32 value of 7 to `element1` and a Boolean true to `element2`. Inspect the cluster in the same order and verify each member’s type.
 
 ## Examples
 
@@ -101,4 +103,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - This identity is retained for existing documents and is hidden from new palette placement.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/build-cluster.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

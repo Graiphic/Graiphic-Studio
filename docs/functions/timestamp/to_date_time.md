@@ -28,20 +28,16 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| time stamp `time_stamp` | `T:any` | Recommended (help); Optional (binding) | Not specified | — |
-| to UTC? `to_utc` | `bool` | Recommended (help); Optional (binding) | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| time stamp | `T:any` | Recommended (help); Optional (binding) | Not specified |
+| to UTC? | `bool` | Recommended (help); Optional (binding) | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| date time rec `date_time_rec` | `cluster<fractional_second:f64,second:i32,minute:i32,hour:i32,day_of_month:i32,month:i32,year:i32,day_of_week:i32,day_of_year:i32,dst:i32>` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| date time rec | `cluster<fractional_second:f64,second:i32,minute:i32,hour:i32,day_of_month:i32,month:i32,year:i32,day_of_week:i32,day_of_year:i32,dst:i32>` |
 
 ## Types and Compatibility
 
@@ -85,15 +81,25 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `time_stamp` | `timestamp` | `any_explicit` | `single` | — |
-| INPUT | `to_utc` | `bool` | `any_explicit` | `single` | — |
-| OUTPUT | `date_time_rec` | `cluster<fractional_second:f64,second:i32,minute:i32,hour:i32,day_of_month:i32,month:i32,year:i32,day_of_week:i32,day_of_year:i32,dst:i32>` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `time_stamp` | `optional` (help `recommended`) | `timestamp` | `any_explicit` | `single` | — |
+| INPUT | `to_utc` | `optional` (help `recommended`) | `bool` | `any_explicit` | `single` | — |
+| OUTPUT | `date_time_rec` | `required` (help `recommended`) | `cluster<fractional_second:f64,second:i32,minute:i32,hour:i32,day_of_month:i32,month:i32,year:i32,day_of_week:i32,day_of_year:i32,dst:i32>` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Convert a timestamp to UTC](../../examples/timestamp.to_date_time.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `date_time_rec` | `cluster<"fractional_second":f64,"second":i32,"minute":i32,"hour":i32,"day_of_month":i32,"month":i32,"year":i32,"day_of_week":i32,"day_of_year":i32,"dst":i32>` | `{"day_of_month":31,"day_of_week":2,"day_of_year":365,"dst":0,"fractional_second":0.5,"hour":0,"minute":0,"month":12,"second":0,"year":2001}` | `exact` |
 
 ## Examples
 
@@ -108,4 +114,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.timestamp.to_date_time`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/seconds-to-date-time.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

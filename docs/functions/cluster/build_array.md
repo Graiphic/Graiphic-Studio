@@ -5,7 +5,7 @@
 
 [Cluster functions](index.md) · [All functions](../index.md)
 
-Diagram node for building an array of clusters. Ports are available for authoring; execution requires target support.
+Wrap each input in a single-field cluster and return those records as a one-dimensional array. The inputs must share a compatible type.
 
 <details>
 <summary>Résumé français de l’aide Studio</summary>
@@ -22,27 +22,21 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| element1 `element1` | `T:any` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| element1 | `T:any` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| array `array` | `array<T:cluster,rank>=1>` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| array | `array<T:cluster,rank>=1>` |
 
 Additional input IDs: `elementN`, starting at 2.
 
 ## Types and Compatibility
 
 The notes below retain the reviewed help's original NI and Studio scopes. An NI overload is not a claim of Studio runtime support; the authoring profile and execution limits remain separate.
-
-N compatible values of T -&gt; 1D Array of N single-field Clusters&lt;T&gt;. Studio accepts scalars and aggregates with compatible shapes and numeric coercions.
 
 Wraps each input value independently in a single-field Cluster and builds a 1D Array with one element per input. Scalars, Arrays and Clusters are accepted; all inputs must have one common effective type under normal numeric coercion rules.
 
@@ -78,12 +72,14 @@ Authoring support is not an execution capability.
 - Execution requires explicit support by the active target.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `element1` | `f64` | `any_explicit` | `single` | — |
-| OUTPUT | `array` | `array<cluster<>,rank=1>` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `element1` | `required` | `f64` | `any_explicit` | `single` | — |
+| OUTPUT | `array` | `required` (help `recommended`) | `array<cluster<>,rank=1>` | `any_explicit` | `single` | — |
 
 </details>
 
@@ -100,4 +96,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.cluster.build_array`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/build-cluster-array.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

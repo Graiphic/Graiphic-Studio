@@ -35,23 +35,19 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| numbers `numbers` | `array<c64>` | Required | Not specified | — |
-| order `order` | `u16` | Optional | Not specified | — |
-| method `method` | `u16` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| numbers | `array<c64>` | Required | Not specified |
+| order | `u16` | Optional | Not specified |
+| method | `u16` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `array<c64>` | Recommended | — | — |
-| indices `indices` | `array<i32>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `array<c64>` |
+| indices | `array<i32>` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -81,18 +77,29 @@ Required provider: `frog.studio.linear-algebra.native@1`.
 Declared native provider capability; actual admission, compilation and execution require the complete typed graph and its explicit provider dependencies.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `numbers` | `array<c64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `order` | `u16` | `numeric_implicit` | `single` | — |
-| INPUT | `method` | `u16` | `numeric_implicit` | `single` | — |
-| OUTPUT | `result` | `array<c64>` | `exact` | `single` | — |
-| OUTPUT | `indices` | `array<i32>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `numbers` | `required` | `array<c64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `order` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| INPUT | `method` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| OUTPUT | `result` | `recommended` | `array<c64>` | `exact` | `single` | — |
+| OUTPUT | `indices` | `recommended` | `array<i32>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Sort Complex Numbers](../../../examples/math.polynomial.sort_complex.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `array<c64>` | `[{"imaginary":3.0,"real":-1.0},{"imaginary":-1.0,"real":2.0},{"imaginary":1.0,"real":2.0}]` | `float` (absolute `0`, relative `0`) |
+| `indices` | `array<i32>` | `[1,2,0]` | `float` (absolute `0`, relative `0`) |
 
 ## Examples
 
@@ -108,4 +115,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.polynomial.sort_complex`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/anpolynomial-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

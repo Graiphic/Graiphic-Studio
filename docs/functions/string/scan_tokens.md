@@ -28,27 +28,23 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| value `value` | `string` | Required | Not specified | — |
-| offset `offset` | `T:numeric` | Recommended (help); Optional (binding) | Not specified | — |
-| operators `operators` | `array<string,rank=1>` | Optional | Not specified | — |
-| delimiters `delimiters` | `array<string,rank=1>` | Recommended (help); Optional (binding) | Not specified | — |
-| allow empty tokens `allow_empty_tokens` | `bool` | Optional | Not specified | — |
-| use cached data `use_cached_data` | `bool` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| value | `string` | Required | Not specified |
+| offset | `T:numeric` | Recommended (help); Optional (binding) | Not specified |
+| operators | `array<string,rank=1>` | Optional | Not specified |
+| delimiters | `array<string,rank=1>` | Recommended (help); Optional (binding) | Not specified |
+| allow empty tokens | `bool` | Optional | Not specified |
+| use cached data | `bool` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| string out `string_out` | `string` | Recommended (help); Required (binding) | — | — |
-| offset past token `offset_past_token` | `i32` | Recommended (help); Required (binding) | — | — |
-| result `result` | `string` | Recommended (help); Required (binding) | — | — |
-| token index `token_index` | `i32` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| string out | `string` |
+| offset past token | `i32` |
+| result | `string` |
+| token index | `i32` |
 
 ## Types and Compatibility
 
@@ -98,22 +94,35 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `value` | `string` | `any_explicit` | `single` | `input_string` |
-| INPUT | `offset` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `operators` | `array<string>` | `any_explicit` | `single` | — |
-| INPUT | `delimiters` | `array<string>` | `any_explicit` | `single` | — |
-| INPUT | `allow_empty_tokens` | `bool` | `any_explicit` | `single` | — |
-| INPUT | `use_cached_data` | `bool` | `any_explicit` | `single` | — |
-| OUTPUT | `string_out` | `string` | `any_explicit` | `single` | — |
-| OUTPUT | `offset_past_token` | `i32` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `string` | `any_explicit` | `single` | `token_string` |
-| OUTPUT | `token_index` | `i32` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `value` | `required` | `string` | `any_explicit` | `single` | `input_string` |
+| INPUT | `offset` | `optional` (help `recommended`) | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `operators` | `optional` | `array<string>` | `any_explicit` | `single` | — |
+| INPUT | `delimiters` | `optional` (help `recommended`) | `array<string>` | `any_explicit` | `single` | — |
+| INPUT | `allow_empty_tokens` | `optional` | `bool` | `any_explicit` | `single` | — |
+| INPUT | `use_cached_data` | `optional` | `bool` | `any_explicit` | `single` | — |
+| OUTPUT | `string_out` | `required` (help `recommended`) | `string` | `any_explicit` | `single` | — |
+| OUTPUT | `offset_past_token` | `required` (help `recommended`) | `i32` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` (help `recommended`) | `string` | `any_explicit` | `single` | `token_string` |
+| OUTPUT | `token_index` | `required` (help `recommended`) | `i32` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Scan Tokens](../../examples/string.scan_tokens.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `string_out` | `string` | `"abc"` | `exact` |
+| `offset_past_token` | `i32` | `-1` | `exact` |
+| `result` | `string` | `""` | `exact` |
+| `token_index` | `i32` | `-2` | `exact` |
 
 ## Examples
 
@@ -128,4 +137,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.string.scan_tokens`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/scan-string-for-tokens.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

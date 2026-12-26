@@ -35,28 +35,24 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| X `x` | `array<f64>` | Required | Not specified | — |
-| Index `index_a` | `array<i32>` | Required | Not specified | — |
-| # of levels `levels_a` | `i32` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| X | `array<f64>` | Required | Not specified |
+| Index | `array<i32>` | Required | Not specified |
+| # of levels | `i32` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| f `f` | `f64` | Recommended | — | — |
-| ssa `ssa` | `f64` | Recommended | — | — |
-| sse `sse` | `f64` | Recommended | — | — |
-| mse `mse` | `f64` | Recommended | — | — |
-| msa `msa` | `f64` | Recommended | — | — |
-| tss `tss` | `f64` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-| sig a `sig_a` | `f64` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| f | `f64` |
+| ssa | `f64` |
+| sse | `f64` |
+| mse | `f64` |
+| msa | `f64` |
+| tss | `f64` |
+| error | `i32` |
+| sig a | `f64` |
 
 ## Types and connection rules
 
@@ -86,23 +82,34 @@ Required provider: `frog.studio.math.statistics.owned@1`.
 Per selected exact signature; complete-graph target admission, native execution and AOT qualification are separate. Source implementation is not a passing product test.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `index_a` | `array<i32>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `levels_a` | `i32` | `numeric_implicit` | `single` | — |
-| OUTPUT | `f` | `f64` | `exact` | `single` | — |
-| OUTPUT | `ssa` | `f64` | `exact` | `single` | — |
-| OUTPUT | `sse` | `f64` | `exact` | `single` | — |
-| OUTPUT | `mse` | `f64` | `exact` | `single` | — |
-| OUTPUT | `msa` | `f64` | `exact` | `single` | — |
-| OUTPUT | `tss` | `f64` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
-| OUTPUT | `sig_a` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `index_a` | `required` | `array<i32>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `levels_a` | `required` | `i32` | `numeric_implicit` | `single` | — |
+| OUTPUT | `f` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `ssa` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `sse` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `mse` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `msa` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `tss` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `sig_a` | `recommended` | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [1D ANOVA](../../../../examples/math.statistics.anova.anova_1d.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `f` | `f64` | `27.0` | `float` (absolute `2e-10`, relative `2e-10`) |
+| `sig_a` | `f64` | `0.001` | `float` (absolute `2e-10`, relative `2e-10`) |
 
 ## Examples
 
@@ -118,4 +125,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.statistics.anova.anova_1d`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/5stat-llb/1d-anova-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

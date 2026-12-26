@@ -7,26 +7,24 @@
 
 Add two matching int8..int64, uint8..uint64, float32 or float64 tensors using multidirectional broadcasting on trailing axes.
 
+[Tensor · Arithmetic](../../array/tensor/arithmetic.md)
+
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| a `a` | `T:any` | Required | Not specified | — |
-| b `b` | `T:any` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| a | `T:any` | Required | Not specified |
+| b | `T:any` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `T:any` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `T:any` |
 
 ## Types and connection rules
 
@@ -60,19 +58,33 @@ Requires target support for the exact typed tensor operation.
 - The native candidate covers 8/16/32/64-bit integers and 32/64-bit reals at fixed rank up to 16.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `a` | `f32` | `any_explicit` | `single` | — |
-| INPUT | `b` | `f32` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `f32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `a` | `required` | `f32` | `any_explicit` | `single` | — |
+| INPUT | `b` | `required` | `f32` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` | `f32` | `exact` | `single` | — |
 
 </details>
 
+## Numerical example
+
+The ONNX 1.23.2 reference case `test_add_bcast` checks `Add` under `ai.onnx` opset 14. The table uses ONNX parameter names and expected values. Use the Studio connector table above when wiring the node.
+
+| Role | ONNX name | Type | Shape | Values in row-major order |
+| --- | --- | --- | --- | --- |
+| Input | `A` | `float32` | `[3, 4, 5]` | `1.76405`, `0.400157`, `0.978738`, `2.24089`, `1.86756`, `-0.977278`, `0.950088`, `-0.151357`, `-0.103219`, `0.410599`, `0.144044`, `1.45427`, … |
+| Input | `B` | `float32` | `[5]` | `-0.67246`, `-0.359553`, `-0.813146`, `-1.72628`, `0.177426` |
+| Expected | `C` | `float32` | `[3, 4, 5]` | `1.09159`, `0.0406041`, `0.165592`, `0.514611`, `2.04498`, `-1.64974`, `0.590535`, `-0.964504`, `-1.8295`, `0.588025`, `-0.528417`, `1.09472`, … |
+
+Floating-point values are rounded to six significant digits for display. An ellipsis indicates more elements in the tensor.
+
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../examples/index.md).
+[Open Tensor Lab](../../../examples/tensor-lab.md) and inspect `Tensor-Lab/graphs/numeric.add.onnx-multidirectional.frog` in the extracted archive.
 
 ## Identity and references
 
@@ -80,4 +92,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.polymorphic.numeric.tensor-add.v1`.
 - Definition: `frog.core.add.onnx-multidirectional.v1`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

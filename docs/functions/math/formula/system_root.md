@@ -13,26 +13,22 @@ Contract status: **defined**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| F(X) `formulas` | `array<string>` | Required | Not specified | — |
-| X `variables` | `array<string>` | Required | Not specified | — |
-| Start `start` | `array<f64>` | Required | Not specified | — |
-| h `h` | `f64` | Required | Not specified | — |
-| accuracy `accuracy` | `f64` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| F(X) | `array<string>` | Required | Not specified |
+| X | `array<string>` | Required | Not specified |
+| Start | `array<f64>` | Required | Not specified |
+| h | `f64` | Required | Not specified |
+| accuracy | `f64` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Zeroes `zeros` | `array<f64>` | Recommended | — | — |
-| f(Zeroes) `values` | `array<f64>` | Recommended | — | — |
-| ticks `ticks` | `u32` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Zeroes | `array<f64>` |
+| f(Zeroes) | `array<f64>` |
+| ticks | `u32` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -64,21 +60,29 @@ Required provider: `frog.studio.formula.evaluation@1`.
 Requires the imported NI formula profile and its exact original member identity.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `formulas` | `array<string>` | `exact` | `single` | — |
-| INPUT | `variables` | `array<string>` | `exact` | `single` | — |
-| INPUT | `start` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `h` | `f64` | `exact` | `single` | — |
-| INPUT | `accuracy` | `f64` | `exact` | `single` | — |
-| OUTPUT | `zeros` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `values` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `ticks` | `u32` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `formulas` | `required` | `array<string>` | `exact` | `single` | — |
+| INPUT | `variables` | `required` | `array<string>` | `exact` | `single` | — |
+| INPUT | `start` | `required` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `h` | `required` | `f64` | `exact` | `single` | — |
+| INPUT | `accuracy` | `required` | `f64` | `exact` | `single` | — |
+| OUTPUT | `zeros` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `values` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `ticks` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Use equations `x+y-3` and `x-y-1` in variable order [x, y]. Start at [0, 0]. The solution is [2, 1]. Check both residuals.
 
 ## Examples
 
@@ -92,4 +96,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Definition: `frog.studio.math.formula.system_root`.
 - This identity is retained for existing documents and is hidden from new palette placement.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

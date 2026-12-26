@@ -13,27 +13,23 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| source control reference in `source_control_reference_in` | `ref<connectivity.source_control>` | Recommended; NI flag unverified | Not specified | Identifies the source control project opened by SCC Open SCC Project. |
-| VI path `vi_path` | `path` | Recommended; NI flag unverified | Not specified | Path of the local VI compared with its source controlled version. |
-| compare options `compare_options` | `cluster<"VI Attributes":bool,"Front Panel":bool,"FP position/size":bool,"Block Diagram":bool,"BD cosmetic":bool,"BD position/size":bool>` | Recommended; NI flag unverified | `{"VI Attributes":false,"Front Panel":true,"FP position/size":false,"Block Diagram":true,"BD cosmetic":false,"BD position/size":false}` | Named Boolean controls governing the selected comparison. |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `{status:false,code:0,source:""}` | Carries error information from earlier diagram operations. |
-| interactive? `interactive` | `bool` | Recommended; NI flag unverified | `false` | Selects visual interactive comparison instead of a silent status result. |
-| version `version` | `string` | Recommended; NI flag unverified | Not specified | Provider-specific version to compare; empty text selects the latest version. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| source control reference in | `ref<connectivity.source_control>` | Recommended; NI flag unverified | Not specified | Identifies the source control project opened by SCC Open SCC Project. |
+| VI path | `path` | Recommended; NI flag unverified | Not specified | Path of the local VI compared with its source controlled version. |
+| compare options | `cluster<"VI Attributes":bool,"Front Panel":bool,"FP position/size":bool,"Block Diagram":bool,"BD cosmetic":bool,"BD position/size":bool>` | Recommended; NI flag unverified | `{"VI Attributes":false,"Front Panel":true,"FP position/size":false,"Block Diagram":true,"BD cosmetic":false,"BD position/size":false}` | Named Boolean controls governing the selected comparison. |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `{status:false,code:0,source:""}` | Carries error information from earlier diagram operations. |
+| interactive? | `bool` | Recommended; NI flag unverified | `false` | Selects visual interactive comparison instead of a silent status result. |
+| version | `string` | Recommended; NI flag unverified | Not specified | Provider-specific version to compare; empty text selects the latest version. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| file differs? `file_differs` | `bool` | Recommended; NI flag unverified | — | Indicates that the local file or VI differs from its source controlled version. |
-| source control reference out `source_control_reference_out` | `ref<connectivity.source_control>` | Recommended; NI flag unverified | — | Returns the source control project reference for later SCC operations. |
-| status message `status_message` | `string` | Recommended; NI flag unverified | — | Returns provider-specific information about this source control operation. |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | — | Returns error status, numeric code and source text. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| file differs? | `bool` | Indicates that the local file or VI differs from its source controlled version. |
+| source control reference out | `ref<connectivity.source_control>` | Returns the source control project reference for later SCC operations. |
+| status message | `string` | Returns provider-specific information about this source control operation. |
+| error out | `cluster<status:bool,code:i32,source:string>` | Returns error status, numeric code and source text. |
 
 ## Types and connection rules
 
@@ -53,7 +49,7 @@ The selected instance supplies its own connector. Requirements and defaults are 
 
 Instance: `documented_optional`.
 
-| Direction | Terminal / ID | Type | Requirement evidence | Default |
+| Direction | Terminal / ID | Type | Connector flag | Default |
 | --- | --- | --- | --- | --- |
 | INPUT | application reference `application_reference` | `ref<connectivity.source_control.application>` | unverified | Not specified |
 | INPUT | source control reference in `source_control_reference_in` | `ref<connectivity.source_control>` | unverified | Not specified |
@@ -66,6 +62,8 @@ Instance: `documented_optional`.
 | OUTPUT | source control reference out `source_control_reference_out` | `ref<connectivity.source_control>` | unverified | Not specified |
 | OUTPUT | status message `status_message` | `string` | unverified | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | unverified | Not specified |
+
+Only input flags describe wiring requirements. An output flag describes the instance's result.
 
 ## Execution and limits
 
@@ -85,20 +83,22 @@ Authoring only; no new function runtime is implemented.
 - Its exact NI connector and six-field Boolean compare-options cluster are documented, but no titled help frame was obtained in the supplied video. It is not the SCC Compare Files contract.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `source_control_reference_in` | `ref<connectivity.source_control>` | `exact` | `single` | — |
-| INPUT | `vi_path` | `path` | `exact` | `single` | — |
-| INPUT | `compare_options` | `cluster<"VI Attributes":bool,"Front Panel":bool,"FP position/size":bool,"Block Diagram":bool,"BD cosmetic":bool,"BD position/size":bool>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| INPUT | `interactive` | `bool` | `exact` | `single` | — |
-| INPUT | `version` | `string` | `exact` | `single` | — |
-| OUTPUT | `file_differs` | `bool` | `exact` | `single` | — |
-| OUTPUT | `source_control_reference_out` | `ref<connectivity.source_control>` | `exact` | `single` | — |
-| OUTPUT | `status_message` | `string` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `source_control_reference_in` | `recommended` | `ref<connectivity.source_control>` | `exact` | `single` | — |
+| INPUT | `vi_path` | `recommended` | `path` | `exact` | `single` | — |
+| INPUT | `compare_options` | `recommended` | `cluster<"VI Attributes":bool,"Front Panel":bool,"FP position/size":bool,"Block Diagram":bool,"BD cosmetic":bool,"BD position/size":bool>` | `exact` | `single` | — |
+| INPUT | `error_in` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| INPUT | `interactive` | `recommended` | `bool` | `exact` | `single` | — |
+| INPUT | `version` | `recommended` | `string` | `exact` | `single` | — |
+| OUTPUT | `file_differs` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `source_control_reference_out` | `recommended` | `ref<connectivity.source_control>` | `exact` | `single` | — |
+| OUTPUT | `status_message` | `recommended` | `string` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
 
@@ -116,4 +116,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.connectivity.source_control.compare_vis`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/sourcecontrol/sccapi/scc-compare-vis-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

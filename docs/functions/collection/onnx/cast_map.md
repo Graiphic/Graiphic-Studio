@@ -7,27 +7,25 @@
 
 Cast the values of an integer-keyed Map to a tensor. The prototype supplies element type and rank. A width of -1 selects dense packing.
 
+[Tensor · Collection](../../tensor/collection.md)
+
 ## Studio authoring profile
 
 Contract status: **defined**. The connector below describes Studio authoring; execution availability is stated separately.
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| data `data` | `M:any` | Required | Not specified | — |
-| prototype `prototype` | `T:any` | Required | Not specified | — |
-| sparse width `sparse_width` | `i64` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| data | `M:any` | Required | Not specified |
+| prototype | `T:any` | Required | Not specified |
+| sparse width | `i64` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `T:any` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `T:any` |
 
 ## Types and connection rules
 
@@ -56,16 +54,24 @@ Required provider: `frog.studio.collection@1`.
 Cast the values of an integer-keyed Map to a tensor. The prototype supplies element type and rank. A width of -1 selects dense packing.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `data` | `unknown` | `any_explicit` | `single` | — |
-| INPUT | `prototype` | `unknown` | `any_explicit` | `single` | — |
-| INPUT | `sparse_width` | `i64` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `unknown` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `data` | `required` | `unknown` | `any_explicit` | `single` | — |
+| INPUT | `prototype` | `required` | `unknown` | `any_explicit` | `single` | — |
+| INPUT | `sparse_width` | `required` | `i64` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` | `unknown` | `any_explicit` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example to predict what to inspect on a compatible target.
+
+Use a map with integer keys 0 and 1 and values 10 and 20. Select dense packing with `sparse_width` set to −1. Check the shape and element type against the supplied tensor prototype.
 
 ## Examples
 
@@ -78,4 +84,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.collection.onnx.cast_map.v1`.
 - Definition: `frog.studio.collection.onnx.cast_map`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

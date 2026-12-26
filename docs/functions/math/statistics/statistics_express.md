@@ -35,42 +35,38 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Signals `signals` | `array<f64>` | Required | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| Signals | `array<f64>` | Required | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| mean `mean` | `f64` | Recommended | — | — |
-| median `median` | `f64` | Recommended | — | — |
-| mode `mode` | `f64` | Recommended | — | — |
-| sum `sum` | `f64` | Recommended | — | — |
-| rms `rms` | `f64` | Recommended | — | — |
-| std deviation `std_deviation` | `f64` | Recommended | — | — |
-| variance `variance` | `f64` | Recommended | — | — |
-| kurtosis `kurtosis` | `f64` | Recommended | — | — |
-| skewness `skewness` | `f64` | Recommended | — | — |
-| maximum `maximum` | `f64` | Recommended | — | — |
-| minimum `minimum` | `f64` | Recommended | — | — |
-| maximum time `maximum_time` | `timestamp` | Recommended | — | — |
-| minimum time `minimum_time` | `timestamp` | Recommended | — | — |
-| maximum index `maximum_index` | `i32` | Recommended | — | — |
-| minimum index `minimum_index` | `i32` | Recommended | — | — |
-| range `range` | `f64` | Recommended | — | — |
-| first time `first_time` | `timestamp` | Recommended | — | — |
-| last time `last_time` | `timestamp` | Recommended | — | — |
-| first value `first_value` | `f64` | Recommended | — | — |
-| last value `last_value` | `f64` | Recommended | — | — |
-| samples `samples` | `i32` | Recommended | — | — |
-| dt `dt` | `f64` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| mean | `f64` |
+| median | `f64` |
+| mode | `f64` |
+| sum | `f64` |
+| rms | `f64` |
+| std deviation | `f64` |
+| variance | `f64` |
+| kurtosis | `f64` |
+| skewness | `f64` |
+| maximum | `f64` |
+| minimum | `f64` |
+| maximum time | `timestamp` |
+| minimum time | `timestamp` |
+| maximum index | `i32` |
+| minimum index | `i32` |
+| range | `f64` |
+| first time | `timestamp` |
+| last time | `timestamp` |
+| first value | `f64` |
+| last value | `f64` |
+| samples | `i32` |
+| dt | `f64` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -100,37 +96,47 @@ Required provider: `frog.studio.math.statistics.owned@1`.
 Per selected exact signature; complete-graph target admission, native execution and AOT qualification are separate. Source implementation is not a passing product test. Select output IDs in Configure Statistics. The first waveform/channel is used. GS uses population moments here; time outputs retain the exact Timestamp origin.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `signals` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `mean` | `f64` | `exact` | `single` | — |
-| OUTPUT | `median` | `f64` | `exact` | `single` | — |
-| OUTPUT | `mode` | `f64` | `exact` | `single` | — |
-| OUTPUT | `sum` | `f64` | `exact` | `single` | — |
-| OUTPUT | `rms` | `f64` | `exact` | `single` | — |
-| OUTPUT | `std_deviation` | `f64` | `exact` | `single` | — |
-| OUTPUT | `variance` | `f64` | `exact` | `single` | — |
-| OUTPUT | `kurtosis` | `f64` | `exact` | `single` | — |
-| OUTPUT | `skewness` | `f64` | `exact` | `single` | — |
-| OUTPUT | `maximum` | `f64` | `exact` | `single` | — |
-| OUTPUT | `minimum` | `f64` | `exact` | `single` | — |
-| OUTPUT | `maximum_time` | `timestamp` | `exact` | `single` | — |
-| OUTPUT | `minimum_time` | `timestamp` | `exact` | `single` | — |
-| OUTPUT | `maximum_index` | `i32` | `exact` | `single` | — |
-| OUTPUT | `minimum_index` | `i32` | `exact` | `single` | — |
-| OUTPUT | `range` | `f64` | `exact` | `single` | — |
-| OUTPUT | `first_time` | `timestamp` | `exact` | `single` | — |
-| OUTPUT | `last_time` | `timestamp` | `exact` | `single` | — |
-| OUTPUT | `first_value` | `f64` | `exact` | `single` | — |
-| OUTPUT | `last_value` | `f64` | `exact` | `single` | — |
-| OUTPUT | `samples` | `i32` | `exact` | `single` | — |
-| OUTPUT | `dt` | `f64` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `signals` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `mean` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `median` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `mode` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `sum` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `rms` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `std_deviation` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `variance` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `kurtosis` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `skewness` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `maximum` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `minimum` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `maximum_time` | `recommended` | `timestamp` | `exact` | `single` | — |
+| OUTPUT | `minimum_time` | `recommended` | `timestamp` | `exact` | `single` | — |
+| OUTPUT | `maximum_index` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `minimum_index` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `range` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `first_time` | `recommended` | `timestamp` | `exact` | `single` | — |
+| OUTPUT | `last_time` | `recommended` | `timestamp` | `exact` | `single` | — |
+| OUTPUT | `first_value` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `last_value` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `samples` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `dt` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Statistics](../../../examples/math.statistics.statistics_express.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `mean` | `f64` | `3.0` | `float` (absolute `2e-11`, relative `2e-11`) |
 
 ## Examples
 
@@ -146,4 +152,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.statistics.statistics_express`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/express/express-analysis/statisticsblock-llb/ex-inst-statistics-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

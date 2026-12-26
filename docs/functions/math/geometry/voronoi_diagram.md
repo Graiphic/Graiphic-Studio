@@ -35,25 +35,21 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x `x` | `array<f64>` | Required | Not specified | — |
-| y `y` | `array<f64>` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| x | `array<f64>` | Required | Not specified |
+| y | `array<f64>` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| vertices `vertices` | `array<f64,rank=2>` | Optional | — | — |
-| edges `edges` | `array<i32,rank=2>` | Optional | — | — |
-| directions `directions` | `array<f64,rank=2>` | Optional | — | — |
-| sites `sites` | `array<i32,rank=2>` | Optional | — | — |
-| edge kind `edge_kind` | `array<i32>` | Optional | — | — |
-| error `error` | `i32` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| vertices | `array<f64,rank=2>` |
+| edges | `array<i32,rank=2>` |
+| directions | `array<f64,rank=2>` |
+| sites | `array<i32,rank=2>` |
+| edge kind | `array<i32>` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -83,20 +79,35 @@ Required provider: `frog.studio.math.geometry.owned@1`.
 Exact selected variant; native JIT Run only. AOT is explicitly unqualified, never inferred from source implementation.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `y` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| OUTPUT | `vertices` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `edges` | `array<i32,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `directions` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `sites` | `array<i32,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `edge_kind` | `array<i32>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `y` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| OUTPUT | `vertices` | `optional` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `edges` | `optional` | `array<i32,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `directions` | `optional` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `sites` | `optional` | `array<i32,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `edge_kind` | `optional` | `array<i32>` | `exact` | `single` | — |
+| OUTPUT | `error` | `optional` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Voronoi Diagram](../../../examples/math.geometry.voronoi_diagram.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `vertices` | `array<f64,rank=2>` | `{"elements":[1.0,1],"shape":[1,2]}` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `edges` | `array<i32,rank=2>` | `{"elements":[0,-1,0,-1,0,-1],"shape":[3,2]}` | `exact` |
+| `directions` | `array<f64,rank=2>` | `{"elements":[-1,0,0,-1,0.7071067811865475,0.7071067811865475],"shape":[3,2]}` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `sites` | `array<i32,rank=2>` | `{"elements":[0,2,0,1,2,1],"shape":[3,2]}` | `exact` |
+| `edge_kind` | `array<i32>` | `[1,1,1]` | `exact` |
+| `error` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -112,4 +123,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.geometry.voronoi_diagram.default.owned.v1`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/angeometry-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

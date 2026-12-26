@@ -22,19 +22,15 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| array `x` | `array<f64,rank=2>` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| array | `array<f64,rank=2>` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| matrix `result` | `matrix<f64>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| matrix | `matrix<f64>` |
 
 ## Types and Compatibility
 
@@ -76,14 +72,22 @@ The local Highlight provider is not a public FROG lowering or a target Runtime p
 - This private profile admits finite f64 data only.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `result` | `matrix<f64>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `result` | `recommended` | `matrix<f64>` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this exercise with an existing diagram. Studio hides the standalone palette shortcut.
+
+Pass a rank-2 DBL array with rows [1, 2, 3] and [4, 5, 6]. Inspect the 2 × 3 Matrix and convert it back to an array to verify the row order within the supported profile.
 
 ## Examples
 
@@ -96,4 +100,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.palette.math.matrix.array_to_matrix.v1`.
 - Definition: `frog.studio.math.matrix.array_to_matrix`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

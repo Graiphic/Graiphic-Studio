@@ -28,22 +28,18 @@ Contract status: **defined**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Parsed Formula Node `parsed_node` | `cluster<format_version:u32,node_program:string,input_names:array<string>,output_names:array<string>>` | Required | Not specified | — |
-| Input Values `input_values` | `array<f64>` | Required | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| Parsed Formula Node | `cluster<format_version:u32,node_program:string,input_names:array<string>,output_names:array<string>>` | Required | Not specified |
+| Input Values | `array<f64>` | Required | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Output Values `output_values` | `array<f64>` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Output Values | `array<f64>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and Compatibility
 
@@ -91,17 +87,28 @@ Required provider: `frog.studio.formula.evaluation@1`.
 Local typed Studio formula service; actual native backend admission is required. Palette declaration alone is not a compilation or deployment proof.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `parsed_node` | `cluster<format_version:u32,node_program:string,input_names:array<string>,output_names:array<string>>` | `exact` | `single` | — |
-| INPUT | `input_values` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `output_values` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `parsed_node` | `required` | `cluster<format_version:u32,node_program:string,input_names:array<string>,output_names:array<string>>` | `exact` | `single` | — |
+| INPUT | `input_values` | `required` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `output_values` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Evaluate a persisted prepared assignment program](../../../examples/math.formula.parsed_node.ordered-outputs.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `output-output_values` | `array<f64>` | `[25,10]` | `float` (absolute `1e-12`, relative `1e-12`) |
+| `output-error` | `cluster<"status":bool,"code":i32,"source":string>` | `{"status":false,"code":0,"source":""}` | `exact` |
 
 ## Examples
 
@@ -117,4 +124,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.formula.parsed_node`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/parser-llb/eval-parsed-formula-node-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

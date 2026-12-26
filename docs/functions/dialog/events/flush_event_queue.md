@@ -3,7 +3,7 @@
 
 ![Flush Event Queue function icon](../../../../assets/function-icons/functions/dialog/events/04-flush-event-queue.svg)
 
-[DialogUserInterface functions](../../dialoguserinterface/index.md) · [All functions](../../index.md)
+[Dialog and User Interface functions](../../dialoguserinterface/index.md) · [All functions](../../index.md)
 
 Atomically removes eligible pending notifications while retaining the subscription. Returns the registration and a u32 removal count, never the removed payloads. Stops before a filter event. Time and keep-most-recent protections accumulate; the retained quantity is global across targeted queues. Unwired options differ from explicit zero. Static-queue inclusion requires the actual enclosing Event case and defaults according to that context. Ordinary Queue&lt;T&gt; references are incompatible.
 
@@ -24,26 +24,22 @@ Atomically discard eligible old notifications before the first filter. Time and 
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| event registration `registration_in` | `T:any` | Optional | Not specified | — |
-| oldest event time `oldest_event_time` | `u32` | Optional | Not specified | — |
-| keep most recent `keep_most_recent` | `i32` | Optional | Not specified | — |
-| event type or object `event_type_or_object` | `T:any` | Optional | Not specified | — |
-| include static events? `include_static_events` | `bool` | Optional | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| event registration | `T:any` | Optional | Not specified |
+| oldest event time | `u32` | Optional | Not specified |
+| keep most recent | `i32` | Optional | Not specified |
+| event type or object | `T:any` | Optional | Not specified |
+| include static events? | `bool` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| event registration `registration_out` | `ref<frog.events.registration,cluster<>>` | Required | — | — |
-| number of events discarded `discarded_count` | `u32` | Required | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| event registration | `ref<frog.events.registration,cluster<>>` |
+| number of events discarded | `u32` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -76,21 +72,33 @@ The private Studio event service executes these operators; this authoring contra
 - No published FROG Event operator Source contract or native LLVM lowering is claimed.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `registration_in` | `ref<frog.events.registration,cluster<>>` | `any_explicit` | `single` | — |
-| INPUT | `oldest_event_time` | `u32` | `exact` | `single` | — |
-| INPUT | `keep_most_recent` | `i32` | `exact` | `single` | — |
-| INPUT | `event_type_or_object` | `string` | `any_explicit` | `single` | — |
-| INPUT | `include_static_events` | `bool` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `registration_out` | `ref<frog.events.registration,cluster<>>` | `exact` | `single` | — |
-| OUTPUT | `discarded_count` | `u32` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `registration_in` | `optional` | `ref<frog.events.registration,cluster<>>` | `any_explicit` | `single` | — |
+| INPUT | `oldest_event_time` | `optional` | `u32` | `exact` | `single` | — |
+| INPUT | `keep_most_recent` | `optional` | `i32` | `exact` | `single` | — |
+| INPUT | `event_type_or_object` | `optional` | `string` | `any_explicit` | `single` | — |
+| INPUT | `include_static_events` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `registration_out` | `required` | `ref<frog.events.registration,cluster<>>` | `exact` | `single` | — |
+| OUTPUT | `discarded_count` | `required` | `u32` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `required` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Register, send and flush a user event](../../../examples/events.user_event.register_generate_flush_cleanup.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `discarded` | `u32` | `1` | `exact` |
+| `error_status` | `bool` | `false` | `exact` |
+| `error_code` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -106,4 +114,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.dialog.events.flush_event_queue`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/flush-event-queue.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -28,22 +28,18 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| A `a` | `array<T:numeric,rank=2>` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| A | `array<T:numeric,rank=2>` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| L `l` | `array<T:numeric,rank=2>` | Recommended | — | — |
-| U `u` | `array<T:numeric,rank=2>` | Recommended | — | — |
-| P `p` | `array<i32,rank=2>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| L | `array<T:numeric,rank=2>` |
+| U | `array<T:numeric,rank=2>` |
+| P | `array<i32,rank=2>` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -89,17 +85,28 @@ Required provider: `frog.studio.linear-algebra.native@1`.
 Declared native provider capability; actual admission, compilation and execution require the complete typed graph and its explicit provider dependencies.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `a` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| OUTPUT | `l` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `u` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `p` | `array<i32,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `a` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| OUTPUT | `l` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `u` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `p` | `recommended` | `array<i32,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [LU](../../../examples/math.linear_algebra.lu.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `l` | `array<f64,rank=2>` | `{"elements":[1,0,0,1],"shape":[2,2]}` | `float` (absolute `2e-12`, relative `2e-12`) |
+| `u` | `array<f64,rank=2>` | `{"elements":[2,0,0,3],"shape":[2,2]}` | `float` (absolute `2e-12`, relative `2e-12`) |
 
 ## Examples
 
@@ -115,4 +122,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.linear_algebra.lu`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/7linalg-llb/real-lu-factorization-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

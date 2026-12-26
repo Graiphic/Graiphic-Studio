@@ -82,4 +82,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `mathematics.linear_algebra.blas`.
 - Parent palette: [Linear Algebra](../linear_algebra.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

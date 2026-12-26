@@ -28,23 +28,19 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| value `value` | `array<string,rank=1>` | Required | Not specified | — |
-| regular expression `regular_expression` | `string` | Required | Not specified | — |
-| ignore case `ignore_case` | `bool` | Optional | Not specified | — |
-| start index `start_index` | `T:numeric` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| value | `array<string,rank=1>` | Required | Not specified |
+| regular expression | `string` | Required | Not specified |
+| ignore case | `bool` | Optional | Not specified |
+| start index | `T:numeric` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `string` | Required | — | — |
-| index of element `index_of_element` | `i32` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `string` |
+| index of element | `i32` |
 
 ## Types and Compatibility
 
@@ -94,18 +90,29 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `value` | `array<string>` | `any_explicit` | `single` | `string_array` |
-| INPUT | `regular_expression` | `string` | `any_explicit` | `single` | — |
-| INPUT | `ignore_case` | `bool` | `any_explicit` | `single` | — |
-| INPUT | `start_index` | `i32` | `numeric_implicit` | `single` | — |
-| OUTPUT | `result` | `string` | `any_explicit` | `single` | `match` |
-| OUTPUT | `index_of_element` | `i32` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `value` | `required` | `array<string>` | `any_explicit` | `single` | `string_array` |
+| INPUT | `regular_expression` | `required` | `string` | `any_explicit` | `single` | — |
+| INPUT | `ignore_case` | `optional` | `bool` | `any_explicit` | `single` | — |
+| INPUT | `start_index` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| OUTPUT | `result` | `required` | `string` | `any_explicit` | `single` | `match` |
+| OUTPUT | `index_of_element` | `required` | `i32` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Search 1D String Array](../../examples/string.search_1d_array.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `string` | `"cat99"` | `exact` |
+| `index_of_element` | `i32` | `2` | `exact` |
 
 ## Examples
 
@@ -120,4 +127,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.string.search_1d_array`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/match-1d-string-array.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

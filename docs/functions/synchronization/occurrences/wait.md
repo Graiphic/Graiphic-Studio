@@ -37,21 +37,17 @@ Suspends only this activation until an eligible signal or monotonic deadline. Ti
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| ms timeout (-1) `timeout_ms` | `i32` | Optional | Not specified | — |
-| occurrence `occurrence` | `ref<frog.sync.occurrence>` | Required | Not specified | — |
-| ignore previous (T) `ignore_previous` | `bool` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| ms timeout (-1) | `i32` | Optional | Not specified |
+| occurrence | `ref<frog.sync.occurrence>` | Required | Not specified |
+| ignore previous (T) | `bool` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| timed out `timed_out` | `bool` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| timed out | `bool` |
 
 ## Types and connection rules
 
@@ -89,16 +85,28 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `timeout_ms` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `occurrence` | `ref<frog.sync.occurrence>` | `exact` | `single` | — |
-| INPUT | `ignore_previous` | `bool` | `exact` | `single` | — |
-| OUTPUT | `timed_out` | `bool` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `timeout_ms` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `occurrence` | `required` | `ref<frog.sync.occurrence>` | `exact` | `single` | — |
+| INPUT | `ignore_previous` | `optional` | `bool` | `exact` | `single` | — |
+| OUTPUT | `timed_out` | `recommended` | `bool` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Wake three waiters with one occurrence](../../../examples/sync.occurrence.broadcast.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `timed_out_0` | `bool` | `false` | `exact` |
+| `timed_out_1` | `bool` | `false` | `exact` |
+| `timed_out_2` | `bool` | `false` | `exact` |
 
 ## Examples
 
@@ -120,4 +128,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.synchronization.occurrences.wait`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/wait-on-occurrence.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

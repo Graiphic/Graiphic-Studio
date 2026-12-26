@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "base_url": "https://graiphic.github.io/Graiphic-Studio/",
-  "source_snapshot_sha256": "aa395f7861b0328d59c8ab6a9d367f93924d21af764a9aab294d06f079e386d9",
+  "source_snapshot_sha256": "bc054be85ddfefd23b166622f3025e9532337ebe05795d060f0596c10a6ad812",
   "routes": [
     {
       "catalog_id": "application_control.close_reference",
@@ -4743,6 +4743,258 @@
       ]
     },
     {
+      "catalog_id": "hardware.daq",
+      "route": "docs/functions/hardware/daq.md",
+      "keys": [
+        "frog.studio.hardware.daq",
+        "function.hardware.daq",
+        "hardware.daq"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.clear.ai",
+      "route": "docs/functions/hardware/daq/clear/ai.md",
+      "keys": [
+        "frog.studio.hardware.daq.clear.ai",
+        "function.hardware.daq.clear.ai",
+        "hardware.daq.clear.ai"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.clear.ao",
+      "route": "docs/functions/hardware/daq/clear/ao.md",
+      "keys": [
+        "frog.studio.hardware.daq.clear.ao",
+        "function.hardware.daq.clear.ao",
+        "hardware.daq.clear.ao"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.clear.di",
+      "route": "docs/functions/hardware/daq/clear/di.md",
+      "keys": [
+        "frog.studio.hardware.daq.clear.di",
+        "function.hardware.daq.clear.di",
+        "hardware.daq.clear.di"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.clear.do",
+      "route": "docs/functions/hardware/daq/clear/do.md",
+      "keys": [
+        "frog.studio.hardware.daq.clear.do",
+        "function.hardware.daq.clear.do",
+        "hardware.daq.clear.do"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.read.ai",
+      "route": "docs/functions/hardware/daq/read/ai.md",
+      "keys": [
+        "frog.studio.hardware.daq.read.ai",
+        "function.hardware.daq.read.ai",
+        "hardware.daq.read.ai"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.read.edges",
+      "route": "docs/functions/hardware/daq/read/edges.md",
+      "keys": [
+        "frog.studio.hardware.daq.read.edges",
+        "function.hardware.daq.read.edges",
+        "hardware.daq.read.edges"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.read.level",
+      "route": "docs/functions/hardware/daq/read/level.md",
+      "keys": [
+        "frog.studio.hardware.daq.read.level",
+        "function.hardware.daq.read.level",
+        "hardware.daq.read.level"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.scale.ai",
+      "route": "docs/functions/hardware/daq/scale/ai.md",
+      "keys": [
+        "frog.studio.hardware.daq.scale.ai",
+        "function.hardware.daq.scale.ai",
+        "hardware.daq.scale.ai"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.scale.ao",
+      "route": "docs/functions/hardware/daq/scale/ao.md",
+      "keys": [
+        "frog.studio.hardware.daq.scale.ao",
+        "function.hardware.daq.scale.ao",
+        "hardware.daq.scale.ao"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.start.ai",
+      "route": "docs/functions/hardware/daq/start/ai.md",
+      "keys": [
+        "frog.studio.hardware.daq.start.ai",
+        "function.hardware.daq.start.ai",
+        "hardware.daq.start.ai"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.start.ao",
+      "route": "docs/functions/hardware/daq/start/ao.md",
+      "keys": [
+        "frog.studio.hardware.daq.start.ao",
+        "function.hardware.daq.start.ao",
+        "hardware.daq.start.ao"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.start.di",
+      "route": "docs/functions/hardware/daq/start/di.md",
+      "keys": [
+        "frog.studio.hardware.daq.start.di",
+        "function.hardware.daq.start.di",
+        "hardware.daq.start.di"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.start.do",
+      "route": "docs/functions/hardware/daq/start/do.md",
+      "keys": [
+        "frog.studio.hardware.daq.start.do",
+        "function.hardware.daq.start.do",
+        "hardware.daq.start.do"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.stop.ai",
+      "route": "docs/functions/hardware/daq/stop/ai.md",
+      "keys": [
+        "frog.studio.hardware.daq.stop.ai",
+        "function.hardware.daq.stop.ai",
+        "hardware.daq.stop.ai"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.stop.ao",
+      "route": "docs/functions/hardware/daq/stop/ao.md",
+      "keys": [
+        "frog.studio.hardware.daq.stop.ao",
+        "function.hardware.daq.stop.ao",
+        "hardware.daq.stop.ao"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.stop.di",
+      "route": "docs/functions/hardware/daq/stop/di.md",
+      "keys": [
+        "frog.studio.hardware.daq.stop.di",
+        "function.hardware.daq.stop.di",
+        "hardware.daq.stop.di"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.stop.do",
+      "route": "docs/functions/hardware/daq/stop/do.md",
+      "keys": [
+        "frog.studio.hardware.daq.stop.do",
+        "function.hardware.daq.stop.do",
+        "hardware.daq.stop.do"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.task.ai",
+      "route": "docs/functions/hardware/daq/task/ai.md",
+      "keys": [
+        "frog.studio.hardware.daq.task.ai",
+        "function.hardware.daq.task.ai",
+        "hardware.daq.task.ai"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.task.ao",
+      "route": "docs/functions/hardware/daq/task/ao.md",
+      "keys": [
+        "frog.studio.hardware.daq.task.ao",
+        "function.hardware.daq.task.ao",
+        "hardware.daq.task.ao"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.task.di",
+      "route": "docs/functions/hardware/daq/task/di.md",
+      "keys": [
+        "frog.studio.hardware.daq.task.di",
+        "function.hardware.daq.task.di",
+        "hardware.daq.task.di"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.task.do",
+      "route": "docs/functions/hardware/daq/task/do.md",
+      "keys": [
+        "frog.studio.hardware.daq.task.do",
+        "function.hardware.daq.task.do",
+        "hardware.daq.task.do"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.timing.ai",
+      "route": "docs/functions/hardware/daq/timing/ai.md",
+      "keys": [
+        "frog.studio.hardware.daq.timing.ai",
+        "function.hardware.daq.timing.ai",
+        "hardware.daq.timing.ai"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.timing.ao",
+      "route": "docs/functions/hardware/daq/timing/ao.md",
+      "keys": [
+        "frog.studio.hardware.daq.timing.ao",
+        "function.hardware.daq.timing.ao",
+        "hardware.daq.timing.ao"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.trigger.ai",
+      "route": "docs/functions/hardware/daq/trigger/ai.md",
+      "keys": [
+        "frog.studio.hardware.daq.trigger.ai",
+        "function.hardware.daq.trigger.ai",
+        "hardware.daq.trigger.ai"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.trigger.ao",
+      "route": "docs/functions/hardware/daq/trigger/ao.md",
+      "keys": [
+        "frog.studio.hardware.daq.trigger.ao",
+        "function.hardware.daq.trigger.ao",
+        "hardware.daq.trigger.ao"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.write.ao",
+      "route": "docs/functions/hardware/daq/write/ao.md",
+      "keys": [
+        "frog.studio.hardware.daq.write.ao",
+        "function.hardware.daq.write.ao",
+        "hardware.daq.write.ao"
+      ]
+    },
+    {
+      "catalog_id": "hardware.daq.write.line",
+      "route": "docs/functions/hardware/daq/write/line.md",
+      "keys": [
+        "frog.studio.hardware.daq.write.line",
+        "function.hardware.daq.write.line",
+        "hardware.daq.write.line"
+      ]
+    },
+    {
       "catalog_id": "hardware.jetson_orin",
       "route": "docs/functions/hardware/jetson_orin.md",
       "keys": [
@@ -6030,6 +6282,15 @@
       ]
     },
     {
+      "catalog_id": "hardware.raspberry_pi.gpio",
+      "route": "docs/functions/hardware/raspberry_pi/gpio.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.gpio",
+        "function.hardware.raspberry_pi.gpio",
+        "hardware.raspberry_pi.gpio"
+      ]
+    },
+    {
       "catalog_id": "hardware.raspberry_pi.gpio.close",
       "route": "docs/functions/hardware/raspberry_pi/gpio/close.md",
       "keys": [
@@ -6075,6 +6336,15 @@
       ]
     },
     {
+      "catalog_id": "hardware.raspberry_pi.i2c",
+      "route": "docs/functions/hardware/raspberry_pi/i2c.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.i2c",
+        "function.hardware.raspberry_pi.i2c",
+        "hardware.raspberry_pi.i2c"
+      ]
+    },
+    {
       "catalog_id": "hardware.raspberry_pi.i2c.close",
       "route": "docs/functions/hardware/raspberry_pi/i2c/close.md",
       "keys": [
@@ -6099,6 +6369,42 @@
         "frog.studio.hardware.raspberry_pi.i2c.transfer",
         "function.hardware.raspberry_pi.i2c.transfer",
         "hardware.raspberry_pi.i2c.transfer"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.monitor",
+      "route": "docs/functions/hardware/raspberry_pi/monitor.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.monitor",
+        "function.hardware.raspberry_pi.monitor",
+        "hardware.raspberry_pi.monitor"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.performance",
+      "route": "docs/functions/hardware/raspberry_pi/performance.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.performance",
+        "function.hardware.raspberry_pi.performance",
+        "hardware.raspberry_pi.performance"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.power",
+      "route": "docs/functions/hardware/raspberry_pi/power.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.power",
+        "function.hardware.raspberry_pi.power",
+        "hardware.raspberry_pi.power"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.pwm",
+      "route": "docs/functions/hardware/raspberry_pi/pwm.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.pwm",
+        "function.hardware.raspberry_pi.pwm",
+        "hardware.raspberry_pi.pwm"
       ]
     },
     {
@@ -6219,6 +6525,15 @@
       ]
     },
     {
+      "catalog_id": "hardware.raspberry_pi.spi",
+      "route": "docs/functions/hardware/raspberry_pi/spi.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.spi",
+        "function.hardware.raspberry_pi.spi",
+        "hardware.raspberry_pi.spi"
+      ]
+    },
+    {
       "catalog_id": "hardware.raspberry_pi.spi.close",
       "route": "docs/functions/hardware/raspberry_pi/spi/close.md",
       "keys": [
@@ -6252,6 +6567,15 @@
         "frog.studio.hardware.raspberry_pi.spi.transfer",
         "function.hardware.raspberry_pi.spi.transfer",
         "hardware.raspberry_pi.spi.transfer"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.stream",
+      "route": "docs/functions/hardware/raspberry_pi/stream.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.stream",
+        "function.hardware.raspberry_pi.stream",
+        "hardware.raspberry_pi.stream"
       ]
     },
     {
@@ -6315,6 +6639,24 @@
         "frog.studio.hardware.raspberry_pi.stream.write",
         "function.hardware.raspberry_pi.stream.write",
         "hardware.raspberry_pi.stream.write"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.thermal",
+      "route": "docs/functions/hardware/raspberry_pi/thermal.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.thermal",
+        "function.hardware.raspberry_pi.thermal",
+        "hardware.raspberry_pi.thermal"
+      ]
+    },
+    {
+      "catalog_id": "hardware.raspberry_pi.uart",
+      "route": "docs/functions/hardware/raspberry_pi/uart.md",
+      "keys": [
+        "frog.studio.hardware.raspberry_pi.uart",
+        "function.hardware.raspberry_pi.uart",
+        "hardware.raspberry_pi.uart"
       ]
     },
     {
@@ -7850,6 +8192,24 @@
       ]
     },
     {
+      "catalog_id": "math.labview.gamma_p",
+      "route": "docs/functions/math/labview/gamma_p.md",
+      "keys": [
+        "frog.studio.math.labview.gamma_p",
+        "function.math.labview.gamma_p",
+        "math.labview.gamma_p"
+      ]
+    },
+    {
+      "catalog_id": "math.labview.gamma_q",
+      "route": "docs/functions/math/labview/gamma_q.md",
+      "keys": [
+        "frog.studio.math.labview.gamma_q",
+        "function.math.labview.gamma_q",
+        "math.labview.gamma_q"
+      ]
+    },
+    {
       "catalog_id": "math.labview.hankel_cyl",
       "route": "docs/functions/math/labview/hankel_cyl.md",
       "keys": [
@@ -7892,6 +8252,15 @@
         "frog.studio.math.labview.kelvin_ke",
         "function.math.labview.kelvin_ke",
         "math.labview.kelvin_ke"
+      ]
+    },
+    {
+      "catalog_id": "math.labview.parabolic_cylinder",
+      "route": "docs/functions/math/labview/parabolic_cylinder.md",
+      "keys": [
+        "frog.studio.math.labview.parabolic_cylinder",
+        "function.math.labview.parabolic_cylinder",
+        "math.labview.parabolic_cylinder"
       ]
     },
     {

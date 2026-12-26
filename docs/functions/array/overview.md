@@ -2,7 +2,9 @@
 
 [All functions](../index.md)
 
-282 operations or editor elements; 4 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+This family contains 282 operations or editor elements and 4 palette folders. Open an entry to review its terminals, types and execution limits.
+
+[Tensor](../tensor/index.md)
 
 ## Operations and editor elements
 
@@ -18,12 +20,12 @@
 | [Array Terminal Precision](terminal.md) | Places an Array control and its linked diagram terminal. |
 | [Array To Cluster](conversion/array_to_cluster.md) | Converts array elements into cluster fields. |
 | [Array To Spreadsheet String](conversion/array_to_spreadsheet_string.md) | Formats an array as spreadsheet text. |
-| [ArrayFeatureExtractor](tensor/ml-array-feature-extractor.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [ArrayFeatureExtractor](tensor/ml-array-feature-extractor.md) | Select features from the last axis using zero-based indices. |
 | [Attention](tensor/attention.md) | Scaled dot-product attention with optional masks, caches and attention scores. |
 | [Average Pool](tensor/average-pool.md) | Compute the mean in each spatial pooling window. |
 | [Batch Normalization](tensor/batch-normalization.md) | Normalize channels by batch statistics and apply the wired scale and bias. |
-| [Bernoulli](tensor/bernoulli.md) | Collect distinct elements or slices, with optional indices and counts. |
-| [Binarizer](tensor/ml-binarizer.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [Bernoulli](tensor/bernoulli.md) | Draw one Bernoulli sample per input probability. |
+| [Binarizer](tensor/ml-binarizer.md) | Assign one or zero at a strict feature threshold. |
 | [BitCast](tensor/bit-cast.md) | Reinterpret equal-width tensor element bits using a scalar type prototype. |
 | [BitShift](tensor/bit-shift.md) | Shift integer bits left or right by the supplied counts. |
 | [BitwiseAnd](tensor/bitwise-and.md) | Compute the bitwise intersection of two integer tensors. |
@@ -57,7 +59,7 @@
 | [DBL Array Constant](other_constants/double_precision.md) | Palette icon for a constant array of double-precision numbers. Placement is not implemented yet. |
 | [DBL Array Terminal](other_terminals/double_precision.md) | Creates a double-precision array control and its linked diagram terminal. |
 | [Decimate 1D Array](decimate_1d.md) | Separates alternating elements into two output arrays. |
-| [DeformConv](tensor/deform-conv.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [DeformConv](tensor/deform-conv.md) | Apply grouped convolution with per-point offsets and an optional mask. |
 | [Delete From Array](delete.md) | Deletes elements or slices and returns both the remaining array and the deleted portion. |
 | [DepthToSpace](tensor/depth-to-space.md) | Distribute channels over spatial blocks of an NCHW tensor, using DCR or CRD order. |
 | [DequantizeLinear](tensor/dequantize-linear.md) | Restore a real-valued tensor from quantized cells. |
@@ -84,7 +86,7 @@
 | [Greater](tensor/greater.md) | Test whether each left value exceeds its right value. |
 | [GreaterOrEqual](tensor/greater-or-equal.md) | Test the inclusive lower bound elementwise. |
 | [GroupNormalization](tensor/group-normalization.md) | Normalize groups of channels independently per instance. |
-| [GRU](tensor/gru.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [GRU](tensor/gru.md) | Evaluate an ONNX GRU recurrent sequence and its final state. |
 | [Hamming Window](tensor/hamming-window.md) | Generate a periodic or symmetric Hamming window. |
 | [Hann Window](tensor/hann-window.md) | Generate a periodic or symmetric Hann window. |
 | [Hardmax](tensor/hardmax.md) | Set the first maximum along each axis slice to one and its other cells to zero. |
@@ -92,7 +94,7 @@
 | [HardSwish](tensor/hard-swish.md) | Multiply each value by its clipped linear gate. |
 | [Identity](tensor/identity.md) | Return the input value with its type and dimensions. |
 | [Image Decoder](tensor/image-decoder.md) | Decode a U8 image stream into height, width and RGB, BGR or Grayscale channels. |
-| [Imputer](tensor/ml-imputer.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [Imputer](tensor/ml-imputer.md) | Replace a missing value with a feature value. |
 | [Index Array](index.md) | Returns an element or subarray at the requested index. |
 | [Initialize Array](initialize.md) | Creates an array filled with the supplied element. |
 | [Insert Into Array](insert.md) | Inserts an element or subarray at the requested index. |
@@ -118,7 +120,7 @@
 | [Logical XOR](tensor/logical-xor.md) | Compute elementwise Boolean exclusive disjunction. |
 | [Lp Pool](tensor/lp-pool.md) | Take the Lp norm over each strided and dilated spatial window. |
 | [LpNormalization](tensor/lp-normalization.md) | Normalize along the selected tensor axis using the L1 or L2 norm. |
-| [LSTM](tensor/lstm.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [LSTM](tensor/lstm.md) | Evaluate an ONNX LSTM recurrent sequence and its final state. |
 | [MatMul](tensor/matmul.md) | Multiply matrices, vectors or broadcast batches, preserving element type. |
 | [MatMulInteger](tensor/matmul-integer.md) | Multiply centered byte matrices with an I32 accumulator. |
 | [Matrix Size](matrix/size.md) | Returns the row and column dimensions of a matrix. |
@@ -129,11 +131,11 @@
 | [Mel Weight Matrix](tensor/mel-weight-matrix.md) | Construct triangular mel-frequency filters for the positive-frequency bins. |
 | [Mish](tensor/mish.md) | Multiply the input by the hyperbolic tangent of its softplus. |
 | [Mod](tensor/mod.md) | Compute the floor or truncated remainder for each pair of values. |
-| [Multinomial](tensor/multinomial.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [Multinomial](tensor/multinomial.md) | Sample class indices from the logits of each batch element. |
 | [NegativeLogLikelihoodLoss](tensor/negative-log-likelihood-loss.md) | Compute the weighted negative log likelihood of the target class. |
-| [NonMaxSuppression](tensor/non-max-suppression.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [NonMaxSuppression](tensor/non-max-suppression.md) | Select boxes per batch and class using scores and overlap. |
 | [NonZero](tensor/nonzero.md) | Return the index coordinates of each nonzero element as rows of a 2D array. |
-| [Normalizer](tensor/ml-normalizer.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [Normalizer](tensor/ml-normalizer.md) | Normalize each row using MAX, L1 or L2. |
 | [Number To Boolean Array](conversion/number_to_boolean_array.md) | Expands the bits of a number into a Boolean array. |
 | [OneHot](tensor/one-hot.md) | Expand category indices along a new axis with two user-supplied values. |
 | [OneHotEncoder](tensor/ml-one-hot-encoder.md) | Encode each category on an additional final axis of float values. |
@@ -145,10 +147,10 @@
 | [QLinearConv](tensor/qlinear-conv.md) | Convolve quantized inputs and optionally add an I32 channel bias. |
 | [QLinearMatMul](tensor/qlinear-matmul.md) | Multiply quantized matrices using operand and result scales. |
 | [QuantizeLinear](tensor/quantize-linear.md) | Quantize each cell with a tensor, axis or block scale. |
-| [RandomNormal](tensor/random-normal.md) | Collect distinct elements or slices, with optional indices and counts. |
-| [RandomNormalLike](tensor/random-normal-like.md) | Collect distinct elements or slices, with optional indices and counts. |
-| [RandomUniform](tensor/random-uniform.md) | Collect distinct elements or slices, with optional indices and counts. |
-| [RandomUniformLike](tensor/random-uniform-like.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [RandomNormal](tensor/random-normal.md) | Draw normal samples with an explicit shape. |
+| [RandomNormalLike](tensor/random-normal-like.md) | Draw normal samples with the shape of the input. |
+| [RandomUniform](tensor/random-uniform.md) | Draw uniform samples with an explicit shape. |
+| [RandomUniformLike](tensor/random-uniform-like.md) | Draw uniform samples with the shape of the input. |
 | [Range](tensor/range.md) | Generate a numeric sequence with an exclusive limit and a signed step. |
 | [Reciprocal](tensor/reciprocal.md) | Return one divided by each input element. |
 | [Regex Full Match](tensor/regex-full-match.md) | Test whether each UTF-8 string fully matches a RE2 pattern and keep the input shape. |
@@ -159,11 +161,11 @@
 | [Reverse 1D Array](reverse_1d.md) | Reverses the element order of a one-dimensional array. |
 | [ReverseSequence](tensor/reverse-sequence.md) | Reverse the leading portion of each batch sequence. |
 | [RMSNormalization](tensor/rms-normalization.md) | Normalize trailing dimensions by their root mean square, then apply scale. |
-| [RNN](tensor/rnn.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [RNN](tensor/rnn.md) | Evaluate an ONNX RNN recurrent sequence and its final state. |
 | [ROI Align](tensor/roi-align.md) | Align two-dimensional regions and pool bilinearly weighted samples. |
 | [Rotary Embedding](tensor/rotary-embedding.md) | Rotate selected embedding dimensions using sine and cosine position caches. |
 | [Rotate 1D Array](rotate_1d.md) | Rotates a one-dimensional array by the requested offset. |
-| [Scaler](tensor/ml-scaler.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [Scaler](tensor/ml-scaler.md) | Subtract an offset and scale each feature. |
 | [Scatter](tensor/scatter.md) | Replace data at the indexed positions along an axis. |
 | [ScatterElements](tensor/scatter-elements.md) | Update indexed elements on an axis with an optional reduction. |
 | [ScatterND](tensor/scatter-nd.md) | Update slices selected by index tuples with an optional reduction. |
@@ -234,7 +236,7 @@
 | [Tensor Mean](tensor/mean.md) | Compute the elementwise Mean of the connected tensors. |
 | [Tensor Min](tensor/min.md) | Compute the elementwise Min of the connected tensors. |
 | [Tensor Momentum](tensor/training-momentum.md) | Compute one Momentum update. Read the previous optimizer state and return the new parameter and state. |
-| [Tensor Neg](tensor/neg.md) | Abs applied element by element, preserving data type and shape. |
+| [Tensor Neg](tensor/neg.md) | Negate each element, preserving the input data type and shape. |
 | [Tensor Pack](tensor/pack.md) | Pack UINT8 digits into UINT8 or UINT32 words along one axis. |
 | [Tensor Pow](tensor/pow.md) | Raise each base to its broadcast exponent and retain the base element type. |
 | [Tensor PRelu](tensor/prelu.md) | PRelu applied element by element, preserving data type and shape. |
@@ -276,7 +278,7 @@
 | [Tensor TreeEnsembleRegressor](tensor/ml-tree-ensemble-regressor.md) | Traverse a decision forest and reduce its leaf votes by target. |
 | [Tensor Unpack](tensor/unpack.md) | Recover a requested count of UINT8 digits from packed words along one axis. |
 | [Tensor Unsqueeze](tensor/unsqueeze.md) | Preserve data type and flattened order. Insert singleton dimensions at the requested axes. |
-| [TfIdfVectorizer](tensor/tf-idf-vectorizer.md) | Collect distinct elements or slices, with optional indices and counts. |
+| [TfIdfVectorizer](tensor/tf-idf-vectorizer.md) | Count and weight token n-grams against a learned vocabulary. |
 | [Threshold 1D Array](threshold_1d.md) | Returns the fractional index where the threshold is crossed. |
 | [Tile](tensor/tile.md) | Repeat the data along each dimension according to its ordered repeat counts. |
 | [Timestamp Array Constant](other_constants/timestamp.md) | Array of Timestamp constants with time (milliseconds) and date on two lines. Click a cell to edit its date/time in UTC. Cancel and unchanged acceptance preserve the stored value. |

@@ -7,25 +7,35 @@
 
 Compute the natural logarithm of one plus the input elementwise. Preserve floating input type and shape.
 
+[Tensor · Arithmetic](arithmetic.md)
+
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| data `data` | `T:any` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| data | `T:any` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `T:any` | Required | — | — |
+| Terminal | Type |
+| --- | --- |
+| result | `T:any` |
 
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+## Tensor operation
+
+The corresponding ONNX operator is [Log1p](https://onnx.ai/onnx/operators/onnx__Log1p.html) in `ai.onnx`. The listed schema versions describe the source operator. Studio applies the wiring and target restrictions on this page.
+
+Schema versions `29`.
+
+| Applies to | Property | Constraint |
+| --- | --- | --- |
+| Type | elements | `["f16", "bf16", "f32", "f64"]` |
+| Type | shape | data |
+| Rule | description | Compute the natural logarithm of one plus the input elementwise. |
 
 ## Types and connection rules
 
@@ -59,14 +69,22 @@ Compute the natural logarithm of one plus the input elementwise. Preserve floati
 - Qualified dense element types: f32, f64
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `data` | `array<f32>` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `array<f32>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `data` | `required` | `array<f32>` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` | `array<f32>` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example to predict what to inspect on a compatible target.
+
+Use [0, 1] as a floating-point vector. The expected result is [0, ln(2)], approximately [0, 0.693147].
 
 ## Examples
 
@@ -78,4 +96,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.polymorphic.array.tensor.log1p.v1`.
 - Definition: `frog.core.tensor.log1p.v1`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -24,26 +24,22 @@ Resolves the incoming Error cluster and the optional local code and source. Publ
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| error code `error_code` | `i32` | Optional | Not specified | — |
-| error source `error_source` | `string` | Optional | Not specified | — |
-| type of dialog `type_of_dialog` | `u16` | Optional | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| error code | `i32` | Optional | Not specified |
+| error source | `string` | Optional | Not specified |
+| type of dialog | `u16` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| error? `error` | `bool` | Required | — | — |
-| code out `code_out` | `i32` | Required | — | — |
-| source out `source_out` | `string` | Required | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Required | — | — |
-| message `message` | `string` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| error? | `bool` |
+| code out | `i32` |
+| source out | `string` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
+| message | `string` |
 
 ## Types and connection rules
 
@@ -73,21 +69,29 @@ Runs with exact typed inputs and an optional host description source. Modes that
 - The interactive modes require an installed error presentation service.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `error_code` | `i32` | `exact` | `single` | — |
-| INPUT | `error_source` | `string` | `exact` | `single` | — |
-| INPUT | `type_of_dialog` | `u16` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `error` | `bool` | `exact` | `single` | — |
-| OUTPUT | `code_out` | `i32` | `exact` | `single` | — |
-| OUTPUT | `source_out` | `string` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `message` | `string` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `error_code` | `optional` | `i32` | `exact` | `single` | — |
+| INPUT | `error_source` | `optional` | `string` | `exact` | `single` | — |
+| INPUT | `type_of_dialog` | `optional` | `u16` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `error` | `required` | `bool` | `exact` | `single` | — |
+| OUTPUT | `code_out` | `required` | `i32` | `exact` | `single` | — |
+| OUTPUT | `source_out` | `required` | `string` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `required` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `message` | `required` | `string` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Use a clean incoming cluster with local code 55 and source `Sensor disconnected`. Inspect the resolved code, source and message. Use the configured dialogue mode when testing acknowledgement.
 
 ## Examples
 
@@ -101,4 +105,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - This identity is retained for existing documents and is hidden from new palette placement.
 - [NI API reference](https://www.ni.com/docs/en-US/csh?context=lvcore_glang_simple_error_handler).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

@@ -7,15 +7,17 @@
 
 Browse the Camera palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open Camera](camera/open.md) | Mire GRAY8 déterministe, 1 à 64 pixels par dimension. |
-| [Capture Frame](camera/capture.md) | Image contiguë, numéro de séquence et temps logique. |
-| [Close Camera](camera/close.md) | Fermer le flux de la mire. |
+| [Open Camera](camera/open.md) | Open the deterministic GRAY8 test pattern. Set each dimension to a value from 1 to 64 pixels. |
+| [Capture Frame](camera/capture.md) | Capture a contiguous image with its sequence number and logical timestamp. |
+| [Close Camera](camera/close.md) | Close the virtual test-pattern camera. |
 
 ## Examples
 
@@ -26,4 +28,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.camera`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

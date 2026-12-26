@@ -5,28 +5,35 @@
 
 [Hardware functions](../../index.md) · [All functions](../../../index.md)
 
+Release the I²C bus after the last transfer.
+
+[Jetson Orin](../../../../guides/jetson.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
+<details>
+<summary>Résumé français de l’aide Studio</summary>
+
 Libérer le bus.
+
+</details>
 
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
+Libérer le bus.
+
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| ref `ref` | `ref<"frog.jetson_orin.i2c">` | Required | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| ref | `ref<"frog.jetson_orin.i2c">` | Required | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -55,19 +62,29 @@ Native admission requires a qualified provider.
 - Native FIR/runtime lowering of hardware operations is pending.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `ref` | `ref<"frog.jetson_orin.i2c">` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `ref` | `required` | `ref<"frog.jetson_orin.i2c">` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
+## Virtual Orin NX example
+
+[Open I2C Bus](open.md) → [I2C Combined Transfer](transfer.md) → **Close I2C Bus**
+
+Open `bus.i2c` at address 72 (0x48). Send the single register byte `[0]` and request one byte. The reply was `[25]`.
+
+Use the error terminals to order dependent operations. Reuse each resource reference until its close operation. These observations come from the virtual provider. Studio Run support depends on the selected target and operation.
+
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+[Open the Orin wiring exercises](../../../../examples/orin.md) and inspect `07-I2C-register-readback.frog`. The archive illustrates wiring. Numerical observations on this page refer to separate virtual provider exercises.
 
 ## Identity and references
 
@@ -76,4 +93,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.palette.hardware.jetson_orin.i2c.close.v1`.
 - Definition: `frog.studio.hardware.jetson_orin.i2c.close`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

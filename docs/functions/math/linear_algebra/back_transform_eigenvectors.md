@@ -28,25 +28,21 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Eigenvectors `eigenvectors` | `array<T:numeric,rank=2>` | Required | Not specified | — |
-| scale `scale` | `array<f64,rank=1>` | Required | Not specified | — |
-| index low `index_low` | `i32` | Optional | Not specified | — |
-| index high `index_high` | `i32` | Optional | Not specified | — |
-| job `job` | `u16` | Optional | Not specified | — |
-| side `side` | `u16` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| Eigenvectors | `array<T:numeric,rank=2>` | Required | Not specified |
+| scale | `array<f64,rank=1>` | Required | Not specified |
+| index low | `i32` | Optional | Not specified |
+| index high | `i32` | Optional | Not specified |
+| job | `u16` | Optional | Not specified |
+| side | `u16` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Back Transform Eigenvectors `result` | `array<T:numeric,rank=2>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Back Transform Eigenvectors | `array<T:numeric,rank=2>` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -92,20 +88,30 @@ Required provider: `frog.studio.linear-algebra.native@1`.
 Declared native provider capability; actual admission, compilation and execution require the complete typed graph and its explicit provider dependencies.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `eigenvectors` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `scale` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `index_low` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `index_high` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `job` | `u16` | `numeric_implicit` | `single` | — |
-| INPUT | `side` | `u16` | `numeric_implicit` | `single` | — |
-| OUTPUT | `result` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `eigenvectors` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `scale` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `index_low` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `index_high` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `job` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| INPUT | `side` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| OUTPUT | `result` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Back Transform Eigenvectors](../../../examples/math.linear_algebra.back_transform_eigenvectors.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `array<f64,rank=2>` | `{"elements":[1,0,0,1],"shape":[2,2]}` | `float` (absolute `2e-12`, relative `2e-12`) |
 
 ## Examples
 
@@ -121,4 +127,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.linear_algebra.back_transform_eigenvectors`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/7linalg-llb/real-back-transform-eigenvectors-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

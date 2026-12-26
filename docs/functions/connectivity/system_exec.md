@@ -13,27 +13,23 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| wait until completion? `wait_until_completion` | `bool` | Recommended | `true` | Waits for the process so its input and output streams are available. |
-| command line `command_line` | `string` | Required | Not specified | Executable or system command, including any command-line arguments. |
-| standard input `standard_input` | `string` | Recommended | Not specified | Text delivered to the command when waiting for completion. |
-| working directory `working_directory` | `path` | Recommended | Not specified | Directory used by the launched executable after it starts. |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended | `{status:false,code:0,source:""}` | Carries error information from earlier diagram operations. |
-| run minimized? `run_minimized` | `bool` | Recommended | `false` | Requests a minimized executable window on supported operating systems. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| wait until completion? | `bool` | Recommended | `true` | Waits for the process so its input and output streams are available. |
+| command line | `string` | Required | Not specified | Executable or system command, including any command-line arguments. |
+| standard input | `string` | Recommended | Not specified | Text delivered to the command when waiting for completion. |
+| working directory | `path` | Recommended | Not specified | Directory used by the launched executable after it starts. |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended | `{status:false,code:0,source:""}` | Carries error information from earlier diagram operations. |
+| run minimized? | `bool` | Recommended | `false` | Requests a minimized executable window on supported operating systems. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| standard output `standard_output` | `string` | Recommended | — | Text written by the process to its standard output stream. |
-| standard error `standard_error` | `string` | Recommended | — | Text written by the process to its standard error stream. |
-| return code `return_code` | `i32` | Recommended | — | System-dependent signed process exit code. |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | Returns error status, numeric code and source text. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| standard output | `string` | Text written by the process to its standard output stream. |
+| standard error | `string` | Text written by the process to its standard error stream. |
+| return code | `i32` | System-dependent signed process exit code. |
+| error out | `cluster<status:bool,code:i32,source:string>` | Returns error status, numeric code and source text. |
 
 ## Types and connection rules
 
@@ -53,7 +49,7 @@ The selected instance supplies its own connector. Requirements and defaults are 
 
 Instance: `documented_optional`.
 
-| Direction | Terminal / ID | Type | Requirement evidence | Default |
+| Direction | Terminal / ID | Type | Connector flag | Default |
 | --- | --- | --- | --- | --- |
 | INPUT | expected output size `expected_output_size` | `u32` | optional | `4096` |
 | INPUT | wait until completion? `wait_until_completion` | `bool` | recommended | `true` |
@@ -66,6 +62,8 @@ Instance: `documented_optional`.
 | OUTPUT | standard error `standard_error` | `string` | recommended | Not specified |
 | OUTPUT | return code `return_code` | `i32` | recommended | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | recommended | Not specified |
+
+Only input flags describe wiring requirements. An output flag describes the instance's result.
 
 ## Execution and limits
 
@@ -83,20 +81,22 @@ Authoring only; no new function runtime is implemented.
 - Optional NI terminals omitted from the filmed simple help are retained only in the documented optional-terminal instance.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `wait_until_completion` | `bool` | `exact` | `single` | — |
-| INPUT | `command_line` | `string` | `exact` | `single` | — |
-| INPUT | `standard_input` | `string` | `exact` | `single` | — |
-| INPUT | `working_directory` | `path` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| INPUT | `run_minimized` | `bool` | `exact` | `single` | — |
-| OUTPUT | `standard_output` | `string` | `exact` | `single` | — |
-| OUTPUT | `standard_error` | `string` | `exact` | `single` | — |
-| OUTPUT | `return_code` | `i32` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `wait_until_completion` | `recommended` | `bool` | `exact` | `single` | — |
+| INPUT | `command_line` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `standard_input` | `recommended` | `string` | `exact` | `single` | — |
+| INPUT | `working_directory` | `recommended` | `path` | `exact` | `single` | — |
+| INPUT | `error_in` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| INPUT | `run_minimized` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `standard_output` | `recommended` | `string` | `exact` | `single` | — |
+| OUTPUT | `standard_error` | `recommended` | `string` | `exact` | `single` | — |
+| OUTPUT | `return_code` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
 
@@ -114,4 +114,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.connectivity.system_exec`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/platform/system-llb/system-exec-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

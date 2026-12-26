@@ -28,26 +28,22 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| format string `format_string` | `string` | Recommended (help); Optional (binding) | Not specified | — |
-| value `value` | `string` | Required | Not specified | — |
-| initial scan location `initial_scan_location` | `T:numeric` | Optional | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-| default value `default_value` | `T:any` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| format string | `string` | Recommended (help); Optional (binding) | Not specified |
+| value | `string` | Required | Not specified |
+| initial scan location | `T:numeric` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
+| default value | `T:any` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| remaining string `remaining_string` | `string` | Recommended (help); Required (binding) | — | — |
-| offset past scan `offset_past_scan` | `i32` | Recommended (help); Required (binding) | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Required (binding) | — | — |
-| result `result` | `T:any` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| remaining string | `string` |
+| offset past scan | `i32` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
+| result | `T:any` |
 
 Additional input IDs: `default_value_N`, starting at 2.
 
@@ -103,21 +99,34 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `format_string` | `string` | `any_explicit` | `single` | — |
-| INPUT | `value` | `string` | `any_explicit` | `single` | `input_string` |
-| INPUT | `initial_scan_location` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
-| INPUT | `default_value` | `f64` | `any_explicit` | `single` | `default` |
-| OUTPUT | `remaining_string` | `string` | `any_explicit` | `single` | — |
-| OUTPUT | `offset_past_scan` | `i32` | `any_explicit` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `f64` | `any_explicit` | `single` | `output` |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `format_string` | `optional` (help `recommended`) | `string` | `any_explicit` | `single` | — |
+| INPUT | `value` | `required` | `string` | `any_explicit` | `single` | `input_string` |
+| INPUT | `initial_scan_location` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
+| INPUT | `default_value` | `optional` | `f64` | `any_explicit` | `single` | `default` |
+| OUTPUT | `remaining_string` | `required` (help `recommended`) | `string` | `any_explicit` | `single` | — |
+| OUTPUT | `offset_past_scan` | `required` (help `recommended`) | `i32` | `any_explicit` | `single` | — |
+| OUTPUT | `error_out` | `required` (help `recommended`) | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` (help `recommended`) | `f64` | `any_explicit` | `single` | `output` |
 
 </details>
+
+## Check an example
+
+Open [Scan From String](../../../examples/string.conversion.scan_from_string.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `i32` | `3` | `exact` |
+| `remaining_string` | `string` | `"tail"` | `exact` |
+| `offset_past_scan` | `i32` | `4` | `exact` |
+| `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `{"code":0,"source":"","status":false}` | `exact` |
 
 ## Examples
 
@@ -133,4 +142,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.string.conversion.scan_from_string`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/scan-from-string.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

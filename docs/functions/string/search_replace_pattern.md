@@ -28,24 +28,20 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| value `value` | `string` | Required | Not specified | — |
-| regular expression `regular_expression` | `string` | Recommended (help); Optional (binding) | Not specified | — |
-| replace string `replace_string` | `string` | Recommended (help); Optional (binding) | Not specified | — |
-| offset `offset` | `T:numeric` | Optional | Not specified | — |
-| replace all `replace_all` | `bool` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| value | `string` | Required | Not specified |
+| regular expression | `string` | Recommended (help); Optional (binding) | Not specified |
+| replace string | `string` | Recommended (help); Optional (binding) | Not specified |
+| offset | `T:numeric` | Optional | Not specified |
+| replace all | `bool` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `string` | Recommended (help); Required (binding) | — | — |
-| offset past match `offset_past_match` | `i32` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `string` |
+| offset past match | `i32` |
 
 ## Types and Compatibility
 
@@ -95,19 +91,30 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `value` | `string` | `any_explicit` | `single` | `string` |
-| INPUT | `regular_expression` | `string` | `any_explicit` | `single` | `pattern` |
-| INPUT | `replace_string` | `string` | `any_explicit` | `single` | — |
-| INPUT | `offset` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `replace_all` | `bool` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `string` | `any_explicit` | `single` | `result_string` |
-| OUTPUT | `offset_past_match` | `i32` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `value` | `required` | `string` | `any_explicit` | `single` | `string` |
+| INPUT | `regular_expression` | `optional` (help `recommended`) | `string` | `any_explicit` | `single` | `pattern` |
+| INPUT | `replace_string` | `optional` (help `recommended`) | `string` | `any_explicit` | `single` | — |
+| INPUT | `offset` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `replace_all` | `optional` | `bool` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` (help `recommended`) | `string` | `any_explicit` | `single` | `result_string` |
+| OUTPUT | `offset_past_match` | `required` (help `recommended`) | `i32` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Search And Replace Pattern](../../examples/string.search_replace_pattern.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `string` | `"a#b34c"` | `exact` |
+| `offset_past_match` | `i32` | `2` | `exact` |
 
 ## Examples
 
@@ -122,4 +129,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.string.search_replace_pattern`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/utility/error-llb/search-and-replace-pattern-string-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

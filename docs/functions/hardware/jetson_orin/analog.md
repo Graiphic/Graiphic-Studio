@@ -7,16 +7,18 @@
 
 Browse the External Acquisition palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open External Module](analog/open.md) | Module ADC/DAC externe de démonstration, relié en boucle. |
-| [Write Analog Voltage](analog/write.md) | Régler le modèle de 0 à 3,3 V. |
-| [Read Analog Sample](analog/read.md) | Échantillonner le signal sur 12 bits et restituer la tension quantifiée. |
-| [Close External Module](analog/close.md) | Libérer le périphérique externe. |
+| [Open External Module](analog/open.md) | Reserve a virtual external ADC and DAC module with a loopback connection. |
+| [Write Analog Voltage](analog/write.md) | Set the virtual analog output to a voltage between 0 and 3.3 V. |
+| [Read Analog Sample](analog/read.md) | Read the 12-bit converter code and the corresponding quantized voltage. |
+| [Close External Module](analog/close.md) | Release the external analog module when the last transfer is complete. |
 
 ## Examples
 
@@ -27,4 +29,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.analog`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

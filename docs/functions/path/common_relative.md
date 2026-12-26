@@ -28,24 +28,20 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| path 1 `path_1` | `path` | Required | Not specified | — |
-| path 2 `path_2` | `path` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| path 1 | `path` | Required | Not specified |
+| path 2 | `path` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| common path `common_path` | `path` | Required | — | — |
-| path 1 to common `path_1_to_common` | `path` | Required | — | — |
-| common to path 1 `common_to_path_1` | `path` | Required | — | — |
-| path 2 to common `path_2_to_common` | `path` | Required | — | — |
-| common to path 2 `common_to_path_2` | `path` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| common path | `path` |
+| path 1 to common | `path` |
+| common to path 1 | `path` |
+| path 2 to common | `path` |
+| common to path 2 | `path` |
 
 ## Types and Compatibility
 
@@ -95,19 +91,33 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `path_1` | `path` | `any_explicit` | `single` | — |
-| INPUT | `path_2` | `path` | `any_explicit` | `single` | — |
-| OUTPUT | `common_path` | `path` | `any_explicit` | `single` | — |
-| OUTPUT | `path_1_to_common` | `path` | `any_explicit` | `single` | — |
-| OUTPUT | `common_to_path_1` | `path` | `any_explicit` | `single` | — |
-| OUTPUT | `path_2_to_common` | `path` | `any_explicit` | `single` | — |
-| OUTPUT | `common_to_path_2` | `path` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `path_1` | `required` | `path` | `any_explicit` | `single` | — |
+| INPUT | `path_2` | `required` | `path` | `any_explicit` | `single` | — |
+| OUTPUT | `common_path` | `required` | `path` | `any_explicit` | `single` | — |
+| OUTPUT | `path_1_to_common` | `required` | `path` | `any_explicit` | `single` | — |
+| OUTPUT | `common_to_path_1` | `required` | `path` | `any_explicit` | `single` | — |
+| OUTPUT | `path_2_to_common` | `required` | `path` | `any_explicit` | `single` | — |
+| OUTPUT | `common_to_path_2` | `required` | `path` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Get Common/Relative Paths](../../examples/path.common_relative.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `common_path` | `path` | `"C:\\folder\\a"` | `exact` |
+| `path_1_to_common` | `path` | `"."` | `exact` |
+| `common_to_path_1` | `path` | `"."` | `exact` |
+| `path_2_to_common` | `path` | `"."` | `exact` |
+| `common_to_path_2` | `path` | `"."` | `exact` |
 
 ## Examples
 
@@ -122,4 +132,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.path.common_relative`.
 - [NI API reference](https://www.ni.com/documentation/en/labview/latest/node-ref/get-common-relative-paths/).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

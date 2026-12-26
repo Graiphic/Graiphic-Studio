@@ -24,28 +24,24 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| machine `machine` | `string` | Recommended; NI flag unverified | `local computer` | Name of the networked computer containing the registry key; the default selects the local computer. |
-| options `options` | `enum<"labview.enum.1d90ab47c8667b6389d1f410",u32>` | Recommended; NI flag unverified | Not specified | Registry key creation options for persistence, volatility or backup/restore access. |
-| root key `root_key` | `enum<"labview.enum.2774b284b7b84bada90bc661",u32>` | Recommended; NI flag unverified | `HKEY_LOCAL_MACHINE` | Registry root under which the named subkey is opened or created. |
-| subkey `subkey` | `string` | Recommended; NI flag unverified | Not specified | Name of the child registry key relative to the chosen root or key reference. |
-| security access mask `security_access_mask` | `enum<"labview.enum.fcad8439b181c2a280bdf985",u32>` | Recommended; NI flag unverified | `KEY_READ \| KEY_WRITE` | Requested access rights for the opened or created registry key. |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
-| class `class` | `string` | Recommended; NI flag unverified | Not specified | Class string associated with the Windows registry key. |
-| registry view `registry_view` | `u16` | Recommended; NI flag unverified | Not specified | Selects the default, 32-bit or 64-bit registry view on a 64-bit operating system. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| machine | `string` | Recommended; NI flag unverified | `local computer` | Name of the networked computer containing the registry key; the default selects the local computer. |
+| options | `enum<"labview.enum.1d90ab47c8667b6389d1f410",u32>` | Recommended; NI flag unverified | Not specified | Registry key creation options for persistence, volatility or backup/restore access. |
+| root key | `enum<"labview.enum.2774b284b7b84bada90bc661",u32>` | Recommended; NI flag unverified | `HKEY_LOCAL_MACHINE` | Registry root under which the named subkey is opened or created. |
+| subkey | `string` | Recommended; NI flag unverified | Not specified | Name of the child registry key relative to the chosen root or key reference. |
+| security access mask | `enum<"labview.enum.fcad8439b181c2a280bdf985",u32>` | Recommended; NI flag unverified | `KEY_READ \| KEY_WRITE` | Requested access rights for the opened or created registry key. |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
+| class | `string` | Recommended; NI flag unverified | Not specified | Class string associated with the Windows registry key. |
+| registry view | `u16` | Recommended; NI flag unverified | Not specified | Selects the default, 32-bit or 64-bit registry view on a 64-bit operating system. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| refnum out `refnum_out` | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | — | The open registry key refnum forwarded by this operation. |
-| action taken `action_taken` | `enum<"labview.enum.16ab255880cb074b2fe574d2",u32>` | Recommended; NI flag unverified | — | Reports whether creation produced a new key or opened an existing key. |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | — | Error information from this node using the shared status, code and source cluster. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| refnum out | `ref<connectivity.registry.key>` | The open registry key refnum forwarded by this operation. |
+| action taken | `enum<"labview.enum.16ab255880cb074b2fe574d2",u32>` | Reports whether creation produced a new key or opened an existing key. |
+| error out | `cluster<status:bool,code:i32,source:string>` | Error information from this node using the shared status, code and source cluster. |
 
 ## Types and connection rules
 
@@ -81,23 +77,34 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `machine` | `string` | `exact` | `single` | — |
-| INPUT | `options` | `enum<"labview.enum.1d90ab47c8667b6389d1f410",u32>` | `exact` | `single` | — |
-| INPUT | `root_key` | `enum<"labview.enum.2774b284b7b84bada90bc661",u32>` | `exact` | `single` | — |
-| INPUT | `subkey` | `string` | `exact` | `single` | — |
-| INPUT | `security_access_mask` | `enum<"labview.enum.fcad8439b181c2a280bdf985",u32>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| INPUT | `class` | `string` | `exact` | `single` | — |
-| INPUT | `registry_view` | `u16` | `exact` | `single` | — |
-| OUTPUT | `refnum_out` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
-| OUTPUT | `action_taken` | `enum<"labview.enum.16ab255880cb074b2fe574d2",u32>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `machine` | `recommended` | `string` | `exact` | `single` | — |
+| INPUT | `options` | `recommended` | `enum<"labview.enum.1d90ab47c8667b6389d1f410",u32>` | `exact` | `single` | — |
+| INPUT | `root_key` | `recommended` | `enum<"labview.enum.2774b284b7b84bada90bc661",u32>` | `exact` | `single` | — |
+| INPUT | `subkey` | `recommended` | `string` | `exact` | `single` | — |
+| INPUT | `security_access_mask` | `recommended` | `enum<"labview.enum.fcad8439b181c2a280bdf985",u32>` | `exact` | `single` | — |
+| INPUT | `error_in` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| INPUT | `class` | `recommended` | `string` | `exact` | `single` | — |
+| INPUT | `registry_view` | `recommended` | `u16` | `exact` | `single` | — |
+| OUTPUT | `refnum_out` | `recommended` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
+| OUTPUT | `action_taken` | `recommended` | `enum<"labview.enum.16ab255880cb074b2fe574d2",u32>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Inspect a registry key](../../../examples/connectivity.registry.query_key_info.editable.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `outgoing` | `cluster<"status":bool,"code":i32,"source":string>` | `{"status":false,"code":0,"source":""}` | `exact` |
+| `reading` | `string` | `""` | `exact` |
 
 ## Examples
 
@@ -120,4 +127,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.connectivity.registry.create_key`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/registry/registry-llb/create-registry-key-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

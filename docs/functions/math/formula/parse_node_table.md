@@ -13,23 +13,19 @@ Contract status: **defined**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| formula `formula` | `string` | Required | Not specified | — |
-| Variables Input `variables_input` | `array<string>` | Required | Not specified | — |
-| Variables Output `variables_output` | `array<string>` | Required | Not specified | — |
-| error in (no error) `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| formula | `string` | Required | Not specified |
+| Variables Input | `array<string>` | Required | Not specified |
+| Variables Output | `array<string>` | Required | Not specified |
+| error in (no error) | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Parsed Formula Node `parsed_formula` | `cluster<"Y Values":array<f64,rank=2>,"Tables":array<i32,rank=3>,"Variables input decode":array<i32>,"Variables output decode":array<i32>>` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Parsed Formula Node | `cluster<"Y Values":array<f64,rank=2>,"Tables":array<i32,rank=3>,"Variables input decode":array<i32>,"Variables output decode":array<i32>>` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -61,18 +57,28 @@ Required provider: `frog.studio.formula.evaluation@1`.
 Requires the imported NI formula profile and its exact original member identity.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `formula` | `string` | `exact` | `single` | — |
-| INPUT | `variables_input` | `array<string>` | `exact` | `single` | — |
-| INPUT | `variables_output` | `array<string>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `parsed_formula` | `cluster<"Y Values":array<f64,rank=2>,"Tables":array<i32,rank=3>,"Variables input decode":array<i32>,"Variables output decode":array<i32>>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `formula` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `variables_input` | `required` | `array<string>` | `exact` | `single` | — |
+| INPUT | `variables_output` | `required` | `array<string>` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `parsed_formula` | `recommended` | `cluster<"Y Values":array<f64,rank=2>,"Tables":array<i32,rank=3>,"Variables input decode":array<i32>,"Variables output decode":array<i32>>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
+
+## Wiring example
+
+**Parse Formula Node** → [Eval Parsed Formula Node](eval_node_table.md)
+
+For this imported pair, wire `parsed_formula` between the two nodes and `error_out` to `error_in`. Keep the complete table cluster intact.
+
+Pass the input and output names to `variables_input` and `variables_output` at parse time. Keep `input_values` in the same order as the input names. Read the resulting array at `result`.
 
 ## Examples
 
@@ -86,4 +92,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Definition: `frog.studio.math.formula.parse_node_table`.
 - This identity is retained for existing documents and is hidden from new palette placement.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

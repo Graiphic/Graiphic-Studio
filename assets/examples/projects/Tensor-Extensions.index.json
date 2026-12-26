@@ -1,0 +1,172 @@
+{
+  "exercises": [
+    {
+      "catalog_id": "array.tensor.geglu",
+      "title": "Tensor GeGLU",
+      "file": "graphs/geglu.frog",
+      "fixture": "geglu",
+      "sha256": "3871a553b9e3af8a433e491730fa3ca06aec5d87f9b372b562a51eb3c33396c1",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.grouped-mat-mul",
+      "title": "Tensor GroupedMatMul",
+      "file": "graphs/grouped-mat-mul.frog",
+      "fixture": "grouped-mat-mul",
+      "sha256": "6649e1737d3ef76657c72c6b884a37ff6b661326534d60742ccda446034d018b",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.max-roi-pool",
+      "title": "Max ROI Pool",
+      "file": "graphs/max-roi-pool.frog",
+      "fixture": "max-roi-pool",
+      "sha256": "090a66e0725982ba1bcde94064969270280cd284e187c10e6596fdc4ff5fd79d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.ml-array-feature-extractor",
+      "title": "ArrayFeatureExtractor",
+      "file": "graphs/ml-array-feature-extractor.frog",
+      "fixture": "ml-array-feature-extractor",
+      "sha256": "ef3eeec629f02010a43890d69424b38c392ad596a686ae0f65854f2cc4bea6f0",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.ml-category-mapper",
+      "title": "CategoryMapper",
+      "file": "graphs/ml-category-mapper.frog",
+      "fixture": "ml-category-mapper",
+      "sha256": "d8e15504945650a7a6e14850ba06c2ad109b6f2d0d1070959a33066c80427cee",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.ml-label-encoder",
+      "title": "LabelEncoder",
+      "file": "graphs/ml-label-encoder.frog",
+      "fixture": "ml-label-encoder",
+      "sha256": "ba3afc9b709723761055e1dbd5d7980e4fffde641fd3a761ae0878ef42a13f72",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.ml-linear-classifier",
+      "title": "LinearClassifier",
+      "file": "graphs/ml-linear-classifier.frog",
+      "fixture": "ml-linear-classifier",
+      "sha256": "d053c3156fdb252d646e00ce1a3baef907021dc739256f6fcd56179ea52a9b57",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.ml-linear-regressor",
+      "title": "LinearRegressor",
+      "file": "graphs/ml-linear-regressor.frog",
+      "fixture": "ml-linear-regressor",
+      "sha256": "3a62d9ca742c15303f58ed115f7d19244d65c25d96dff744d1f02b3fc9e864ff",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.ml-normalizer",
+      "title": "Normalizer",
+      "file": "graphs/ml-normalizer-ml-scaler.frog",
+      "fixture": "ml-normalizer-ml-scaler",
+      "sha256": "d12e17a79fe048655982ed2e1cfa6e9c637e5a9a919d3e6cd1594d85642d64ed",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.ml-scaler",
+      "title": "Scaler",
+      "file": "graphs/ml-normalizer-ml-scaler.frog",
+      "fixture": "ml-normalizer-ml-scaler",
+      "sha256": "d12e17a79fe048655982ed2e1cfa6e9c637e5a9a919d3e6cd1594d85642d64ed",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.ml-svm-classifier",
+      "title": "Tensor SVMClassifier",
+      "file": "graphs/ml-svm-classifier.frog",
+      "fixture": "ml-svm-classifier",
+      "sha256": "e83851c206c0fd85a7a1d3554d1d55af55f0ee59e58218dd154db26b8647978d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.ml-tree-ensemble-classifier",
+      "title": "Tensor TreeEnsembleClassifier",
+      "file": "graphs/ml-tree-ensemble-classifier.frog",
+      "fixture": "ml-tree-ensemble-classifier",
+      "sha256": "a3f9c10c3c1fbb81d0b667eed987ac766d2ad222f5225f4eeb73b160f1a7b422",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.pack",
+      "title": "Tensor Pack",
+      "file": "graphs/pack.frog",
+      "fixture": "pack",
+      "sha256": "72beccf477d25fd0262e2e0e8479d05e3d93cb0a20510117d30c9512bb9ed11e",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.random-uniform",
+      "title": "RandomUniform",
+      "file": "graphs/random-uniform.frog",
+      "fixture": "random-uniform",
+      "sha256": "9dd126c7ead3086cbd4e8e7583979009a0a1ab28683869cb76abc3ac563dde4d",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.sequence-at",
+      "title": "SequenceAt",
+      "file": "graphs/sequence-at-sequence-length.frog",
+      "fixture": "sequence-at-sequence-length",
+      "sha256": "ddf7ed856ec6e2e8d6978f58833b4e709dbd194bc50c04a546f895fc9142b9bc",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.sequence-erase",
+      "title": "SequenceErase",
+      "file": "graphs/sequence-erase.frog",
+      "fixture": "sequence-erase",
+      "sha256": "81eea593e56dfd98284616eb558da884efd24be419c26b4f98aa3786c28f2c75",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.sequence-length",
+      "title": "SequenceLength",
+      "file": "graphs/sequence-at-sequence-length.frog",
+      "fixture": "sequence-at-sequence-length",
+      "sha256": "ddf7ed856ec6e2e8d6978f58833b4e709dbd194bc50c04a546f895fc9142b9bc",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.training-adagrad",
+      "title": "Tensor Adagrad",
+      "file": "graphs/training-adagrad.frog",
+      "fixture": "training-adagrad",
+      "sha256": "a451c2f8bba6baed840f796de99c6cd383f78600f0f86e4677010af8e8fe38d6",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.training-adam",
+      "title": "Tensor Adam",
+      "file": "graphs/training-adam.frog",
+      "fixture": "training-adam",
+      "sha256": "842ca0ac2b749f410c237871639c7f4b96291d1d2c38f2ccae41d7b457fde4b0",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.training-momentum",
+      "title": "Tensor Momentum",
+      "file": "graphs/training-momentum.frog",
+      "fixture": "training-momentum",
+      "sha256": "6d109c28ba61c06ee7ec08039880d6a592ced36059f874caea6145021e9350a5",
+      "placement": "top"
+    },
+    {
+      "catalog_id": "array.tensor.unpack",
+      "title": "Tensor Unpack",
+      "file": "graphs/unpack.frog",
+      "fixture": "unpack",
+      "sha256": "fb18f936375fcd1cdd5332fd6aa2a2a297339164bbd16498e174ca1f192732f4",
+      "placement": "top"
+    }
+  ]
+}

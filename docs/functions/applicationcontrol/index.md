@@ -2,7 +2,9 @@
 
 [All functions](../index.md)
 
-5 operations or editor elements; 0 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+This family contains 5 operations or editor elements and 0 palette folders. Open an entry to review its terminals, types and execution limits.
+
+[Call Parent Class Method](../class/call_parent.md) · [Class Specifier Constant](../application_control/class_specifier_constant.md) · [Call Chain](../structures/call_chain.md)
 
 ## Operations and editor elements
 

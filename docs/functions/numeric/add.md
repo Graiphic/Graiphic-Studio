@@ -28,20 +28,16 @@ Contract status: **defined**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x `a` | `T:numeric\|array<T:numeric,same_shape>` | Required | Not specified | — |
-| y `b` | `T:numeric\|array<T:numeric,same_shape>` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| x | `T:numeric\|array<T:numeric,same_shape>` | Required | Not specified |
+| y | `T:numeric\|array<T:numeric,same_shape>` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x + y `result` | `resolve:frog.core.add.type-resolution@1` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| x + y | `resolve:frog.core.add.type-resolution@1` |
 
 Additional input IDs: `input_N`, starting at 3.
 
@@ -114,15 +110,25 @@ These declarations belong to the binding snapshot. Compare them with the separat
 Local arithmetic includes F32/F64 and supported integer leaves, scalar lifting and matching-shape Arrays. It preserves the resolved aggregate shape and narrows each step of the canonical arithmetic fold. Complex and extended-precision leaf arithmetic is not implemented by this evaluator. Array execution here does not establish a public target Array provider.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `a` | `f64` | `numeric_scalar_or_array_implicit` | `single` | — |
-| INPUT | `b` | `f64` | `numeric_scalar_or_array_implicit` | `single` | — |
-| OUTPUT | `result` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `a` | `required` | `f64` | `numeric_scalar_or_array_implicit` | `single` | — |
+| INPUT | `b` | `required` | `f64` | `numeric_scalar_or_array_implicit` | `single` | — |
+| OUTPUT | `result` | `required` (help `recommended`) | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Add — scalar i8](../../examples/numeric.add.scalar_i8.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `output-result` | `i8` | `5` | `exact` |
 
 ## Examples
 
@@ -138,26 +144,26 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [Add — scalar u64](../../examples/numeric.add.scalar_u64.md) — Add the two inputs and check the sum in the same numeric type. (`execution`, `studio-draft`).
 - [Add — scalar f32](../../examples/numeric.add.scalar_f32.md) — Add the two inputs and check the sum in the same numeric type. (`execution`, `studio-draft`).
 - [Add — scalar f64](../../examples/numeric.add.scalar_f64.md) — Add the two inputs and check the sum in the same numeric type. (`execution`, `studio-draft`).
-- [Add — mixed i32 f64 — mixed i32 f64](../../examples/numeric.add.mixed_i32_f64.md) — After conversion to the result type, add the inputs in their wired order. (`execution`, `studio-draft`).
+- [Add — mixed i32 f64](../../examples/numeric.add.mixed_i32_f64.md) — After conversion to the result type, add the inputs in their wired order. (`execution`, `studio-draft`).
 - [Add — scalar array](../../examples/numeric.add.scalar_array.md) — After conversion to the result type, add the inputs in their wired order. (`execution`, `studio-draft`).
 - [Add — arrays same shape](../../examples/numeric.add.arrays_same_shape.md) — After conversion to the result type, add the inputs in their wired order. (`execution`, `studio-draft`).
 - [Add — typed empty](../../examples/numeric.add.typed_empty.md) — After conversion to the result type, add the inputs in their wired order. (`execution`, `studio-draft`).
 - [Diagnostic — Add — incompatible shapes](../../examples/numeric.add.incompatible_shapes.md) — An array of length two cannot be added element by element to one of length three. (`expected-diagnostic`, `studio-draft`).
-- [Add — arity 2 — arity 2](../../examples/numeric.add.arity_2.md) — Add the 2 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 3 — arity 3](../../examples/numeric.add.arity_3.md) — Add the 3 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 4 — arity 4](../../examples/numeric.add.arity_4.md) — Add the 4 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 5 — arity 5](../../examples/numeric.add.arity_5.md) — Add the 5 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 6 — arity 6](../../examples/numeric.add.arity_6.md) — Add the 6 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 7 — arity 7](../../examples/numeric.add.arity_7.md) — Add the 7 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 8 — arity 8](../../examples/numeric.add.arity_8.md) — Add the 8 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 9 — arity 9](../../examples/numeric.add.arity_9.md) — Add the 9 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 10 — arity 10](../../examples/numeric.add.arity_10.md) — Add the 10 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 11 — arity 11](../../examples/numeric.add.arity_11.md) — Add the 11 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 12 — arity 12](../../examples/numeric.add.arity_12.md) — Add the 12 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 13 — arity 13](../../examples/numeric.add.arity_13.md) — Add the 13 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 14 — arity 14](../../examples/numeric.add.arity_14.md) — Add the 14 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 15 — arity 15](../../examples/numeric.add.arity_15.md) — Add the 15 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
-- [Add — arity 16 — arity 16](../../examples/numeric.add.arity_16.md) — Add the 16 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 2](../../examples/numeric.add.arity_2.md) — Add the 2 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 3](../../examples/numeric.add.arity_3.md) — Add the 3 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 4](../../examples/numeric.add.arity_4.md) — Add the 4 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 5](../../examples/numeric.add.arity_5.md) — Add the 5 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 6](../../examples/numeric.add.arity_6.md) — Add the 6 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 7](../../examples/numeric.add.arity_7.md) — Add the 7 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 8](../../examples/numeric.add.arity_8.md) — Add the 8 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 9](../../examples/numeric.add.arity_9.md) — Add the 9 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 10](../../examples/numeric.add.arity_10.md) — Add the 10 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 11](../../examples/numeric.add.arity_11.md) — Add the 11 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 12](../../examples/numeric.add.arity_12.md) — Add the 12 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 13](../../examples/numeric.add.arity_13.md) — Add the 13 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 14](../../examples/numeric.add.arity_14.md) — Add the 14 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 15](../../examples/numeric.add.arity_15.md) — Add the 15 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
+- [Add — arity 16](../../examples/numeric.add.arity_16.md) — Add the 16 inputs in port order. Each partial sum feeds the next addition. (`execution`, `studio-draft`).
 - [Add — left fold f64](../../examples/numeric.add.left_fold_f64.md) — After conversion to the result type, add the inputs in their wired order. (`execution`, `studio-draft`).
 - [Add — left fold f32](../../examples/numeric.add.left_fold_f32.md) — After conversion to the result type, add the inputs in their wired order. (`execution`, `studio-draft`).
 - [Add — mixed i32 f64 — native owned mixed i32 f64](../../examples/numeric.add.native_owned_mixed_i32_f64.md) — Convert the mixed numeric inputs before adding them. (`execution`, `studio-draft`).
@@ -205,4 +211,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/add.html).
 - [Published FROG specification](https://github.com/Graiphic/FROG/blob/main/Libraries/Core.md#101-frogcoreadd).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

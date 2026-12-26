@@ -7,25 +7,35 @@
 
 Round to the nearest integer, with ties to even. Preserve floating input type and shape.
 
+[Tensor · Arithmetic](arithmetic.md)
+
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| data `data` | `T:any` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| data | `T:any` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `T:any` | Required | — | — |
+| Terminal | Type |
+| --- | --- |
+| result | `T:any` |
 
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+## Tensor operation
+
+The corresponding ONNX operator is [Round](https://onnx.ai/onnx/operators/onnx__Round.html) in `ai.onnx`. The listed schema versions describe the source operator. Studio applies the wiring and target restrictions on this page.
+
+Schema versions `11`, `22`.
+
+| Applies to | Property | Constraint |
+| --- | --- | --- |
+| Type | elements | `["f16", "bf16", "f32", "f64"]` |
+| Type | shape | data |
+| Rule | description | Round to the nearest integer, with ties to even. |
 
 ## Types and connection rules
 
@@ -59,14 +69,27 @@ Round to the nearest integer, with ties to even. Preserve floating input type an
 - Qualified dense element types: f16, bf16, f32, f64
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `data` | `array<f32>` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `array<f32>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `data` | `required` | `array<f32>` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` | `array<f32>` | `exact` | `single` | — |
 
 </details>
+
+## Numerical example
+
+The ONNX 1.23.2 reference case `test_round` checks `Round` under `ai.onnx` opset 22. The table uses ONNX parameter names and expected values. Use the Studio connector table above when wiring the node.
+
+| Role | ONNX name | Type | Shape | Values in row-major order |
+| --- | --- | --- | --- | --- |
+| Input | `X` | `float32` | `[15]` | `0.1`, `0.5`, `0.9`, `1.2`, `1.5`, `1.8`, `2.3`, `2.5`, `2.7`, `-1.1`, `-1.5`, `-1.9`, … |
+| Expected | `Y` | `float32` | `[15]` | `0`, `0`, `1`, `1`, `2`, `2`, `2`, `2`, `3`, `-1`, `-2`, `-2`, … |
+
+Floating-point values are rounded to six significant digits for display. An ellipsis indicates more elements in the tensor.
 
 ## Examples
 
@@ -78,4 +101,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.polymorphic.array.tensor.round.v1`.
 - Definition: `frog.core.tensor.round.v1`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

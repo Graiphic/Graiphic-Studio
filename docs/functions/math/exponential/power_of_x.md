@@ -32,20 +32,16 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| y `y` | `T:numeric_tree` | Required | Not specified | Exponent applied to base x. |
-| x `x` | `T:any` | Required | Not specified | Base raised to exponent y. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| y | `T:numeric_tree` | Required | Not specified | Exponent applied to base x. |
+| x | `T:any` | Required | Not specified | Base raised to exponent y. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x^y `result` | `T:any` | Recommended | — | Raises base x to exponent y. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| x^y | `T:any` | Raises base x to exponent y. |
 
 ## Types and Compatibility
 
@@ -123,15 +119,25 @@ f32/f64, bounded finite lexical c32/c64, and recursively numeric arrays/clusters
 - Matrix profile is finite real f64, nonempty square dimension &lt;=32, with explicit work, conditioning, branch-domain, convergence and overflow refusals. Matrix inputs require an explicit Array To Matrix producer; Matrix To Array returns to existing Array indicators.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `y` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `x` | `f64` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `y` | `required` | `f64` | `any_explicit` | `single` | — |
+| INPUT | `x` | `required` | `f64` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `recommended` | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Power Of X — ordered y x](../../../examples/math.exponential.power_of_x.ordered_y_x.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `output-result` | `f64` | `8` | `float` (absolute `2e-14`, relative `2e-14`) |
 
 ## Examples
 
@@ -148,4 +154,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/power-of-x.html).
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/elementary/exponential-and-power-functions-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

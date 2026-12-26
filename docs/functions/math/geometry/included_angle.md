@@ -35,26 +35,22 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| angle `angle` | `f64` | Required | Not specified | — |
-| start `start` | `f64` | Required | Not specified | — |
-| end `end` | `f64` | Required | Not specified | — |
-| angle units `angle_units` | `i32` | Optional | Not specified | — |
-| angle range `angle_range` | `u16` | Optional | Not specified | — |
-| coerce angle `coerce_angle` | `bool` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| angle | `f64` | Required | Not specified |
+| start | `f64` | Required | Not specified |
+| end | `f64` | Required | Not specified |
+| angle units | `i32` | Optional | Not specified |
+| angle range | `u16` | Optional | Not specified |
+| coerce angle | `bool` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| included `included` | `bool` | Optional | — | — |
-| angle out `angle_out` | `f64` | Optional | — | — |
-| error `error` | `i32` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| included | `bool` |
+| angle out | `f64` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -84,21 +80,33 @@ Required provider: `frog.studio.math.geometry.owned@1`.
 Exact selected variant; native JIT Run only. AOT is explicitly unqualified, never inferred from source implementation.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `angle` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `start` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `end` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `angle_units` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `angle_range` | `u16` | `numeric_implicit` | `single` | — |
-| INPUT | `coerce_angle` | `bool` | `exact` | `single` | — |
-| OUTPUT | `included` | `bool` | `exact` | `single` | — |
-| OUTPUT | `angle_out` | `f64` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `angle` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `start` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `end` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `angle_units` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `angle_range` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| INPUT | `coerce_angle` | `optional` | `bool` | `exact` | `single` | — |
+| OUTPUT | `included` | `optional` | `bool` | `exact` | `single` | — |
+| OUTPUT | `angle_out` | `optional` | `f64` | `exact` | `single` | — |
+| OUTPUT | `error` | `optional` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Check for Included Angle](../../../examples/math.geometry.included_angle.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `angle_out` | `f64` | `5` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `included` | `bool` | `true` | `exact` |
+| `error` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -114,4 +122,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.geometry.included_angle.scalar.owned.v1`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/angeometry-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

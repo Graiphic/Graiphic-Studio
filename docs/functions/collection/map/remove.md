@@ -37,22 +37,18 @@ Remove one exact key and return its V. Missing key preserves the Map, reports tr
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| map `map` | `M:any` | Required | Not specified | — |
-| key `key` | `K:any` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| map | `M:any` | Required | Not specified |
+| key | `K:any` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| map out `map_out` | `M:any` | Required | — | — |
-| key not found? `key_not_found` | `bool` | Required | — | — |
-| value `value` | `V:any` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| map out | `M:any` |
+| key not found? | `bool` |
+| value | `V:any` |
 
 ## Types and connection rules
 
@@ -81,17 +77,29 @@ Required provider: `frog.studio.collection@1`.
 Local Studio profile only. A catalog contract is not a target capability or a published FROG primitive. Actual execution requires Source/FIR lowering, exact type admission and the selected native backend/runtime services; no implicit realization fallback.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `map` | `unknown` | `any_explicit` | `single` | — |
-| INPUT | `key` | `unknown` | `any_explicit` | `single` | — |
-| OUTPUT | `map_out` | `unknown` | `any_explicit` | `single` | — |
-| OUTPUT | `key_not_found` | `bool` | `exact` | `single` | — |
-| OUTPUT | `value` | `unknown` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `map` | `required` | `unknown` | `any_explicit` | `single` | — |
+| INPUT | `key` | `required` | `unknown` | `any_explicit` | `single` | — |
+| OUTPUT | `map_out` | `required` | `unknown` | `any_explicit` | `single` | — |
+| OUTPUT | `key_not_found` | `required` | `bool` | `exact` | `single` | — |
+| OUTPUT | `value` | `required` | `unknown` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Remove From Map — present key](../../../examples/collection.map.remove.found.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `map<string,i32>` | `{"entries":[{"key":"B","value":20}]}` | `exact` |
+| `removed` | `i32` | `10` | `exact` |
+| `not-found` | `bool` | `false` | `exact` |
 
 ## Examples
 
@@ -107,4 +115,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Profile: `frog.studio.collection.map.remove.v1`.
 - Definition: `frog.studio.collection.map.remove`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

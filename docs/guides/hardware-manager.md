@@ -1,0 +1,31 @@
+# Hardware Manager
+
+Graiphic Hardware Manager (GHM) maintains the devices and named tasks available to Studio on this computer. Use a virtual device to learn the workflow without wiring equipment.
+
+![A Raspberry Pi test panel in Hardware Manager](../../assets/screenshots/vm/pi.png)
+
+*Windows VM · Hardware Manager 0.1.0.15 · virtual Raspberry Pi. This earlier panel illustrates the device test. The additional analog controls described below require a matching newer manager and Studio.*
+
+## Start with a virtual device
+
+1. In [Hub](hub.md), install the matching hardware module. Choose **Open Hardware Manager** or use Studio's Tools menu.
+2. Select a virtual [Pi 5](raspberry-pi.md), [Orin NX or Orin Nano](jetson.md). Use a distinctive alias such as Bench A. Confirm the model and identity suffix if two devices share a name.
+3. Open the device test panel and select an input. Set a low level, then a high level. Confirm the state changes on this device. Restore the low level.
+4. On versions with the task editor, create an input or output task, name it and save. Close and reopen the device to check the definition. An input and output can be created independently on versions with single-task support.
+
+## Use the definition in Studio
+
+Choose a task or channel of the required direction from the [DAQ selector](daq.md). A **task** identifies the saved configuration. A **channel** selects the line linked to that configuration. The alias helps you find the task. The identity determines which task the program uses.
+
+If a task was deleted and recreated with the same label, select it again explicitly. When moving a project to another PC, create or select the intended local definitions and save the reassigned document. Opening a file does not grant access to equipment.
+
+## Diagnose an unexpected result
+
+| Symptom | Check |
+| --- | --- |
+| No choices | Confirm the module, active station, virtual profile and task direction. A testable pin may have no saved task. |
+| A high input gives zero edges | A high starting level establishes the baseline. Apply a low level and then a rising edge during acquisition. |
+| The output panel disagrees with a program | The output test session is independent. Check the program's write result and error output. |
+| A saved task is rejected | Compare the device, direction, timing, range and scale. Refresh the selection before a new Run. |
+
+For a current loop and a pressure conversion, continue with [Analog DAQ](analog.md).

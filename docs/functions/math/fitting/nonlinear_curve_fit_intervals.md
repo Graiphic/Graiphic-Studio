@@ -22,29 +22,25 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| data `data` | `variant` | Optional | Not specified | — |
-| f(x,a) `model_reference` | `ref<connectivity.document.strict,cluster<in_x:f64,in_parameters:array<f64>,in_data:variant,out_value:f64,out_gradient:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | Required | Not specified | — |
-| confidence level `confidence_level` | `f64` | Optional | Not specified | — |
-| Y `y` | `array<f64>` | Required | Not specified | — |
-| X `x` | `array<f64>` | Required | Not specified | — |
-| Weight `weight` | `array<f64>` | Optional | Not specified | — |
-| best fit parameters `best_fit_parameters` | `array<f64>` | Required | Not specified | — |
-| error in (no error) `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| data | `variant` | Optional | Not specified |
+| f(x,a) | <details><summary>Ref · full type</summary><code>ref&lt;connectivity.document.strict,cluster&lt;in_x:f64,in_parameters:array&lt;f64&gt;,in_data:variant,out_value:f64,out_gradient:array&lt;f64&gt;,out_diagnostic:cluster&lt;status:bool,code:i32,source:string&gt;&gt;&gt;</code></details> | Required | Not specified |
+| confidence level | `f64` | Optional | Not specified |
+| Y | `array<f64>` | Required | Not specified |
+| X | `array<f64>` | Required | Not specified |
+| Weight | `array<f64>` | Optional | Not specified |
+| best fit parameters | `array<f64>` | Required | Not specified |
+| error in (no error) | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Upper Bound `upper_bound` | `array<f64>` | Recommended | — | — |
-| Lower Bound `lower_bound` | `array<f64>` | Recommended | — | — |
-| delta best fit parameters `delta_best_fit_parameters` | `array<f64>` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Upper Bound | `array<f64>` |
+| Lower Bound | `array<f64>` |
+| delta best fit parameters | `array<f64>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and Compatibility
 
@@ -87,22 +83,24 @@ Required provider: `frog.studio.math.fitting.owned@1`.
 Each selected variant has its own exact public native operation identity and signature. A strict model callback must be admitted and compiled through the same prepared native graph; no historical Highlight or text substitution fallback.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `data` | `variant` | `exact` | `single` | — |
-| INPUT | `model_reference` | `ref<connectivity.document.strict,cluster<in_x:f64,in_parameters:array<f64>,in_data:variant,out_value:f64,out_gradient:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | `exact` | `single` | — |
-| INPUT | `confidence_level` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `y` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `weight` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `best_fit_parameters` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `upper_bound` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `lower_bound` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `delta_best_fit_parameters` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `data` | `optional` | `variant` | `exact` | `single` | — |
+| INPUT | `model_reference` | `required` | `ref<connectivity.document.strict,cluster<in_x:f64,in_parameters:array<f64>,in_data:variant,out_value:f64,out_gradient:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | `exact` | `single` | — |
+| INPUT | `confidence_level` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `y` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `x` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `weight` | `optional` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `best_fit_parameters` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `upper_bound` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `lower_bound` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `delta_best_fit_parameters` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
 
@@ -120,4 +118,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.fitting.nonlinear_curve_fit_intervals`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/numericaloptimization/nonlinear-curve-fit-intervals-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

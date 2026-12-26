@@ -5,7 +5,7 @@
 
 [Variant functions](index.md) · [All functions](../index.md)
 
-Diagram node for Set Variant Attribute. Ports are available for authoring; execution requires target support.
+Attach or replace a named value on a Variant. Wire the resulting Variant to the next operation to keep the change.
 
 ## Product execution profiles
 
@@ -28,24 +28,20 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| variant `variant` | `variant` | Required | Not specified | — |
-| name `name` | `string` | Required | Not specified | — |
-| value `value` | `T:any` | Required | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Optional (binding) | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| variant | `variant` | Required | Not specified |
+| name | `string` | Required | Not specified |
+| value | `T:any` | Required | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Optional (binding) | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `variant` | Recommended (help); Required (binding) | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Required (binding) | — | — |
-| replaced? `replaced` | `bool` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `variant` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
+| replaced? | `bool` |
 
 ## Types and Compatibility
 
@@ -55,8 +51,6 @@ The notes below retain the reviewed help's original NI and Studio scopes. An NI 
 <summary>Retained binding and help statements</summary>
 
 These are source declarations, not the current measured product-execution assessment. Compare historical limitations with the separately dated native profiles above.
-
-Variant + name:String + any attribute value + error -&gt; Variant + error + replaced:Boolean.
 
 Typed native set_attribute over the existing SDK Variant. Main payload, full schema and attributes are independent. Conversions and malformed binary inputs use explicit Error outputs; the active target must admit the exact signature.
 
@@ -103,19 +97,31 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `variant` | `variant` | `exact` | `single` | — |
-| INPUT | `name` | `string` | `exact` | `single` | — |
-| INPUT | `value` | `variant` | `any_explicit` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `result` | `variant` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `replaced` | `bool` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `variant` | `required` | `variant` | `exact` | `single` | — |
+| INPUT | `name` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `value` | `required` | `variant` | `any_explicit` | `single` | — |
+| INPUT | `error_in` | `optional` (help `recommended`) | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `result` | `required` (help `recommended`) | `variant` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `required` (help `recommended`) | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `replaced` | `required` (help `recommended`) | `bool` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Write, read and remove a named attribute](../../examples/variant.attribute-lifecycle.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `stored-gain` | `f64` | `2.5` | `exact` |
+| `after-removal` | `f64` | `-1` | `exact` |
+| `still-present` | `bool` | `false` | `exact` |
 
 ## Examples
 
@@ -130,4 +136,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.variant.set_attribute`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/set-variant-attribute.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

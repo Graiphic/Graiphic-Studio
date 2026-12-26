@@ -7,10 +7,14 @@
 
 Read a supported clock in Hz, for example arm, core, v3d or isp.
 
+[Raspberry Pi](../../../../guides/raspberry-pi.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
 **Fréquence d’horloge**
+
+Mesure en Hz l’horloge choisie, par exemple arm ou core.
 
 </details>
 
@@ -20,22 +24,18 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| clock `clock` | `string` | Required | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| clock | `string` | Required | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| frequency (Hz) `frequency_hz` | `u64` | Recommended | — | — |
-| sample time (monotonic ns) `observed_ns` | `u64` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| frequency (Hz) | `u64` |
+| sample time (monotonic ns) | `u64` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -66,27 +66,35 @@ Requires board.telemetry.v1 and access to the selected sensor on Raspberry Pi 5.
 - Requires board.telemetry.v1 and access to the selected sensor on Raspberry Pi 5.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `clock` | `string` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `frequency_hz` | `u64` | `exact` | `single` | — |
-| OUTPUT | `observed_ns` | `u64` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `clock` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `frequency_hz` | `recommended` | `u64` | `exact` | `single` | — |
+| OUTPUT | `observed_ns` | `recommended` | `u64` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
+## Practice exercise
+
+Use this teaching example to predict what to inspect on a compatible target.
+
+Choose the `arm` clock on a supported board. Divide `frequency_hz` by 1,000,000 for a MHz indicator and display the sampling timestamp alongside it.
+
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+<a href="../../../../../assets/examples/projects/Pi-Board-Readings.zip" download>Download the seven virtual Pi readings</a> and open `board-clock.frog`. See the [expected readings](../../../../guides/raspberry-pi.md#inspect-a-virtual-board).
 
 ## Identity and references
 
 - Catalogue ID: `hardware.raspberry_pi.board.clock`.
-- Parent palette: [Raspberry Pi](../../raspberry_pi.md).
+- Parent palette: [Performance](../performance.md).
 - Profile: `frog.studio.palette.hardware.raspberry_pi.board.clock.v1`.
 - Definition: `frog.studio.hardware.raspberry_pi.board.clock`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

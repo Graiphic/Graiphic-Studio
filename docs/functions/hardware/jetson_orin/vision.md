@@ -7,15 +7,17 @@
 
 Browse the Images and Tensors palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Threshold Image](vision/threshold.md) | Binarisation CPU à 0 ou 255. |
-| [Image to Tensor](vision/to_tensor.md) | DBL normalisé de 0 à 1, forme [hauteur, largeur]. |
-| [List Compute Backends](vision/accelerators.md) | Annoncer les fournisseurs réellement exécutables dans ce profil. |
+| [Threshold Image](vision/threshold.md) | Apply a threshold on the CPU to produce pixels with values of 0 or 255. |
+| [Image to Tensor](vision/to_tensor.md) | Convert a grayscale frame to a double-precision tensor with values from 0 to 1 and dimensions ordered as height, width. |
+| [List Compute Backends](vision/accelerators.md) | List the compute backends that this profile can execute. |
 
 ## Examples
 
@@ -26,4 +28,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.vision`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

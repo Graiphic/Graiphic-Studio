@@ -2,7 +2,9 @@
 
 [All functions](../index.md)
 
-25 operations or editor elements; 2 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+This family contains 25 operations or editor elements and 2 palette folders. Open an entry to review its terminals, types and execution limits.
+
+[Tensor](../tensor/collection.md)
 
 ## Operations and editor elements
 

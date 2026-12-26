@@ -20,7 +20,7 @@ Second accès à la palette Path complète. Les deux emplacements réutilisent l
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
-No direct child operation is declared in the current catalogue snapshot. Browse the family reference for the entries that are available.
+[Open the canonical path reference](../path/index.md).
 
 ## Examples
 
@@ -30,4 +30,4 @@ No example for this object is currently declared in the shared index. [Browse th
 
 - Catalogue ID: `file.path`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

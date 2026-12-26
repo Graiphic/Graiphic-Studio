@@ -35,22 +35,18 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| X `x` | `array<f64>` | Required | Not specified | — |
-| Weighting `weighting` | `u16` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| X | `array<f64>` | Required | Not specified |
+| Weighting | `u16` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| mean `mean` | `f64` | Recommended | — | — |
-| std deviation `std_deviation` | `f64` | Recommended | — | — |
-| variance `variance` | `f64` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| mean | `f64` |
+| std deviation | `f64` |
+| variance | `f64` |
 
 ## Types and connection rules
 
@@ -80,17 +76,29 @@ Required provider: `frog.studio.math.statistics.owned@1`.
 Per selected exact signature; complete-graph target admission, native execution and AOT qualification are separate. Source implementation is not a passing product test. Weighting 0 Sample (n-1), 1 Population (n).
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `weighting` | `u16` | `numeric_implicit` | `single` | — |
-| OUTPUT | `mean` | `f64` | `exact` | `single` | — |
-| OUTPUT | `std_deviation` | `f64` | `exact` | `single` | — |
-| OUTPUT | `variance` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `weighting` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| OUTPUT | `mean` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `std_deviation` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `variance` | `recommended` | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Std Deviation and Variance](../../../examples/math.statistics.std_variance.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `mean` | `f64` | `7` | `float` (absolute `1e-12`, relative `1e-12`) |
+| `std_deviation` | `f64` | `0` | `float` (absolute `1e-12`, relative `1e-12`) |
+| `variance` | `f64` | `0` | `float` (absolute `1e-12`, relative `1e-12`) |
 
 ## Examples
 
@@ -106,4 +114,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.statistics.std_variance`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/baseanly-llb/std-deviation-and-variance-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

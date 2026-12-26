@@ -32,11 +32,9 @@ No fixed inputs are declared in this binding profile. No connector is invented h
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| R (J/(mol*K)) `value` | `f64` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| R (J/(mol*K)) | `f64` |
 
 ## Types and Compatibility
 
@@ -93,13 +91,23 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| OUTPUT | `value` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| OUTPUT | `value` | `required` | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Ideal Gas Constant — value and persistence](../../../examples/numeric.other_constants.ideal_gas.value_and_persistence.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `output-value` | `f64` | `8.31446261815324` | `float` (absolute `1.662892523630648e-14`, relative `1.662892523630648e-14`) |
 
 ## Examples
 
@@ -115,4 +123,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.numeric.other_constants.ideal_gas`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/molar-gas.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

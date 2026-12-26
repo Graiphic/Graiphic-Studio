@@ -44,6 +44,8 @@ catalog entry, with its purpose, connector reference, types, and current
 execution limits. Connector schematics on those pages describe declarations;
 they are not captures of a particular wired graph.
 
+For example, point at [Call Parent Class Method](../functions/class/call_parent.md) inside an override or choose the AI instance of [DAQ Read](../functions/hardware/daq/read/ai.md). Check the selected instance on the node before comparing its inputs and outputs with the page.
+
 ## Find Examples
 
 Choose **Help > Find Examples** and select an example. **Example documentation**

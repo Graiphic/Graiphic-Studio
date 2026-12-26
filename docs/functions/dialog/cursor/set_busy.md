@@ -3,7 +3,7 @@
 
 ![Set Busy function icon](../../../../assets/function-icons/functions/dialog/cursor/set-busy.svg)
 
-[DialogUserInterface functions](../../dialoguserinterface/index.md) · [All functions](../../index.md)
+[Dialog and User Interface functions](../../dialoguserinterface/index.md) · [All functions](../../index.md)
 
 Show the wait cursor or the supplied cursor. Disable click? blocks panel controls by default. Stop remains available. Returns the previous cursor.
 
@@ -22,23 +22,19 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| target FROG `target` | `ref<frog.program>` | Optional | Not specified | — |
-| cursor `cursor` | `ref<frog.cursor>` | Optional | Not specified | — |
-| Disable click? `disable_click` | `bool` | Optional | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| target FROG | `ref<frog.program>` | Optional | Not specified |
+| cursor | `ref<frog.cursor>` | Optional | Not specified |
+| Disable click? | `bool` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| previous cursor `previous_cursor` | `ref<frog.cursor>` | Required | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| previous cursor | `ref<frog.cursor>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -65,22 +61,24 @@ Required provider: `graphical_front_panel`.
 Requires an active Front Panel and its UI thread.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `target` | `ref<frog.program>` | `exact` | `single` | — |
-| INPUT | `cursor` | `ref<frog.cursor>` | `exact` | `single` | — |
-| INPUT | `disable_click` | `bool` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `previous_cursor` | `ref<frog.cursor>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `target` | `optional` | `ref<frog.program>` | `exact` | `single` | — |
+| INPUT | `cursor` | `optional` | `ref<frog.cursor>` | `exact` | `single` | — |
+| INPUT | `disable_click` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `previous_cursor` | `required` | `ref<frog.cursor>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `required` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
 
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../examples/index.md).
+[Open the Windows menu and cursor exercises](../../../examples/windows-ui.md) to trace the reference and error wires on a live Front Panel.
 
 ## Identity and references
 
@@ -90,4 +88,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Definition: `frog.studio.dialog.cursor.set_busy`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/utility/cursorutil-llb/set-busy-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

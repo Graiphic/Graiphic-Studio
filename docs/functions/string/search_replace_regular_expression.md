@@ -28,29 +28,25 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| value `value` | `string` | Required | Not specified | — |
-| search string `search_string` | `string` | Required | Not specified | — |
-| replace string `replace_string` | `string` | Recommended (help); Optional (binding) | Not specified | — |
-| offset `offset` | `T:numeric` | Recommended (help); Optional (binding) | Not specified | — |
-| multiline `multiline` | `bool` | Optional | Not specified | — |
-| ignore case `ignore_case` | `bool` | Optional | Not specified | — |
-| replace all `replace_all` | `bool` | Optional | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Optional (binding) | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| value | `string` | Required | Not specified |
+| search string | `string` | Required | Not specified |
+| replace string | `string` | Recommended (help); Optional (binding) | Not specified |
+| offset | `T:numeric` | Recommended (help); Optional (binding) | Not specified |
+| multiline | `bool` | Optional | Not specified |
+| ignore case | `bool` | Optional | Not specified |
+| replace all | `bool` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Optional (binding) | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `string` | Recommended (help); Required (binding) | — | — |
-| number of replacements `number_of_replacements` | `i32` | Recommended (help); Required (binding) | — | — |
-| offset past replacement `offset_past_replacement` | `i32` | Recommended (help); Required (binding) | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `string` |
+| number of replacements | `i32` |
+| offset past replacement | `i32` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and Compatibility
 
@@ -100,24 +96,37 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `value` | `string` | `any_explicit` | `single` | `input_string` |
-| INPUT | `search_string` | `string` | `any_explicit` | `single` | — |
-| INPUT | `replace_string` | `string` | `any_explicit` | `single` | — |
-| INPUT | `offset` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `multiline` | `bool` | `any_explicit` | `single` | — |
-| INPUT | `ignore_case` | `bool` | `any_explicit` | `single` | — |
-| INPUT | `replace_all` | `bool` | `any_explicit` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `string` | `any_explicit` | `single` | `result_string` |
-| OUTPUT | `number_of_replacements` | `i32` | `any_explicit` | `single` | — |
-| OUTPUT | `offset_past_replacement` | `i32` | `any_explicit` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `value` | `required` | `string` | `any_explicit` | `single` | `input_string` |
+| INPUT | `search_string` | `required` | `string` | `any_explicit` | `single` | — |
+| INPUT | `replace_string` | `optional` (help `recommended`) | `string` | `any_explicit` | `single` | — |
+| INPUT | `offset` | `optional` (help `recommended`) | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `multiline` | `optional` | `bool` | `any_explicit` | `single` | — |
+| INPUT | `ignore_case` | `optional` | `bool` | `any_explicit` | `single` | — |
+| INPUT | `replace_all` | `optional` | `bool` | `any_explicit` | `single` | — |
+| INPUT | `error_in` | `optional` (help `recommended`) | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` (help `recommended`) | `string` | `any_explicit` | `single` | `result_string` |
+| OUTPUT | `number_of_replacements` | `required` (help `recommended`) | `i32` | `any_explicit` | `single` | — |
+| OUTPUT | `offset_past_replacement` | `required` (help `recommended`) | `i32` | `any_explicit` | `single` | — |
+| OUTPUT | `error_out` | `required` (help `recommended`) | `cluster<status:bool,code:i32,source:string>` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Search And Replace Regular Expression](../../examples/string.search_replace_regular_expression.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `string` | `"$"` | `exact` |
+| `number_of_replacements` | `i32` | `1` | `exact` |
+| `offset_past_replacement` | `i32` | `1` | `exact` |
+| `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `{"code":0,"source":"","status":false}` | `exact` |
 
 ## Examples
 
@@ -132,4 +141,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.string.search_replace_regular_expression`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/search-and-replace-string.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

@@ -30,20 +30,16 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| count `count` | `T:integer` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| count | `T:integer` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| count value `count_value` | `i64` | Required | — | — |
-| iteration `iteration` | `i64` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| count value | `i64` |
+| iteration | `i64` |
 
 ## Types and Compatibility
 
@@ -97,15 +93,28 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `count` | `i64` | `numeric_implicit` | `single` | — |
-| OUTPUT | `count_value` | `i64` | `exact` | `single` | — |
-| OUTPUT | `iteration` | `i64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `count` | `required` | `i64` | `numeric_implicit` | `single` | — |
+| OUTPUT | `count_value` | `required` | `i64` | `exact` | `single` | — |
+| OUTPUT | `iteration` | `required` | `i64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Avoid replaying an old notification](../../examples/sync.notifier.history_a_b_a.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `samples` | `array<f64>` | `[10,20,0]` | `exact` |
+| `timeouts` | `array<bool>` | `[false,false,true]` | `exact` |
+| `error_status` | `bool` | `false` | `exact` |
+| `error_code` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -125,4 +134,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.structures.for_loop`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/for-loop.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

@@ -7,18 +7,20 @@
 
 Browse the GPIO palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open GPIO](gpio/open.md) | Réserver une ligne en entrée ou en sortie. La sortie virtuelle est reliée à l’entrée. |
-| [Write GPIO](gpio/write.md) | Piloter la sortie et enregistrer tout changement de niveau sur l’entrée. |
-| [Read GPIO](gpio/read.md) | Lire le niveau logique de la ligne. |
-| [Read GPIO Edge](gpio/edge.md) | Dépiler un front horodaté ou renvoyer présent = faux. |
-| [Configure GPIO](setup/gpio.md) | Régler la voie GPIO |
-| [Close GPIO](gpio/close.md) | Remettre une sortie au repos avant de la libérer. |
+| [Open GPIO](gpio/open.md) | Reserve a digital line for input or output. The virtual GPIO test profile connects the output back to the input. |
+| [Write GPIO](gpio/write.md) | Drive a digital output. The virtual GPIO loopback records level changes on the connected input. |
+| [Read GPIO](gpio/read.md) | Read the current Boolean level of a digital input. |
+| [Read GPIO Edge](gpio/edge.md) | Take one timestamped transition from the queue. An empty queue returns a false presence flag. |
+| [Configure GPIO](setup/gpio.md) | Set the pull mode, active-low interpretation and debounce interval of an open GPIO line. |
+| [Close GPIO](gpio/close.md) | Return an output to its idle level and release the GPIO line. |
 
 ## Examples
 
@@ -29,4 +31,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.gpio`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

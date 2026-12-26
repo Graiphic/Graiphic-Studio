@@ -7,10 +7,14 @@
 
 Applies and reads back the speed, mode, word size and bit order.
 
+[Raspberry Pi](../../../../guides/raspberry-pi.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
 **Configurer le périphérique SPI**
+
+Applique et relit la vitesse, le mode, la taille du mot et l’ordre des bits.
 
 </details>
 
@@ -20,31 +24,27 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| SPI device `device` | `ref<"frog.pi.spi.device">` | Required | Not specified | — |
-| maximum speed (Hz) `speed_hz` | `u32` | Required | Not specified | — |
-| mode `mode` | `u8` | Required | Not specified | — |
-| bits per word `bits_per_word` | `u8` | Required | Not specified | — |
-| least significant bit first? `lsb_first` | `bool` | Required | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| SPI device | `ref<"frog.pi.spi.device">` | Required | Not specified |
+| maximum speed (Hz) | `u32` | Required | Not specified |
+| mode | `u8` | Required | Not specified |
+| bits per word | `u8` | Required | Not specified |
+| least significant bit first? | `bool` | Required | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| SPI device out `device_out` | `ref<"frog.pi.spi.device">` | Recommended | — | — |
-| configured speed (Hz) `configured_speed_hz` | `u32` | Recommended | — | — |
-| configured mode `configured_mode` | `u8` | Recommended | — | — |
-| configured bits per word `configured_bits_per_word` | `u8` | Recommended | — | — |
-| configured least significant bit first? `configured_lsb_first` | `bool` | Recommended | — | — |
-| SPI status `status` | `u32` | Recommended | — | — |
-| native error number `native_errno` | `i32` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| SPI device out | `ref<"frog.pi.spi.device">` |
+| configured speed (Hz) | `u32` |
+| configured mode | `u8` |
+| configured bits per word | `u8` |
+| configured least significant bit first? | `bool` |
+| SPI status | `u32` |
+| native error number | `i32` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -75,24 +75,26 @@ Requires spi.v1, an authorized device alias and a compatible target profile.
 - Requires an authorized SPI device on the target and electrical qualification.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `device` | `ref<"frog.pi.spi.device">` | `exact` | `single` | — |
-| INPUT | `speed_hz` | `u32` | `exact` | `single` | — |
-| INPUT | `mode` | `u8` | `exact` | `single` | — |
-| INPUT | `bits_per_word` | `u8` | `exact` | `single` | — |
-| INPUT | `lsb_first` | `bool` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `device_out` | `ref<"frog.pi.spi.device">` | `exact` | `single` | — |
-| OUTPUT | `configured_speed_hz` | `u32` | `exact` | `single` | — |
-| OUTPUT | `configured_mode` | `u8` | `exact` | `single` | — |
-| OUTPUT | `configured_bits_per_word` | `u8` | `exact` | `single` | — |
-| OUTPUT | `configured_lsb_first` | `bool` | `exact` | `single` | — |
-| OUTPUT | `status` | `u32` | `exact` | `single` | — |
-| OUTPUT | `native_errno` | `i32` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `device` | `required` | `ref<"frog.pi.spi.device">` | `exact` | `single` | — |
+| INPUT | `speed_hz` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `mode` | `required` | `u8` | `exact` | `single` | — |
+| INPUT | `bits_per_word` | `required` | `u8` | `exact` | `single` | — |
+| INPUT | `lsb_first` | `required` | `bool` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `device_out` | `recommended` | `ref<"frog.pi.spi.device">` | `exact` | `single` | — |
+| OUTPUT | `configured_speed_hz` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `configured_mode` | `recommended` | `u8` | `exact` | `single` | — |
+| OUTPUT | `configured_bits_per_word` | `recommended` | `u8` | `exact` | `single` | — |
+| OUTPUT | `configured_lsb_first` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `status` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `native_errno` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
@@ -105,8 +107,8 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 ## Identity and references
 
 - Catalogue ID: `hardware.raspberry_pi.spi.configure`.
-- Parent palette: [Raspberry Pi](../../raspberry_pi.md).
+- Parent palette: [SPI](../spi.md).
 - Profile: `frog.studio.palette.hardware.raspberry_pi.spi.configure.v1`.
 - Definition: `frog.studio.hardware.raspberry_pi.spi.configure`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

@@ -22,26 +22,22 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| path `path` | `path` | Optional | Not specified | — |
-| data `data` | `T:spreadsheet` | Required | Not specified | — |
-| delimiter `delimiter` | `string` | Optional | Not specified | — |
-| format `format` | `string` | Optional | Not specified | — |
-| transpose `transpose` | `bool` | Optional | Not specified | — |
-| append `append` | `bool` | Optional | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| path | `path` | Optional | Not specified |
+| data | `T:spreadsheet` | Required | Not specified |
+| delimiter | `string` | Optional | Not specified |
+| format | `string` | Optional | Not specified |
+| transpose | `bool` | Optional | Not specified |
+| append | `bool` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| new file path `path_out` | `path` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| new file path | `path` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -74,21 +70,32 @@ The selected Source/FIR/native target uses the Windows File provider and the typ
 - Requires the Windows File provider and a dialog-capable host when the path is empty.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `path` | `path` | `exact` | `single` | — |
-| INPUT | `data` | `array<f64,rank=2>` | `any_explicit` | `single` | — |
-| INPUT | `delimiter` | `string` | `exact` | `single` | — |
-| INPUT | `format` | `string` | `exact` | `single` | — |
-| INPUT | `transpose` | `bool` | `exact` | `single` | — |
-| INPUT | `append` | `bool` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `path_out` | `path` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `path` | `optional` | `path` | `exact` | `single` | — |
+| INPUT | `data` | `required` | `array<f64,rank=2>` | `any_explicit` | `single` | — |
+| INPUT | `delimiter` | `optional` | `string` | `exact` | `single` | — |
+| INPUT | `format` | `optional` | `string` | `exact` | `single` | — |
+| INPUT | `transpose` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `append` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `path_out` | `recommended` | `path` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [CSV — write and read a spreadsheet](../../examples/file.csv.write-read.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `readings` | `array<f64,rank=2>` | `{"shape":[2,2],"elements":[1.25,2.5,3.75,4]}` | `exact` |
+| `error-out` | `cluster<"status":bool,"code":i32,"source":string>` | `{"status":false,"code":0,"source":""}` | `exact` |
 
 ## Examples
 
@@ -104,4 +111,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.file.spreadsheet_write`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/utility/file-llb/write-delimited-spreadsheet-dbl-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

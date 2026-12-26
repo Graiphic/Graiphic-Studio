@@ -5,7 +5,7 @@
 
 [Cluster functions](index.md) · [All functions](../index.md)
 
-Diagram node for a cluster constant. Ports are available for authoring; execution requires target support.
+Place a fixed record on the diagram. Configure the fields and their values before connecting the cluster to its consumer.
 
 ## Product execution profiles
 
@@ -32,11 +32,9 @@ No fixed inputs are declared in this binding profile. No connector is invented h
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| value `value` | `T:cluster` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| value | `T:cluster` |
 
 ## Types and Compatibility
 
@@ -46,8 +44,6 @@ The notes below retain the reviewed help's original NI and Studio scopes. An NI 
 <summary>Retained binding and help statements</summary>
 
 These are source declarations, not the current measured product-execution assessment. Compare historical limitations with the separately dated native profiles above.
-
-No function operand; instance type: Cluster(ordered field types). Constants/controls supply a value; indicators consume it.
 
 Studio authoring ports for cluster.constant.
 
@@ -90,13 +86,24 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| OUTPUT | `value` | `cluster<>` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| OUTPUT | `value` | `required` | `cluster<>` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Is Error Cluster — examine the type of a Variant](../../examples/variant.is-error-cluster.typed-inputs.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `number-is-error` | `bool` | `false` | `exact` |
+| `record-is-error` | `bool` | `true` | `exact` |
 
 ## Examples
 
@@ -111,4 +118,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.cluster.constant`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/cluster-constant.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

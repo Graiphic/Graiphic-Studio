@@ -7,6 +7,8 @@
 
 Click to choose the linked object. Produces a symbolic reference to this FROG, the application, the Front Panel or an identified widget. A strict reference carries the value schema. The saved identity resolves in its owning document. Wire the reference to a Property or Invoke Node to operate on that object.
 
+[Class Specifier Constant](class_specifier_constant.md)
+
 [Working with references](../../reference/using-object-references.md) · [Properties and methods by reference class](../../reference/object-members/index.md)
 
 ## Product execution profiles
@@ -43,11 +45,9 @@ No fixed inputs are declared in this binding profile. No connector is invented h
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| reference_out `reference_out` | `ref<"frog.object">` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| reference_out | `ref<"frog.object">` |
 
 ## Types and connection rules
 
@@ -81,13 +81,25 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| OUTPUT | `reference_out` | `ref<"frog.object">` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| OUTPUT | `reference_out` | `required` | `ref<"frog.object">` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Invalid semaphore reference](../../examples/sync.semaphore.typed_null.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `timed_out` | `bool` | `true` | `exact` |
+| `error_status` | `bool` | `true` | `exact` |
+| `error_code` | `i32` | `1535` | `exact` |
 
 ## Examples
 
@@ -107,4 +119,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Profile: `frog.studio.application_control.reference.v1`.
 - Definition: `frog.studio.application_control.reference`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

@@ -26,11 +26,9 @@ No fixed inputs are declared in this binding profile. No connector is invented h
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| array `value` | `array<cluster<t0:timestamp,dt:f64,Y:array<f64,rank=1>>,rank=1>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| array | `array<cluster<t0:timestamp,dt:f64,Y:array<f64,rank=1>>,rank=1>` |
 
 ## Types and Compatibility
 
@@ -70,11 +68,13 @@ Authoring support is not an execution capability.
 - Execution requires explicit support by the active target.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| OUTPUT | `value` | `array<cluster<t0:timestamp,dt:f64,Y:array<f64,rank=1>>,rank=1>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| OUTPUT | `value` | `required` | `array<cluster<t0:timestamp,dt:f64,Y:array<f64,rank=1>>,rank=1>` | `exact` | `single` | — |
 
 </details>
 
@@ -92,4 +92,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.array.other_constants.waveform`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/1d-array-constant.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

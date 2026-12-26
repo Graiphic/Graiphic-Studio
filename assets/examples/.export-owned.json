@@ -24,7 +24,7 @@
     },
     {
       "path": "assets/examples/Native/ApplicationControl/application_control.to_more_specific_class.worked/narrow-control-reference.frog",
-      "sha256": "faa1dc41095c858f9707fb0500e3726f674d67415258fe6c30691b74c4a07de6"
+      "sha256": "f13668316664b652723399e523913aee4c2329ac35020b85bc8bf822ba380a69"
     },
     {
       "path": "assets/examples/Native/Boolean/boolean.and.truth_00/main.frog",
@@ -52,7 +52,7 @@
     },
     {
       "path": "assets/examples/Native/Boolean/boolean.false_constant.direct_indicator/main.frog",
-      "sha256": "7b6838ac4ed173ae028f4544be9f45eee803b0f6b74ba2149a317a28772d68cf"
+      "sha256": "247ad1012ba56331814f97ea8d98d4cb50a54bb1f4dce6f697c94f3660aa177a"
     },
     {
       "path": "assets/examples/Native/Boolean/boolean.implies.truth_00/main.frog",
@@ -144,7 +144,7 @@
     },
     {
       "path": "assets/examples/Native/Boolean/boolean.true_constant.direct_indicator/main.frog",
-      "sha256": "98f56c050ed7781db47ac151677f476e31ff14b776fab8afaac3015ea6daa529"
+      "sha256": "a5d553e984f8d8720534304c45cf4e105bc107f6765c413b9fb3c0d3efee680c"
     },
     {
       "path": "assets/examples/Native/Boolean/boolean.xnor.truth_00/main.frog",
@@ -380,11 +380,11 @@
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.input_device.initialize_keyboard.editable/initialize_keyboard.frog",
-      "sha256": "a2dbab9198b13b92b54cb5135bb52fdb68983e15c1787d079aaba9b6e99ddd04"
+      "sha256": "043db76be301fbbf40fe63059cc6351df344e95cb4ac7e0aacb1bcbbda20c507"
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.input_device.initialize_mouse.editable/initialize_mouse.frog",
-      "sha256": "699441d7e2162f33f3e2bf0db2bc83729b69eac8e1a93b8c19083116d02f7a52"
+      "sha256": "f626c252bcae4769c5e7ad2956fdc185577148c5e33ed35d6a62bfbfc6c86a70"
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.python.node.editable/node.frog",
@@ -392,35 +392,35 @@
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.registry.delete_key.editable/delete_key.frog",
-      "sha256": "ff6370af3eaef8051eebe30ebbd60167972afa1049b0b2892aa1cb2009ac9051"
+      "sha256": "3b4ff2dd0b303615c4982e34ad820c1e310d088a8730a5e8a378647779b4352f"
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.registry.delete_value.editable/delete_value.frog",
-      "sha256": "521098031f100b61d3a7b8c68c93c30dc89c11ac7393ad7e947515c882b4e7f8"
+      "sha256": "6114a6b58cb1943c7352ca6fa5d02958ef351de55e47e99c543970e2b7fb9d74"
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.registry.enum_keys.editable/enum_keys.frog",
-      "sha256": "934732548c88756b239046d8716134bef4796c4ea6336377f6fc58551aade5c0"
+      "sha256": "d79bdcf449d7ba240c200529ce5edd9c2b14137feb3572ea2a8e80ab24665d0a"
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.registry.enum_values_simple.editable/enum_values_simple.frog",
-      "sha256": "fa49aa3f62484529e7673bb1ec4637181d9710565c989f2af814d01e70660086"
+      "sha256": "287a3b1e5d91ca6fe30f0ef4bfcba99f02d3db5bcd7ff401f0f63267eddb5113"
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.registry.query_key_info.editable/query_key_info.frog",
-      "sha256": "08882945c13fbda9997f364eaa39b4427154508cb5b5012a0a737151fc5a84ba"
+      "sha256": "c1ad5d21d3c904a89cb1dbc1220f3d64430de1c859b0e47b509fca2c4b1e39f5"
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.registry.read_value_simple.editable/read_value_simple.frog",
-      "sha256": "aa1d14dfac1901d2c4622f1405f51e3ed2e4304e496db25cc6d52ee469157241"
+      "sha256": "181619c9c30bc10e960aefc2aafad2db4dee3d2d3f5410f8c070059ee364a803"
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.registry.roundtrip/registry_roundtrip.frog",
-      "sha256": "b4983859e172aa6e578635f8f16672475832f5f33729ff07d79a2da91162d0bc"
+      "sha256": "848243cd66b9e49c8cab722e4c1abf9547beae65f812adee38605392d563f58f"
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.registry.write_value_simple.editable/write_value_simple.frog",
-      "sha256": "3038960ba6781cfee3185b29fb23f931af2196f7b81607ec9709f3c7bb363549"
+      "sha256": "f270fe20a49b9102870a382e0115ed54f17fb21ff5808d3600493184d43b7a6c"
     },
     {
       "path": "assets/examples/Native/Connectivity/connectivity.source_control.add.editable/add.frog",
@@ -512,7 +512,7 @@
     },
     {
       "path": "assets/examples/Native/DialogUserInterface/dialog.cursor.set_cursor.interactive/Choose a pointer.frog",
-      "sha256": "396b360c6c1646163b29a7c8268cd7c891c84effe8612cc36e2ad08b9a8685ae"
+      "sha256": "f08f985e03199657200087a5043b2b164816ba0dc68280ecc4153090e7c15252"
     },
     {
       "path": "assets/examples/Native/DialogUserInterface/events.user_event.register_generate_flush_cleanup/main.frog",
@@ -676,7 +676,7 @@
     },
     {
       "path": "assets/examples/Native/File/file.readonly.inspection/inspection.frog",
-      "sha256": "af2ed86a403800504b77bf106f3547faf72b4bc94a237cadb839f78544ccf03e"
+      "sha256": "565fa6f79b173aee3dae5abaf49f358f503ed250e0c8cdda3e23f1004bda9bd4"
     },
     {
       "path": "assets/examples/Native/File/file.recursive_list.worked/compter-les-releves-dans-une-arborescence.frog",
@@ -712,15 +712,15 @@
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/board-health/Raspberry Pi Board Health.frog",
-      "sha256": "d6dd02c061240340e50e572dab95c65040cdc8d7c4f7cd538830dcbe6efe3203"
+      "sha256": "55f22760ebb246efc5db7f4fd84ac63012fe92000135feca7b3909a9aa1b17f1"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/board-health/Readme.md",
-      "sha256": "dff3ff8b1c10080cef88e53dade7c514a7b32fb6cb305c6f27449b4c9c02209c"
+      "sha256": "55074fa32bcb6b312f7719591e9e420d0c4b6945574e571c2d12f6c1d604c286"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/board-health/board-health.json",
-      "sha256": "abc6a52098d9ac6b4a9cdfeccbfb27263f78387141049f3d1de6abeccd82e0af"
+      "sha256": "44459809f31ad89b221c3cf16b527fb20275b5c635a5354462b5754c73050961"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/counter-autonomous/Pi button and counter.frog",
@@ -728,147 +728,147 @@
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/counter-autonomous/Pi button and counter.pi-io.json",
-      "sha256": "d91cea7619e3e8c8eb5ca47ba9b008cf81caddae94e17d556cbb89dcf98386c3"
+      "sha256": "ff06306612c3afbe61ddb646c85560b46cd66addd7f8e0c416cdcb63cc77e619"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/counter-autonomous/Readme.md",
-      "sha256": "42e7113977bdc4c34ff4b13c786348dccaadfad012b44c3d48e24b3192357d7e"
+      "sha256": "9040845446cc9124a13c5b77e20f5066a2e25b27d294f7762092616149b83189"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-acquisition/ADS1115-block-acquisition.md",
-      "sha256": "0f305cf93c798c0c5e02de38ca6490677bf2b8e8dcbd79b085e8a9879e2000b6"
+      "sha256": "f20ae5edbc70f233d7a7478b95510ae09af3481d0e9c4801bf5bbc236839b7e9"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-acquisition/Raspberry Pi — Read blocks from an ADS1115.frog",
-      "sha256": "676eb947a7bc5724b12a70d59753cf653410d8229a4c5518454cd549bac5316d"
+      "sha256": "c68edc8cfe40bc5f1c421a47df876818329dd7353b26f019bc781a179bcedb16"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-acquisition/Readme.md",
-      "sha256": "b3af9c1bd17fb3fb08e771d1a696bfd17259f37d68f20a6db436b5a72ed1f141"
+      "sha256": "8189ad98bee24916b254e008afc7f49258cce7e1784d73f017eb40cb614aac28"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-acquisition/ads1115.example.json",
-      "sha256": "4c28899bd0df2a2c33a735d84b05ed11dd623be69e430a7c3014f631470cfb6f"
+      "sha256": "d50acff5573ef2ea5ab4da2c20dbae360c42a5ec8ca0f69d30d896cece38c805"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-connected/Raspberry Pi DAQ - Stream statistics.frog",
-      "sha256": "f70b525e7596091bfeedbe0e2374c59e234602603f2fb5083f3952cfaadb8202"
+      "sha256": "8c3b081d907e5515fcaf9578ba6578bc350c55d1a17d7b9168edcffd5c6b7781"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/daq-connected/Readme.md",
-      "sha256": "364295643f83a95afcaad09689eb0bcdfbc8998cc79f8a9e6864b0a5e59bec56"
+      "sha256": "6769e4ee26a0b2264c8dda8967b9a51a4dc2341517dff59466b2ccf15ccdd496"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/gpio-edge-counter/Raspberry Pi GPIO - Button edge counter.frog",
-      "sha256": "85537ad19acbf078ed0670e525c36ae47d93e4089a3d810f22c553c923a7e08b"
+      "sha256": "4714ac18af71b540921095047d17356310fac1535d965acad1b316ba973d6cbd"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/gpio-edge-counter/Readme.md",
-      "sha256": "450cb9bd15a80aa5742f102ac9f2f93248abe98a1967b5aa6506cf9da83874b4"
+      "sha256": "526a52cc7b83b50776a9b8f5383c9da863f5341a66d121e340e1d6cacdde6443"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/gpio-read-back/Raspberry Pi GPIO read-back.frog",
-      "sha256": "295cc7f994c53ef0a71aebfb13a682e993ff50508e35229d694fe262b5c41217"
+      "sha256": "85450b99a0d5b4f5518dc59fee40321633402506029cc5b481f8da050a2db09d"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/gpio-read-back/Readme.md",
-      "sha256": "025d04f5b9de8d7e5e18ccf19b7b991622bf1dde4d28c5c433832b80aca609d9"
+      "sha256": "72fca1110815f33bac9c48b7fc611e659b13f081f820a7426e1fcee4dd3519a9"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-register/Raspberry Pi I2C register read.frog",
-      "sha256": "1fcbd113f46b38c30fc93a24e62e4470bc213a133160fd6a307d023e4d50dc99"
+      "sha256": "b4a3a927498b1ca0e3259af44c03007a0a869ecb442b133112ba64933d1b7ef3"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-register/Readme.md",
-      "sha256": "ee109f9f90853d48983428daf6983361b5fcdfc85d8665979b5ad78ec4b88f4a"
+      "sha256": "9d99ef5c0bdf6dfe043a2659566cb61472eb35228411d3ba4eae5700cc231776"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-register/i2c-virtual-registers.json",
-      "sha256": "12682f55b425a913c6bb9fd800eb5e7e3ee5a2bb46c81a8ad9a184af06df07be"
+      "sha256": "7598ecdcacb554bd8f50675b70d6e61f587b36b23fa3694a977670f198999199"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-temperature/Raspberry Pi — Read a TMP117 temperature.frog",
-      "sha256": "5235955242b775f248d874e4f67ad7935c58d0c004f6e50fcd98bb9407bb7d7e"
+      "sha256": "951950145ced414f31e73c6705d6c971c97ecf95c90642be64496f4babf57614"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-temperature/Readme.md",
-      "sha256": "0d387646c1d3b6b7d0093cdbda79a92bb6dfd075b7bf6057d928abf9f05e7886"
+      "sha256": "1d789f0151de94584759e4d1fcc51049c7da6156c23e58efe9086093290c77fb"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/i2c-temperature/TMP117-fresh-conversion.md",
-      "sha256": "30f31ec1ef5b9044f5c6e1251b2fb543f1ed0efc2391d57b161811e84063fd7a"
+      "sha256": "461c1b96e493e8c8de5c7bc2cb1ed99b4f26b95d2f9e8e14aa75d623e362b605"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/io-diagnostics/Raspberry Pi GPIO - I-O diagnostics.frog",
-      "sha256": "57cf826df58548cff18b85376f1c9b2f8a53ec20ef95da907db64936fa38bfc2"
+      "sha256": "a06cfe9323339e63bc9a63b3c9f2191a526a5dc162e1c42cd75bf20d9c833208"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/io-diagnostics/Readme.md",
-      "sha256": "8362f9b2b468d43c7377ebeb275c4f2d0948a12f0b558b01c4c883f9ba4ecb0d"
+      "sha256": "8111d1aff7276cb161be23e217ddc18c73a262245396ebb5827f05ae16604961"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/led-blink/Raspberry Pi LED Blink.frog",
-      "sha256": "9e18c81ddd0eeaa3fad68c97e7e8b1f954643116a46608de6e35e9954042217c"
+      "sha256": "6368f398878169076a3a5ca614f6d0ee52258d444b707f344c6dab57126aa89a"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/led-blink/Readme.md",
-      "sha256": "cefae0b7630f86ce3aad0d8553e10e2ea157755271a2482b8e56dc58f000ca28"
+      "sha256": "1c8c31e785e219bf6a3b91812f515dc1910c5e93309b483f9983d37b4a54dd9e"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/power-cooling/Raspberry Pi Power and Cooling.frog",
-      "sha256": "476b870ff5eca210fbffe5cff4558a775cf7cd30204b67fac2c0fcbb5c8b70e9"
+      "sha256": "58119f40ca977ecc32f47d61947b1330b89b7deb3eac4786279c98e1ee529f95"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/power-cooling/Readme.md",
-      "sha256": "9ae9cc3a3272428e9ddacd3eb89843bf9423380136bb8bfe08b1348a085880a1"
+      "sha256": "4aad9d5cb7369121a02156936689464be7e29568389fd3619aedc4c4bcea4906"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/pwm-pulse/Raspberry Pi PWM pulse width.frog",
-      "sha256": "090c7e174fe9b9cc504695342fbb0238a6995c689b0bf6666fb19e9190f0e970"
+      "sha256": "077af8569609b3a2b64b2014727be180518db7989510d2fdad7a9374220edc42"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/pwm-pulse/Readme.md",
-      "sha256": "da0ba79f6acdbcb5fedb2753e4fedd3e92893fce454ed8a7b8fc4c651bf247eb"
+      "sha256": "75fe36a1ccb8890572976a738b8830a59fc4db6c4eca1af7676a647ace245e55"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/pwm-pulse/pwm-virtual-channels.json",
-      "sha256": "b77098d38a6bf6bd87205de0d60cfddfca78c363d058fe5f85437056d86e3543"
+      "sha256": "6eb2e1aba9fc47ae7a421afa609b89a21c026f4260e21da72182282a60ad8410"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/spi-segments/Raspberry Pi SPI segmented transfer.frog",
-      "sha256": "85b78bb3eaa503053c2755cd825f19d5e0ff221d2dd957ef9638c1841ca6701b"
+      "sha256": "d9a586f9d6659340a4708b39381b049f1b0c615b1f4484c41f82d25ed54d2a3d"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/spi-segments/Readme.md",
-      "sha256": "27f67b4ed48da800a8cac61bae764b5c9a32c380449c546228f1433f739a32ef"
+      "sha256": "3e51882796fe7f98e78a135b8fbbf2226e812a4ff4a8e67ff7fa8f168be60013"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/spi-segments/spi-virtual-segments.json",
-      "sha256": "eb4b5a0ffa251dc1fcfdad31aeb0979d79fc5d96f45e77f590d259f2964d66b4"
+      "sha256": "1fc9870b2478eaf62217d148985091b478eb287e009e654429e79f8a16cdeefe"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/stream-pc-to-pi/Raspberry Pi Stream - Pause and resume.frog",
-      "sha256": "a947d54b11702a9f342e3c7ba00bea21c153107836187189bbec24a3a48a7e8b"
+      "sha256": "00b83f6901b2dbf0a95d461148d0a6d55f9d8a9dbd94485be1399b3e470a7b9e"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/stream-pc-to-pi/Readme.md",
-      "sha256": "091ff92ee4e200c8448c1659c1136ff47771a125537ea34ceaf8ce220dd646e4"
+      "sha256": "5d54d2bf308d2a73c5db7a1a2ac4f50f7277efb669ea00f59ec7dec44e6bbef7"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/stream-queue/Raspberry Pi Stream queued generation.frog",
-      "sha256": "fee127dbc7324c70998de9accbacca9d6d939ad77403043275b70d8737ed8cc2"
+      "sha256": "c839ccba986a36bd632e2d4513a7b5981a5d35222421f4a11554c71834546ecc"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/stream-queue/Readme.md",
-      "sha256": "92de9008202e2f835ec745b91a84161f6fea42b1de1b1ff22eb586e257de6f4d"
+      "sha256": "06f858fa50f2139fed473fe07c7d950087711d0ada1f0983cda5a2a4a3d96404"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/uart-frames/Raspberry Pi UART framed exchange.frog",
-      "sha256": "844aaee6e24ad719f33bc6bee12df7002ebbad3ba43fcdaccc5313493e472880"
+      "sha256": "81a63ad12025cef99e23925e6d62745c156831885dea73e36be403656aa42af1"
     },
     {
       "path": "assets/examples/Native/Hardware/Raspberry Pi/uart-frames/Readme.md",
-      "sha256": "d84d27d19386c537987212f270711bbb3e6b94c167d0733e2bdd5fb3bf8cd380"
+      "sha256": "5feeb36735fc1f3e2366ec28425945cf7ff0252711ea5273fea3a80386b8fcf0"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.beta.complete.reference_1/main.frog",
@@ -1576,7 +1576,7 @@
     },
     {
       "path": "assets/examples/Native/Mathematics/math.interpolation.interpolate_2d.worked/interpolate_2d.frog",
-      "sha256": "f5a054df79b1787ddbf5b5cd642e9830959009c11e7b211d3743ef94311c8614"
+      "sha256": "ba14b3505beff7e26db0e9d8e9d22c0b5b985b37b6efb5bd3069d56f55970879"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.interpolation.interpolate_2d_scattered.worked/interpolate_2d_scattered.frog",
@@ -1608,7 +1608,7 @@
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.back_transform_eigenvectors.worked/back_transform_eigenvectors.frog",
-      "sha256": "27a4edcecffaea5082090519d05faea2b8740ac878a39f1f1e0c881637cfe9be"
+      "sha256": "42b4f2501ccc4f6665fedb550e6afb52560e51ce24edd5bc393bba88897850bb"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.blas.asum.worked/asum.frog",
@@ -1660,11 +1660,11 @@
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.blas.iamax.worked/iamax.frog",
-      "sha256": "1142ff292badf99fee96eca6604f81ab6ec7795f56b984f526be3a52ae6641d8"
+      "sha256": "4f95a9a30ff635c050985e9f4726c75734f47403ddc8c45400da82e8465842bb"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.blas.iamin.worked/iamin.frog",
-      "sha256": "e715b8ccd193b294930ce1e5810975d1901ed3ad18a33a78a099a1c9e1d587fa"
+      "sha256": "7124934a5153aa3fe6059fd878983126e08745dc8313d0156aee23736f57684d"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.blas.nrm2.worked/nrm2.frog",
@@ -1700,7 +1700,7 @@
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.blas.trmv.worked/trmv.frog",
-      "sha256": "e3ef4b2624a9e3e81c478f34e9c21358db4225bb5a2b5cdfc4ecb7e56f57cc93"
+      "sha256": "6af8d4f8a117ccc7c58e3f0c1ee76b353a14aad79281c25c30f23698376fca67"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.blas.trsm.worked/trsm.frog",
@@ -1708,7 +1708,7 @@
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.blas.trsv.worked/trsv.frog",
-      "sha256": "a2934004fb7398d0b16ddfb8956fe23ddddc325b8de0283eb0d509d39cf0f30a"
+      "sha256": "363a015ef05488243cfa418a76da3099209513eae756c1540d7cc7752a211ebe"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.blas.zdotc.worked/zdotc.frog",
@@ -1784,7 +1784,7 @@
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.generalized_svd.worked/generalized_svd.frog",
-      "sha256": "624f12b12119214ba0ac1639320a504fac0c2aa144da4db3a74032abee149114"
+      "sha256": "ba65b8c8f489349b8ed67187aedf84464a750c21d12a226a3fe7980583c0658b"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.hessenberg.worked/hessenberg.frog",
@@ -1800,11 +1800,11 @@
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.lu.worked/lu.frog",
-      "sha256": "50a60cdc520f495f0338847416d6682fcbb6e2671ac951d423d30c7a13d3adf1"
+      "sha256": "e1fc56e25fff2392d7e9d29672fdca011f3bcf6d945574c39007067112aa784d"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.lyapunov_equations.worked/lyapunov_equations.frog",
-      "sha256": "b716dd8b62ad49d0c4af343e954a6ccb5392b3b7497589647f6484a5d90046ef"
+      "sha256": "fd2157a99de531c8f9737f7385a5d2048a39ab7830a31c7e85a9dfba376d8921"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.matrix_balance.worked/matrix_balance.frog",
@@ -1852,7 +1852,7 @@
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.qz.worked/qz.frog",
-      "sha256": "b008903e4dd1eca181b6be38ad3f5d15af6e8baa82c5d939cd701aaaa8f1ac6f"
+      "sha256": "5b65caef324911d9da280ad3cb12b5261f0cc14e597e9d2bb26d8f44d3c20a09"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.real_matrix_from_eigenvalues.worked/real_matrix_from_eigenvalues.frog",
@@ -1880,7 +1880,7 @@
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.sylvester_equations.worked/sylvester_equations.frog",
-      "sha256": "293f723283d964676c3fa973bdfce5dafb85cad8e85a2c1b42bc471c6bd6aba1"
+      "sha256": "96253176ff92cb59b23535e3d082eea698096189271836e59269b10a5fea2728"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.linear_algebra.test_matrix_type.worked/test_matrix_type.frog",
@@ -1952,7 +1952,7 @@
     },
     {
       "path": "assets/examples/Native/Mathematics/math.optimization.lp.worked/lp.frog",
-      "sha256": "3c8a254e8e4d59d6e3b5892458fc2c4157c61bf2ef2a649a96015bab6f39012c"
+      "sha256": "a0f7aed24f56685c4de6260249e9bbc3522c24aac40ac40bc3ea7663dced3346"
     },
     {
       "path": "assets/examples/Native/Mathematics/math.optimization.minima_1d.worked/localiser-le-creux-d-une-parabole.frog",
@@ -3444,7 +3444,7 @@
     },
     {
       "path": "assets/examples/Native/Numeric/numeric.picture_ring.worked/associer-une-image-a-un-mode.frog",
-      "sha256": "0c5db6536e03d1a861bc5ab370afdb932c6cff09f84300efd3179114eb25fe04"
+      "sha256": "55232bcfc6aaa7412cf6bc0742b4e8f973474db33c331b6f313cbeb1a115dd82"
     },
     {
       "path": "assets/examples/Native/Numeric/numeric.quotient_remainder.signed_x7_y0/main.frog",
@@ -3728,7 +3728,7 @@
     },
     {
       "path": "assets/examples/Native/Structures/structure.ipe.array_index_replace/main.frog",
-      "sha256": "39686753b61d0361f9c5e2859c043c4961811562507cfafc7b399f2f1c8da297"
+      "sha256": "c705d5789eea0c270f51fa448798e01b5d3947797f02f7d3ea777a0820da2448"
     },
     {
       "path": "assets/examples/Native/Structures/structure.ipe.generic_modify/main.frog",
@@ -3816,7 +3816,7 @@
     },
     {
       "path": "assets/examples/Native/Synchronization/sync.notifier.history_a_b_a/main.frog",
-      "sha256": "8ce232d145bc4dc2691b2e13361c96dfab82fc5660013d6246363ba4530a8a24"
+      "sha256": "c73cd056f82042d0d81e62a74ea401d21062fafe5f3adde68278930751662ba4"
     },
     {
       "path": "assets/examples/Native/Synchronization/sync.notifier.ignore_previous/main.frog",
@@ -3852,7 +3852,7 @@
     },
     {
       "path": "assets/examples/Native/Synchronization/sync.occurrence.typed_null/main.frog",
-      "sha256": "c98850c7ecc6498be0697434882c7231b605770a86343ea28b717fc987371ff7"
+      "sha256": "78f219afd9cdc0ed6cb5019b82a062ea18e98d044dbca5980fa2467a4ac83ab4"
     },
     {
       "path": "assets/examples/Native/Synchronization/sync.queue.bounded_preview_lossy_flush/main.frog",
@@ -3884,7 +3884,7 @@
     },
     {
       "path": "assets/examples/Native/Synchronization/sync.rendezvous.typed_null/main.frog",
-      "sha256": "5c3bad248169a915c5dcd74676e7bcc64b6116149b0ae373b0474480a3c5fc54"
+      "sha256": "55455d2768943e7d15716bfd64856195df5ef19775a48d0d713c164f3fba71d1"
     },
     {
       "path": "assets/examples/Native/Synchronization/sync.rendezvous.upstream_error/main.frog",
@@ -3900,7 +3900,7 @@
     },
     {
       "path": "assets/examples/Native/Synchronization/sync.semaphore.typed_null/main.frog",
-      "sha256": "42b8253e55c527bada94d473d70114e318e15c39564f520fe9647d1aa9590c6a"
+      "sha256": "31798ac424491bbbfbad79fa50241b1b1a6f7f30129e66bd8fc3c1b2e615fd03"
     },
     {
       "path": "assets/examples/Native/Synchronization/sync.semaphore.upstream_cleanup/main.frog",
@@ -3984,7 +3984,7 @@
     },
     {
       "path": "assets/examples/Native/array/array.initialize.worked/initialize.frog",
-      "sha256": "a54a38f9f7f3395ba5157642d139994b79059a1ee3c8298508bb7e16ac5baadf"
+      "sha256": "4b507ad2f9b3b00b7eb220a201615d331010836afe707c5d077a3bf5bc4fcfbd"
     },
     {
       "path": "assets/examples/Native/array/array.insert.worked/insert.frog",
@@ -4544,7 +4544,7 @@
     },
     {
       "path": "assets/examples/Native/string/string.conversion.path_to_string_array.worked/path_to_string_array.frog",
-      "sha256": "f4915b4450705adaadf7bdacb919ba73b5cfe39f63d495868f10b6b893237d59"
+      "sha256": "bb8a171f863e5974f10b7ac71cfea676d0d901c256e6d089ef4953c02235b28d"
     },
     {
       "path": "assets/examples/Native/string/string.conversion.relative_path_to_portable_string.worked/relative_path_to_portable_string.frog",
@@ -4796,7 +4796,7 @@
     },
     {
       "path": "assets/examples/Native/variant/variant.binary-roundtrip/binary-roundtrip.frog",
-      "sha256": "e0638938039166b2084c9dd11870895e462b66421c253a67d80ea381dd25e3fd"
+      "sha256": "b21e69e68b483efc8c94f7d2ae97fd89550d76c2b1dd34f765b2f5c6891531f0"
     },
     {
       "path": "assets/examples/Native/variant/variant.cluster-roundtrip/main.frog",
@@ -4804,7 +4804,7 @@
     },
     {
       "path": "assets/examples/Native/variant/variant.constant.worked/examiner-le-type-d-un-variant-vide.frog",
-      "sha256": "0a1e8934e8efe7cf45ffdcfb0bd2fa60eef3de169cbda818e0ea82d53701e353"
+      "sha256": "2cca6b3fbde133226c53b53eab4aea57c96838a56a405ff020990bab634a6193"
     },
     {
       "path": "assets/examples/Native/variant/variant.data_type_analysis.disconnect_g_types.worked/mesure-sans-liaison.frog",
@@ -4868,7 +4868,7 @@
     },
     {
       "path": "assets/examples/Native/variant/variant.rank2-roundtrip/main.frog",
-      "sha256": "5201a880f30de80f9f0a0ee51d2279ce9a3663e7728474656781f04f499821e3"
+      "sha256": "3a4e16cca72d1e5da456650d6ac5a8f381143b6d6a8aa9309aa66e1918dd93cd"
     },
     {
       "path": "assets/examples/Native/variant/variant.terminal.worked/mesure-typee-en-face-avant.frog",
@@ -4876,11 +4876,95 @@
     },
     {
       "path": "assets/examples/Native/variant/variant.type-mismatch.error/main.frog",
-      "sha256": "0a5f4e606a59e2d015724890b717d250aa9d01e89f07ac30988e7afa6e83d6a7"
+      "sha256": "d17073c1f5cca08cb722e3a94a005ff5231bad630cda61c45f02ab39a6b160b9"
     },
     {
       "path": "assets/examples/index.v1.json",
       "sha256": "050c626d2dac9655745f51a08b4678c665bccf27f79700f34f195c6f98d7e783"
+    },
+    {
+      "path": "assets/examples/projects/Analog-IO.zip",
+      "sha256": "888525393d7a28927d02ed70e72f747452c07c922b5cb97a2926056d299df965"
+    },
+    {
+      "path": "assets/examples/projects/Call-Parent-Class-Method.zip",
+      "sha256": "2fccb137001315d7f163e53b8983702f732a7c0cc2eb0513e52e2a2258adf324"
+    },
+    {
+      "path": "assets/examples/projects/Digital-IO.zip",
+      "sha256": "4dc9f0e04bd2a541af02b3b498d98ffe8536d8672946c3fdeb55444cb99975fc"
+    },
+    {
+      "path": "assets/examples/projects/Orin-Wiring.zip",
+      "sha256": "aa09bc19a9863a391739735ec7f50d025e1c6d3581b0d9de88b2be4b0f6571f0"
+    },
+    {
+      "path": "assets/examples/projects/Pi-Board-Readings.zip",
+      "sha256": "b569af841d4059872c3547fc2357665274e3e7f18d11938ba3052e53084e504a"
+    },
+    {
+      "path": "assets/examples/projects/Tensor-Extensions.index.json",
+      "sha256": "175bb617ce9db8897e280ad6de58942fd3f33aafb85d0fdcc3bf289db1e6ae11"
+    },
+    {
+      "path": "assets/examples/projects/Tensor-Extensions.zip",
+      "sha256": "224410104699452c281951f8177f799e8474fc80ba363b8c4e09442a414b7a31"
+    },
+    {
+      "path": "assets/examples/projects/Tensor-Finite.zip",
+      "sha256": "882720ad1efd7ffef97ac3d956cead76b42243a1c0e9f7cdf827a1f0967374fa"
+    },
+    {
+      "path": "assets/examples/projects/Tensor-Lab.index.json",
+      "sha256": "de9ea48adf009d286e5948533a8bcef809d3827c449d7ef20aa7b22c4da54eee"
+    },
+    {
+      "path": "assets/examples/projects/Tensor-Lab.zip",
+      "sha256": "7d9c5033760464c74f1e50fe86509f9cc48ef0935e400c814190b9c8b0764332"
+    },
+    {
+      "path": "assets/examples/projects/Windows-UI.zip",
+      "sha256": "611b318b6a00bb4d5e584a7dd3bb90fdf02de23e343e0c9adcfb8994345f326a"
+    },
+    {
+      "path": "assets/examples/tensor/Concat-2.frog",
+      "sha256": "85dbd270f4197b86a6bf583328ed5a75509515cca8aa55e1edddce71c9094446"
+    },
+    {
+      "path": "assets/examples/tensor/Einsum-2.frog",
+      "sha256": "d22c4ab65b0100ae5ae2313901286cf24b35946526bc45eee19f2367a2c8d097"
+    },
+    {
+      "path": "assets/examples/tensor/FeatureVectorizer-2.frog",
+      "sha256": "c953cd761cfb5c22e7d3882ded69eefaf5eb5474371c74bf6242aa88785169e9"
+    },
+    {
+      "path": "assets/examples/tensor/Max-2.frog",
+      "sha256": "b724fe4734069d5b6faf5df88e20ebdc408d6d9bed062e320b7abd724a996881"
+    },
+    {
+      "path": "assets/examples/tensor/Mean-2.frog",
+      "sha256": "54a44723f6892ddae68925d9a31394c4da47ca57b255394c1e5dbfda44eca39e"
+    },
+    {
+      "path": "assets/examples/tensor/Min-2.frog",
+      "sha256": "2cbdbfae867574da7fea7b78201ab1fe461e336034eb7c3ed0f958f033b88d5b"
+    },
+    {
+      "path": "assets/examples/tensor/SequenceConstruct-2.frog",
+      "sha256": "8de21fc18f602e4d9dbd3d098a9b4fa46fec2cbe72962aacd869ce70511fe73d"
+    },
+    {
+      "path": "assets/examples/tensor/Split-2.frog",
+      "sha256": "df27c452f887be7047e903e9f124b1a2da28c234552b3a5cee1754ab4cc0f264"
+    },
+    {
+      "path": "assets/examples/tensor/Sum-2.frog",
+      "sha256": "c35c30fa9b1ab050b87833081140f0c475353610e5c003ceb72666e0b4a6a1ad"
+    },
+    {
+      "path": "docs/examples/analog-io.md",
+      "sha256": "b18a0fa432fedf748a38c5193d23431c3c88e54dd32a58330b40be2f75dfc623"
     },
     {
       "path": "docs/examples/application_control.close_reference.worked.md",
@@ -5269,6 +5353,10 @@
     {
       "path": "docs/examples/boolean.xor.truth_11.md",
       "sha256": "9f3db0c8d3394d2c439530f0a8c6069767eb6340b80499b30f92077297175c0f"
+    },
+    {
+      "path": "docs/examples/class-method.md",
+      "sha256": "721cec5bc04782117042bafff48d5d1e0040744258ce55c5a70b403d0ae3ce70"
     },
     {
       "path": "docs/examples/cluster.array-to-cluster.alias.md",
@@ -5759,6 +5847,10 @@
       "sha256": "d01767f3212465df90e68b1ea5d83fe79e9f2510291014e01091ae6f699e1ce4"
     },
     {
+      "path": "docs/examples/digital-io.md",
+      "sha256": "cb1e801a3a890cb5b9818447e906046a07f35ecf76716c5c77378c8add924eaa"
+    },
+    {
       "path": "docs/examples/error.build_cluster.worked.md",
       "sha256": "c63f389b5d7a78d5136daeb6e9fb625d88bf0778d389c990f278d5f613e5d9d7"
     },
@@ -5956,7 +6048,7 @@
     },
     {
       "path": "docs/examples/index.md",
-      "sha256": "7bfdec7ea4c46313a512cd0d06cb3e4a68b0570ed2a4d8ddf5de3badc7795cb5"
+      "sha256": "13b6d175ebd9a99c5ef7a9b0793cb13eac71b5d6f60e208d8417ee11df146f8b"
     },
     {
       "path": "docs/examples/math.beta.complete.reference_1.md",
@@ -6148,7 +6240,7 @@
     },
     {
       "path": "docs/examples/math.fitting.constrained_nonlinear_curve_fit.worked.md",
-      "sha256": "36cc586e25f04eab425f5fe3ef8e213b842b29d86941319da060a4f37c573223"
+      "sha256": "c6b81a5e80a5f103d79eee3bd3e1b69ac8e73d79678fe0de8a93c549b34201fd"
     },
     {
       "path": "docs/examples/math.fitting.cubic_spline_fit.worked.md",
@@ -6220,11 +6312,11 @@
     },
     {
       "path": "docs/examples/math.fitting.nonlinear_curve_fit.worked.md",
-      "sha256": "9f2dd1827364d390359b92b5ac0c911c04b8dd87be1e9a340b60ba3930416bc6"
+      "sha256": "ee640e746b809db14c7892abe8f9f09a7c8d785aa62952f3c2c488ee13b2c704"
     },
     {
       "path": "docs/examples/math.fitting.nonlinear_curve_fit_intervals.worked.md",
-      "sha256": "954e06eb7f864385e34747f1b388aceb7cf79354faa357f1df1096bd279127b0"
+      "sha256": "211e9c7a08b3805717d61e197d4dc00db4efce508ac8666045425abf1de36a39"
     },
     {
       "path": "docs/examples/math.fitting.polynomial_fit.worked.md",
@@ -7028,11 +7120,11 @@
     },
     {
       "path": "docs/examples/math.optimization.constrained.worked.md",
-      "sha256": "84592a22f2b33048202faa36aa491e07a1f6cb70acca9daf4eb8f0d67ad72299"
+      "sha256": "9eed34278a1733249664a52d85822f6d8bdfe3c269ce3e0f6c6cdea237388178"
     },
     {
       "path": "docs/examples/math.optimization.global.worked.md",
-      "sha256": "7a0c91143b54f9834f75700013c01a1d62bce9cb9f3bfc50c29978f983035c05"
+      "sha256": "26d00866e10086cdc320383009f6a2e372d913a0e52a52517c238cc10ffa0525"
     },
     {
       "path": "docs/examples/math.optimization.golden.worked.md",
@@ -7804,63 +7896,63 @@
     },
     {
       "path": "docs/examples/numeric.add.arity_10.md",
-      "sha256": "fb7aff9f292a59b9fa53e617e139f55a846306c05192bf67e0af74f24712e865"
+      "sha256": "420802521129baf76b1c8897065a7703519b95c07ce55cc7fc1e6357a2f6dfcf"
     },
     {
       "path": "docs/examples/numeric.add.arity_11.md",
-      "sha256": "73e73a7a10a48ca39741ed459a98c970571ca87755fad7b554bd3eb49d599179"
+      "sha256": "bb4632ac446188b5627816e9fc1fe6ba3b9593f47f073ec2b73532a433d8340e"
     },
     {
       "path": "docs/examples/numeric.add.arity_12.md",
-      "sha256": "2e7a39d1f580939e461c67c5386616393189f5ab595fca0737c8e9f2d6349c21"
+      "sha256": "2013d5874e9b9e4f99a53b4621cc72debd960ad6c72b775ee4fac1b18fc1c13c"
     },
     {
       "path": "docs/examples/numeric.add.arity_13.md",
-      "sha256": "a4aa0de4f55cd5998ad7e8a1ae052afe859ca4fdb858a678a43e34e5c838922d"
+      "sha256": "8add565b2b43b0702d1dada8f56dcb086a0021580d1e1d9a7cba206f2bceaf11"
     },
     {
       "path": "docs/examples/numeric.add.arity_14.md",
-      "sha256": "c6f18fb1056cfc0df6d8e505238bb0232ad3438daa2b43af7f08e7b65b75a8f2"
+      "sha256": "0d84e5a27d74d2f46c13a6303fd69d7877bbd7504a4e519f137937632fcbcfa9"
     },
     {
       "path": "docs/examples/numeric.add.arity_15.md",
-      "sha256": "7a91d04bf5138caac4334f4d99c6faf41e84547f499643b0d0b45b500446a91b"
+      "sha256": "fce6816268dc895d93c9ed094cb8054d886f4ceb3aa2e20170f78c88ca33b994"
     },
     {
       "path": "docs/examples/numeric.add.arity_16.md",
-      "sha256": "5455166bc6c20472f9e3c874757dc087abab80dc7e776783f7d4b081ec59a776"
+      "sha256": "15a871a0a4ec3667006d03047e777e171e6970f8336be62f059fb05740859713"
     },
     {
       "path": "docs/examples/numeric.add.arity_2.md",
-      "sha256": "039ee3465e9be08c5bddb46922ab13dd9f4f89ba5fb6c8a8b51e0dc03ea9dc88"
+      "sha256": "7d7c9cbcfd12e3d4c1d413907cdf1addfb92b92e4284ea8bc48a3b8af1fcf6a7"
     },
     {
       "path": "docs/examples/numeric.add.arity_3.md",
-      "sha256": "09a1185f02b5b0c7b78c6b6fa39f8e2320e8552e61982fa6f562bad6e07d2109"
+      "sha256": "0dc38afb56bdbbc66e49c49ad161acd671da8ed610672a9bef15d3a0e152f8f9"
     },
     {
       "path": "docs/examples/numeric.add.arity_4.md",
-      "sha256": "cd7b70e964e34d911bc61b95a278b767a276660dbd7843d46fdb4a0724a1c731"
+      "sha256": "2f84766d10013cbd68184b484bd95da62b0c9359314203f645ef2c833bd744bf"
     },
     {
       "path": "docs/examples/numeric.add.arity_5.md",
-      "sha256": "4b710e75161bd1f998b681906bda37932b899338c382ff316766db6a4d8c7d71"
+      "sha256": "d55272765e856672361f99502632380d3567dd481d2cec0f1b5392f6a181f71b"
     },
     {
       "path": "docs/examples/numeric.add.arity_6.md",
-      "sha256": "fc9b3c54100b1d06f662c0ae4276e957625d2a4e61a8fe3362ebc9f0c6298e68"
+      "sha256": "51938779509d4c6b62050f3013980fb85a73026542c0e36e53e6e4fd6f3b1d32"
     },
     {
       "path": "docs/examples/numeric.add.arity_7.md",
-      "sha256": "57b09ab80fafc5c497d3dbcf752a74843486a93290d38d0213224276c4e73b30"
+      "sha256": "9cb8f854da00c6528dbbb8c3f8c487bdfa32ef9a7ac774c8e6181a482f9f5a24"
     },
     {
       "path": "docs/examples/numeric.add.arity_8.md",
-      "sha256": "68ac7c521cbf356df3a60030d195706dcf9641da307b716b8ef9208dc95594d4"
+      "sha256": "3b8c46c44efc43d4785b2b6fbb54d423622690b723e4a414937d155302005676"
     },
     {
       "path": "docs/examples/numeric.add.arity_9.md",
-      "sha256": "da0d760bdc230482b30e0064579427864eee47ad3d3d614ce6d94e6bf748bb4b"
+      "sha256": "a98bfd699d5954adb97de2819c543ecf382b76f98242a047e64de493d48cde02"
     },
     {
       "path": "docs/examples/numeric.add.arrays_same_shape.md",
@@ -7880,7 +7972,7 @@
     },
     {
       "path": "docs/examples/numeric.add.mixed_i32_f64.md",
-      "sha256": "8dc4c6de0d1252810784c82fad775536bc22ed341b33e0b0dc1ffcb04102990a"
+      "sha256": "ec2ad3384bfaca4f038805c1e3956fc40055c1cdfd838da7393dd2b6d58ebe91"
     },
     {
       "path": "docs/examples/numeric.add.native_owned_arity_10.md",
@@ -8795,6 +8887,10 @@
       "sha256": "3724cea3bb1e4a87211afdcb1230db126395ee2080530df4c68570384ace3d96"
     },
     {
+      "path": "docs/examples/orin.md",
+      "sha256": "e9f373a9b2951bfcf601754cc6916359a1f581bc5f50568159c5215fdbf0edf1"
+    },
+    {
       "path": "docs/examples/path.application_directory.context.md",
       "sha256": "f490d9fd83b3efc1bbff2bb324eb3cf719fdfddd0a8b9bd0c1ea1385a38835d4"
     },
@@ -8908,11 +9004,11 @@
     },
     {
       "path": "docs/examples/raspberry-pi.i2c-register.md",
-      "sha256": "d7d622d6f687bb20ae8da0cb548003384b6d1025758eea102917139dc99028bb"
+      "sha256": "24171d54f4d1105d89b3214792664476547aa3a4beb8ccf173b0bc6d3a59a49b"
     },
     {
       "path": "docs/examples/raspberry-pi.i2c-temperature.md",
-      "sha256": "fc67dace8da3c4b90671d58059a0196353fb12285d76edf562fbb270d41d01ab"
+      "sha256": "ada958e63c7c6515a35d6a5bc8bdfec3d57197f6804dcd194f5d4c2da9b20c7c"
     },
     {
       "path": "docs/examples/raspberry-pi.io-diagnostics.md",
@@ -8932,7 +9028,7 @@
     },
     {
       "path": "docs/examples/raspberry-pi.spi-segments.md",
-      "sha256": "cd9d67711243799c365c41e089cca6fc1a47da0ef9b707fc75f4c052366e1d9d"
+      "sha256": "d613cff23a08fbe6e79043c6ade4630013280295d95fcb1f8eb9335110d423a1"
     },
     {
       "path": "docs/examples/raspberry-pi.stream-pc-to-pi.md",
@@ -9527,6 +9623,14 @@
       "sha256": "b84dd0e2161215575c5035c461aef44a19af2c4ae5cee2cbef3ab26e2960f436"
     },
     {
+      "path": "docs/examples/tensor-lab.md",
+      "sha256": "7b80ac75a914861a25c1478fcc679116b547a6587460ef60589f6c9f33ad1a1c"
+    },
+    {
+      "path": "docs/examples/tensor.md",
+      "sha256": "ab7c98b1bdc5e42ba31c19029e7f2f4dc32c33accc5b871e27672b1f4781b3a5"
+    },
+    {
       "path": "docs/examples/timestamp.editor_managed.saved_value.md",
       "sha256": "2f808dd0c0a78ad86e8702029ac12014361108b74b87fb01d29b7a73a633ffc6"
     },
@@ -9641,6 +9745,10 @@
     {
       "path": "docs/examples/variant.type-mismatch.error.md",
       "sha256": "55cf8c30063aa32c9de3d99f37c86252387d89fc0ef758a3c50950245532ea88"
+    },
+    {
+      "path": "docs/examples/windows-ui.md",
+      "sha256": "c14327c119fd26bc049143a03028894d33bf5e92844d604cff4fee66f4c49732"
     },
     {
       "path": "docs/reference/studio-draft-examples.md",

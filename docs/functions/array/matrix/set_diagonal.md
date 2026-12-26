@@ -28,22 +28,18 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| matrix `matrix` | `array<T:numeric,rank=2>` | Required | Not specified | — |
-| row index `diagonal` | `T:numeric` | Recommended (help); Optional (binding) | Not specified | — |
-| new diagonal `diagonal_values` | `T:any` | Recommended (help); Optional (binding) | Not specified | — |
-| column index `column` | `T:numeric` | Recommended (help); Optional (binding) | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| matrix | `array<T:numeric,rank=2>` | Required | Not specified |
+| row index | `T:numeric` | Recommended (help); Optional (binding) | Not specified |
+| new diagonal | `T:any` | Recommended (help); Optional (binding) | Not specified |
+| column index | `T:numeric` | Recommended (help); Optional (binding) | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| matrix with replaced diagonal `result` | `array<T:numeric,rank=2>` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| matrix with replaced diagonal | `array<T:numeric,rank=2>` |
 
 ## Types and Compatibility
 
@@ -97,17 +93,27 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `matrix` | `unknown` | `numeric_scalar_or_array_implicit` | `single` | — |
-| INPUT | `diagonal` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `diagonal_values` | `f64` | `numeric_scalar_or_array_implicit` | `single` | — |
-| INPUT | `column` | `i32` | `numeric_implicit` | `single` | — |
-| OUTPUT | `result` | `unknown` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `matrix` | `required` | `unknown` | `numeric_scalar_or_array_implicit` | `single` | — |
+| INPUT | `diagonal` | `optional` (help `recommended`) | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `diagonal_values` | `optional` (help `recommended`) | `f64` | `numeric_scalar_or_array_implicit` | `single` | — |
+| INPUT | `column` | `optional` (help `recommended`) | `i32` | `numeric_implicit` | `single` | — |
+| OUTPUT | `result` | `required` (help `recommended`) | `unknown` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Set Matrix Diagonal](../../../examples/array.matrix.set_diagonal.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `array<f64,rank=2>` | `{"elements":[0,2,3,4,0,6,7,8,0],"shape":[3,3]}` | `exact` |
 
 ## Examples
 
@@ -123,4 +129,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.array.matrix.set_diagonal`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/set-matrix-diagonal.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

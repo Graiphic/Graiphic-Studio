@@ -35,28 +35,24 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| start `start` | `array<f64>` | Optional | Not specified | — |
-| objective function `objective` | `cluster<Q:array<f64,rank=2>,c:array<f64>>` | Required | Not specified | — |
-| parameter bounds `bounds` | `cluster<minimum:array<f64>,maximum:array<f64>>` | Optional | Not specified | — |
-| equality constraints `equalities` | `cluster<A:array<f64,rank=2>,b:array<f64>>` | Optional | Not specified | — |
-| error in (no error) `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-| inequality constraints `inequalities` | `cluster<D:array<f64,rank=2>,minimum:array<f64>,maximum:array<f64>>` | Optional | Not specified | — |
-| stopping criteria `criteria` | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| start | `array<f64>` | Optional | Not specified |
+| objective function | `cluster<Q:array<f64,rank=2>,c:array<f64>>` | Required | Not specified |
+| parameter bounds | `cluster<minimum:array<f64>,maximum:array<f64>>` | Optional | Not specified |
+| equality constraints | `cluster<A:array<f64,rank=2>,b:array<f64>>` | Optional | Not specified |
+| error in (no error) | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
+| inequality constraints | `cluster<D:array<f64,rank=2>,minimum:array<f64>,maximum:array<f64>>` | Optional | Not specified |
+| stopping criteria | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| minimum `minimum` | `array<f64>` | Optional | — | — |
-| f(minimum) `cost` | `f64` | Optional | — | — |
-| Lagrangian multipliers `multipliers` | `array<f64>` | Optional | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| minimum | `array<f64>` |
+| f(minimum) | `f64` |
+| Lagrangian multipliers | `array<f64>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -86,23 +82,34 @@ Required provider: `frog.studio.math.optimization.owned@1`.
 Exact owned native service; target admission and end-to-end qualification remain separately attributed.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `start` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `objective` | `cluster<Q:array<f64,rank=2>,c:array<f64>>` | `exact` | `single` | — |
-| INPUT | `bounds` | `cluster<minimum:array<f64>,maximum:array<f64>>` | `exact` | `single` | — |
-| INPUT | `equalities` | `cluster<A:array<f64,rank=2>,b:array<f64>>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| INPUT | `inequalities` | `cluster<D:array<f64,rank=2>,minimum:array<f64>,maximum:array<f64>>` | `exact` | `single` | — |
-| INPUT | `criteria` | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | `exact` | `single` | — |
-| OUTPUT | `minimum` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `cost` | `f64` | `exact` | `single` | — |
-| OUTPUT | `multipliers` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `start` | `optional` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `objective` | `required` | `cluster<Q:array<f64,rank=2>,c:array<f64>>` | `exact` | `single` | — |
+| INPUT | `bounds` | `optional` | `cluster<minimum:array<f64>,maximum:array<f64>>` | `exact` | `single` | — |
+| INPUT | `equalities` | `optional` | `cluster<A:array<f64,rank=2>,b:array<f64>>` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| INPUT | `inequalities` | `optional` | `cluster<D:array<f64,rank=2>,minimum:array<f64>,maximum:array<f64>>` | `exact` | `single` | — |
+| INPUT | `criteria` | `optional` | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | `exact` | `single` | — |
+| OUTPUT | `minimum` | `optional` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `cost` | `optional` | `f64` | `exact` | `single` | — |
+| OUTPUT | `multipliers` | `optional` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Minimize a quadratic by interior points](../../../../examples/math.optimization.qp.ip.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `minimum` | `array<f64>` | `[2]` | `float` (absolute `1e-06`, relative `1e-06`) |
+| `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `{"code":0,"source":"","status":false}` | `exact` |
 
 ## Examples
 
@@ -118,4 +125,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.optimization.qp.ip`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/numericaloptimization/quadratic-programming-ip-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

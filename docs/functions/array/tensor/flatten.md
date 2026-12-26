@@ -7,26 +7,30 @@
 
 Flatten the dimensions before and after the selected axis.
 
+[Tensor · Shape &amp; Layout](shape.md)
+
 ## Studio authoring profile
 
 Contract status: **partial**. The connector below describes Studio authoring; execution availability is stated separately.
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| data `data` | `T:any` | Required | Not specified | — |
-| axis `axis` | `i64` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| data | `T:any` | Required | Not specified |
+| axis | `i64` | Optional | `1` |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `T:any` | Required | — | — |
+| Terminal | Type |
+| --- | --- |
+| result | `T:any` |
 
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+## Tensor operation
+
+The corresponding ONNX operator is [Flatten](https://onnx.ai/onnx/operators/onnx__Flatten.html) in `ai.onnx`. The listed schema versions describe the source operator. Studio applies the wiring and target restrictions on this page.
+
+Schema versions `1`, `9`, `11`, `13`, `21`, `23`, `24`, `25`.
 
 ## Types and connection rules
 
@@ -60,19 +64,32 @@ Flatten the dimensions before and after the selected axis.
 - Fixed-rank dense native tensor carriers
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `data` | `array<f32>` | `any_explicit` | `single` | — |
-| INPUT | `axis` | `i64` | `exact` | `single` | — |
-| OUTPUT | `result` | `array<f32,rank=2>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `data` | `required` | `array<f32>` | `any_explicit` | `single` | — |
+| INPUT | `axis` | `optional` | `i64` | `exact` | `single` | — |
+| OUTPUT | `result` | `required` | `array<f32,rank=2>` | `exact` | `single` | — |
 
 </details>
 
+## Numerical example
+
+The ONNX 1.23.2 reference case `test_flatten_default_axis` checks `Flatten` under `ai.onnx` opset 25. The table uses ONNX parameter names and expected values. Use the Studio connector table above when wiring the node.
+
+| Role | ONNX name | Type | Shape | Values in row-major order |
+| --- | --- | --- | --- | --- |
+| Input | `input` | `float32` | `[5, 4, 3, 2]` | `0.548814`, `0.715189`, `0.602763`, `0.544883`, `0.423655`, `0.645894`, `0.437587`, `0.891773`, `0.963663`, `0.383442`, `0.791725`, `0.528895`, … |
+| Expected | `output` | `float32` | `[5, 24]` | `0.548814`, `0.715189`, `0.602763`, `0.544883`, `0.423655`, `0.645894`, `0.437587`, `0.891773`, `0.963663`, `0.383442`, `0.791725`, `0.528895`, … |
+
+Floating-point values are rounded to six significant digits for display. An ellipsis indicates more elements in the tensor.
+
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../examples/index.md).
+[Open Tensor Lab](../../../examples/tensor-lab.md) and inspect `Tensor-Lab/graphs/array.tensor.flatten.frog` in the extracted archive.
 
 ## Identity and references
 
@@ -80,4 +97,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.polymorphic.array.tensor.flatten.v1`.
 - Definition: `frog.core.tensor.flatten.v1`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

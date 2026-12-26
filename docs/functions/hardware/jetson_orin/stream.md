@@ -7,23 +7,25 @@
 
 Browse the Tasks and Streaming palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Create Stream](stream/open.md) | File U32 de capacité explicite. À saturation, le producteur reçoit le nombre accepté. |
-| [Start Stream](stream/start.md) | Autoriser les échanges de la tâche. |
-| [Write Stream Samples](stream/write.md) | Écrire dans le flux de consignes PC vers carte. |
-| [Read Stream Samples](stream/read.md) | Lire les échantillons acquis sur la cible. |
-| [Read Stream Status](stream/status.md) | Capacité, occupation, nombre accepté et refusé, état de la tâche. |
-| [Stop Stream](stream/stop.md) | Stop suspend les échanges et conserve les compteurs. |
-| [Configure ADC Stream](adc/configure.md) | Configurer le flux du convertisseur externe |
-| [Read ADC Stream](adc/read.md) | Lire le flux du convertisseur externe |
-| [ADC Stream Status](adc/status.md) | Lire l’état du flux du convertisseur externe |
-| [Configure Stream](setup/stream.md) | Configurer le flux |
-| [Close Stream](stream/close.md) | Libérer la file et sa tâche. |
+| [Create Stream](stream/open.md) | Create a bounded queue of unsigned 32-bit samples. Its direction determines which side produces the samples. |
+| [Start Stream](stream/start.md) | Enable transfers on the stream task. |
+| [Write Stream Samples](stream/write.md) | Write setpoints from the PC to the target. Check the accepted count when the queue is full. |
+| [Read Stream Samples](stream/read.md) | Read samples acquired by the target from an input stream. |
+| [Read Stream Status](stream/status.md) | Inspect stream activity, capacity, occupancy and accepted or rejected sample counts. |
+| [Stop Stream](stream/stop.md) | Suspend transfers and retain the stream counters. |
+| [Configure ADC Stream](adc/configure.md) | Set the sampling rate and choose an external analog converter for an input stream. |
+| [Read ADC Stream](adc/read.md) | Read a block of unsigned samples and its timing information from the configured converter stream. |
+| [ADC Stream Status](adc/status.md) | Inspect the converter stream rate, queue occupancy and sample counters. |
+| [Configure Stream](setup/stream.md) | Select the clock and overflow policy for a stream. |
+| [Close Stream](stream/close.md) | Release the stream queue and its task. |
 
 ## Examples
 
@@ -34,4 +36,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.stream`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

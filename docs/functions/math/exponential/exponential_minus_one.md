@@ -30,19 +30,15 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| x `x` | `T:numeric_tree` | Required | Not specified | Numeric value whose function result is calculated. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| x | `T:numeric_tree` | Required | Not specified | Numeric value whose function result is calculated. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| exp(x) -1 `result` | `T:any` | Recommended | — | Computes e raised to x minus one, retaining accuracy near zero. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| exp(x) -1 | `T:any` | Computes e raised to x minus one, retaining accuracy near zero. |
 
 ## Types and Compatibility
 
@@ -116,14 +112,24 @@ These declarations belong to the binding snapshot. Compare them with the separat
 f32/f64, bounded finite lexical c32/c64, and recursively numeric arrays/clusters.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `f64` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `f64` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `recommended` | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Exponential (Arg) -1 — real identity](../../../examples/math.exponential.exponential_minus_one.real_identity.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `output-result` | `f64` | `0` | `float` (absolute `2e-14`, relative `2e-14`) |
 
 ## Examples
 
@@ -141,4 +147,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/exponential-arg-1.html).
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/elementary/exponential-and-power-functions-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

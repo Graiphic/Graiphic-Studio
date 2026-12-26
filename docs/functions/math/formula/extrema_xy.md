@@ -13,26 +13,22 @@ Contract status: **defined**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| formula `formula` | `string` | Required | Not specified | — |
-| Variables `variables` | `array<string>` | Required | Not specified | — |
-| Start `start` | `array<f64>` | Required | Not specified | — |
-| End `end` | `array<f64>` | Required | Not specified | — |
-| number of trials `trials` | `i32` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| formula | `string` | Required | Not specified |
+| Variables | `array<string>` | Required | Not specified |
+| Start | `array<f64>` | Required | Not specified |
+| End | `array<f64>` | Required | Not specified |
+| number of trials | `i32` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Minima `minima` | `array<f64,rank=2>` | Recommended | — | — |
-| Maxima `maxima` | `array<f64,rank=2>` | Recommended | — | — |
-| ticks `ticks` | `u32` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Minima | `array<f64,rank=2>` |
+| Maxima | `array<f64,rank=2>` |
+| ticks | `u32` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -64,21 +60,29 @@ Required provider: `frog.studio.formula.evaluation@1`.
 Requires the imported NI formula profile and its exact original member identity.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `formula` | `string` | `exact` | `single` | — |
-| INPUT | `variables` | `array<string>` | `exact` | `single` | — |
-| INPUT | `start` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `end` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `trials` | `i32` | `exact` | `single` | — |
-| OUTPUT | `minima` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `maxima` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `ticks` | `u32` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `formula` | `required` | `string` | `exact` | `single` | — |
+| INPUT | `variables` | `required` | `array<string>` | `exact` | `single` | — |
+| INPUT | `start` | `required` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `end` | `required` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `trials` | `required` | `i32` | `exact` | `single` | — |
+| OUTPUT | `minima` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `maxima` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `ticks` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Use variables [x, y] and the expression `(x-1)*(x-1) + (y+2)*(y+2)`. Choose bounds that include [1, −2]. Inspect the minima rows in the declared variable order.
 
 ## Examples
 
@@ -92,4 +96,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Definition: `frog.studio.math.formula.extrema_xy`.
 - This identity is retained for existing documents and is hidden from new palette placement.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

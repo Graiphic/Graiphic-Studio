@@ -28,22 +28,18 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| error in 1 `error_in_1` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-| error in 2 `error_in_2` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-| error in 3 `error_in_3` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-| error array in `error_array_in` | `array<cluster<status:bool,code:i32,source:string>,rank=1>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| error in 1 | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
+| error in 2 | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
+| error in 3 | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
+| error array in | `array<cluster<status:bool,code:i32,source:string>,rank=1>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and Compatibility
 
@@ -99,17 +95,27 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `error_in_1` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| INPUT | `error_in_2` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| INPUT | `error_in_3` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| INPUT | `error_array_in` | `array<cluster<status:bool,code:i32,source:string>,rank=1>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `error_in_1` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| INPUT | `error_in_2` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| INPUT | `error_in_3` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| INPUT | `error_array_in` | `optional` | `array<cluster<status:bool,code:i32,source:string>,rank=1>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `required` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Recover two merged errors](../../examples/error.demultiplex.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `size` | `i32` | `2` | `exact` |
 
 ## Examples
 
@@ -125,4 +131,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.error.multiplex`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/multiplex-errors.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

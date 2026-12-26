@@ -7,16 +7,18 @@
 
 Browse the SPI palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open SPI Bus](spi/open.md) | Témoin boucle MOSI/MISO, mode 0, de 1 à 1 000 000 Hz déclarés. |
-| [SPI Duplex Transfer](spi/transfer.md) | Renvoyer un octet reçu pour chaque octet émis. |
-| [Configure SPI Device](setup/spi.md) | Régler le périphérique SPI |
-| [Close SPI Bus](spi/close.md) | Libérer le bus. |
+| [Open SPI Bus](spi/open.md) | Open the virtual SPI test bus. The basic loopback configuration uses mode 0 and a declared clock range of 1 to 1,000,000 Hz. |
+| [SPI Duplex Transfer](spi/transfer.md) | Perform a full-duplex SPI transfer. Each transmitted byte produces one received byte. |
+| [Configure SPI Device](setup/spi.md) | Set the SPI mode, clock, chip select and bit order on an open bus. |
+| [Close SPI Bus](spi/close.md) | Release the SPI bus. |
 
 ## Examples
 
@@ -27,4 +29,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.spi`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

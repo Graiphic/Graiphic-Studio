@@ -24,27 +24,23 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| refnum `refnum` | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | Not specified | DLL refnum identifying the open registry key used by this operation. |
-| retrieve data? `retrieve_data` | `bool` | Recommended; NI flag unverified | `False` | Enables retrieval of registry data as well as value names and simplified types. |
-| value info `value_info` | `cluster<num_values:i32,max_value_name_len:i32,max_value_data_len:i32>` | Recommended; NI flag unverified | Not specified | Ordered I32 fields: numValues, maxValueNameLen and maxValueDataLen for the referenced registry key. |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| refnum | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | Not specified | DLL refnum identifying the open registry key used by this operation. |
+| retrieve data? | `bool` | Recommended; NI flag unverified | `False` | Enables retrieval of registry data as well as value names and simplified types. |
+| value info | `cluster<num_values:i32,max_value_name_len:i32,max_value_data_len:i32>` | Recommended; NI flag unverified | Not specified | Ordered I32 fields: numValues, maxValueNameLen and maxValueDataLen for the referenced registry key. |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| DWORD data `dword_data` | `array<u32,rank=1>` | Recommended; NI flag unverified | — | One-dimensional U32 array containing the DWORD datum for each registry value. |
-| refnum out `refnum_out` | `ref<connectivity.registry.key>` | Recommended; NI flag unverified | — | The open registry key refnum forwarded by this operation. |
-| values `values` | `array<string,rank=1>` | Recommended; NI flag unverified | — | Names of the registry values enumerated from the referenced key. |
-| simple data types `simple_data_types` | `array<enum<"labview.enum.32f3f9705f6921189a265594",u16>>` | Recommended; NI flag unverified | — | Simplified Windows registry type associated with each enumerated value. |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | — | Error information from this node using the shared status, code and source cluster. |
-| String/Binary data `string_binary_data` | `array<string,rank=1>` | Recommended; NI flag unverified | — | One-dimensional string array containing the string or binary datum for each registry value. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| DWORD data | `array<u32,rank=1>` | One-dimensional U32 array containing the DWORD datum for each registry value. |
+| refnum out | `ref<connectivity.registry.key>` | The open registry key refnum forwarded by this operation. |
+| values | `array<string,rank=1>` | Names of the registry values enumerated from the referenced key. |
+| simple data types | `array<enum<"labview.enum.32f3f9705f6921189a265594",u16>>` | Simplified Windows registry type associated with each enumerated value. |
+| error out | `cluster<status:bool,code:i32,source:string>` | Error information from this node using the shared status, code and source cluster. |
+| String/Binary data | `array<string,rank=1>` | One-dimensional string array containing the string or binary datum for each registry value. |
 
 ## Types and connection rules
 
@@ -80,22 +76,33 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `refnum` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
-| INPUT | `retrieve_data` | `bool` | `exact` | `single` | — |
-| INPUT | `value_info` | `cluster<num_values:i32,max_value_name_len:i32,max_value_data_len:i32>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `dword_data` | `array<u32,rank=1>` | `exact` | `single` | — |
-| OUTPUT | `refnum_out` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
-| OUTPUT | `values` | `array<string,rank=1>` | `exact` | `single` | — |
-| OUTPUT | `simple_data_types` | `array<enum<"labview.enum.32f3f9705f6921189a265594",u16>>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `string_binary_data` | `array<string,rank=1>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `refnum` | `recommended` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
+| INPUT | `retrieve_data` | `recommended` | `bool` | `exact` | `single` | — |
+| INPUT | `value_info` | `recommended` | `cluster<num_values:i32,max_value_name_len:i32,max_value_data_len:i32>` | `exact` | `single` | — |
+| INPUT | `error_in` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `dword_data` | `recommended` | `array<u32,rank=1>` | `exact` | `single` | — |
+| OUTPUT | `refnum_out` | `recommended` | `ref<connectivity.registry.key>` | `exact` | `single` | — |
+| OUTPUT | `values` | `recommended` | `array<string,rank=1>` | `exact` | `single` | — |
+| OUTPUT | `simple_data_types` | `recommended` | `array<enum<"labview.enum.32f3f9705f6921189a265594",u16>>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `string_binary_data` | `recommended` | `array<string,rank=1>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [List registry values](../../../examples/connectivity.registry.enum_values_simple.editable.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `outgoing` | `cluster<"status":bool,"code":i32,"source":string>` | `{"status":false,"code":0,"source":""}` | `exact` |
+| `reading` | `array<string>` | `["Unité"]` | `exact` |
 
 ## Examples
 
@@ -112,4 +119,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.connectivity.registry.enum_values_simple`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/registry/registry-llb/enum-registry-values-simple-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

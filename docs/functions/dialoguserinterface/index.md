@@ -1,8 +1,8 @@
-# DialogUserInterface functions
+# Dialog and User Interface functions
 
 [All functions](../index.md)
 
-19 operations or editor elements; 3 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+This family contains 19 operations or editor elements and 3 palette folders. Open an entry to review its terminals, types and execution limits.
 
 ## Operations and editor elements
 

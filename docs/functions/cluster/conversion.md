@@ -22,8 +22,8 @@ This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Cluster To Array](conversion/cluster_to_array.md) | Diagram node for converting a cluster to an array. Ports are available for authoring; execution requires target support. |
-| [Array To Cluster](conversion/array_to_cluster.md) | Diagram node for converting an array to a cluster. Ports are available for authoring; execution requires target support. |
+| [Cluster To Array](conversion/cluster_to_array.md) | Copy compatible cluster fields into a one-dimensional array in field order. Check that the fields share an element type. |
+| [Array To Cluster](conversion/array_to_cluster.md) | Convert a one-dimensional array to a record with a fixed number of fields. Set Cluster Size to specify the number of fields. |
 
 ## Examples
 
@@ -33,4 +33,4 @@ No example for this object is currently declared in the shared index. [Browse th
 
 - Catalogue ID: `cluster.conversion`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

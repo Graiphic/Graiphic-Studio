@@ -48,4 +48,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Parent palette: [Elementary](../elementary.md).
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/trigonometric-nodes.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

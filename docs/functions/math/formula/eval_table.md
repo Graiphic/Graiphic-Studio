@@ -13,23 +13,19 @@ Contract status: **defined**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Parsed Formula `parsed_formula` | `cluster<"Table":array<i32,rank=2>,"Y Values":array<f64>>` | Required | Not specified | — |
-| Variables `variables` | `array<string>` | Required | Not specified | — |
-| X Values `x_values` | `array<f64>` | Required | Not specified | — |
-| error in (no error) `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| Parsed Formula | `cluster<"Table":array<i32,rank=2>,"Y Values":array<f64>>` | Required | Not specified |
+| Variables | `array<string>` | Required | Not specified |
+| X Values | `array<f64>` | Required | Not specified |
+| error in (no error) | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| y value `result` | `f64` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| y value | `f64` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -61,18 +57,28 @@ Required provider: `frog.studio.formula.evaluation@1`.
 Requires the imported NI formula profile and its exact original member identity.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `parsed_formula` | `cluster<"Table":array<i32,rank=2>,"Y Values":array<f64>>` | `exact` | `single` | — |
-| INPUT | `variables` | `array<string>` | `exact` | `single` | — |
-| INPUT | `x_values` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `result` | `f64` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `parsed_formula` | `required` | `cluster<"Table":array<i32,rank=2>,"Y Values":array<f64>>` | `exact` | `single` | — |
+| INPUT | `variables` | `required` | `array<string>` | `exact` | `single` | — |
+| INPUT | `x_values` | `required` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `result` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
+
+## Wiring example
+
+[Parse Formula String](parse_table.md) → **Eval Parsed Formula String**
+
+For this imported pair, wire `parsed_formula` between the two nodes and `error_out` to `error_in`. Keep the complete table cluster intact.
+
+On the evaluator, pair each name in `variables` with the number at the same index in `x_values`. Read the scalar `result` after checking `error_out`.
 
 ## Examples
 
@@ -86,4 +92,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Definition: `frog.studio.math.formula.eval_table`.
 - This identity is retained for existing documents and is hidden from new palette placement.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

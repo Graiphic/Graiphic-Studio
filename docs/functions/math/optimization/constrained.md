@@ -22,31 +22,27 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| function data `data` | `variant` | Optional | Not specified | — |
-| objective function `function` | `ref<connectivity.document.strict,cluster<in_parameters:array<f64>,in_data:variant,out_value:f64,out_equalities:array<f64>,out_inequalities:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | Required | Not specified | — |
-| start `start` | `array<f64>` | Required | Not specified | — |
-| parameter bounds `bounds` | `cluster<minimum:array<f64>,maximum:array<f64>>` | Optional | Not specified | — |
-| constraint bounds `constraint_bounds` | `cluster<minimum:array<f64>,maximum:array<f64>>` | Optional | Not specified | — |
-| beginning state `beginning_state` | `cluster<active:array<i32>,multipliers:array<f64>,hessian:array<f64,rank=2>>` | Optional | Not specified | — |
-| SQP settings `sqp_settings` | `cluster<constraint_weight:f64,max_minor_iterations:i32>` | Optional | Not specified | — |
-| stopping criteria `criteria` | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | Optional | Not specified | — |
-| error in (no error) `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| function data | `variant` | Optional | Not specified |
+| objective function | <details><summary>Ref · full type</summary><code>ref&lt;connectivity.document.strict,cluster&lt;in_parameters:array&lt;f64&gt;,in_data:variant,out_value:f64,out_equalities:array&lt;f64&gt;,out_inequalities:array&lt;f64&gt;,out_diagnostic:cluster&lt;status:bool,code:i32,source:string&gt;&gt;&gt;</code></details> | Required | Not specified |
+| start | `array<f64>` | Required | Not specified |
+| parameter bounds | `cluster<minimum:array<f64>,maximum:array<f64>>` | Optional | Not specified |
+| constraint bounds | `cluster<minimum:array<f64>,maximum:array<f64>>` | Optional | Not specified |
+| beginning state | `cluster<active:array<i32>,multipliers:array<f64>,hessian:array<f64,rank=2>>` | Optional | Not specified |
+| SQP settings | `cluster<constraint_weight:f64,max_minor_iterations:i32>` | Optional | Not specified |
+| stopping criteria | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | Optional | Not specified |
+| error in (no error) | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| number of function evaluations `evaluations` | `i32` | Optional | — | — |
-| minimum `minimum` | `array<f64>` | Optional | — | — |
-| f(minimum) `cost` | `f64` | Optional | — | — |
-| ending state `ending_state` | `cluster<active:array<i32>,multipliers:array<f64>,hessian:array<f64,rank=2>>` | Optional | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| number of function evaluations | `i32` |
+| minimum | `array<f64>` |
+| f(minimum) | `f64` |
+| ending state | `cluster<active:array<i32>,multipliers:array<f64>,hessian:array<f64,rank=2>>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -76,24 +72,26 @@ Required provider: `frog.studio.math.optimization.owned@1`.
 Exact owned native service; target admission and end-to-end qualification remain separately attributed.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `data` | `variant` | `exact` | `single` | — |
-| INPUT | `function` | `ref<connectivity.document.strict,cluster<in_parameters:array<f64>,in_data:variant,out_value:f64,out_equalities:array<f64>,out_inequalities:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | `exact` | `single` | — |
-| INPUT | `start` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `bounds` | `cluster<minimum:array<f64>,maximum:array<f64>>` | `exact` | `single` | — |
-| INPUT | `constraint_bounds` | `cluster<minimum:array<f64>,maximum:array<f64>>` | `exact` | `single` | — |
-| INPUT | `beginning_state` | `cluster<active:array<i32>,multipliers:array<f64>,hessian:array<f64,rank=2>>` | `exact` | `single` | — |
-| INPUT | `sqp_settings` | `cluster<constraint_weight:f64,max_minor_iterations:i32>` | `exact` | `single` | — |
-| INPUT | `criteria` | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `evaluations` | `i32` | `exact` | `single` | — |
-| OUTPUT | `minimum` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `cost` | `f64` | `exact` | `single` | — |
-| OUTPUT | `ending_state` | `cluster<active:array<i32>,multipliers:array<f64>,hessian:array<f64,rank=2>>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `data` | `optional` | `variant` | `exact` | `single` | — |
+| INPUT | `function` | `required` | `ref<connectivity.document.strict,cluster<in_parameters:array<f64>,in_data:variant,out_value:f64,out_equalities:array<f64>,out_inequalities:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | `exact` | `single` | — |
+| INPUT | `start` | `required` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `bounds` | `optional` | `cluster<minimum:array<f64>,maximum:array<f64>>` | `exact` | `single` | — |
+| INPUT | `constraint_bounds` | `optional` | `cluster<minimum:array<f64>,maximum:array<f64>>` | `exact` | `single` | — |
+| INPUT | `beginning_state` | `optional` | `cluster<active:array<i32>,multipliers:array<f64>,hessian:array<f64,rank=2>>` | `exact` | `single` | — |
+| INPUT | `sqp_settings` | `optional` | `cluster<constraint_weight:f64,max_minor_iterations:i32>` | `exact` | `single` | — |
+| INPUT | `criteria` | `optional` | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `evaluations` | `optional` | `i32` | `exact` | `single` | — |
+| OUTPUT | `minimum` | `optional` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `cost` | `optional` | `f64` | `exact` | `single` | — |
+| OUTPUT | `ending_state` | `optional` | `cluster<active:array<i32>,multipliers:array<f64>,hessian:array<f64,rank=2>>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
 
@@ -111,4 +109,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.optimization.constrained`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/numericaloptimization/constrained-nonlinear-optimization-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

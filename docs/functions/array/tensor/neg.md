@@ -5,7 +5,9 @@
 
 [Array functions](../overview.md) · [All functions](../../index.md)
 
-Abs applied element by element, preserving data type and shape.
+Negate each element, preserving the input data type and shape.
+
+[Tensor · Arithmetic](arithmetic.md)
 
 ## Studio authoring profile
 
@@ -13,23 +15,30 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| data `data` | `T:any` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| data | `T:any` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `T:any` | Required | — | — |
+| Terminal | Type |
+| --- | --- |
+| result | `T:any` |
 
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+## Tensor operation
+
+The corresponding ONNX operator is [Neg](https://onnx.ai/onnx/operators/onnx__Neg.html) in `ai.onnx`. The listed schema versions describe the source operator. Studio applies the wiring and target restrictions on this page.
+
+Schema versions `1`, `6`, `13`.
+
+| Applies to | Property | Constraint |
+| --- | --- | --- |
+| Type | elements | `["i8", "i16", "i32", "i64", "f16", "bf16", "f32", "f64"]` |
+| Type | shape | data |
 
 ## Types and connection rules
 
-Abs applied element by element, preserving data type and shape.
+Negate each element, preserving the input data type and shape.
 
 - Type resolution: `custom_resolver`; result expression: `resolve:frog.studio.polymorphic.type-resolution@1`.
 - Implicit coercion: not enabled by this resolver; individual port policies remain explicit.
@@ -52,21 +61,34 @@ Implementation: `frog.core.tensor.neg.v1`.
 
 Required provider: `frog.tensor.neg@1`.
 
-Abs applied element by element, preserving data type and shape.
+Negate each element, preserving the input data type and shape.
 
 **Authoring/target contract limits:**
 
 - Qualified dense element types: f32, f64
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `data` | `array<f32>` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `array<f32>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `data` | `required` | `array<f32>` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` | `array<f32>` | `exact` | `single` | — |
 
 </details>
+
+## Numerical example
+
+The ONNX 1.23.2 reference case `test_neg_example` checks `Neg` under `ai.onnx` opset 13. The table uses ONNX parameter names and expected values. Use the Studio connector table above when wiring the node.
+
+| Role | ONNX name | Type | Shape | Values in row-major order |
+| --- | --- | --- | --- | --- |
+| Input | `X` | `float32` | `[2]` | `-4`, `2` |
+| Expected | `Y` | `float32` | `[2]` | `4`, `-2` |
+
+Floating-point values are rounded to six significant digits for display.
 
 ## Examples
 
@@ -78,4 +100,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.polymorphic.array.tensor.neg.v1`.
 - Definition: `frog.core.tensor.neg.v1`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

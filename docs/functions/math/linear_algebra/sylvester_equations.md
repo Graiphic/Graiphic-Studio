@@ -28,28 +28,24 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| A `a` | `array<T:numeric,rank=2>` | Required | Not specified | — |
-| B `b` | `array<T:numeric,rank=2>` | Required | Not specified | — |
-| C `c` | `array<T:numeric,rank=2>` | Required | Not specified | — |
-| operation A `operation_a` | `u16` | Optional | Not specified | — |
-| operation B `operation_b` | `u16` | Optional | Not specified | — |
-| sign `sign` | `u16` | Optional | Not specified | — |
-| matrix type `matrix_type` | `i32` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| A | `array<T:numeric,rank=2>` | Required | Not specified |
+| B | `array<T:numeric,rank=2>` | Required | Not specified |
+| C | `array<T:numeric,rank=2>` | Required | Not specified |
+| operation A | `u16` | Optional | Not specified |
+| operation B | `u16` | Optional | Not specified |
+| sign | `u16` | Optional | Not specified |
+| matrix type | `i32` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Sylvester Eqs `result` | `array<T:numeric,rank=2>` | Recommended | — | — |
-| scale `scale` | `f64` | Recommended | — | — |
-| perturbed `perturbed` | `bool` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Sylvester Eqs | `array<T:numeric,rank=2>` |
+| scale | `f64` |
+| perturbed | `bool` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -95,23 +91,33 @@ Required provider: `frog.studio.linear-algebra.native@1`.
 Declared native provider capability; actual admission, compilation and execution require the complete typed graph and its explicit provider dependencies.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `a` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `b` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `c` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `operation_a` | `u16` | `numeric_implicit` | `single` | — |
-| INPUT | `operation_b` | `u16` | `numeric_implicit` | `single` | — |
-| INPUT | `sign` | `u16` | `numeric_implicit` | `single` | — |
-| INPUT | `matrix_type` | `i32` | `numeric_implicit` | `single` | — |
-| OUTPUT | `result` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `scale` | `f64` | `exact` | `single` | — |
-| OUTPUT | `perturbed` | `bool` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `a` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `b` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `c` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `operation_a` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| INPUT | `operation_b` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| INPUT | `sign` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| INPUT | `matrix_type` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| OUTPUT | `result` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `scale` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `perturbed` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Sylvester Eqs](../../../examples/math.linear_algebra.sylvester_equations.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `array<f64,rank=2>` | `{"elements":[0.25,0.2,0.2,0.16666666666666666],"shape":[2,2]}` | `float` (absolute `2e-12`, relative `2e-12`) |
 
 ## Examples
 
@@ -127,4 +133,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.linear_algebra.sylvester_equations`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/7linalg-llb/real-sylvester-equations-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

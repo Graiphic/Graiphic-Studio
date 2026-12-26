@@ -28,29 +28,25 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Y `y` | `array<f64>` | Required | Not specified | — |
-| X `x` | `array<f64>` | Required | Not specified | — |
-| Weight `weight` | `array<f64>` | Optional | Not specified | — |
-| tolerance `tolerance` | `f64` | Optional | Not specified | — |
-| method `method` | `u16` | Optional | Not specified | — |
-| parameter bounds `parameter_bounds` | `cluster<slope_min:f64,slope_max:f64,intercept_min:f64,intercept_max:f64>` | Optional | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| Y | `array<f64>` | Required | Not specified |
+| X | `array<f64>` | Required | Not specified |
+| Weight | `array<f64>` | Optional | Not specified |
+| tolerance | `f64` | Optional | Not specified |
+| method | `u16` | Optional | Not specified |
+| parameter bounds | `cluster<slope_min:f64,slope_max:f64,intercept_min:f64,intercept_max:f64>` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| best fit `best_fit` | `array<f64>` | Recommended | — | — |
-| coefficients `coefficients` | `array<f64>` | Recommended | — | — |
-| residue `residue` | `f64` | Recommended | — | — |
-| residual `residual` | `array<f64>` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| best fit | `array<f64>` |
+| coefficients | `array<f64>` |
+| residue | `f64` |
+| residual | `array<f64>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and Compatibility
 
@@ -100,24 +96,34 @@ Required provider: `frog.studio.math.fitting.owned@1`.
 Each selected variant has its own exact public native operation identity and signature. A strict model callback must be admitted and compiled through the same prepared native graph; no historical Highlight or text substitution fallback.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `y` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `weight` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `tolerance` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `method` | `u16` | `numeric_implicit` | `single` | — |
-| INPUT | `parameter_bounds` | `cluster<slope_min:f64,slope_max:f64,intercept_min:f64,intercept_max:f64>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `best_fit` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `coefficients` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `residue` | `f64` | `exact` | `single` | — |
-| OUTPUT | `residual` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `y` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `x` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `weight` | `optional` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `tolerance` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `method` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| INPUT | `parameter_bounds` | `optional` | `cluster<slope_min:f64,slope_max:f64,intercept_min:f64,intercept_max:f64>` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `best_fit` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `coefficients` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `residue` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `residual` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Curve Fit](../../../examples/math.fitting.curve_fit.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `best_fit` | `array<f64>` | `[1,3,5,7,9,11]` | `float` (absolute `2e-10`, relative `2e-10`) |
 
 ## Examples
 
@@ -137,4 +143,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/6fits-llb/general-linear-fit-vi.html).
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/numericaloptimization/nonlinear-curve-fit-lm-formula-string-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

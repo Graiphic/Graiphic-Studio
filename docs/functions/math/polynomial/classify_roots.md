@@ -35,24 +35,20 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| roots `roots` | `array<c64>` | Required | Not specified | — |
-| real tolerance `real_tolerance` | `f64` | Optional | Not specified | — |
-| pair tolerance `pair_tolerance` | `f64` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| roots | `array<c64>` | Required | Not specified |
+| real tolerance | `f64` | Optional | Not specified |
+| pair tolerance | `f64` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| real roots `real_roots` | `array<f64>` | Recommended | — | — |
-| paired roots `paired_roots` | `array<c64>` | Recommended | — | — |
-| unpaired roots `unpaired_roots` | `array<c64>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| real roots | `array<f64>` |
+| paired roots | `array<c64>` |
+| unpaired roots | `array<c64>` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -82,19 +78,31 @@ Required provider: `frog.studio.linear-algebra.native@1`.
 Declared native provider capability; actual admission, compilation and execution require the complete typed graph and its explicit provider dependencies.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `roots` | `array<c64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `real_tolerance` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `pair_tolerance` | `f64` | `numeric_implicit` | `single` | — |
-| OUTPUT | `real_roots` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `paired_roots` | `array<c64>` | `exact` | `single` | — |
-| OUTPUT | `unpaired_roots` | `array<c64>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `roots` | `required` | `array<c64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `real_tolerance` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `pair_tolerance` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| OUTPUT | `real_roots` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `paired_roots` | `recommended` | `array<c64>` | `exact` | `single` | — |
+| OUTPUT | `unpaired_roots` | `recommended` | `array<c64>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Roots Classification](../../../examples/math.polynomial.classify_roots.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `real_roots` | `array<f64>` | `[-2,3]` | `float` (absolute `0`, relative `0`) |
+| `paired_roots` | `array<c64>` | `[{"imaginary":2.0,"real":1.0},{"imaginary":-2.0,"real":1.0}]` | `float` (absolute `0`, relative `0`) |
+| `unpaired_roots` | `array<c64>` | `[{"imaginary":4.0,"real":0.0}]` | `float` (absolute `0`, relative `0`) |
 
 ## Examples
 
@@ -110,4 +118,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.polynomial.classify_roots`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/anpolynomial-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

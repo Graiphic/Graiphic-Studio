@@ -22,24 +22,20 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| file (path or open refnum) `file` | `T:path_or_file` | Optional | Not specified | — |
-| data `data` | `T:text` | Required | Not specified | — |
-| prompt `prompt` | `string` | Optional | `Choose a file to write` | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| file (path or open refnum) | `T:path_or_file` | Optional | Not specified |
+| data | `T:text` | Required | Not specified |
+| prompt | `string` | Optional | `Choose a file to write` |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| file refnum `file_ref` | `ref<file>` | Recommended | — | — |
-| cancelled `cancelled` | `bool` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| file refnum | `ref<file>` |
+| cancelled | `bool` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -77,19 +73,30 @@ Bounded native Windows File service on complete immutable SDK carriers and per-R
 - Cancellation or OS failure after actual write progress can leave a real partial external file; authored-model Undo is not a filesystem transaction.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `file` | `path` | `any_explicit` | `single` | — |
-| INPUT | `data` | `string` | `any_explicit` | `single` | — |
-| INPUT | `prompt` | `string` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `file_ref` | `ref<file>` | `exact` | `single` | — |
-| OUTPUT | `cancelled` | `bool` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `file` | `optional` | `path` | `any_explicit` | `single` | — |
+| INPUT | `data` | `required` | `string` | `any_explicit` | `single` | — |
+| INPUT | `prompt` | `optional` | `string` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `file_ref` | `recommended` | `ref<file>` | `exact` | `single` | — |
+| OUTPUT | `cancelled` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Truncate a new file to two bytes](../../examples/file.reserve.write.truncate.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `text-read` | `string` | `"FR"` | `exact` |
+| `error-out` | `cluster<"status":bool,"code":i32,"source":string>` | `{"status":false,"code":0,"source":""}` | `exact` |
 
 ## Examples
 
@@ -106,4 +113,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/write-to-text-file.html).
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/set-file-position.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

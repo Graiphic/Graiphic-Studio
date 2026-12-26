@@ -35,26 +35,22 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Levels `levels` | `cluster<level_a:i32,level_b:i32,level_c:i32>` | Required | Not specified | — |
-| X `x` | `array<f64>` | Required | Not specified | — |
-| Index A `index_a` | `array<i32>` | Required | Not specified | — |
-| Index B `index_b` | `array<i32>` | Required | Not specified | — |
-| Index C `index_c` | `array<i32>` | Required | Not specified | — |
-| observations per cell `observations_per_cell` | `i32` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| Levels | `cluster<level_a:i32,level_b:i32,level_c:i32>` | Required | Not specified |
+| X | `array<f64>` | Required | Not specified |
+| Index A | `array<i32>` | Required | Not specified |
+| Index B | `array<i32>` | Required | Not specified |
+| Index C | `array<i32>` | Required | Not specified |
+| observations per cell | `i32` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| info `info` | `array<f64,rank=2>` | Recommended | — | — |
-| significance `significance` | `cluster<sig_a:f64,sig_b:f64,sig_c:f64,sig_ab:f64,sig_ac:f64,sig_bc:f64,sig_abc:f64>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| info | `array<f64,rank=2>` |
+| significance | `cluster<sig_a:f64,sig_b:f64,sig_c:f64,sig_ab:f64,sig_ac:f64,sig_bc:f64,sig_abc:f64>` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -84,21 +80,31 @@ Required provider: `frog.studio.math.statistics.owned@1`.
 Per selected exact signature; complete-graph target admission, native execution and AOT qualification are separate. Source implementation is not a passing product test. GS exact-denominator profile: no random factor outside effect uses MSE; one outside uses the union interaction; two outside report F/p=-1 instead of inventing a denominator.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `levels` | `cluster<level_a:i32,level_b:i32,level_c:i32>` | `exact` | `single` | — |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `index_a` | `array<i32>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `index_b` | `array<i32>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `index_c` | `array<i32>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `observations_per_cell` | `i32` | `numeric_implicit` | `single` | — |
-| OUTPUT | `info` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `significance` | `cluster<sig_a:f64,sig_b:f64,sig_c:f64,sig_ab:f64,sig_ac:f64,sig_bc:f64,sig_abc:f64>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `levels` | `required` | `cluster<level_a:i32,level_b:i32,level_c:i32>` | `exact` | `single` | — |
+| INPUT | `x` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `index_a` | `required` | `array<i32>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `index_b` | `required` | `array<i32>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `index_c` | `required` | `array<i32>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `observations_per_cell` | `required` | `i32` | `numeric_implicit` | `single` | — |
+| OUTPUT | `info` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `significance` | `recommended` | `cluster<sig_a:f64,sig_b:f64,sig_c:f64,sig_ab:f64,sig_ac:f64,sig_bc:f64,sig_abc:f64>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [3D ANOVA](../../../../examples/math.statistics.anova.anova_3d.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `info` | `array<f64,rank=2>` | `{"elements":[16.0,1,16.0,8.0,64.0,1,64.0,32.0,4.0,1,4.0,2.0,1.0,1,1.0,0.5,9.0,1,9.0,4.5,25.0,1,25.0,12.5,36.0,1,36.0,18.0,16.0,8,2.0,-1],"shape":[8,4]}` | `float` (absolute `2e-11`, relative `2e-11`) |
 
 ## Examples
 
@@ -114,4 +120,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.statistics.anova.anova_3d`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/5stat-llb/3d-anova-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

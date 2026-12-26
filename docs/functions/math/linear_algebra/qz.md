@@ -28,29 +28,25 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| A `a` | `array<T:numeric,rank=2>` | Required | Not specified | — |
-| B `b` | `array<T:numeric,rank=2>` | Required | Not specified | — |
-| decomposition type `decomposition_type` | `i32` | Optional | Not specified | — |
-| order `order` | `u16` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| A | `array<T:numeric,rank=2>` | Required | Not specified |
+| B | `array<T:numeric,rank=2>` | Required | Not specified |
+| decomposition type | `i32` | Optional | Not specified |
+| order | `u16` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Eigenvectors `eigenvectors` | `array<c64,rank=2>` | Recommended | — | — |
-| Q `q` | `array<T:numeric,rank=2>` | Recommended | — | — |
-| z `z` | `array<T:numeric,rank=2>` | Recommended | — | — |
-| Alpha `alpha` | `array<c64,rank=1>` | Recommended | — | — |
-| Beta `beta` | `T:any` | Recommended | — | — |
-| Matrix S `s` | `array<T:numeric,rank=2>` | Recommended | — | — |
-| t `t` | `array<T:numeric,rank=2>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Eigenvectors | `array<c64,rank=2>` |
+| Q | `array<T:numeric,rank=2>` |
+| z | `array<T:numeric,rank=2>` |
+| Alpha | `array<c64,rank=1>` |
+| Beta | `T:any` |
+| Matrix S | `array<T:numeric,rank=2>` |
+| t | `array<T:numeric,rank=2>` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -96,24 +92,35 @@ Required provider: `frog.studio.linear-algebra.native@1`.
 Declared native provider capability; actual admission, compilation and execution require the complete typed graph and its explicit provider dependencies.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `a` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `b` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `decomposition_type` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `order` | `u16` | `numeric_implicit` | `single` | — |
-| OUTPUT | `eigenvectors` | `array<c64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `q` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `z` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `alpha` | `array<c64>` | `exact` | `single` | — |
-| OUTPUT | `beta` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `s` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `t` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `a` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `b` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `decomposition_type` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `order` | `optional` | `u16` | `numeric_implicit` | `single` | — |
+| OUTPUT | `eigenvectors` | `recommended` | `array<c64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `q` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `z` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `alpha` | `recommended` | `array<c64>` | `exact` | `single` | — |
+| OUTPUT | `beta` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `s` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `t` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [QZ](../../../examples/math.linear_algebra.qz.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `s` | `array<f64,rank=2>` | `{"elements":[2,0,0,3],"shape":[2,2]}` | `float` (absolute `2e-12`, relative `2e-12`) |
+| `t` | `array<f64,rank=2>` | `{"elements":[1,0,0,1],"shape":[2,2]}` | `float` (absolute `2e-12`, relative `2e-12`) |
 
 ## Examples
 
@@ -129,4 +136,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.linear_algebra.qz`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/analysis/7linalg-llb/real-qz-decomposition-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

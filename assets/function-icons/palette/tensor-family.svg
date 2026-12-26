@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Tensor">
+  <title>Tensor</title>
+  <path d="M11.5 5.5H26.5V20.5" fill="none" stroke="#02CAE6" stroke-width="2.25" stroke-linecap="square"/>
+  <g fill="none" stroke="icon" stroke-width="2">
+    <rect x="5.5" y="10.5" width="16" height="16"/>
+    <path d="M13.5 10.5V26.5M5.5 18.5H21.5"/>
+  </g>
+</svg>

@@ -22,20 +22,16 @@ Remove the overflow status and return the previous status independently.
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| value `value` | `fxp` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| value | `fxp` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `fxp` | Required | — | — |
-| overflow `overflow` | `bool` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `fxp` |
+| overflow | `bool` |
 
 ## Types and connection rules
 
@@ -62,15 +58,23 @@ Scalar fixed-point import uses the exact connector signature and owned word.
 - This finite scalar contract does not cover fixed-point arrays or other conversion modes.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `value` | `fxp` | `exact` | `single` | — |
-| OUTPUT | `result` | `fxp` | `exact` | `single` | — |
-| OUTPUT | `overflow` | `bool` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `value` | `required` | `fxp` | `exact` | `single` | — |
+| OUTPUT | `result` | `required` | `fxp` | `exact` | `single` | — |
+| OUTPUT | `overflow` | `required` | `bool` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Start with an overflow-enabled value whose status is true. Read that previous status on `overflow` and inspect the result type with the overflow status removed.
 
 ## Examples
 
@@ -84,4 +88,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - This identity is retained for existing documents and is hidden from new palette placement.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/remove-fixed-point-overflow-status.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

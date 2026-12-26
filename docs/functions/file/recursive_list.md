@@ -22,28 +22,24 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| path `path` | `path` | Required | Not specified | — |
-| pattern `pattern` | `string` | Optional | `""` | — |
-| folders to exclude `exclude_folders` | `array<string,rank=1>` | Optional | `[]` | — |
-| treat LLBs as folders? `include_llb` | `bool` | Optional | `false` | — |
-| continue on error `continue_on_error` | `bool` | Optional | `false` | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| path | `path` | Required | Not specified |
+| pattern | `string` | Optional | `""` |
+| folders to exclude | `array<string,rank=1>` | Optional | `[]` |
+| treat LLBs as folders? | `bool` | Optional | `false` |
+| continue on error | `bool` | Optional | `false` |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| files `files` | `array<path,rank=1>` | Recommended | — | — |
-| folders `folders` | `array<path,rank=1>` | Recommended | — | — |
-| count `count` | `i32` | Recommended | — | — |
-| new file path `path_out` | `path` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| files | `array<path,rank=1>` |
+| folders | `array<path,rank=1>` |
+| count | `i32` |
+| new file path | `path` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -71,23 +67,33 @@ A real Studio host File provider executes Highlight activations; this is separat
 - LLB package content requires an unavailable library adapter and reports an error. Headless evaluation without host dialog callbacks reports unsupported instead of selecting an invented path.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `path` | `path` | `exact` | `single` | — |
-| INPUT | `pattern` | `string` | `exact` | `single` | — |
-| INPUT | `exclude_folders` | `array<string,rank=1>` | `exact` | `single` | — |
-| INPUT | `include_llb` | `bool` | `exact` | `single` | — |
-| INPUT | `continue_on_error` | `bool` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `files` | `array<path,rank=1>` | `exact` | `single` | — |
-| OUTPUT | `folders` | `array<path,rank=1>` | `exact` | `single` | — |
-| OUTPUT | `count` | `i32` | `exact` | `single` | — |
-| OUTPUT | `path_out` | `path` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `path` | `required` | `path` | `exact` | `single` | — |
+| INPUT | `pattern` | `optional` | `string` | `exact` | `single` | — |
+| INPUT | `exclude_folders` | `optional` | `array<string,rank=1>` | `exact` | `single` | — |
+| INPUT | `include_llb` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `continue_on_error` | `optional` | `bool` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `files` | `recommended` | `array<path,rank=1>` | `exact` | `single` | — |
+| OUTPUT | `folders` | `recommended` | `array<path,rank=1>` | `exact` | `single` | — |
+| OUTPUT | `count` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `path_out` | `recommended` | `path` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Count files recursively](../../examples/file.recursive_list.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `{"code":0,"source":"","status":false}` | `exact` |
 
 ## Examples
 
@@ -132,4 +138,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/list-folder.html).
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/utility/libraryn-llb/check-if-file-or-folder-exists-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

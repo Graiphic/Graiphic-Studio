@@ -13,21 +13,17 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| n `n` | `u32` | Required | Not specified | — |
-| k `k` | `u32` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| n | `u32` | Required | Not specified |
+| k | `u32` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| coefficient `coefficient` | `f64` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| coefficient | `f64` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -54,16 +50,24 @@ LabVIEW GMath compatibility. No implicit scalar promotion.
 - Only the declared input types and ranks are supported.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `n` | `u32` | `exact` | `single` | — |
-| INPUT | `k` | `u32` | `exact` | `single` | — |
-| OUTPUT | `coefficient` | `f64` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `n` | `required` | `u32` | `exact` | `single` | — |
+| INPUT | `k` | `required` | `u32` | `exact` | `single` | — |
+| OUTPUT | `coefficient` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Use n = 5 and k = 2 to obtain 10. For the diagnostic path, try n = 2 and k = 5. The imported profile specifies NaN and error −23045.
 
 ## Examples
 
@@ -77,4 +81,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Definition: `frog.studio.math.labview.binomial`.
 - This identity is retained for existing documents and is hidden from new palette placement.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

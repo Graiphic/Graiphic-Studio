@@ -32,11 +32,9 @@ No fixed inputs are declared in this binding profile. No connector is invented h
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `path` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `path` |
 
 ## Types and Compatibility
 
@@ -83,13 +81,23 @@ Required provider: `frog.studio.context-path@1`.
 Local Studio context-path@1 service; the actual native backend and explicit host context must admit it. Palette visibility alone does not prove deployment support.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| OUTPUT | `result` | `path` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| OUTPUT | `result` | `required` (help `recommended`) | `path` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Default Directory uses the Studio installation](../../examples/path.default_directory.context.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `path` | `<Studio installation directory>` | `studio_directory` |
 
 ## Examples
 
@@ -103,4 +111,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Profile: `frog.studio.context-path.v1`.
 - Definition: `frog.studio.path.default_directory`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

@@ -28,21 +28,17 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| array `array` | `array<T:any,rank>=1>` | Required | Not specified | — |
-| format `format` | `string` | Required (help); Optional (binding) | Not specified | — |
-| delimiter `delimiter` | `string` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| array | `array<T:any,rank>=1>` | Required | Not specified |
+| format | `string` | Required (help); Optional (binding) | Not specified |
+| delimiter | `string` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| string `string` | `string` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| string | `string` |
 
 ## Types and Compatibility
 
@@ -92,16 +88,26 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `array` | `unknown` | `any_explicit` | `single` | `value` |
-| INPUT | `format` | `string` | `any_explicit` | `single` | — |
-| INPUT | `delimiter` | `string` | `any_explicit` | `single` | — |
-| OUTPUT | `string` | `string` | `any_explicit` | `single` | `result` |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `array` | `required` | `unknown` | `any_explicit` | `single` | `value` |
+| INPUT | `format` | `optional` (help `required`) | `string` | `any_explicit` | `single` | — |
+| INPUT | `delimiter` | `optional` | `string` | `any_explicit` | `single` | — |
+| OUTPUT | `string` | `required` (help `recommended`) | `string` | `any_explicit` | `single` | `result` |
 
 </details>
+
+## Check an example
+
+Open [Array To Spreadsheet String — String](../../../examples/string.conversion.array_to_spreadsheet_string.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `string` | `string` | `"1;2\u000d\u000a3;4\u000d\u000a"` | `exact` |
 
 ## Examples
 
@@ -117,4 +123,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.string.conversion.array_to_spreadsheet_string`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/array-to-spreadsheet-string.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

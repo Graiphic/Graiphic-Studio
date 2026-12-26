@@ -35,25 +35,21 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x `x` | `f64` | Required | Not specified | — |
-| y `y` | `f64` | Required | Not specified | — |
-| z `z` | `f64` | Required | Not specified | — |
-| direction cosines `direction_cosines` | `array<f64,rank=2>` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| x | `f64` | Required | Not specified |
+| y | `f64` | Required | Not specified |
+| z | `f64` | Required | Not specified |
+| direction cosines | `array<f64,rank=2>` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x out `x_out` | `f64` | Optional | — | — |
-| y out `y_out` | `f64` | Optional | — | — |
-| z out `z_out` | `f64` | Optional | — | — |
-| error `error` | `i32` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| x out | `f64` |
+| y out | `f64` |
+| z out | `f64` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -83,20 +79,33 @@ Required provider: `frog.studio.math.geometry.owned@1`.
 Exact selected variant; native JIT Run only. AOT is explicitly unqualified, never inferred from source implementation.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `y` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `z` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `direction_cosines` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| OUTPUT | `x_out` | `f64` | `exact` | `single` | — |
-| OUTPUT | `y_out` | `f64` | `exact` | `single` | — |
-| OUTPUT | `z_out` | `f64` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `y` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `z` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `direction_cosines` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| OUTPUT | `x_out` | `optional` | `f64` | `exact` | `single` | — |
+| OUTPUT | `y_out` | `optional` | `f64` | `exact` | `single` | — |
+| OUTPUT | `z_out` | `optional` | `f64` | `exact` | `single` | — |
+| OUTPUT | `error` | `optional` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [3D Rot. (Direct)](../../../examples/math.geometry.rotation_3d_direction.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `x_out` | `f64` | `2.0` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `y_out` | `f64` | `-1.0` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `z_out` | `f64` | `3.0` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `error` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -112,4 +121,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.geometry.rotation_3d_direction.scalar.owned.v1`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/angeometry-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

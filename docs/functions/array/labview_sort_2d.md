@@ -24,22 +24,18 @@ Sorts the indexed column or row in ascending order, preserving the original orde
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| 2D array `array` | `array<variant,rank=2>` | Required | Not specified | — |
-| dimension to index `dimension` | `enum<"labview.enum.042424e77f154d6e8a146516",u16>` | Required | Not specified | — |
-| index `index` | `i32` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| 2D array | `array<variant,rank=2>` | Required | Not specified |
+| dimension to index | `enum<"labview.enum.042424e77f154d6e8a146516",u16>` | Required | Not specified |
+| index | `i32` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| sorted 2D array `result` | `array<variant,rank=2>` | Required | — | — |
-| index out of range? `index_out_of_range` | `bool` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| sorted 2D array | `array<variant,rank=2>` |
+| index out of range? | `bool` |
 
 ## Types and connection rules
 
@@ -70,17 +66,25 @@ Conditional exact owned-value implementation selected by the current Source/FIR/
 - The importer verifies the embedded body and scalar I32 index signature. Selected Variant keys use the supported plain scalar types.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `array` | `array<variant,rank=2>` | `exact` | `single` | — |
-| INPUT | `dimension` | `enum<"labview.enum.042424e77f154d6e8a146516",u16>` | `exact` | `single` | — |
-| INPUT | `index` | `i32` | `exact` | `single` | — |
-| OUTPUT | `result` | `array<variant,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `index_out_of_range` | `bool` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `array` | `required` | `array<variant,rank=2>` | `exact` | `single` | — |
+| INPUT | `dimension` | `required` | `enum<"labview.enum.042424e77f154d6e8a146516",u16>` | `exact` | `single` | — |
+| INPUT | `index` | `required` | `i32` | `exact` | `single` | — |
+| OUTPUT | `result` | `required` | `array<variant,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `index_out_of_range` | `required` | `bool` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Choose a key column with values [2, 1, 2]. The row with key 1 moves first. The two rows with key 2 keep their relative order. Inspect `index_out_of_range` if the key is missing.
 
 ## Examples
 
@@ -94,4 +98,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - This identity is retained for existing documents and is hidden from new palette placement.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/array/sort-2d-array-vim.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

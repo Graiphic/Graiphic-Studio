@@ -24,20 +24,16 @@ Returns the lowercase hexadecimal digest of the U8 elements in order. Supports S
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| byte array `array` | `array<u8,rank=1>` | Required | Not specified | — |
-| algorithm `algorithm` | `string` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| byte array | `array<u8,rank=1>` | Required | Not specified |
+| algorithm | `string` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `string` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `string` |
 
 ## Types and connection rules
 
@@ -69,15 +65,23 @@ The composed native target computes the selected digest over the input bytes. Un
 - Requires the native composed String value provider.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `array` | `array:u8` | `exact` | `single` | — |
-| INPUT | `algorithm` | `string` | `exact` | `single` | — |
-| OUTPUT | `result` | `string` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `array` | `required` | `array:u8` | `exact` | `single` | — |
+| INPUT | `algorithm` | `required` | `string` | `exact` | `single` | — |
+| OUTPUT | `result` | `required` | `string` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example to predict what to inspect on a compatible target.
+
+Use the three U8 values [97, 98, 99] and select SHA-256. The expected lowercase hexadecimal string begins with `ba7816bf` and contains 64 characters.
 
 ## Examples
 
@@ -90,4 +94,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Profile: `frog.studio.palette.numeric.data_manipulation.byte_array_checksum.v1`.
 - Definition: `frog.studio.numeric.data_manipulation.byte_array_checksum`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

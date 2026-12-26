@@ -37,20 +37,16 @@ Test complete value membership using the common typed comparator, with no mutati
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| set `set` | `S:any` | Required | Not specified | — |
-| element `element` | `T:any` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| set | `S:any` | Required | Not specified |
+| element | `T:any` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| found? `included` | `bool` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| found? | `bool` |
 
 ## Types and connection rules
 
@@ -79,15 +75,25 @@ Required provider: `frog.studio.collection@1`.
 Local Studio profile only. A catalog contract is not a target capability or a published FROG primitive. Actual execution requires Source/FIR lowering, exact type admission and the selected native backend/runtime services; no implicit realization fallback.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `set` | `unknown` | `any_explicit` | `single` | — |
-| INPUT | `element` | `unknown` | `any_explicit` | `single` | — |
-| OUTPUT | `included` | `bool` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `set` | `required` | `unknown` | `any_explicit` | `single` | — |
+| INPUT | `element` | `required` | `unknown` | `any_explicit` | `single` | — |
+| OUTPUT | `included` | `required` | `bool` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Set membership — absent](../../../examples/collection.set.contains.missing.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `bool` | `false` | `exact` |
 
 ## Examples
 
@@ -103,4 +109,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Profile: `frog.studio.collection.set.contains.v1`.
 - Definition: `frog.studio.collection.set.contains`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

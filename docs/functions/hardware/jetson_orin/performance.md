@@ -7,18 +7,20 @@
 
 Browse the Performance palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Count CPU Cores](performance/cores.md) | Nombre de cœurs présents et actifs. |
-| [Read CPU Core](performance/cpu.md) | Charge et fréquence d’un cœur numéroté à partir de zéro. |
-| [Read GPU](performance/gpu.md) | Activité GPU et fréquence de chaque groupe de calcul. |
-| [Read Memory Controller](performance/emc.md) | Occupation et fréquence du contrôleur mémoire. |
-| [List Engines](performance/engines.md) | Lister les moteurs de calcul ou de traitement disponibles. |
-| [Read Engine](performance/engine.md) | Lire l’état du moteur demandé. |
+| [Count CPU Cores](performance/cores.md) | Count the CPU cores present and online. |
+| [Read CPU Core](performance/cpu.md) | Read load and frequency for a zero-based CPU core index. |
+| [Read GPU](performance/gpu.md) | Read GPU utilization and the clock frequency of each compute group. |
+| [Read Memory Controller](performance/emc.md) | Read memory controller utilization and frequency. |
+| [List Engines](performance/engines.md) | List the processing engines available on the selected module. |
+| [Read Engine](performance/engine.md) | Read activity and frequency for an engine listed by this profile. |
 
 ## Examples
 
@@ -29,4 +31,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.performance`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

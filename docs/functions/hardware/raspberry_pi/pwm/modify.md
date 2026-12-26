@@ -7,10 +7,14 @@
 
 Changes only the pulse width in nanoseconds while PWM is running.
 
+[Raspberry Pi](../../../../guides/raspberry-pi.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
 **Modifier la largeur d’impulsion PWM**
+
+Modifie uniquement la largeur d’impulsion en nanosecondes pendant la génération du PWM.
 
 </details>
 
@@ -20,31 +24,27 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| PWM channel `channel` | `ref<"frog.pi.pwm.channel">` | Required | Not specified | — |
-| pulse width (ns) `pulse_ns` | `u64` | Required | Not specified | — |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| PWM channel | `ref<"frog.pi.pwm.channel">` | Required | Not specified |
+| pulse width (ns) | `u64` | Required | Not specified |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| PWM channel out `channel_out` | `ref<"frog.pi.pwm.channel">` | Recommended | — | — |
-| actual period (ns) `actual_period_ns` | `u64` | Recommended | — | — |
-| actual pulse width (ns) `actual_pulse_ns` | `u64` | Recommended | — | — |
-| actual mode `actual_mode` | `u8` | Recommended | — | — |
-| actual inverted? `actual_inverted` | `bool` | Recommended | — | — |
-| enabled? `enabled` | `bool` | Recommended | — | — |
-| configured? `configured` | `bool` | Recommended | — | — |
-| PWM status `status` | `u32` | Recommended | — | — |
-| native error number `native_errno` | `i32` | Recommended | — | — |
-| effects possible? `effects_possible` | `bool` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| PWM channel out | `ref<"frog.pi.pwm.channel">` |
+| actual period (ns) | `u64` |
+| actual pulse width (ns) | `u64` |
+| actual mode | `u8` |
+| actual inverted? | `bool` |
+| enabled? | `bool` |
+| configured? | `bool` |
+| PWM status | `u32` |
+| native error number | `i32` |
+| effects possible? | `bool` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -75,24 +75,26 @@ Requires pwm.v1 and an authorized hardware alias. Virtual support depends on the
 - Requires an authorized PWM alias and qualification on the target hardware.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `channel` | `ref<"frog.pi.pwm.channel">` | `exact` | `single` | — |
-| INPUT | `pulse_ns` | `u64` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `channel_out` | `ref<"frog.pi.pwm.channel">` | `exact` | `single` | — |
-| OUTPUT | `actual_period_ns` | `u64` | `exact` | `single` | — |
-| OUTPUT | `actual_pulse_ns` | `u64` | `exact` | `single` | — |
-| OUTPUT | `actual_mode` | `u8` | `exact` | `single` | — |
-| OUTPUT | `actual_inverted` | `bool` | `exact` | `single` | — |
-| OUTPUT | `enabled` | `bool` | `exact` | `single` | — |
-| OUTPUT | `configured` | `bool` | `exact` | `single` | — |
-| OUTPUT | `status` | `u32` | `exact` | `single` | — |
-| OUTPUT | `native_errno` | `i32` | `exact` | `single` | — |
-| OUTPUT | `effects_possible` | `bool` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `channel` | `required` | `ref<"frog.pi.pwm.channel">` | `exact` | `single` | — |
+| INPUT | `pulse_ns` | `required` | `u64` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `channel_out` | `recommended` | `ref<"frog.pi.pwm.channel">` | `exact` | `single` | — |
+| OUTPUT | `actual_period_ns` | `recommended` | `u64` | `exact` | `single` | — |
+| OUTPUT | `actual_pulse_ns` | `recommended` | `u64` | `exact` | `single` | — |
+| OUTPUT | `actual_mode` | `recommended` | `u8` | `exact` | `single` | — |
+| OUTPUT | `actual_inverted` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `enabled` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `configured` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `status` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `native_errno` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `effects_possible` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
@@ -105,8 +107,8 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 ## Identity and references
 
 - Catalogue ID: `hardware.raspberry_pi.pwm.modify`.
-- Parent palette: [Raspberry Pi](../../raspberry_pi.md).
+- Parent palette: [PWM](../pwm.md).
 - Profile: `frog.studio.palette.hardware.raspberry_pi.pwm.modify.v1`.
 - Definition: `frog.studio.hardware.raspberry_pi.pwm.modify`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

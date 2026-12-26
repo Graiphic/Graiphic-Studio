@@ -7,18 +7,20 @@
 
 Browse the Compute and Buffers palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Reserve Buffer](compute/open.md) | Buffer DBL du fournisseur reference-cpu. CUDA exige un fournisseur qualifié. |
-| [Upload Vector](compute/upload.md) | Transférer un vecteur de la longueur réservée. |
-| [Submit Scale](compute/submit.md) | Programmer une opération. Le résultat devient lisible après sa terminaison. |
-| [Wait for Result](compute/wait.md) | Terminer la commande du buffer sur l’horloge logique du banc. |
-| [Download Vector](compute/download.md) | Copier le résultat disponible vers le client. |
-| [Release Buffer](compute/close.md) | Annuler le travail virtuel restant et libérer la référence. |
+| [Reserve Buffer](compute/open.md) | Reserve a double-precision vector on the reference CPU backend. CUDA requires a separately qualified provider. |
+| [Upload Vector](compute/upload.md) | Copy a vector into a reserved buffer. Its length must match the reservation. |
+| [Submit Scale](compute/submit.md) | Queue a scale operation on the uploaded vector. Use the returned ticket to wait for completion. |
+| [Wait for Result](compute/wait.md) | Wait for the submitted command identified by the ticket to complete on the virtual clock. Download the result from the same buffer. |
+| [Download Vector](compute/download.md) | Copy a completed result vector from the buffer to the client. |
+| [Release Buffer](compute/close.md) | Cancel any outstanding virtual work and release the buffer. |
 
 ## Examples
 
@@ -29,4 +31,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.compute`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

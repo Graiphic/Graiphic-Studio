@@ -7,23 +7,25 @@
 
 Browse the Board Monitor palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open Board Monitor](monitor/open.md) | Prendre un instantané au début du suivi. |
-| [Refresh Board Sample](monitor/refresh.md) | Relire tous les capteurs au même instant. |
-| [Read Module Identity](monitor/identity.md) | Lire le profil sans utiliser de numéro de série physique. |
-| [Read Uptime](monitor/uptime.md) | Temps depuis le démarrage de la carte virtuelle. |
-| [List Board Sensors](monitor/capabilities.md) | Énumérer les sources disponibles sur ce profil. |
-| [Read RTC Battery Voltage](rtc/battery.md) | Lire la tension de pile |
-| [Read Hardware Clock](rtc/read.md) | Lire l’heure UTC de la carte |
-| [Read Board Information](board/information.md) | Lire les informations de la carte |
-| [Read Board Alerts](board/alerts.md) | Lire les alertes de la carte |
-| [Read System Status](board/system.md) | Lire l’état du système |
-| [Close Board Monitor](monitor/close.md) | Libérer la référence même après une erreur. |
+| [Open Board Monitor](monitor/open.md) | Start monitoring and take an initial sample. Use the returned reference for subsequent queries. |
+| [Refresh Board Sample](monitor/refresh.md) | Refresh the board sensors together and read the logical time of the new sample. |
+| [Read Module Identity](monitor/identity.md) | Read the module model and simulation flag from the profile without consulting a physical serial number. |
+| [Read Uptime](monitor/uptime.md) | Read elapsed seconds since the virtual board started. |
+| [List Board Sensors](monitor/capabilities.md) | List the sensors exposed by this target profile. |
+| [Read RTC Battery Voltage](rtc/battery.md) | Read the real-time clock battery voltage. |
+| [Read Hardware Clock](rtc/read.md) | Read the board's real-time clock in UTC. |
+| [Read Board Information](board/information.md) | Read the module, carrier and profile identity and check whether the target is simulated. |
+| [Read Board Alerts](board/alerts.md) | Check supply and throttling alerts at the time of the monitor sample. |
+| [Read System Status](board/system.md) | Read memory, swap, storage and network status from a single board sample. |
+| [Close Board Monitor](monitor/close.md) | Release the monitor reference, including when an earlier operation reported an error. |
 
 ## Examples
 
@@ -34,4 +36,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.monitor`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="30" viewBox="4 9 38 30" role="img" aria-labelledby="title">
+  <title id="title">Boolean AND</title>
+  <g shape-rendering="geometricPrecision">
+    <path d="M6.5 12H21c10.3 0 18.5 5 18.5 12S31.3 36 21 36H6.5V12Z"
+          fill="#0D770D" stroke="#188A2B" stroke-width="1.8"
+          stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M15.8 28.8l5.2-9.6 5.2 9.6"
+          fill="none" stroke="#F8FAFC" stroke-width="3"
+          stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

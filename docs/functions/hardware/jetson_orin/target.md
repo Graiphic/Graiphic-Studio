@@ -7,16 +7,18 @@
 
 Browse the Target and Diagnostics palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Identify Target](target/identify.md) | Profil, mode d'accès, instance et horloge logique. |
-| [List Resources](target/enumerate.md) | Alias, fournisseur, caractère simulé et propriétaire de chaque ressource. |
-| [Read Capabilities](target/capabilities.md) | Opérations offertes par un alias du profil actif. |
-| [Read Virtual Clock](target/clock.md) | Temps logique en millisecondes depuis le début de la session. |
+| [Identify Target](target/identify.md) | Read the active target profile, access mode, instance and logical clock. |
+| [List Resources](target/enumerate.md) | List the resource aliases, providers, simulation status and ownership of the current target. |
+| [Read Capabilities](target/capabilities.md) | List the operations supported by a resource alias in the active profile. |
+| [Read Virtual Clock](target/clock.md) | Read logical milliseconds since the virtual session began. |
 
 ## Examples
 
@@ -27,4 +29,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.target`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -22,26 +22,22 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| function data `data` | `variant` | Optional | Not specified | — |
-| objective function `function` | `ref<connectivity.document.strict,cluster<in_parameters:array<f64>,in_data:variant,out_value:f64,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | Required | Not specified | — |
-| start `start` | `array<f64>` | Required | Not specified | — |
-| stopping criteria `criteria` | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | Optional | Not specified | — |
-| error in (no error) `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| function data | `variant` | Optional | Not specified |
+| objective function | `ref<connectivity.document.strict,cluster<in_parameters:array<f64>,in_data:variant,out_value:f64,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | Required | Not specified |
+| start | `array<f64>` | Required | Not specified |
+| stopping criteria | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | Optional | Not specified |
+| error in (no error) | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| minimum `minimum` | `array<f64>` | Optional | — | — |
-| f(minimum) `cost` | `f64` | Optional | — | — |
-| number of function evaluations `evaluations` | `i32` | Optional | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| minimum | `array<f64>` |
+| f(minimum) | `f64` |
+| number of function evaluations | `i32` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -71,21 +67,29 @@ Required provider: `frog.studio.math.optimization.owned@1`.
 Exact owned native service; target admission and end-to-end qualification remain separately attributed.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `data` | `variant` | `exact` | `single` | — |
-| INPUT | `function` | `ref<connectivity.document.strict,cluster<in_parameters:array<f64>,in_data:variant,out_value:f64,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | `exact` | `single` | — |
-| INPUT | `start` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `criteria` | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `minimum` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `cost` | `f64` | `exact` | `single` | — |
-| OUTPUT | `evaluations` | `i32` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `data` | `optional` | `variant` | `exact` | `single` | — |
+| INPUT | `function` | `required` | `ref<connectivity.document.strict,cluster<in_parameters:array<f64>,in_data:variant,out_value:f64,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | `exact` | `single` | — |
+| INPUT | `start` | `required` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `criteria` | `optional` | `cluster<function_tolerance:f64,parameter_tolerance:f64,gradient_tolerance:f64,max_iterations:i32,max_function_calls:i32,max_time:f64>` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `minimum` | `optional` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `cost` | `optional` | `f64` | `exact` | `single` | — |
+| OUTPUT | `evaluations` | `optional` | `i32` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Start the simplex search at [2, 2] with an objective reference for x² + y². A converged search approaches [0, 0]. Check the cost and evaluation count together.
 
 ## Examples
 
@@ -100,4 +104,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - This identity is retained for existing documents and is hidden from new palette placement.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/numericaloptimization/downhill-simplex-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../../index.md#provenance-and-notation)

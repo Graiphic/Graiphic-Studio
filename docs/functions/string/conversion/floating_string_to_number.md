@@ -28,23 +28,19 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| value `value` | `T:string_tree` | Required | Not specified | — |
-| offset `offset` | `T:numeric` | Optional | Not specified | — |
-| default value `default_value` | `T:numeric` | Optional | Not specified | — |
-| use system decimal point `use_system_decimal_point` | `bool` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| value | `T:string_tree` | Required | Not specified |
+| offset | `T:numeric` | Optional | Not specified |
+| default value | `T:numeric` | Optional | Not specified |
+| use system decimal point | `bool` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| result `result` | `T:any` | Recommended (help); Required (binding) | — | — |
-| offset past number `offset_past_number` | `i32` | Optional (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| result | `T:any` |
+| offset past number | `i32` |
 
 ## Types and Compatibility
 
@@ -94,18 +90,29 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `value` | `string` | `any_explicit` | `single` | `string` |
-| INPUT | `offset` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `default_value` | `f64` | `numeric_implicit` | `single` | `default` |
-| INPUT | `use_system_decimal_point` | `bool` | `any_explicit` | `single` | — |
-| OUTPUT | `result` | `f64` | `any_explicit` | `single` | `number` |
-| OUTPUT | `offset_past_number` | `i32` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `value` | `required` | `string` | `any_explicit` | `single` | `string` |
+| INPUT | `offset` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `default_value` | `optional` | `f64` | `numeric_implicit` | `single` | `default` |
+| INPUT | `use_system_decimal_point` | `optional` | `bool` | `any_explicit` | `single` | — |
+| OUTPUT | `result` | `required` (help `recommended`) | `f64` | `any_explicit` | `single` | `number` |
+| OUTPUT | `offset_past_number` | `required` (help `optional`) | `i32` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Floating String To Number — String](../../../examples/string.conversion.floating_string_to_number.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `result` | `f64` | `12.5` | `exact` |
+| `offset_past_number` | `i32` | `4` | `exact` |
 
 ## Examples
 
@@ -121,4 +128,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.string.conversion.floating_string_to_number`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/fract-exp-string-to-number.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

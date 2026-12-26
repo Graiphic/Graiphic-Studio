@@ -35,26 +35,22 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| z `z` | `array<f64,rank=2>` | Required | Not specified | — |
-| x axis `x_axis` | `array<f64>` | Optional | Not specified | — |
-| y axis `y_axis` | `array<f64>` | Optional | Not specified | — |
-| level `level` | `f64` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| z | `array<f64,rank=2>` | Required | Not specified |
+| x axis | `array<f64>` | Optional | Not specified |
+| y axis | `array<f64>` | Optional | Not specified |
+| level | `f64` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| points `points` | `array<f64,rank=2>` | Optional | — | — |
-| curve offsets `curve_offsets` | `array<i32>` | Optional | — | — |
-| curve levels `curve_levels` | `array<f64>` | Optional | — | — |
-| closed `closed` | `array<bool>` | Optional | — | — |
-| error `error` | `i32` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| points | `array<f64,rank=2>` |
+| curve offsets | `array<i32>` |
+| curve levels | `array<f64>` |
+| closed | `array<bool>` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -84,21 +80,32 @@ Required provider: `frog.studio.math.geometry.owned@1`.
 Exact selected variant; native JIT Run only. AOT is explicitly unqualified, never inferred from source implementation.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `z` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `x_axis` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `y_axis` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `level` | `f64` | `numeric_implicit` | `single` | — |
-| OUTPUT | `points` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `curve_offsets` | `array<i32>` | `exact` | `single` | — |
-| OUTPUT | `curve_levels` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `closed` | `array<bool>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `z` | `required` | `array<f64,rank=2>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `x_axis` | `optional` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `y_axis` | `optional` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `level` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| OUTPUT | `points` | `optional` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `curve_offsets` | `optional` | `array<i32>` | `exact` | `single` | — |
+| OUTPUT | `curve_levels` | `optional` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `closed` | `optional` | `array<bool>` | `exact` | `single` | — |
+| OUTPUT | `error` | `optional` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Contour Line](../../../examples/math.geometry.contour_line.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `points` | `array<f64,rank=2>` | `{"elements":[0.5,1,1,0.5,1.5,0],"shape":[3,2]}` | `float` (absolute `2e-11`, relative `2e-11`) |
+| `curve_offsets` | `array<i32>` | `[0,3]` | `exact` |
 
 ## Examples
 
@@ -114,4 +121,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.geometry.contour_line.single.owned.v1`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/menus/categories/mathematics/angeometry-mnu.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

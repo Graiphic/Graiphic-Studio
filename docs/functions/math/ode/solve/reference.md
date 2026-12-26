@@ -22,25 +22,21 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| ODE F(X,t) `function` | `ref<connectivity.document.strict,cluster<in_t:f64,in_X:array<f64>,in_data:variant,out_dX:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | Required | Not specified | — |
-| data `data` | `variant` | Optional | Not specified | — |
-| x0 `initial_values` | `array<f64>` | Required | Not specified | — |
-| simulation parameters `parameters` | `cluster<t0:f64,tf:f64,step:f64,method:string,atol:f64,rtol:f64,initial_step:f64,min_step:f64,max_step:f64>` | Optional | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| ODE F(X,t) | `ref<connectivity.document.strict,cluster<in_t:f64,in_X:array<f64>,in_data:variant,out_dX:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | Required | Not specified |
+| data | `variant` | Optional | Not specified |
+| x0 | `array<f64>` | Required | Not specified |
+| simulation parameters | `cluster<t0:f64,tf:f64,step:f64,method:string,atol:f64,rtol:f64,initial_step:f64,min_step:f64,max_step:f64>` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| Times `times` | `array<f64>` | Recommended | — | — |
-| X Values `values` | `array<f64,rank=2>` | Recommended | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| Times | `array<f64>` |
+| X Values | `array<f64,rank=2>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and Compatibility
 
@@ -82,20 +78,28 @@ Authoring and local Highlight support do not imply a public FROG target provider
 - No universal public FROG target provider is declared; local Highlight executes this exact signature.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `function` | `ref<connectivity.document.strict,cluster<in_t:f64,in_X:array<f64>,in_data:variant,out_dX:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | `exact` | `single` | — |
-| INPUT | `data` | `variant` | `exact` | `single` | — |
-| INPUT | `initial_values` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `parameters` | `cluster<t0:f64,tf:f64,step:f64,method:string,atol:f64,rtol:f64,initial_step:f64,min_step:f64,max_step:f64>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `times` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `values` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `function` | `required` | `ref<connectivity.document.strict,cluster<in_t:f64,in_X:array<f64>,in_data:variant,out_dX:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>` | `exact` | `single` | — |
+| INPUT | `data` | `optional` | `variant` | `exact` | `single` | — |
+| INPUT | `initial_values` | `required` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `parameters` | `optional` | `cluster<t0:f64,tf:f64,step:f64,method:string,atol:f64,rtol:f64,initial_step:f64,min_step:f64,max_step:f64>` | `exact` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `times` | `recommended` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `values` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
+
+## Practice exercise
+
+Use this teaching example when reviewing an existing diagram. This exact entry is hidden from new palette placement.
+
+Use a derivative reference for dX/dt = −X with initial value 1 at time 0. Integrate to time 1 and compare the final state with exp(−1) using the chosen solver tolerances.
 
 ## Examples
 
@@ -110,4 +114,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - This identity is retained for existing documents and is hidden from new palette placement.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/ode-llb/ode-solver-main-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

@@ -28,24 +28,20 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| voltage `voltage` | `T:numeric_tree` | Recommended (help); Required (binding) | Not specified | — |
-| CJC voltage `CJC_voltage` | `f64` | Optional | Not specified | — |
-| CJC sensor `CJC_sensor` | `i32` | Optional | Not specified | — |
-| temperature units `temperature_units` | `i32` | Recommended (help); Optional (binding) | Not specified | — |
-| thermocouple type `thermocouple_type` | `i32` | Recommended (help); Optional (binding) | Not specified | — |
-| type of excitation `type_of_excitation` | `i32` | Recommended (help); Optional (binding) | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| voltage | `T:numeric_tree` | Recommended (help); Required (binding) | Not specified |
+| CJC voltage | `f64` | Optional | Not specified |
+| CJC sensor | `i32` | Optional | Not specified |
+| temperature units | `i32` | Recommended (help); Optional (binding) | Not specified |
+| thermocouple type | `i32` | Recommended (help); Optional (binding) | Not specified |
+| type of excitation | `i32` | Recommended (help); Optional (binding) | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| temperature `temperature` | `T:numeric_tree` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| temperature | `T:numeric_tree` |
 
 ## Types and Compatibility
 
@@ -102,19 +98,29 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `voltage` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `CJC_voltage` | `f64` | `any_explicit` | `single` | — |
-| INPUT | `CJC_sensor` | `i32` | `any_explicit` | `single` | — |
-| INPUT | `temperature_units` | `i32` | `any_explicit` | `single` | — |
-| INPUT | `thermocouple_type` | `i32` | `any_explicit` | `single` | — |
-| INPUT | `type_of_excitation` | `i32` | `any_explicit` | `single` | — |
-| OUTPUT | `temperature` | `f64` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `voltage` | `required` (help `recommended`) | `f64` | `any_explicit` | `single` | — |
+| INPUT | `CJC_voltage` | `optional` | `f64` | `any_explicit` | `single` | — |
+| INPUT | `CJC_sensor` | `optional` | `i32` | `any_explicit` | `single` | — |
+| INPUT | `temperature_units` | `optional` (help `recommended`) | `i32` | `any_explicit` | `single` | — |
+| INPUT | `thermocouple_type` | `optional` (help `recommended`) | `i32` | `any_explicit` | `single` | — |
+| INPUT | `type_of_excitation` | `optional` (help `recommended`) | `i32` | `any_explicit` | `single` | — |
+| OUTPUT | `temperature` | `required` (help `recommended`) | `f64` | `any_explicit` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Convert Thermocouple Reading](../../../examples/numeric.scaling.convert_thermocouple_reading.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `temperature` | `f64` | `449.557675` | `float` (absolute `1e-11`, relative `1e-11`) |
 
 ## Examples
 
@@ -130,4 +136,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.numeric.scaling.convert_thermocouple_reading`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/convert-thermocouple-reading.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

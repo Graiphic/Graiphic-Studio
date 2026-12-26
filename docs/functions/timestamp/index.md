@@ -2,7 +2,9 @@
 
 [All functions](../index.md)
 
-8 operations or editor elements; 0 palette folders. Open a page to inspect its exact connector, typing rules and execution limits.
+This family contains 8 operations or editor elements and 0 palette folders. Open an entry to review its terminals, types and execution limits.
+
+[Tick Count](../structures/tick_count.md) · [Elapsed Time](../structures/elapsed_time.md) · [Wait](../structures/wait.md) · [Wait Until Next Multiple](../structures/wait_until_next.md)
 
 ## Operations and editor elements
 

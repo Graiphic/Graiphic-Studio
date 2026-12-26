@@ -28,21 +28,17 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| time target `time_target` | `T:numeric` | Required | Not specified | — |
-| reset `reset` | `bool` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| time target | `T:numeric` | Required | Not specified |
+| reset | `bool` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| time has elapsed `time_has_elapsed` | `bool` | Required | — | — |
-| elapsed time `elapsed_time` | `f64` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| time has elapsed | `bool` |
+| elapsed time | `f64` |
 
 ## Types and Compatibility
 
@@ -89,16 +85,26 @@ Required provider: `frog.studio.timestamp.native@1`.
 Compiled instance-owned Timing service; steady monotonic clock from the C++ standard library and OS. Same native task scheduler in Run and static AOT host. Target admission and current execution/package evidence are separate.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `time_target` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `reset` | `bool` | `exact` | `single` | — |
-| OUTPUT | `time_has_elapsed` | `bool` | `exact` | `single` | — |
-| OUTPUT | `elapsed_time` | `f64` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `time_target` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `reset` | `optional` | `bool` | `exact` | `single` | — |
+| OUTPUT | `time_has_elapsed` | `required` | `bool` | `exact` | `single` | — |
+| OUTPUT | `elapsed_time` | `required` | `f64` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Reset an elapsed time check](../../examples/structures.elapsed_time.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `time_has_elapsed` | `bool` | `false` | `exact` |
 
 ## Examples
 
@@ -113,4 +119,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.structures.elapsed_time`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-nxg-nodes-api-ref/page/elapsed-timer.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

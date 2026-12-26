@@ -7,10 +7,14 @@
 
 Read active power and thermal flags separately from events recorded since boot.
 
+[Raspberry Pi](../../../../guides/raspberry-pi.md) · [Hardware Manager](../../../../guides/hardware-manager.md)
+
 <details>
 <summary>Résumé français de l’aide Studio</summary>
 
 **Alertes de la carte**
+
+Distingue les alertes actives des événements survenus depuis le démarrage.
 
 </details>
 
@@ -20,29 +24,25 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| error in `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| error in | `cluster<"status":bool,"code":i32,"source":string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| undervoltage? `undervoltage` | `bool` | Recommended | — | — |
-| frequency capped? `frequency_capped` | `bool` | Recommended | — | — |
-| throttled? `throttled` | `bool` | Recommended | — | — |
-| soft temperature limit? `soft_limit` | `bool` | Recommended | — | — |
-| undervoltage since boot? `had_undervoltage` | `bool` | Recommended | — | — |
-| frequency capped since boot? `had_frequency_cap` | `bool` | Recommended | — | — |
-| throttled since boot? `had_throttling` | `bool` | Recommended | — | — |
-| soft temperature limit since boot? `had_soft_limit` | `bool` | Recommended | — | — |
-| raw flags `raw_flags` | `u32` | Recommended | — | — |
-| sample time (monotonic ns) `observed_ns` | `u64` | Recommended | — | — |
-| error out `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| undervoltage? | `bool` |
+| frequency capped? | `bool` |
+| throttled? | `bool` |
+| soft temperature limit? | `bool` |
+| undervoltage since boot? | `bool` |
+| frequency capped since boot? | `bool` |
+| throttled since boot? | `bool` |
+| soft temperature limit since boot? | `bool` |
+| raw flags | `u32` |
+| sample time (monotonic ns) | `u64` |
+| error out | `cluster<"status":bool,"code":i32,"source":string>` |
 
 ## Types and connection rules
 
@@ -73,34 +73,42 @@ Requires board.telemetry.v1 and access to the selected sensor on Raspberry Pi 5.
 - Requires board.telemetry.v1 and access to the selected sensor on Raspberry Pi 5.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `error_in` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
-| OUTPUT | `undervoltage` | `bool` | `exact` | `single` | — |
-| OUTPUT | `frequency_capped` | `bool` | `exact` | `single` | — |
-| OUTPUT | `throttled` | `bool` | `exact` | `single` | — |
-| OUTPUT | `soft_limit` | `bool` | `exact` | `single` | — |
-| OUTPUT | `had_undervoltage` | `bool` | `exact` | `single` | — |
-| OUTPUT | `had_frequency_cap` | `bool` | `exact` | `single` | — |
-| OUTPUT | `had_throttling` | `bool` | `exact` | `single` | — |
-| OUTPUT | `had_soft_limit` | `bool` | `exact` | `single` | — |
-| OUTPUT | `raw_flags` | `u32` | `exact` | `single` | — |
-| OUTPUT | `observed_ns` | `u64` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `error_in` | `optional` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
+| OUTPUT | `undervoltage` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `frequency_capped` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `throttled` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `soft_limit` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `had_undervoltage` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `had_frequency_cap` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `had_throttling` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `had_soft_limit` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `raw_flags` | `recommended` | `u32` | `exact` | `single` | — |
+| OUTPUT | `observed_ns` | `recommended` | `u64` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<"status":bool,"code":i32,"source":string>` | `exact` | `single` | — |
 
 </details>
 
+## Practice exercise
+
+Use this teaching example to predict what to inspect on a compatible target.
+
+Compare `undervoltage` with `had_undervoltage`. A clear current flag and a set history flag indicate a past event since boot. Record `observed_ns` with each reading.
+
 ## Examples
 
-No example for this object is currently declared in the shared index. [Browse the available examples](../../../../examples/index.md).
+<a href="../../../../../assets/examples/projects/Pi-Board-Readings.zip" download>Download the seven virtual Pi readings</a> and open `board-alerts.frog`. See the [expected readings](../../../../guides/raspberry-pi.md#inspect-a-virtual-board).
 
 ## Identity and references
 
 - Catalogue ID: `hardware.raspberry_pi.board.alerts`.
-- Parent palette: [Raspberry Pi](../../raspberry_pi.md).
+- Parent palette: [Board Monitor](../monitor.md).
 - Profile: `frog.studio.palette.hardware.raspberry_pi.board.alerts.v1`.
 - Definition: `frog.studio.hardware.raspberry_pi.board.alerts`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

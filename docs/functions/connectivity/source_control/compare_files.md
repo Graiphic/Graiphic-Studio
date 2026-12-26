@@ -13,26 +13,22 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| source control reference in `source_control_reference_in` | `ref<connectivity.source_control>` | Required | Not specified | Identifies the source control project opened by SCC Open SCC Project. |
-| file path `file_path` | `path` | Required | Not specified | Path of the file whose provider information or comparison is requested. |
-| compare method `compare_method` | `enum<connectivity.source_control.compare_method,u16>` | Recommended | `0` | Selects provider default, byte contents, checksum or timestamp comparison. |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended | `{status:false,code:0,source:""}` | Carries error information from earlier diagram operations. |
-| compare options `compare_options` | `cluster<"ignore case?":bool,"ignore space?":bool>` | Recommended | `{"ignore case?":false,"ignore space?":false}` | Named Boolean controls governing the selected comparison. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| source control reference in | `ref<connectivity.source_control>` | Required | Not specified | Identifies the source control project opened by SCC Open SCC Project. |
+| file path | `path` | Required | Not specified | Path of the file whose provider information or comparison is requested. |
+| compare method | `enum<connectivity.source_control.compare_method,u16>` | Recommended | `0` | Selects provider default, byte contents, checksum or timestamp comparison. |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended | `{status:false,code:0,source:""}` | Carries error information from earlier diagram operations. |
+| compare options | `cluster<"ignore case?":bool,"ignore space?":bool>` | Recommended | `{"ignore case?":false,"ignore space?":false}` | Named Boolean controls governing the selected comparison. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| file differs? `file_differs` | `bool` | Recommended | — | Indicates that the local file or VI differs from its source controlled version. |
-| source control reference out `source_control_reference_out` | `ref<connectivity.source_control>` | Recommended | — | Returns the source control project reference for later SCC operations. |
-| status message `status_message` | `string` | Recommended | — | Returns provider-specific information about this source control operation. |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended | — | Returns error status, numeric code and source text. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| file differs? | `bool` | Indicates that the local file or VI differs from its source controlled version. |
+| source control reference out | `ref<connectivity.source_control>` | Returns the source control project reference for later SCC operations. |
+| status message | `string` | Returns provider-specific information about this source control operation. |
+| error out | `cluster<status:bool,code:i32,source:string>` | Returns error status, numeric code and source text. |
 
 ## Types and connection rules
 
@@ -52,7 +48,7 @@ The selected instance supplies its own connector. Requirements and defaults are 
 
 Instance: `documented_optional`.
 
-| Direction | Terminal / ID | Type | Requirement evidence | Default |
+| Direction | Terminal / ID | Type | Connector flag | Default |
 | --- | --- | --- | --- | --- |
 | INPUT | advanced options `advanced_options` | `unresolved:connectivity.source_control.advanced_options` | optional | Not specified |
 | INPUT | source control reference in `source_control_reference_in` | `ref<connectivity.source_control>` | required | Not specified |
@@ -65,6 +61,8 @@ Instance: `documented_optional`.
 | OUTPUT | source control reference out `source_control_reference_out` | `ref<connectivity.source_control>` | recommended | Not specified |
 | OUTPUT | status message `status_message` | `string` | recommended | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | recommended | Not specified |
+
+Only input flags describe wiring requirements. An output flag describes the instance's result.
 
 ## Execution and limits
 
@@ -83,19 +81,21 @@ Authoring only; no new function runtime is implemented.
 - NI reserves advanced options for internal use and publishes cfxdt.png without its concrete type schema; this advanced terminal rejects unresolved typing.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `source_control_reference_in` | `ref<connectivity.source_control>` | `exact` | `single` | — |
-| INPUT | `file_path` | `path` | `exact` | `single` | — |
-| INPUT | `compare_method` | `enum<connectivity.source_control.compare_method,u16>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| INPUT | `compare_options` | `cluster<"ignore case?":bool,"ignore space?":bool>` | `exact` | `single` | — |
-| OUTPUT | `file_differs` | `bool` | `exact` | `single` | — |
-| OUTPUT | `source_control_reference_out` | `ref<connectivity.source_control>` | `exact` | `single` | — |
-| OUTPUT | `status_message` | `string` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `source_control_reference_in` | `required` | `ref<connectivity.source_control>` | `exact` | `single` | — |
+| INPUT | `file_path` | `required` | `path` | `exact` | `single` | — |
+| INPUT | `compare_method` | `recommended` | `enum<connectivity.source_control.compare_method,u16>` | `exact` | `single` | — |
+| INPUT | `error_in` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| INPUT | `compare_options` | `recommended` | `cluster<"ignore case?":bool,"ignore space?":bool>` | `exact` | `single` | — |
+| OUTPUT | `file_differs` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `source_control_reference_out` | `recommended` | `ref<connectivity.source_control>` | `exact` | `single` | — |
+| OUTPUT | `status_message` | `recommended` | `string` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
 
@@ -113,4 +113,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.connectivity.source_control.compare_files`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/sourcecontrol/sccapi/scc-compare-files-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -28,22 +28,18 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| x domain `x_domain` | `array<f64>` | Required | Not specified | — |
-| y domain `y_domain` | `array<f64>` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| x domain | `array<f64>` | Required | Not specified |
+| y domain | `array<f64>` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| X `x` | `array<f64,rank=2>` | Recommended | — | — |
-| Y `y` | `array<f64,rank=2>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| X | `array<f64,rank=2>` |
+| Y | `array<f64,rank=2>` |
+| error | `i32` |
 
 ## Types and Compatibility
 
@@ -91,17 +87,29 @@ Required provider: `frog.studio.math.interpolation.owned@1`.
 Declared per selected exact native variant. Complete-graph admission and attributed runtime execution are separate; malformed data receives mathematical diagnostics rather than a document-corruption classification.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x_domain` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `y_domain` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| OUTPUT | `x` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `y` | `array<f64,rank=2>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x_domain` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `y_domain` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| OUTPUT | `x` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `y` | `recommended` | `array<f64,rank=2>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Create Mesh Grid (2D)](../../../examples/math.interpolation.create_mesh_grid_2d.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `x` | `array<f64,rank=2>` | `{"elements":[10,20,30,10,20,30],"shape":[2,3]}` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `y` | `array<f64,rank=2>` | `{"elements":[1,1,1,2,2,2],"shape":[2,3]}` | `float` (absolute `1e-10`, relative `1e-10`) |
+| `error` | `i32` | `0` | `exact` |
 
 ## Examples
 
@@ -117,4 +125,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.interpolation.create_mesh_grid_2d`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/interp-llb/create-mesh-grid-2d-x-y-arrays-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

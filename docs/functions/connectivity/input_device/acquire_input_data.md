@@ -24,24 +24,20 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
+| Terminal | Type | Connection | Unwired default | Meaning |
 | --- | --- | --- | --- | --- |
-| device ID `device_id` | `ref<connectivity.input_device.joystick>` | Recommended; NI flag unverified | Not specified | DLL refnum identifying the initialized input device used by this instance. |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| device ID | `ref<connectivity.input_device.joystick>` | Recommended; NI flag unverified | Not specified | DLL refnum identifying the initialized input device used by this instance. |
+| error in | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | `no error` | Error conditions received before this node; the shared status, code and source cluster is preserved. |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| device ID `device_id_out` | `ref<connectivity.input_device.joystick>` | Recommended; NI flag unverified | — | DLL refnum identifying the initialized input device used by this instance. |
-| axis info `axis_info` | `cluster<x_axis:i32,y_axis:i32,z_axis:i32,x_axis_rotation:i32,y_axis_rotation:i32,z_axis_rotation:i32,u_axis:i32,v_axis:i32>` | Recommended; NI flag unverified | — | Ordered axis measurements for the selected input device; every axis retains its signed I32 representation. |
-| button info `button_info` | `cluster<button_1:bool,button_2:bool,button_3:bool,button_4:bool,button_5:bool,button_6:bool,button_7:bool,button_8:bool,button_9:bool,button_10:bool,button_11:bool,button_12:bool,button_13:bool,button_14:bool,button_15:bool,button_16:bool,button_17:bool,button_18:bool,button_19:bool,button_20:bool,button_21:bool,button_22:bool,button_23:bool,button_24:bool,button_25:bool,button_26:bool,button_27:bool,button_28:bool,button_29:bool,button_30:bool,button_31:bool,button_32:bool>` | Recommended; NI flag unverified | — | Ordered Boolean button states for the selected input device; true indicates a pressed button. |
-| direction info `direction_info` | `cluster<pov_1:i32,pov_2:i32,pov_3:i32,pov_4:i32>` | Recommended; NI flag unverified | — | Four signed I32 point-of-view values for the initialized joystick. |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Recommended; NI flag unverified | — | Error information from this node using the shared status, code and source cluster. |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Meaning |
+| --- | --- | --- |
+| device ID | `ref<connectivity.input_device.joystick>` | DLL refnum identifying the initialized input device used by this instance. |
+| axis info | `cluster<x_axis:i32,y_axis:i32,z_axis:i32,x_axis_rotation:i32,y_axis_rotation:i32,z_axis_rotation:i32,u_axis:i32,v_axis:i32>` | Ordered axis measurements for the selected input device; every axis retains its signed I32 representation. |
+| button info | <details><summary>Cluster · full type</summary><code>cluster&lt;button_1:bool,button_2:bool,button_3:bool,button_4:bool,button_5:bool,button_6:bool,button_7:bool,button_8:bool,button_9:bool,button_10:bool,button_11:bool,button_12:bool,button_13:bool,button_14:bool,button_15:bool,button_16:bool,button_17:bool,button_18:bool,button_19:bool,button_20:bool,button_21:bool,button_22:bool,button_23:bool,button_24:bool,button_25:bool,button_26:bool,button_27:bool,button_28:bool,button_29:bool,button_30:bool,button_31:bool,button_32:bool&gt;</code></details> | Ordered Boolean button states for the selected input device; true indicates a pressed button. |
+| direction info | `cluster<pov_1:i32,pov_2:i32,pov_3:i32,pov_4:i32>` | Four signed I32 point-of-view values for the initialized joystick. |
+| error out | `cluster<status:bool,code:i32,source:string>` | Error information from this node using the shared status, code and source cluster. |
 
 ## Types and connection rules
 
@@ -61,7 +57,7 @@ The selected instance supplies its own connector. Requirements and defaults are 
 
 Instance: `joystick`.
 
-| Direction | Terminal / ID | Type | Requirement evidence | Default |
+| Direction | Terminal / ID | Type | Connector flag | Default |
 | --- | --- | --- | --- | --- |
 | INPUT | device ID `device_id` | `ref<connectivity.input_device.joystick>` | unverified | Not specified |
 | INPUT | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | unverified | `no error` |
@@ -71,11 +67,13 @@ Instance: `joystick`.
 | OUTPUT | direction info `direction_info` | `cluster<pov_1:i32,pov_2:i32,pov_3:i32,pov_4:i32>` | unverified | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | unverified | Not specified |
 
+Only input flags describe wiring requirements. An output flag describes the instance's result.
+
 ### keyboardAcquire VI
 
 Instance: `keyboard`.
 
-| Direction | Terminal / ID | Type | Requirement evidence | Default |
+| Direction | Terminal / ID | Type | Connector flag | Default |
 | --- | --- | --- | --- | --- |
 | INPUT | device ID `device_id` | `ref<connectivity.input_device.keyboard>` | unverified | Not specified |
 | INPUT | error in `error_in` | `cluster<status:bool,code:i32,source:string>` | unverified | `no error` |
@@ -83,11 +81,13 @@ Instance: `keyboard`.
 | OUTPUT | keys pressed `keys_pressed` | `array<enum<"connectivity.input_device.keys_pressed",u16>>` | unverified | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | unverified | Not specified |
 
+Only input flags describe wiring requirements. An output flag describes the instance's result.
+
 ### mouseAcquire VI
 
 Instance: `mouse`.
 
-| Direction | Terminal / ID | Type | Requirement evidence | Default |
+| Direction | Terminal / ID | Type | Connector flag | Default |
 | --- | --- | --- | --- | --- |
 | INPUT | device ID `device_id` | `ref<connectivity.input_device.mouse>` | unverified | Not specified |
 | INPUT | key mode `key_mode` | `enum<"connectivity.input_device.key_mode",u16>` | unverified | Not specified |
@@ -96,6 +96,8 @@ Instance: `mouse`.
 | OUTPUT | axis info `axis_info` | `cluster<horizontal:i32,vertical:i32,scrolling:i32>` | unverified | Not specified |
 | OUTPUT | button info `button_info` | `cluster<button_1:bool,button_2:bool,button_3:bool,button_4:bool>` | unverified | Not specified |
 | OUTPUT | error out `error_out` | `cluster<status:bool,code:i32,source:string>` | unverified | Not specified |
+
+Only input flags describe wiring requirements. An output flag describes the instance's result.
 
 ## Execution and limits
 
@@ -120,17 +122,19 @@ These declarations belong to the binding snapshot. Compare them with the separat
 </details>
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `device_id` | `ref<connectivity.input_device.joystick>` | `exact` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `device_id_out` | `ref<connectivity.input_device.joystick>` | `exact` | `single` | — |
-| OUTPUT | `axis_info` | `cluster<x_axis:i32,y_axis:i32,z_axis:i32,x_axis_rotation:i32,y_axis_rotation:i32,z_axis_rotation:i32,u_axis:i32,v_axis:i32>` | `exact` | `single` | — |
-| OUTPUT | `button_info` | `cluster<button_1:bool,button_2:bool,button_3:bool,button_4:bool,button_5:bool,button_6:bool,button_7:bool,button_8:bool,button_9:bool,button_10:bool,button_11:bool,button_12:bool,button_13:bool,button_14:bool,button_15:bool,button_16:bool,button_17:bool,button_18:bool,button_19:bool,button_20:bool,button_21:bool,button_22:bool,button_23:bool,button_24:bool,button_25:bool,button_26:bool,button_27:bool,button_28:bool,button_29:bool,button_30:bool,button_31:bool,button_32:bool>` | `exact` | `single` | — |
-| OUTPUT | `direction_info` | `cluster<pov_1:i32,pov_2:i32,pov_3:i32,pov_4:i32>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `device_id` | `recommended` | `ref<connectivity.input_device.joystick>` | `exact` | `single` | — |
+| INPUT | `error_in` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `device_id_out` | `recommended` | `ref<connectivity.input_device.joystick>` | `exact` | `single` | — |
+| OUTPUT | `axis_info` | `recommended` | `cluster<x_axis:i32,y_axis:i32,z_axis:i32,x_axis_rotation:i32,y_axis_rotation:i32,z_axis_rotation:i32,u_axis:i32,v_axis:i32>` | `exact` | `single` | — |
+| OUTPUT | `button_info` | `recommended` | `cluster<button_1:bool,button_2:bool,button_3:bool,button_4:bool,button_5:bool,button_6:bool,button_7:bool,button_8:bool,button_9:bool,button_10:bool,button_11:bool,button_12:bool,button_13:bool,button_14:bool,button_15:bool,button_16:bool,button_17:bool,button_18:bool,button_19:bool,button_20:bool,button_21:bool,button_22:bool,button_23:bool,button_24:bool,button_25:bool,button_26:bool,button_27:bool,button_28:bool,button_29:bool,button_30:bool,button_31:bool,button_32:bool>` | `exact` | `single` | — |
+| OUTPUT | `direction_info` | `recommended` | `cluster<pov_1:i32,pov_2:i32,pov_3:i32,pov_4:i32>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `recommended` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
 
@@ -148,4 +152,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.connectivity.input_device.acquire_input_data`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/utility/inputdevices-llb/joystickacquire-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

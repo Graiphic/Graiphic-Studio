@@ -7,6 +7,8 @@
 
 Browse the Jetson Orin palette.
 
+[Jetson Orin](../../guides/jetson.md) · [Hardware Manager](../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
@@ -41,4 +43,4 @@ No example for this object is currently declared in the shared index. [Browse th
 
 - Catalogue ID: `hardware.jetson_orin`.
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

@@ -106,7 +106,7 @@ Fits a*x+b with weighted LS, LAR or Bisquare and actual parameter bounds; equal 
 
 **default** — `frog.studio.math.fitting.linear_fit.owned.v1`
 
-Entrées : **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<slope_min:f64,slope_max:f64,intercept_min:f64,intercept_max:f64>`.
+Entrées : **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<slope_min:f64,slope_max:f64,intercept_min:f64,intercept_max:f64>`.
 
 Sorties : `best_fit: array<f64>`, `slope: f64`, `intercept: f64`, `error: i32`, `residue: f64`.
 
@@ -120,7 +120,7 @@ Fits a*exp(b*x)+c in observation space with actual bounds. Offset bounds default
 
 **default** — `frog.studio.math.fitting.exponential_fit.owned.v1`
 
-Entrées : **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<amp_min:f64,amp_max:f64,damping_min:f64,damping_max:f64,offset_min:f64,offset_max:f64>`.
+Entrées : **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<amp_min:f64,amp_max:f64,damping_min:f64,damping_max:f64,offset_min:f64,offset_max:f64>`.
 
 Sorties : `best_fit: array<f64>`, `amplitude: f64`, `damping: f64`, `offset: f64`, `error: i32`, `residue: f64`.
 
@@ -134,7 +134,7 @@ Fits a*x^b+c with actual parameter bounds. Offset defaults fixed zero. Real powe
 
 **default** — `frog.studio.math.fitting.power_fit.owned.v1`
 
-Entrées : **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<amp_min:f64,amp_max:f64,power_min:f64,power_max:f64,offset_min:f64,offset_max:f64>`.
+Entrées : **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<amp_min:f64,amp_max:f64,power_min:f64,power_max:f64,offset_min:f64,offset_max:f64>`.
 
 Sorties : `best_fit: array<f64>`, `amplitude: f64`, `power: f64`, `offset: f64`, `error: i32`, `residue: f64`.
 
@@ -148,7 +148,7 @@ Fits a*exp(-(x-center)^2/(2*standard_deviation^2))+offset. Amplitude is peak hei
 
 **default** — `frog.studio.math.fitting.gaussian_peak_fit.owned.v1`
 
-Entrées : `initial_guess: cluster<amplitude:f64,center:f64,standard_deviation:f64,offset:f64>`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<amp_min:f64,amp_max:f64,center_min:f64,center_max:f64,deviation_min:f64,deviation_max:f64,offset_min:f64,offset_max:f64>`.
+Entrées : `initial_guess: cluster<amplitude:f64,center:f64,standard_deviation:f64,offset:f64>`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<amp_min:f64,amp_max:f64,center_min:f64,center_max:f64,deviation_min:f64,deviation_max:f64,offset_min:f64,offset_max:f64>`.
 
 Sorties : `offset: f64`, `best_fit: array<f64>`, `amplitude: f64`, `center: f64`, `standard_deviation: f64`, `error: i32`, `residue: f64`.
 
@@ -162,7 +162,7 @@ Fits amplitude*log_base(scale*x), with multiplicative scale and default base e. 
 
 **default** — `frog.studio.math.fitting.logarithm_fit.owned.v1`
 
-Entrées : `base: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<amp_min:f64,amp_max:f64,scale_min:f64,scale_max:f64>`.
+Entrées : `base: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<amp_min:f64,amp_max:f64,scale_min:f64,scale_max:f64>`.
 
 Sorties : `best_fit: array<f64>`, `amplitude: f64`, `scale: f64`, `error: i32`, `residue: f64`.
 
@@ -176,7 +176,7 @@ Fits ascending coefficients c0+c1*x+...+cd*x^d with fixed coefficient constraint
 
 **default** — `frog.studio.math.fitting.polynomial_fit.owned.v1`
 
-Entrées : `coefficient_constraints: array<cluster<order:i32,coefficient:f64>>`, `polynomial_order: i32`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`.
+Entrées : `coefficient_constraints: array<cluster<order:i32,coefficient:f64>>`, `polynomial_order: i32`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`.
 
 Sorties : `best_fit: array<f64>`, `coefficients: array<f64>`, `error: i32`, `residue: f64`.
 
@@ -190,7 +190,7 @@ Fits Y=H*c, linear in the supplied H columns; no implicit intercept is added. Re
 
 **default** — `frog.studio.math.fitting.general_linear_fit.owned.v1`
 
-Entrées : `covariance_selector: u16`, **y: array<f64>**, **h: array<f64,rank=2>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`.
+Entrées : `covariance_selector: u16`, **`y: array<f64>`**, **`h: array<f64,rank=2>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`.
 
 Sorties : `best_fit: array<f64>`, `coefficients: array<f64>`, `covariance: array<f64,rank=2>`, `weight_out: array<f64>`, `error: i32`, `residue: f64`.
 
@@ -204,7 +204,7 @@ Fits a natural cubic smoothing spline. Balance0 gives a least-squares line, bala
 
 **default** — `frog.studio.math.fitting.cubic_spline_fit.owned.v1`
 
-Entrées : **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `balance_parameter: f64`, `smoothness: array<f64>`.
+Entrées : **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `balance_parameter: f64`, `smoothness: array<f64>`.
 
 Sorties : `best_fit: array<f64>`, `error: i32`.
 
@@ -218,7 +218,7 @@ Fits a parametric B-spline, with distinct XY and nD variants. Both fitted coordi
 
 **xy** — `frog.studio.math.fitting.b_spline_fit.xy.owned.v1`
 
-Entrées : `control_points: i32`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `degree: i32`, `parameter_selection: u16`.
+Entrées : `control_points: i32`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `degree: i32`, `parameter_selection: u16`.
 
 Sorties : `best_fit_y: array<f64>`, `best_fit_x: array<f64>`, `error: i32`, `residue: f64`.
 
@@ -228,7 +228,7 @@ Défauts non câblés : `control_points=10 (NI)`; `weight="ones_length_y" (NI)`;
 
 **nd** — `frog.studio.math.fitting.b_spline_fit.nd.owned.v1`
 
-Entrées : `control_points: i32`, **data: array<f64,rank=2>**, `weight: array<f64>`, `degree: i32`, `parameter_selection: u16`.
+Entrées : `control_points: i32`, **`data: array<f64,rank=2>`**, `weight: array<f64>`, `degree: i32`, `parameter_selection: u16`.
 
 Sorties : `best_fit: array<f64,rank=2>`, `error: i32`, `residue: f64`.
 
@@ -242,7 +242,7 @@ Fits a 3D sphere by the documented algebraic squared-distance objective; center 
 
 **default** — `frog.studio.math.fitting.fitting_on_sphere.owned.v1`
 
-Entrées : **x: array<f64>**, **y: array<f64>**, **z: array<f64>**.
+Entrées : **`x: array<f64>`**, **`y: array<f64>`**, **`z: array<f64>`**.
 
 Sorties : `center: array<f64>`, `radius: f64`, `error: i32`.
 
@@ -256,7 +256,7 @@ Levenberg-Marquardt fit with distinct native FROG model-reference and structured
 
 **function** — `frog.studio.math.fitting.nonlinear_curve_fit.function.owned.v1`
 
-Entrées : `data: variant`, **model_reference: ref<connectivity.document.strict,cluster<in_x:f64,in_parameters:array<f64>,in_data:variant,out_value:f64,out_gradient:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>**, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **initial_parameters: array<f64>**, `error_in: cluster<status:bool,code:i32,source:string>`, `termination: cluster<max_iteration:i32,tolerance:f64>`.
+Entrées : `data: variant`, **`model_reference: ref<connectivity.document.strict,cluster<in_x:f64,in_parameters:array<f64>,in_data:variant,out_value:f64,out_gradient:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>`**, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **`initial_parameters: array<f64>`**, `error_in: cluster<status:bool,code:i32,source:string>`, `termination: cluster<max_iteration:i32,tolerance:f64>`.
 
 Sorties : `number_of_function_calls: i32`, `best_fit: array<f64>`, `best_fit_parameters: array<f64>`, `covariance: array<f64,rank=2>`, `error_out: cluster<status:bool,code:i32,source:string>`, `residue: f64`.
 
@@ -266,7 +266,7 @@ Défauts non câblés : `data="empty_variant" (GS)`; `weight="ones_length_y" (NI
 
 **formula** — `frog.studio.math.fitting.nonlinear_curve_fit.formula.owned.v1`
 
-Entrées : **initial_parameters: array<f64>**, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **model_description: cluster<model:string,parameters:array<string>,x:string>**, `error_in: cluster<status:bool,code:i32,source:string>`, `termination: cluster<max_iteration:i32,tolerance:f64>`.
+Entrées : **`initial_parameters: array<f64>`**, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **`model_description: cluster<model:string,parameters:array<string>,x:string>`**, `error_in: cluster<status:bool,code:i32,source:string>`, `termination: cluster<max_iteration:i32,tolerance:f64>`.
 
 Sorties : `best_fit: array<f64>`, `best_fit_parameters: array<f64>`, `covariance: array<f64,rank=2>`, `error_out: cluster<status:bool,code:i32,source:string>`, `residue: f64`.
 
@@ -280,7 +280,7 @@ Bounded nonlinear fit with distinct LM and trust-region dogleg variants. Bounds 
 
 **lm** — `frog.studio.math.fitting.constrained_nonlinear_curve_fit.lm.owned.v1`
 
-Entrées : `data: variant`, **model_reference: ref<connectivity.document.strict,cluster<in_x:f64,in_parameters:array<f64>,in_data:variant,out_value:f64,out_gradient:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>**, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **initial_parameters: array<f64>**, `error_in: cluster<status:bool,code:i32,source:string>`, `termination: cluster<max_iteration:i32,tolerance:f64>`, `parameter_bounds: cluster<parameter_minimum:array<f64>,parameter_maximum:array<f64>>`, `method: u16`.
+Entrées : `data: variant`, **`model_reference: ref<connectivity.document.strict,cluster<in_x:f64,in_parameters:array<f64>,in_data:variant,out_value:f64,out_gradient:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>`**, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **`initial_parameters: array<f64>`**, `error_in: cluster<status:bool,code:i32,source:string>`, `termination: cluster<max_iteration:i32,tolerance:f64>`, `parameter_bounds: cluster<parameter_minimum:array<f64>,parameter_maximum:array<f64>>`, `method: u16`.
 
 Sorties : `number_of_function_calls: i32`, `best_fit: array<f64>`, `best_fit_parameters: array<f64>`, `covariance: array<f64,rank=2>`, `residue: f64`, `error_out: cluster<status:bool,code:i32,source:string>`.
 
@@ -290,7 +290,7 @@ Défauts non câblés : `data="empty_variant" (GS)`; `weight="ones_length_y" (NI
 
 **trdl** — `frog.studio.math.fitting.constrained_nonlinear_curve_fit.trdl.owned.v1`
 
-Entrées : `data: variant`, **model_reference: ref<connectivity.document.strict,cluster<in_x:f64,in_parameters:array<f64>,in_data:variant,out_value:f64,out_gradient:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>**, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **initial_parameters: array<f64>**, `error_in: cluster<status:bool,code:i32,source:string>`, `termination: cluster<max_iteration:i32,tolerance:f64>`, `parameter_bounds: cluster<parameter_minimum:array<f64>,parameter_maximum:array<f64>>`, `method: u16`.
+Entrées : `data: variant`, **`model_reference: ref<connectivity.document.strict,cluster<in_x:f64,in_parameters:array<f64>,in_data:variant,out_value:f64,out_gradient:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>`**, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **`initial_parameters: array<f64>`**, `error_in: cluster<status:bool,code:i32,source:string>`, `termination: cluster<max_iteration:i32,tolerance:f64>`, `parameter_bounds: cluster<parameter_minimum:array<f64>,parameter_maximum:array<f64>>`, `method: u16`.
 
 Sorties : `number_of_function_calls: i32`, `best_fit: array<f64>`, `best_fit_parameters: array<f64>`, `covariance: array<f64,rank=2>`, `residue: f64`, `error_out: cluster<status:bool,code:i32,source:string>`.
 
@@ -304,7 +304,7 @@ Configurable Curve Fit with six real model variants: linear, quadratic, spline, 
 
 **linear** — `frog.studio.math.fitting.curve_fit.linear.owned.v1`
 
-Entrées : **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<slope_min:f64,slope_max:f64,intercept_min:f64,intercept_max:f64>`, `error_in: cluster<status:bool,code:i32,source:string>`.
+Entrées : **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `parameter_bounds: cluster<slope_min:f64,slope_max:f64,intercept_min:f64,intercept_max:f64>`, `error_in: cluster<status:bool,code:i32,source:string>`.
 
 Sorties : `best_fit: array<f64>`, `coefficients: array<f64>`, `residue: f64`, `residual: array<f64>`, `error_out: cluster<status:bool,code:i32,source:string>`.
 
@@ -314,7 +314,7 @@ Défauts non câblés : `weight="ones_length_y" (NI)`; `tolerance=0.0001 (GS_def
 
 **quadratic** — `frog.studio.math.fitting.curve_fit.quadratic.owned.v1`
 
-Entrées : `coefficient_constraints: array<cluster<order:i32,coefficient:f64>>`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`, `error_in: cluster<status:bool,code:i32,source:string>`.
+Entrées : `coefficient_constraints: array<cluster<order:i32,coefficient:f64>>`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`, `error_in: cluster<status:bool,code:i32,source:string>`.
 
 Sorties : `best_fit: array<f64>`, `coefficients: array<f64>`, `residue: f64`, `residual: array<f64>`, `error_out: cluster<status:bool,code:i32,source:string>`.
 
@@ -324,7 +324,7 @@ Défauts non câblés : `coefficient_constraints=[] (GS_empty_no_constraints)`; 
 
 **spline** — `frog.studio.math.fitting.curve_fit.spline.owned.v1`
 
-Entrées : **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `balance_parameter: f64`, `smoothness: array<f64>`, `error_in: cluster<status:bool,code:i32,source:string>`.
+Entrées : **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `balance_parameter: f64`, `smoothness: array<f64>`, `error_in: cluster<status:bool,code:i32,source:string>`.
 
 Sorties : `best_fit: array<f64>`, `residue: f64`, `residual: array<f64>`, `error_out: cluster<status:bool,code:i32,source:string>`.
 
@@ -334,7 +334,7 @@ Défauts non câblés : `weight="ones_length_y" (NI)`; `balance_parameter=-1 (GS
 
 **polynomial** — `frog.studio.math.fitting.curve_fit.polynomial.owned.v1`
 
-Entrées : `coefficient_constraints: array<cluster<order:i32,coefficient:f64>>`, `polynomial_order: i32`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`, `error_in: cluster<status:bool,code:i32,source:string>`.
+Entrées : `coefficient_constraints: array<cluster<order:i32,coefficient:f64>>`, `polynomial_order: i32`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`, `error_in: cluster<status:bool,code:i32,source:string>`.
 
 Sorties : `best_fit: array<f64>`, `coefficients: array<f64>`, `residue: f64`, `residual: array<f64>`, `error_out: cluster<status:bool,code:i32,source:string>`.
 
@@ -344,7 +344,7 @@ Défauts non câblés : `coefficient_constraints=[] (GS_empty_no_constraints)`; 
 
 **general_linear** — `frog.studio.math.fitting.curve_fit.general_linear.owned.v1`
 
-Entrées : `covariance_selector: u16`, **y: array<f64>**, **h: array<f64,rank=2>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`, `error_in: cluster<status:bool,code:i32,source:string>`.
+Entrées : `covariance_selector: u16`, **`y: array<f64>`**, **`h: array<f64,rank=2>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`, `error_in: cluster<status:bool,code:i32,source:string>`.
 
 Sorties : `best_fit: array<f64>`, `coefficients: array<f64>`, `residue: f64`, `residual: array<f64>`, `error_out: cluster<status:bool,code:i32,source:string>`.
 
@@ -354,7 +354,7 @@ Défauts non câblés : `covariance_selector=0 (GS_0_compute_1_omit_NI_enum_valu
 
 **nonlinear** — `frog.studio.math.fitting.curve_fit.nonlinear.owned.v1`
 
-Entrées : **initial_parameters: array<f64>**, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **model_description: cluster<model:string,parameters:array<string>,x:string>**, `error_in: cluster<status:bool,code:i32,source:string>`, `termination: cluster<max_iteration:i32,tolerance:f64>`.
+Entrées : **`initial_parameters: array<f64>`**, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **`model_description: cluster<model:string,parameters:array<string>,x:string>`**, `error_in: cluster<status:bool,code:i32,source:string>`, `termination: cluster<max_iteration:i32,tolerance:f64>`.
 
 Sorties : `best_fit: array<f64>`, `coefficients: array<f64>`, `residue: f64`, `residual: array<f64>`, `error_out: cluster<status:bool,code:i32,source:string>`.
 
@@ -368,7 +368,7 @@ Removes designated observations while preserving X/Y/weight association. Range r
 
 **range** — `frog.studio.math.fitting.remove_outliers.range.owned.v1`
 
-Entrées : **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **range_type: u16**, **range: array<f64>**.
+Entrées : **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **range_type: u16**, **`range: array<f64>`**.
 
 Sorties : `y_out: array<f64>`, `x_out: array<f64>`, `weight_out: array<f64>`, `outlier_indices: array<i32>`, `error: i32`.
 
@@ -378,7 +378,7 @@ Défauts non câblés : `weight="absent_weights_output_empty" (NI)`.
 
 **index** — `frog.studio.math.fitting.remove_outliers.index.owned.v1`
 
-Entrées : **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **indices: array<i32>**.
+Entrées : **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **`indices: array<i32>`**.
 
 Sorties : `y_out: array<f64>`, `x_out: array<f64>`, `weight_out: array<f64>`, `error: i32`.
 
@@ -392,7 +392,7 @@ Measures supplied predictions without refitting. SSE=sum(abs(w)*r^2); SST uses t
 
 **default** — `frog.studio.math.fitting.goodness_of_fit.owned.v1`
 
-Entrées : **y: array<f64>**, **best_fit: array<f64>**, `weight: array<f64>`, `degree_of_freedom: i32`.
+Entrées : **`y: array<f64>`**, **`best_fit: array<f64>`**, `weight: array<f64>`, `degree_of_freedom: i32`.
 
 Sorties : `sse: f64`, `r_square: f64`, `rmse: f64`, `error: i32`.
 
@@ -406,7 +406,7 @@ Computes local confidence intervals for supplied model parameters; no hidden new
 
 **function** — `frog.studio.math.fitting.nonlinear_curve_fit_intervals.function.owned.v1`
 
-Entrées : `data: variant`, **model_reference: ref<connectivity.document.strict,cluster<in_x:f64,in_parameters:array<f64>,in_data:variant,out_value:f64,out_gradient:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>**, `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **best_fit_parameters: array<f64>**, `error_in: cluster<status:bool,code:i32,source:string>`.
+Entrées : `data: variant`, **`model_reference: ref<connectivity.document.strict,cluster<in_x:f64,in_parameters:array<f64>,in_data:variant,out_value:f64,out_gradient:array<f64>,out_diagnostic:cluster<status:bool,code:i32,source:string>>>`**, `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **`best_fit_parameters: array<f64>`**, `error_in: cluster<status:bool,code:i32,source:string>`.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `delta_best_fit_parameters: array<f64>`, `error_out: cluster<status:bool,code:i32,source:string>`.
 
@@ -420,7 +420,7 @@ Computes confidence or prediction intervals for supplied slope/intercept without
 
 **confidence** — `frog.studio.math.fitting.linear_fit_intervals.confidence.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **slope: f64**, **intercept: f64**.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **slope: f64**, **intercept: f64**.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `delta_slope: f64`, `delta_intercept: f64`, `error: i32`.
 
@@ -430,7 +430,7 @@ Défauts non câblés : `confidence_level=0.95 (NI)`; `weight="ones_length_y" (N
 
 **prediction** — `frog.studio.math.fitting.linear_fit_intervals.prediction.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **slope: f64**, **intercept: f64**.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **slope: f64**, **intercept: f64**.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `error: i32`.
 
@@ -444,7 +444,7 @@ Computes confidence or prediction intervals for supplied amplitude/damping in a*
 
 **confidence** — `frog.studio.math.fitting.exponential_fit_intervals.confidence.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **amplitude: f64**, **damping: f64**.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **amplitude: f64**, **damping: f64**.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `delta_amplitude: f64`, `delta_damping: f64`, `error: i32`.
 
@@ -454,7 +454,7 @@ Défauts non câblés : `confidence_level=0.95 (NI)`; `weight="ones_length_y" (N
 
 **prediction** — `frog.studio.math.fitting.exponential_fit_intervals.prediction.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **amplitude: f64**, **damping: f64**.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **amplitude: f64**, **damping: f64**.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `error: i32`.
 
@@ -468,7 +468,7 @@ Computes confidence or prediction intervals for supplied amplitude/power in a*x^
 
 **confidence** — `frog.studio.math.fitting.power_fit_intervals.confidence.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **amplitude: f64**, **power: f64**.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **amplitude: f64**, **power: f64**.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `delta_amplitude: f64`, `delta_power: f64`, `error: i32`.
 
@@ -478,7 +478,7 @@ Défauts non câblés : `confidence_level=0.95 (NI)`; `weight="ones_length_y" (N
 
 **prediction** — `frog.studio.math.fitting.power_fit_intervals.prediction.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **amplitude: f64**, **power: f64**.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **amplitude: f64**, **power: f64**.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `error: i32`.
 
@@ -492,7 +492,7 @@ Computes confidence or prediction intervals for supplied amplitude/center/standa
 
 **confidence** — `frog.studio.math.fitting.gaussian_fit_intervals.confidence.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **amplitude: f64**, **center: f64**, **standard_deviation: f64**.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **amplitude: f64**, **center: f64**, **standard_deviation: f64**.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `delta_amplitude: f64`, `delta_center: f64`, `error: i32`, `delta_standard_deviation: f64`.
 
@@ -502,7 +502,7 @@ Défauts non câblés : `confidence_level=0.95 (NI)`; `weight="ones_length_y" (N
 
 **prediction** — `frog.studio.math.fitting.gaussian_fit_intervals.prediction.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **amplitude: f64**, **center: f64**, **standard_deviation: f64**.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **amplitude: f64**, **center: f64**, **standard_deviation: f64**.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `error: i32`.
 
@@ -516,7 +516,7 @@ Computes confidence or prediction intervals for supplied amplitude/scale/base in
 
 **confidence** — `frog.studio.math.fitting.logarithm_fit_intervals.confidence.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **amplitude: f64**, **scale: f64**, `base: f64`.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **amplitude: f64**, **scale: f64**, `base: f64`.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `delta_amplitude: f64`, `delta_scale: f64`, `error: i32`.
 
@@ -526,7 +526,7 @@ Défauts non câblés : `confidence_level=0.95 (NI)`; `weight="ones_length_y" (N
 
 **prediction** — `frog.studio.math.fitting.logarithm_fit_intervals.prediction.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **amplitude: f64**, **scale: f64**, `base: f64`.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **amplitude: f64**, **scale: f64**, `base: f64`.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `error: i32`.
 
@@ -540,7 +540,7 @@ Computes confidence or prediction intervals from supplied ascending coefficients
 
 **confidence** — `frog.studio.math.fitting.polynomial_fit_intervals.confidence.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **coefficients: array<f64>**.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **`coefficients: array<f64>`**.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `delta_coefficients: array<f64>`, `error: i32`.
 
@@ -550,7 +550,7 @@ Défauts non câblés : `confidence_level=0.95 (NI)`; `weight="ones_length_y" (N
 
 **prediction** — `frog.studio.math.fitting.polynomial_fit_intervals.prediction.owned.v1`
 
-Entrées : `confidence_level: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, **coefficients: array<f64>**.
+Entrées : `confidence_level: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, **`coefficients: array<f64>`**.
 
 Sorties : `upper_bound: array<f64>`, `lower_bound: array<f64>`, `error: i32`.
 
@@ -564,7 +564,7 @@ Estimates slope/intercept only, using the linear weighted/robust criterion. No i
 
 **default** — `frog.studio.math.fitting.linear_fit_coefficients.owned.v1`
 
-Entrées : **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`.
+Entrées : **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`.
 
 Sorties : `slope: f64`, `intercept: f64`, `error: i32`.
 
@@ -578,7 +578,7 @@ Estimates amplitude/damping only, with no offset. Refine false uses weighted log
 
 **default** — `frog.studio.math.fitting.exponential_fit_coefficients.owned.v1`
 
-Entrées : **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `refine: bool`.
+Entrées : **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `refine: bool`.
 
 Sorties : `amplitude: f64`, `damping: f64`, `error: i32`.
 
@@ -592,7 +592,7 @@ Estimates amplitude/power in a*x^b, without offset. No refine port is copied fro
 
 **default** — `frog.studio.math.fitting.power_fit_coefficients.owned.v1`
 
-Entrées : **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`.
+Entrées : **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`.
 
 Sorties : `amplitude: f64`, `power: f64`, `error: i32`.
 
@@ -606,7 +606,7 @@ Estimates amplitude/center/standard_deviation only; initial_guess has exactly th
 
 **default** — `frog.studio.math.fitting.gaussian_fit_coefficients.owned.v1`
 
-Entrées : `initial_guess: cluster<amplitude:f64,center:f64,standard_deviation:f64>`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`.
+Entrées : `initial_guess: cluster<amplitude:f64,center:f64,standard_deviation:f64>`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`.
 
 Sorties : `amplitude: f64`, `center: f64`, `standard_deviation: f64`, `error: i32`.
 
@@ -620,7 +620,7 @@ Estimates amplitude and multiplicative scale in amplitude*log_base(scale*x), not
 
 **default** — `frog.studio.math.fitting.logarithm_fit_coefficients.owned.v1`
 
-Entrées : `base: f64`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`.
+Entrées : `base: f64`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`.
 
 Sorties : `amplitude: f64`, `scale: f64`, `error: i32`.
 
@@ -634,7 +634,7 @@ Estimates ascending polynomial coefficients only, with actual coefficient constr
 
 **default** — `frog.studio.math.fitting.polynomial_fit_coefficients.owned.v1`
 
-Entrées : `coefficient_constraints: array<cluster<order:i32,coefficient:f64>>`, `polynomial_order: i32`, **y: array<f64>**, **x: array<f64>**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`.
+Entrées : `coefficient_constraints: array<cluster<order:i32,coefficient:f64>>`, `polynomial_order: i32`, **`y: array<f64>`**, **`x: array<f64>`**, `weight: array<f64>`, `tolerance: f64`, `method: u16`, `algorithm: u16`.
 
 Sorties : `coefficients: array<f64>`, `error: i32`.
 

@@ -31,6 +31,8 @@ This entry opens a palette folder; it is not an executable dataflow function.
 | [Digamma](../../math/gamma/digamma.md) | Psi, the logarithmic derivative of Gamma, evaluated at abs(x)&gt;0 under the NI documented negative-input adapter. Required finite real x, no finite differences. Formula: psi(abs(x)). Example: psi(1)=-0.5772156649015329. |
 | [Gamma — Regularized Incomplete](../../math/gamma/regularized_lower.md) | Explicit Regularized Incomplete instance: P(shape=x,limit=a), x&gt;0 and a&gt;=0. x is required; optional a defaults to +Infinity and returns 1, never Gamma(x). The x/shape and a/limit mapping is an explicit FROG adaptation; NI graphic indexing was not verified. Formula: P(x,a). Example: P(2,3)=0.8008517265285442. |
 | [Beta — Regularized Incomplete](../../math/beta/regularized_lower.md) | Explicit Regularized Incomplete instance: I_a(x,y), strictly positive real shapes x,y and 0&lt;=a&lt;=1. x,y are required; optional a defaults to 1 and returns 1, never Beta(x,y). Formula: I_a(x,y). Example: I_0.5(2,3)=0.6875. |
+| [Gamma — Regularized Incomplete](../../math/labview/gamma_p.md) | LabVIEW scalar import compatibility. Regularized Gamma P evaluated at signed x with the imported positive infinite shape convention. |
+| [GammaC](../../math/labview/gamma_q.md) | LabVIEW scalar import compatibility. Regularized Gamma Q evaluated at signed x with the imported positive infinite shape convention. |
 
 ## Examples
 
@@ -41,4 +43,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `mathematics.elementary.gamma_functions`.
 - Parent palette: [Elementary](../elementary.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

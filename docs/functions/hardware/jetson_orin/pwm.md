@@ -7,21 +7,23 @@
 
 Browse the PWM palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open PWM Channel](pwm/open.md) | Réserver le générateur virtuel. |
-| [Set PWM](pwm/set.md) | Fréquence de 1 à 100 000 Hz dans le modèle, rapport cyclique entre 0 et 1. |
-| [Read PWM Settings](pwm/read.md) | Relire la configuration appliquée au modèle. |
-| [Start PWM](pwm/start.md) | Démarrer le PWM |
-| [Stop PWM](pwm/stop.md) | Arrêter le PWM |
-| [Configure PWM Channel](pwm/configure.md) | Configurer le canal PWM |
-| [Modify PWM Pulse Width](pwm/width.md) | Modifier la largeur d’impulsion PWM |
-| [Read PWM Configuration](pwm/status.md) | Lire la configuration PWM |
-| [Close PWM Channel](pwm/close.md) | Libérer le canal avec une consigne au repos. |
+| [Open PWM Channel](pwm/open.md) | Reserve the virtual pulse-width modulation generator. |
+| [Set PWM](pwm/set.md) | Set a frequency from 1 to 100,000 Hz and a duty cycle from 0 to 1 in the virtual model. |
+| [Read PWM Settings](pwm/read.md) | Read back the applied frequency and duty cycle. |
+| [Start PWM](pwm/start.md) | Start generating pulses with the configured period and width. |
+| [Stop PWM](pwm/stop.md) | Stop generating PWM pulses while retaining the reference. |
+| [Configure PWM Channel](pwm/configure.md) | Set the PWM period, pulse width and inversion in one operation. |
+| [Modify PWM Pulse Width](pwm/width.md) | Change the pulse width in nanoseconds on the configured PWM channel. |
+| [Read PWM Configuration](pwm/status.md) | Read the PWM period, pulse width, inversion, running state and current output level. |
+| [Close PWM Channel](pwm/close.md) | Return the channel to its idle setting and release it. |
 
 ## Examples
 
@@ -32,4 +34,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.pwm`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

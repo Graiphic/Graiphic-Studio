@@ -3,7 +3,7 @@
 
 ![Set Cursor function icon](../../../../assets/function-icons/functions/dialog/cursor/set-cursor.svg)
 
-[DialogUserInterface functions](../../dialoguserinterface/index.md) · [All functions](../../index.md)
+[Dialog and User Interface functions](../../dialoguserinterface/index.md) · [All functions](../../index.md)
 
 Select a Cursor enum item, wire a legacy U16 (0–11) or use a custom Reference&lt;frog.cursor&gt;. Leave target FROG free for the current panel or wire This FROG or another open FROG. Wire previous cursor back to restore it.
 
@@ -24,22 +24,18 @@ Set a system or custom cursor on the target Front Panel and return its previous 
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| target FROG `target` | `ref<frog.program>` | Optional | Not specified | — |
-| cursor `cursor` | `T:any` | Optional | Not specified | — |
-| error in `error_in` | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| target FROG | `ref<frog.program>` | Optional | Not specified |
+| cursor | `T:any` | Optional | Not specified |
+| error in | `cluster<status:bool,code:i32,source:string>` | Optional | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| previous cursor `previous_cursor` | `ref<frog.cursor>` | Required | — | — |
-| error out `error_out` | `cluster<status:bool,code:i32,source:string>` | Required | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| previous cursor | `ref<frog.cursor>` |
+| error out | `cluster<status:bool,code:i32,source:string>` |
 
 ## Types and connection rules
 
@@ -66,19 +62,23 @@ Required provider: `graphical_front_panel`.
 Requires an active Front Panel and its UI thread.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `target` | `ref<frog.program>` | `exact` | `single` | — |
-| INPUT | `cursor` | `u16` | `any_explicit` | `single` | — |
-| INPUT | `error_in` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
-| OUTPUT | `previous_cursor` | `ref<frog.cursor>` | `exact` | `single` | — |
-| OUTPUT | `error_out` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `target` | `optional` | `ref<frog.program>` | `exact` | `single` | — |
+| INPUT | `cursor` | `optional` | `u16` | `any_explicit` | `single` | — |
+| INPUT | `error_in` | `optional` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
+| OUTPUT | `previous_cursor` | `required` | `ref<frog.cursor>` | `exact` | `single` | — |
+| OUTPUT | `error_out` | `required` | `cluster<status:bool,code:i32,source:string>` | `exact` | `single` | — |
 
 </details>
 
 ## Examples
+
+[Open the Windows menu and cursor exercises](../../../examples/windows-ui.md) to trace the reference and error wires on a live Front Panel.
 
 These are real `.frog` documents from the same index used by Studio. Backend names and expected results describe the examples; they are not execution certificates.
 
@@ -92,4 +92,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.dialog.cursor.set_cursor`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/utility/cursorutil-llb/set-cursor-cursor-id-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

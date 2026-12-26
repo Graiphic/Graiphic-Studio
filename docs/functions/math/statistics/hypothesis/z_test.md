@@ -35,27 +35,23 @@ This is the source declaration, not the current measured product-execution asses
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| X `x` | `array<f64>` | Required | Not specified | — |
-| mean `mean0` | `f64` | Optional | Not specified | — |
-| significance level `alpha` | `f64` | Optional | Not specified | — |
-| alternative hypothesis `alternative` | `i32` | Optional | Not specified | — |
-| std `std0` | `f64` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| X | `array<f64>` | Required | Not specified |
+| mean | `f64` | Optional | Not specified |
+| significance level | `f64` | Optional | Not specified |
+| alternative hypothesis | `i32` | Optional | Not specified |
+| std | `f64` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| reject null hypothesis `reject` | `bool` | Recommended | — | — |
-| p value `p_value` | `f64` | Recommended | — | — |
-| confidence interval `confidence_interval` | `cluster<low:f64,high:f64>` | Recommended | — | — |
-| error `error` | `i32` | Recommended | — | — |
-| test info `test_info` | `cluster<sample_mean:f64,sample_std:f64,sample_se_mean:f64,sample_z_value:f64,z_value:f64>` | Recommended | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| reject null hypothesis | `bool` |
+| p value | `f64` |
+| confidence interval | `cluster<low:f64,high:f64>` |
+| error | `i32` |
+| test info | `cluster<sample_mean:f64,sample_std:f64,sample_se_mean:f64,sample_z_value:f64,z_value:f64>` |
 
 ## Types and connection rules
 
@@ -85,22 +81,33 @@ Required provider: `frog.studio.math.statistics.owned@1`.
 Per selected exact signature; complete-graph target admission, native execution and AOT qualification are separate. Source implementation is not a passing product test.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `x` | `array<f64>` | `numeric_array_implicit` | `single` | — |
-| INPUT | `mean0` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `alpha` | `f64` | `numeric_implicit` | `single` | — |
-| INPUT | `alternative` | `i32` | `numeric_implicit` | `single` | — |
-| INPUT | `std0` | `f64` | `numeric_implicit` | `single` | — |
-| OUTPUT | `reject` | `bool` | `exact` | `single` | — |
-| OUTPUT | `p_value` | `f64` | `exact` | `single` | — |
-| OUTPUT | `confidence_interval` | `cluster<low:f64,high:f64>` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
-| OUTPUT | `test_info` | `cluster<sample_mean:f64,sample_std:f64,sample_se_mean:f64,sample_z_value:f64,z_value:f64>` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `x` | `required` | `array<f64>` | `numeric_array_implicit` | `single` | — |
+| INPUT | `mean0` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `alpha` | `optional` | `f64` | `numeric_implicit` | `single` | — |
+| INPUT | `alternative` | `optional` | `i32` | `numeric_implicit` | `single` | — |
+| INPUT | `std0` | `required` | `f64` | `numeric_implicit` | `single` | — |
+| OUTPUT | `reject` | `recommended` | `bool` | `exact` | `single` | — |
+| OUTPUT | `p_value` | `recommended` | `f64` | `exact` | `single` | — |
+| OUTPUT | `confidence_interval` | `recommended` | `cluster<low:f64,high:f64>` | `exact` | `single` | — |
+| OUTPUT | `error` | `recommended` | `i32` | `exact` | `single` | — |
+| OUTPUT | `test_info` | `recommended` | `cluster<sample_mean:f64,sample_std:f64,sample_se_mean:f64,sample_z_value:f64,z_value:f64>` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [Z Test](../../../../examples/math.statistics.hypothesis.z_test.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `p_value` | `f64` | `0.8413447460685428` | `float` (absolute `2e-11`, relative `2e-11`) |
+| `reject` | `bool` | `false` | `exact` |
 
 ## Examples
 
@@ -116,4 +123,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.statistics.hypothesis.z_test`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/statdist-llb/z-test-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../../index.md#provenance-and-notation)

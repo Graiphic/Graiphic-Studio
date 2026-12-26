@@ -22,22 +22,18 @@ Contract status: **partial**. The connector below describes Studio authoring; ex
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| date format (0: short, 1: long, 2: abbreviated) `date_format` | `u16` | Recommended (help); Optional (binding) | Not specified | — |
-| time stamp `time_stamp` | `T:any` | Recommended (help); Optional (binding) | Not specified | — |
-| want seconds? `want_seconds` | `bool` | Recommended (help); Optional (binding) | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| date format (0: short, 1: long, 2: abbreviated) | `u16` | Recommended (help); Optional (binding) | Not specified |
+| time stamp | `T:any` | Recommended (help); Optional (binding) | Not specified |
+| want seconds? | `bool` | Recommended (help); Optional (binding) | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| date string `date_string` | `string` | Recommended (help); Required (binding) | — | — |
-| time string `time_string` | `string` | Recommended (help); Required (binding) | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| date string | `string` |
+| time string | `string` |
 
 ## Types and Compatibility
 
@@ -67,15 +63,17 @@ Compiled Timestamp6 service declared with exact signed64.64 and Source-prepared 
 - A compiled service declaration alone does not qualify actual Run or an AOT package.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `date_format` | `u16` | `any_explicit` | `single` | — |
-| INPUT | `time_stamp` | `timestamp` | `any_explicit` | `single` | — |
-| INPUT | `want_seconds` | `bool` | `any_explicit` | `single` | — |
-| OUTPUT | `date_string` | `string` | `any_explicit` | `single` | — |
-| OUTPUT | `time_string` | `string` | `any_explicit` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `date_format` | `optional` (help `recommended`) | `u16` | `any_explicit` | `single` | — |
+| INPUT | `time_stamp` | `optional` (help `recommended`) | `timestamp` | `any_explicit` | `single` | — |
+| INPUT | `want_seconds` | `optional` (help `recommended`) | `bool` | `any_explicit` | `single` | — |
+| OUTPUT | `date_string` | `required` (help `recommended`) | `string` | `any_explicit` | `single` | — |
+| OUTPUT | `time_string` | `required` (help `recommended`) | `string` | `any_explicit` | `single` | — |
 
 </details>
 
@@ -92,4 +90,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.timestamp.get_date_time_string`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/functions/get-date-time-string.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../index.md#provenance-and-notation).
+[Reference provenance and notation](../index.md#provenance-and-notation)

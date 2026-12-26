@@ -37,24 +37,20 @@ Maximizes CÂ·X with MÂ·X â‰¥ B and X â‰¥ 0 using two-phase simplex.
 
 ## IN — inputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| C `c` | `array<f64>` | Required | Not specified | — |
-| M `m` | `array<f64,rank=2>` | Required | Not specified | — |
-| B `b` | `array<f64>` | Required | Not specified | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type | Connection | Unwired default |
+| --- | --- | --- | --- |
+| C | `array<f64>` | Required | Not specified |
+| M | `array<f64,rank=2>` | Required | Not specified |
+| B | `array<f64>` | Required | Not specified |
 
 ## OUT — outputs
 
-| Displayed terminal / internal ID | Accepted / resolved type | Studio connection | Unwired input default | Meaning |
-| --- | --- | --- | --- | --- |
-| max f(X) `maximum` | `f64` | Optional | — | — |
-| X `solution` | `array<f64>` | Optional | — | — |
-| ticks `ticks` | `u32` | Optional | — | — |
-| error `error` | `i32` | Optional | — | — |
-
-A default is shown only for an input with an explicitly documented value. Preview/default *types* do not imply unwired operand values. If helper and binding flags differ, both are labelled.
+| Terminal | Type |
+| --- | --- |
+| max f(X) | `f64` |
+| X | `array<f64>` |
+| ticks | `u32` |
+| error | `i32` |
 
 ## Types and connection rules
 
@@ -84,19 +80,30 @@ Required provider: `frog.studio.math.optimization.owned@1`.
 Exact owned native service; target admission and end-to-end qualification remain separately attributed.
 
 <details>
-<summary>Connector type defaults and persistence aliases</summary>
+<summary>Connector IDs, flags and type defaults</summary>
 
-| Direction | ID | Preview/default type | Connection policy | Cardinality | Legacy port IDs |
-| --- | --- | --- | --- | --- | --- |
-| INPUT | `c` | `array<f64>` | `exact` | `single` | — |
-| INPUT | `m` | `array<f64,rank=2>` | `exact` | `single` | — |
-| INPUT | `b` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `maximum` | `f64` | `exact` | `single` | — |
-| OUTPUT | `solution` | `array<f64>` | `exact` | `single` | — |
-| OUTPUT | `ticks` | `u32` | `exact` | `single` | — |
-| OUTPUT | `error` | `i32` | `exact` | `single` | — |
+Input flags describe wiring requirements. Output flags describe the declared results and do not by themselves require a downstream wire. A preview type does not specify an unwired value.
+
+| Direction | ID | Flag | Preview type | Connection policy | Cardinality | Legacy IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPUT | `c` | `required` | `array<f64>` | `exact` | `single` | — |
+| INPUT | `m` | `required` | `array<f64,rank=2>` | `exact` | `single` | — |
+| INPUT | `b` | `required` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `maximum` | `optional` | `f64` | `exact` | `single` | — |
+| OUTPUT | `solution` | `optional` | `array<f64>` | `exact` | `single` | — |
+| OUTPUT | `ticks` | `optional` | `u32` | `exact` | `single` | — |
+| OUTPUT | `error` | `optional` | `i32` | `exact` | `single` | — |
 
 </details>
+
+## Check an example
+
+Open [LP](../../../examples/math.optimization.lp.worked.md) to inspect the diagram and the required execution profile. The example declares the following expectations.
+
+| Indicator ID | Type | Expected value | Comparison |
+| --- | --- | --- | --- |
+| `maximum` | `f64` | `10` | `float` (absolute `2e-06`, relative `2e-06`) |
+| `solution` | `array<f64>` | `[2,2]` | `float` (absolute `2e-06`, relative `2e-06`) |
 
 ## Examples
 
@@ -112,4 +119,4 @@ These are real `.frog` documents from the same index used by Studio. Backend nam
 - Definition: `frog.studio.math.optimization.lp`.
 - [NI API reference](https://www.ni.com/docs/en-US/bundle/labview-api-ref/page/vi-lib/gmath/optimization-llb/linear-programming-simplex-method-vi.html).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)

@@ -7,15 +7,17 @@
 
 Browse the I2C palette.
 
+[Jetson Orin](../../../guides/jetson.md) · [Hardware Manager](../../../guides/hardware-manager.md)
+
 ## Browse this palette
 
 This entry opens a palette folder; it is not an executable dataflow function.
 
 | Entry | Purpose |
 | --- | --- |
-| [Open I2C Bus](i2c/open.md) | Le périphérique témoin répond à l’adresse 7 bits 0x48. |
-| [I2C Combined Transfer](i2c/transfer.md) | Le premier octet sélectionne le registre. Écriture puis lecture avec le même pointeur. |
-| [Close I2C Bus](i2c/close.md) | Libérer le bus. |
+| [Open I2C Bus](i2c/open.md) | Reserve a virtual I²C bus. Its test peripheral responds at the 7-bit address 0x48. |
+| [I2C Combined Transfer](i2c/transfer.md) | Write bytes and then read from the same register pointer. The first transmitted byte selects the register. |
+| [Close I2C Bus](i2c/close.md) | Release the I²C bus after the last transfer. |
 
 ## Examples
 
@@ -26,4 +28,4 @@ No example for this object is currently declared in the shared index. [Browse th
 - Catalogue ID: `hardware.jetson_orin.i2c`.
 - Parent palette: [Jetson Orin](../jetson_orin.md).
 
-NI links are reference sources for the connector model; Studio support is limited to the profile above. [Reference provenance and notation](../../index.md#provenance-and-notation).
+[Reference provenance and notation](../../index.md#provenance-and-notation)
