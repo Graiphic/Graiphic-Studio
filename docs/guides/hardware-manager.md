@@ -13,6 +13,14 @@ Graiphic Hardware Manager (GHM) maintains the devices and named tasks available 
 3. Open the device test panel and select an input. Set a low level, then a high level. Confirm the state changes on this device. Restore the low level.
 4. On versions with the task editor, create an input or output task, name it and save. Close and reopen the device to check the definition. An input and output can be created independently on versions with single-task support.
 
+### If the device list is empty
+
+![Hardware Manager with no devices, an Add device button and a plus next to Simulated devices](../../assets/screenshots/vm/manager-first-start.png)
+
+*Hardware Manager 0.1.0.16 on a Windows 11 test VM with network discovery unavailable.* For an offline exercise, use the **+** beside **Simulated devices**. A zero next to **DAQ tasks** means you still need to save a task before selecting it in a diagram.
+
+An older digital input can still display its level in the test panel after an upgrade. If the task is missing in Studio, open the device in Hardware Manager, create the input task explicitly, save it and select it again in the diagram. An existing input name alone does not define a Studio task.
+
 ## Use the definition in Studio
 
 Choose a task or channel of the required direction from the [DAQ selector](daq.md). A **task** identifies the saved configuration. A **channel** selects the line linked to that configuration. The alias helps you find the task. The identity determines which task the program uses.

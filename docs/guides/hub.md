@@ -15,6 +15,18 @@ Use the installer provided for your distribution channel. Open **Graiphic Hub** 
 
 **Up to date** is relative to the catalogue and view you opened. A newer development build can exist outside that channel. If you opened a filtered extensions view from a notification, check the separate system notification as well.
 
+## Recognize the first catalogue check
+
+The two views below come from a Windows 11 test VM. They illustrate a new installation. **Use the versions offered to your PC.** The WebAssembly and CUDA builds pictured here belong to the test catalogue.
+
+![GS Installer with an activity indicator in the lower left and Install unavailable](../../assets/screenshots/vm/installer-checking.png)
+
+*GS Installer 0.4.0.9 checks the signed catalogue.* On a new PC there is no previous selection to show. The indicator next to **Checking the server catalog…** moves while the check is in progress. Wait for the list and the proposed sizes before continuing.
+
+![Hub after installation with Hardware Manager installed and zero bytes to download](../../assets/screenshots/vm/hub-installed.png)
+
+*Hub 0.3.0.37 with Studio 0.0.12.369 and Hardware Manager 0.1.0.16.* Raspberry Pi and Jetson share one copy of Hardware Manager. This installer version may include its size in the total without a separate row during the initial selection. Reopen Hub and check the **Installed** version. Choose **Open Hardware Manager** to [add a simulated device](hardware-manager.md).
+
 ## Check an update from Studio
 
 On versions with update notifications, look above the status bar on the **Front Panel** or **Block Diagram**. Each counter shows how many components have an update in that group. Hover over a button to compare installed and offered versions. The following example was captured in a Windows VM running Studio 0.0.12.356 and Hub 0.3.0.35. Your channel may offer different versions.

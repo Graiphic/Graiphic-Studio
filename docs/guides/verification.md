@@ -14,6 +14,8 @@ The following full-resolution PNGs were captured in a Windows virtual machine. T
 | Studio 0.0.12.227 | [Windows](../interface/build.md) · [WebAssembly](webassembly.md) | Operate menu for the selected target |
 | Studio 0.0.12.271 | [Addition case](design.md) | Numeric and Boolean output paths in a reopened calculator |
 | Studio 0.0.12.356 and Hub 0.3.0.35 | [Update notifications](hub.md) | System and extension counters, tooltips and review windows before approval |
+| GS Installer 0.4.0.9 and Hub 0.3.0.37 | [New installation](hub.md) | Catalogue check and installed versions in a test VM with Studio 0.0.12.369 |
+| Hardware Manager 0.1.0.16 | [Empty device list](hardware-manager.md) | Starting a simulation with network discovery unavailable |
 | Hub 0.3.0.22 | [Catalogue](https://graiphic.github.io/Graiphic-Studio/assets/screenshots/vm/hub.png) | Installed components, dependencies and pending changes |
 | Hardware Manager 0.1.0.15 | [Pi](https://graiphic.github.io/Graiphic-Studio/assets/screenshots/vm/pi.png) · [NX](https://graiphic.github.io/Graiphic-Studio/assets/screenshots/vm/nx.png) · [Nano](https://graiphic.github.io/Graiphic-Studio/assets/screenshots/vm/nano.png) | Device selection and test views |
 
