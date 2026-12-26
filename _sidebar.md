@@ -17,6 +17,7 @@
 
 - **Workspace guides**
   - [Projects, libraries and classes](/docs/guides/projects.md)
+  - [Create and share a Functions palette](/docs/guides/functions-palettes.md)
   - [LabVIEW and ONNX import](/docs/guides/import.md)
   - [Window workflow](/docs/interface/window-workflow.md)
   - [Front Panel](/docs/interface/front-panel.md)

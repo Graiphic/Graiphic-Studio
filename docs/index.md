@@ -16,7 +16,7 @@ Build a front panel, wire a calculation and see what reaches each indicator. Thi
 | --- | --- |
 | Start from a saved example | [Examples](/docs/examples/index.md) · [Tensor calculations](/docs/examples/tensor.md) · [Class methods](/docs/examples/class-method.md) |
 | Create a user interface | [Front Panel](/docs/interface/front-panel.md) · [Widgets](/docs/widgets/index.md) · [Properties](/docs/interface/frog-properties.md) |
-| Reuse existing work | [Projects, libraries and classes](/docs/guides/projects.md) · [Import LabVIEW or ONNX](/docs/guides/import.md) |
+| Reuse existing work | [Projects, libraries and classes](/docs/guides/projects.md) · [Create and share a Functions palette](/docs/guides/functions-palettes.md) · [Import LabVIEW or ONNX](/docs/guides/import.md) |
 | Find and wire a node | [Function Navigator](/docs/interface/function-navigator.md) · [Block Diagram](/docs/interface/block-diagram.md) · [Context Help](/docs/interface/context-help.md) |
 | Inspect execution | [Run and Highlight](/docs/interface/run-and-highlight.md) · [Source](/docs/interface/source-view.md) · [Review checklist](/docs/guides/design.md) |
 | Look up a type or member | [Type definitions](/docs/interface/type-definitions.md) · [Properties and methods](/docs/reference/object-members/index.md) |

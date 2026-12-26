@@ -66,5 +66,7 @@ before choosing an execution path.
 
 ## Related guides
 
+[Create and share your own Functions palette](../guides/functions-palettes.md)
+
 [Block Diagram](block-diagram.md) · [Functions](../functions/index.md) ·
 [Run and Highlight](run-and-highlight.md)

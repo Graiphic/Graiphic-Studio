@@ -32,6 +32,8 @@ When a file is missing, verify the original location and identity before selecti
 
 ## Share a library
 
+To publish functions from a personal palette or a folder of FROGs, follow [Create and share a Functions palette](functions-palettes.md). It covers private helpers, the recipient preview, installation and running a saved caller across two package versions.
+
 Use **Review Library Package** before distributing a `.frp`. Inspect the recipient palette, package contents and external requirements. Include a license and confirm which DLLs the recipient must supply. Test in a separate workspace without the development copy available. Open a public member from the installed palette and compare its output with the original project.
 
 [Diagram review](design.md) · [Run and Highlight](../interface/run-and-highlight.md) · [Build a standalone application](../interface/build.md)
