@@ -40,7 +40,8 @@ Confirme l’éditeur et enregistre la bibliothèque. Retirer une tuile agit sur
 1. Dans l’onglet général des propriétés, règle la version de bibliothèque, par exemple **1.0.0**. Choisis **Créer le paquet…**.
 2. Saisis ton identifiant d’éditeur, l’expression de licence applicable et le fichier de licence correspondant. Pour cet exemple, choisis le mode **Source** et un nouveau fichier **Calculs-1.0.0.frp** dans un dossier existant.
 3. Dans **Aperçu du paquet**, compare la palette du destinataire et la liste des fichiers. Les deux tuiles sont publiques et **Init.frog** doit aussi figurer parmi les fichiers. Vérifie les dépendances externes, notamment les DLL éventuellement requises.
-4. Lance la construction. **Paquet prêt à partager** indique le fichier à transmettre avec les dépendances externes identifiées. **Essayer ce paquet** propose un profil temporaire distinct. Pour reproduire la situation d’un client, installe aussi le paquet dans un profil séparé après avoir rendu le dossier auteur inaccessible.
+4. Lance la construction. Dans **Paquet prêt à partager**, choisis **Essayer ce paquet**. Studio installe le `.frp` dans un profil temporaire et ouvre **Bibliothèques locales** dans une seconde instance. Pour **Calculs 1.0.0**, tu dois voir **Somme** et **Difference**. **Init** reste privé. Le catalogue habituel de l’auteur garde son contenu.
+5. Pour le partager, transmets le `.frp` indiqué dans la fenêtre et les éventuelles dépendances externes. La section suivante décrit l’installation dans le profil du destinataire.
 
 ## 5. Installer et câbler chez le client
 
@@ -70,7 +71,8 @@ Côté client, installe **Calculs-1.1.0.frp** en conservant la **1.0.0**. Dans u
 | La commande de distribution manque | Fais le clic droit sur la sous-palette personnelle remplie. La racine de Fonctions sert à créer cette sous-palette. Vérifie aussi la version installée. |
 | Un appel reste introuvable pendant la préparation | Rétablis le fichier appelé, corrige la référence ou déclare sa dépendance. Pour un voisin, vérifie l’option d’inclusion des auxiliaires. |
 | Une tuile manque chez le client | Compare la version installée, l’arbre enregistré, l’aperçu auteur et l’accès effectif du membre. |
+| **Essayer ce paquet** signale un chemin trop long pour Run | La construction a réussi. Le message indique le chemin qui bloque dans la copie d’essai. Raccourcis les noms ou les sous-dossiers de la bibliothèque, ou relance Studio avec un dossier temporaire Windows plus court pour cette session, puis réessaie. Le même paquet **Calculs** a été accepté avec un chemin temporaire plus court. |
 | Un ancien diagramme ne retrouve plus son appel | Vérifie la version exacte du paquet qu’il utilisait et réinstalle-la avec ses dépendances. |
-| Outils propose Graiphic Hub à la place de Bibliothèques locales | Sur certaines installations intégrées, ce menu dépend du Hub. La catégorie des bibliothèques de fonctions dans son catalogue ne suffit pas à confirmer l’installation d’un fichier local. Vérifie le parcours disponible sur cette édition avant de distribuer ton paquet. |
+| **Outils** propose **Graiphic Hub…** à la place de **Bibliothèques locales…** | Dans le Hub, **Function libraries** filtre le catalogue. **Choose kit…** attend un dossier de distribution contenant `Catalogue.cms` et `objects`. Ces deux commandes ne permettent pas de sélectionner `Calculs-1.0.0.frp`. L’installation de l’exemple depuis un fichier local sur cette édition reste à confirmer. |
 
 Captures réalisées dans **Studio Windows 0.0.12.390 signé**, avec deux profils sur un même poste et le dossier auteur hors ligne pendant l’installation. Les trois Run ont donné 12 et 2, y compris après réouverture et installation de la 1.1 aux côtés de la 1.0. Les deux paquets à télécharger et le consommateur ont été créés dans **0.0.12.384**.

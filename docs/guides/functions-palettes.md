@@ -42,7 +42,8 @@ Use **Choose icon…** for a custom tile. When choosing an SVG file, keep it in 
 1. In **Library Properties → General**, set the library version, for example **1.0.0**. Choose **Build package…**. You can also right-click the library in Project Explorer and choose **Build Library Package…**.
 2. Enter your **Publisher ID**, the **License expression** that applies to your work, and its **License file**. Choose **Source** for this example and select a new output file such as `Calculs-1.0.0.frp` in an existing folder.
 3. In **Review Library Package**, compare **Recipient palette** with **Package contents**. Here the palette should show two public tiles and the package should also contain their private helper. Read **Requirements on the recipient's computer** for any external dependencies.
-4. Choose **Build**. **Library Package Ready** shows the file to share. **Try this package** offers an isolated trial profile. For a recipient test, also open the package from a separate profile with the original library directory unavailable. Give the recipient the package and any external dependencies identified during review.
+4. Choose **Build**. In **Library Package Ready**, choose **Try this package**. Studio installs the `.frp` in a temporary profile and opens **Local Libraries** in a second Studio instance. For **Calculs 1.0.0**, look for **Somme** and **Difference**. **Init** stays private. The author's usual catalogue keeps its contents.
+5. To share the palette, give the recipient the `.frp` shown in the dialog and any external dependencies identified during review. The recipient can then install it in their own profile as described below.
 
 ## 5. Install it and wire a call
 
@@ -75,8 +76,9 @@ On the recipient's computer, install **Calculs-1.1.0.frp** alongside **1.0.0**. 
 | The folder scan finds no FROGs | Check the selected directory, its drive and **Include subfolders**. For a linked personal palette, check that its directory is available. |
 | A called FROG cannot be found | Restore the referenced file or correct the call. Review the same-folder helper option and the library's declared dependencies before building. |
 | A tile is missing after installation | Check the installed version, its folder, the saved palette and the member's effective access. Compare with **Preview…** on the author's machine. |
+| **Try this package** reports that the installed path is too long for Run | The build succeeded. The message shows the path that blocked the trial. Shorten the library's names or subfolders, or restart Studio with a shorter Windows temporary folder for this session and try again. The same **Calculs** package opened with a shorter temporary path. |
 | An older diagram no longer resolves a call | Check the exact package version it used. Reinstall that version and its dependencies, then reopen the caller. |
 
-**Installation note.** On installations integrated with Graiphic Hub, the Tools menu can show the Hub in place of Local Libraries. The presence of a **Function libraries** catalogue category alone does not establish that it can import a third-party file from disk. Check the commands available in your installed build before handing a package to users on that channel.
+**If Tools shows Graiphic Hub… instead of Local Libraries…**, **Function libraries** filters the Hub catalogue. **Choose kit…** expects a distribution folder containing `Catalogue.cms` and `objects`. Neither command selects `Calculs-1.0.0.frp`. Installation of this example from a local file on that edition still needs verification.
 
 Screenshots are from signed Windows Studio **0.0.12.390**. The author and recipient used separate profiles on one PC, with the original library directory offline during installation. All three Runs returned 12 and 2, including after reopening the saved caller and installing 1.1 alongside 1.0. The downloadable packages and saved caller were created with **0.0.12.384**. [Project and library basics](projects.md) · [Function Navigator](../interface/function-navigator.md) · [Connectors and the Interface Map](../interface/interface-map.md)
