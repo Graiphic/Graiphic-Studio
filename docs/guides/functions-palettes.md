@@ -10,12 +10,15 @@ The example below publishes two functions, **Somme** (addition) and **Difference
 
 To build the example yourself, save three FROGs together. Give each a connector with two DBL numeric inputs, **x** and **y**, and one DBL numeric output. In **Init.frog**, wire x and y to Add and return the sum. In **Public Addition.frog**, pass x and y to Init and return its result. In **Subtract.frog**, return x minus y. Save and run both public functions with 7 and 5 before building their palette. You can also use your own functions. See [Make a reusable sub-FROG](projects.md#make-a-reusable-sub-frog) for connector setup.
 
-| What you have | Where to start |
-| --- | --- |
-| A personal Functions palette | Open **Functions** from the Block Diagram. Right-click your personal subpalette and choose **Prepare for distribution…**. Select **Create a new library** or **Use an existing library**, then choose the `.frlib` location. |
-| A folder of FROGs | Open your library in Project Explorer. In **Library Properties → Palettes**, choose **From folder…** and select a folder on the same drive as the library. **Include subfolders** searches below it. **Keep folder structure** turns those subfolders into palette folders. Clear the latter to put the selected functions together. |
+### Starting with just a folder of FROGs
 
-To make a personal palette first, right-click an empty area at the root of **Functions** and choose **New subpalette…**. Choose **Manual palette** to add FROGs from several locations and set their order, or **Linked to a folder** to follow the FROGs directly in one directory. Adding a file to a linked directory updates your personal palette. To send changes to clients, edit the library and build the next package version.
+1. In a blank Block Diagram, right-click to open **Functions**. At the top level, right-click an empty area of the palette and choose **New subpalette…**.
+2. Enter **Calculs** for **Subpalette name**. For **Palette mode**, choose **Linked to a folder** and click **OK**. In the folder picker, select the folder containing the three `.frog` files. Open **Calculs** and check that all three files appear. This is your personal palette. It follows the FROGs directly in that folder.
+3. Right-click the **Calculs** subpalette and choose **Prepare for distribution…**. Under **Library**, select **Create a new library**. Confirm and choose a new filename such as `Calculs.frlib` in your working folder. Continue with **Functions to distribute** below to decide which entries your users will see.
+
+If your functions are scattered across folders, choose **Manual palette** at step 2. Open that subpalette and choose **Add FROGs…** to select the files. If you already have a personal palette, start at step 3. **Use an existing library** lets you add the palette to a library you already own.
+
+If you already have a `.frlib` open in Project Explorer, you can import a folder directly under **Library Properties → Palettes → From folder…**. Choose a folder on the same drive as the library. **Include subfolders** searches below it. **Keep folder structure** reproduces those folders in the palette. Clear it for a flat list.
 
 ![The Prepare for distribution dialog lets the author choose a library for a personal subpalette](../../assets/screenshots/functions-palettes/prepare.png)
 
@@ -31,7 +34,7 @@ Confirm the selection. Under **Library Properties → Members**, you can inspect
 
 ## 3. Arrange the tiles and preview the result
 
-Give the palette a name, such as **Calculs**. Select a row and use **Rename…**, **Move up**, **Move down** or **Move to…**. Use **Add folder…** to create a level in the palette. These commands organize what users see. To change access to a function, edit its membership under **Members**. **Remove from palette** only removes the tile.
+Give the palette a name, such as **Calculs**. For this example, select **Public Addition** and use **Rename…** to label its tile **Somme**. Rename the **Subtract** tile **Difference**. You can organize the rows with **Move up**, **Move down** or **Move to…**. Use **Add folder…** to create a level in the palette. These commands organize what users see. To change access to a function, edit its membership under **Members**. **Remove from palette** only removes the tile.
 
 Use **Choose icon…** for a custom tile. When choosing an SVG file, keep it in the palette descriptor's folder or a subfolder. Open **Preview…** and navigate into folders to inspect the names, order and icons. A palette icon can differ from the FROG's diagram icon. Confirm the editor and save the library.
 
@@ -47,7 +50,9 @@ Use **Choose icon…** for a custom tile. When choosing an SVG file, keep it in 
 
 ## 5. Install it and wire a call
 
-Extract the <a href="../../assets/examples/projects/Calculs-Studio-384.zip" download>recipient ZIP</a>. Keep both `.frp` files intact. Start with **Calculs-1.0.0.frp**, the version used by **Consommateur.frog**.
+**Testing your own package.** Copy the `.frp` you just built to a fresh recipient profile. Leave the author's source folder on the author side. Before installing, open **Functions** in a blank Block Diagram and check that **Calculs** is absent. Install your copy as described below, then place the two calls and wire a new caller. Save and reopen that caller to test your own library.
+
+**Trying the downloadable example.** Extract the <a href="../../assets/examples/projects/Calculs-Studio-384.zip" download>recipient ZIP</a> and keep both `.frp` files intact. Start with the supplied **Calculs-1.0.0.frp**. The supplied **Consommateur.frog** calls that specific library. A library you create from scratch has its own identity, even if you give it the same name and version.
 
 ### From Graiphic Hub
 
@@ -66,15 +71,14 @@ Choose **Tools → Local Libraries… → Install FROG Package…** and select *
 
 ![The Local Libraries catalogue lists Somme and Difference in Calculs 1.0.0](../../assets/screenshots/functions-palettes/installed.png)
 
-### Place the two calls and run the example
+### Place the calls and test them
 
-1. Right-click a blank Block Diagram and open **Functions → Calculs**. Select **Somme** and place the call. Repeat for **Difference**. These are the two public tiles. The library includes **Init** so that Somme can call it. This private helper has no tile.
-2. Open **Consommateur.frog**, the wired example from the extracted folder. On the Front Panel, enter **x = 7** and **y = 5**. Click **Run**. Check **Calcul A (+) = 12** for Somme and **Calcul B (-) = 2** for Difference.
-3. Close Studio. If you only retyped the sample values and Studio asks whether to save changes, choose **Don't Save** to keep the original file. Reopen **Consommateur.frog** and run it again. You should see **12** and **2** without reinstalling Calculs.
+1. Right-click a blank Block Diagram and open **Functions → Calculs**. Choose **Somme** and place the call. Repeat for **Difference**. **Init** is a private helper included for Somme, so the palette shows two tiles.
+2. **For your own library**, add two **DBL** numeric controls, **x** and **y**, and two **DBL** numeric indicators, **Sum** and **Difference**. Wire **x** to the x input on both calls and **y** to the y input on both. Connect the output of each call to its own indicator. Save this new FROG. **For the downloadable package**, you can instead open the already wired **Consommateur.frog**.
+3. On the Front Panel, enter **x = 7** and **y = 5**, then click **Run**. The addition should give **12** and the subtraction **2**. In the supplied caller the indicators are named **Calcul A (+)** and **Calcul B (-)**.
+4. Close the caller, reopen the same saved file and run it again with **7** and **5**. It should still return **12** and **2** with the author's folder offline.
 
-In the Windows 11 test, **Somme** showed a **+** in the palette and the generic Studio icon on the diagram. The two calls on the blank diagram need wiring before you can run them. The supplied caller is ready to run.
-
-To wire your own caller, add two **DBL** numeric controls and two **DBL** indicators to the diagram from step 1. Wire each control to its corresponding input on **both** calls. Wire each output to its own indicator. That makes six connections. Save this FROG separately.
+In the Windows 11 test, **Somme** showed a **+** in the palette and the generic Studio icon on the diagram.
 
 ![The wired example shows two inputs fanning out to two library calls and one indicator per output](../../assets/screenshots/functions-palettes/wired.png)
 
