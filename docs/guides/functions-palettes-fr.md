@@ -2,7 +2,7 @@
 
 [English guide](functions-palettes.md)
 
-Une palette personnelle donne accès aux FROG sur ton poste. Pour la partager, prépare tes fonctions dans une bibliothèque Studio (`.frlib`) et construis un paquet versionné (`.frp`). Sur un poste équipé du gestionnaire **Bibliothèques locales**, le destinataire peut installer ce paquet et poser les fonctions depuis le diagramme. Ton dossier de développement peut ensuite être hors ligne.
+Une palette personnelle donne accès aux FROG sur ton poste. Pour la partager, prépare tes fonctions dans une bibliothèque Studio (`.frlib`) et construis un paquet versionné (`.frp`). Le destinataire installe ce paquet avec la commande dédiée du Hub ou le gestionnaire **Bibliothèques locales** de Studio, selon sa version. Il retrouve ensuite les fonctions dans le diagramme. Ton dossier de développement peut ensuite être hors ligne.
 
 Ce tutoriel crée une palette **Calculs**. Le client voit **Somme** et **Difference**. Somme appelle aussi **Init**, qui reste privé. Deux téléchargements permettent de suivre le parcours de ton choix.
 
@@ -45,22 +45,34 @@ Confirme l’éditeur et enregistre la bibliothèque. Retirer une tuile agit sur
 
 ## 5. Installer et câbler chez le client
 
-Ouvre le menu **Outils** du diagramme. La suite dépend de la commande affichée.
+Extrais le <a href="../../assets/examples/projects/Calculs-Studio-384.zip" download>ZIP du destinataire</a>. Conserve les deux paquets `.frp` tels quels. Commence par **Calculs-1.0.0.frp**, la version utilisée par **Consommateur.frog**.
 
-**Si tu vois Graiphic Hub…** — Ce parcours a été vérifié hors réseau sous Windows 11 avec Studio **0.0.12.390** et le Hub **0.3.0.42** installés depuis le kit de base du lot 78. Les commandes ci-dessous portent les libellés affichés pendant l’essai.
+### Depuis Graiphic Hub
 
-1. **Tools → Graiphic Hub...** ouvre le Hub. Le menu Tools de cette installation ne propose pas **Local Libraries...**.
-2. **Choose kit…** ouvre **Rechercher un dossier**. L’invite exacte est « Select the folder containing Catalogue.cms and objects ». Ce sélecteur attend le dossier d’un kit de distribution. Il est impossible d’y sélectionner le fichier `Calculs-1.0.0.frp`. Clique sur **Annuler**.
-3. **Function libraries** filtre le catalogue du Hub. L’autre commande du diagramme, **Tools → Install Local Widget...**, ouvre une boîte **Open** avec le filtre **FROG widget packages (*.wfrog)**, réservé aux widgets.
+Le bouton dépend de la version du Hub. Avec Studio **0.0.12.390**, le Hub **0.3.0.42** ne permet pas d’installer une bibliothèque locale. La procédure ci-dessous concerne le Hub **0.3.0.46** de test. Vérifie que le bouton est présent avant de continuer.
 
-L’essai s’est arrêté avant l’installation de Calculs. Les deux tuiles et le Run du consommateur restent à vérifier sur cette distribution.
+1. Depuis le diagramme, ouvre **Outils → Graiphic Hub…** (**Tools → Graiphic Hub...** en anglais).
+2. À côté de **Choose kit…**, clique sur **Installer une bibliothèque locale…**. Au clavier, appuie sur **Tab** depuis **Choose kit…** pour atteindre ce bouton. Avec le filtre **Bibliothèque Graiphic (\*.frp)**, sélectionne **Calculs-1.0.0.frp** et clique sur **Ouvrir**.
+3. Dans **Installer la bibliothèque locale**, vérifie le nom **Calculs**, la version **1.0.0** et l’empreinte SHA-256 du fichier. **Non** est présélectionné. Si tu reconnais la provenance du paquet, clique sur **Oui**.
+4. Attends **Bibliothèque locale installée** puis clique sur **OK**. La bibliothèque est maintenant disponible hors ligne pour cet utilisateur Windows. Clique sur **Close** en bas du Hub. Pour reproduire le test, ferme et relance Studio avec le même compte.
 
-**Si tu vois Bibliothèques locales…** — Choisis **Outils → Bibliothèques locales… → Installer un paquet FROG…** et sélectionne **Calculs-1.0.0.frp**. Le catalogue doit afficher **Somme** et **Difference** sous **Calculs**. C’est dans cette configuration que les étapes et les captures ci-dessous ont été vérifiées.
+**Choose kit…** demande le dossier d’un kit contenant `Catalogue.cms` et `objects`. **Function libraries** filtre le catalogue. **Outils → Installer un widget local...** accepte les widgets `.wfrog`. Ces trois commandes ne permettent pas d’ouvrir un fichier `.frp`.
+
+### Si Studio affiche directement Bibliothèques locales…
+
+Choisis **Outils → Bibliothèques locales… → Installer un paquet FROG…** et sélectionne **Calculs-1.0.0.frp**. La capture suivante montre ce gestionnaire intégré.
 
 ![Le catalogue installé contient les deux fonctions et la version 1.0.0](../../assets/screenshots/functions-palettes/installed.png)
 
-- **Essai rapide.** Ouvre **Consommateur.frog** depuis le ZIP client. Avec **x = 7** et **y = 5**, lance **Run**. Les indicateurs **Calcul A (+)** et **Calcul B (−)** doivent afficher **12** et **2**.
-- **Essai de câblage.** Crée un FROG vierge avec deux commandes numériques DBL et deux indicateurs DBL. Sur le diagramme, ouvre **Fonctions → Calculs** et pose un appel de chaque fonction. Relie **x** à l’entrée x des deux appels et **y** à leurs entrées y. Relie ensuite la sortie de chaque appel à son propre indicateur. Tu obtiens six connexions. Lance Run, enregistre, ferme et rouvre le FROG, puis relance avec les mêmes entrées.
+### Poser les deux fonctions et exécuter le programme
+
+1. Sur un diagramme vierge, fais un clic droit et ouvre **Fonctions → Calculs**. Choisis **Somme** et pose l’appel. Recommence avec **Difference**. Ces deux tuiles sont publiques. **Init** est inclus dans la bibliothèque pour que Somme puisse l’appeler, et reste invisible dans la palette.
+2. Ouvre le programme déjà câblé **Consommateur.frog** du dossier extrait. Sur la face avant, saisis **x = 7** et **y = 5**. Clique sur **Exécuter** (**Run**). Vérifie **Calcul A (+) = 12** pour Somme et **Calcul B (-) = 2** pour Difference.
+3. Ferme Studio. Si tu as seulement ressaisi les valeurs de l’exemple et que Studio propose d’enregistrer, choisis **Don't Save** pour conserver le fichier original. Rouvre **Consommateur.frog** et relance le calcul. Tu dois retrouver **12** et **2** sans réinstaller Calculs.
+
+Sur la version Windows 11 testée, **Somme** montre un **+** dans la palette, puis l’icône générique de Studio sur le diagramme. Les deux appels du diagramme vierge doivent être câblés avant exécution. Le consommateur fourni est déjà prêt à lancer.
+
+Pour refaire le câblage toi-même, ajoute au diagramme de l’étape 1 deux commandes numériques DBL et deux indicateurs DBL. Relie **x** à l’entrée x des deux appels et **y** à leurs entrées y. Relie la sortie de chaque appel à son propre indicateur. Tu obtiens six connexions. Enregistre ton FROG séparément.
 
 ![Les six connexions entre les commandes, les appels et les indicateurs](../../assets/screenshots/functions-palettes/wired.png)
 
@@ -84,4 +96,4 @@ Côté client, installe **Calculs-1.1.0.frp** en conservant la **1.0.0**. Dans u
 | **Essayer ce paquet** signale un chemin trop long pour Run | La construction a réussi. Le message indique le chemin qui bloque dans la copie d’essai. Raccourcis les noms ou les sous-dossiers de la bibliothèque, ou relance Studio avec un dossier temporaire Windows plus court pour cette session, puis réessaie. Le même paquet **Calculs** a été accepté avec un chemin temporaire plus court. |
 | Un ancien diagramme ne retrouve plus son appel | Vérifie la version exacte du paquet qu’il utilisait et réinstalle-la avec ses dépendances. |
 
-Captures réalisées dans **Studio Windows 0.0.12.390 signé**, avec deux profils sur un même poste et le dossier auteur hors ligne pendant l’installation. Les trois Run ont donné 12 et 2, y compris après réouverture et installation de la 1.1 aux côtés de la 1.0. Les deux paquets à télécharger et le consommateur ont été créés dans **0.0.12.384**.
+Captures du parcours avec le gestionnaire intégré, réalisées dans **Studio Windows 0.0.12.390 signé**, avec deux profils sur un même poste et le dossier auteur hors ligne pendant l’installation. Les trois Run ont donné 12 et 2, y compris après réouverture et installation de la 1.1 aux côtés de la 1.0. Les deux paquets à télécharger et le consommateur ont été créés dans **0.0.12.384**.

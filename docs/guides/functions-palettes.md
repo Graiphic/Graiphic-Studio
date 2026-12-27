@@ -2,7 +2,7 @@
 
 [Lire le mode d’emploi en français](functions-palettes-fr.md)
 
-A personal palette gives you quick access to FROGs on your computer. To give other people the same functions, prepare the palette in a Studio library (`.frlib`) and build a versioned **FROG package** (`.frp`). Recipients with the **Local Libraries** manager can install the package in their own profile and place calls from **Functions**. They can run those calls with your source folder offline.
+A personal palette gives you quick access to FROGs on your computer. To give other people the same functions, prepare the palette in a Studio library (`.frlib`) and build a versioned **FROG package** (`.frp`). Depending on the version, recipients can install it from the Hub or the **Local Libraries** manager in Studio and place calls from **Functions**. They can run those calls with your source folder offline.
 
 The example below publishes two functions, **Somme** (addition) and **Difference** (subtraction). The addition calls **Init**, a private helper. <a href="../../assets/examples/projects/Calculs-Studio-384.zip" download>Download the two example packages and their saved caller</a> to follow the recipient steps. The example uses source packages on Windows.
 
@@ -47,24 +47,34 @@ Use **Choose icon…** for a custom tile. When choosing an SVG file, keep it in 
 
 ## 5. Install it and wire a call
 
-Open **Tools** from the Block Diagram. The next step depends on the command you see.
+Extract the <a href="../../assets/examples/projects/Calculs-Studio-384.zip" download>recipient ZIP</a>. Keep both `.frp` files intact. Start with **Calculs-1.0.0.frp**, the version used by **Consommateur.frog**.
 
-**If you see Graiphic Hub…** — The following clicks were verified offline on Windows 11 with Studio **0.0.12.390** and Hub **0.3.0.42** installed from the release 78 base kit.
+### From Graiphic Hub
 
-1. **Tools → Graiphic Hub...** opens the Hub. This installation has no **Local Libraries...** entry in Tools.
-2. **Choose kit…** opens a folder picker, titled **Rechercher un dossier** on the French Windows test machine. Its exact prompt is “Select the folder containing Catalogue.cms and objects”. It expects a distribution kit folder. You cannot select the file `Calculs-1.0.0.frp` here. Choose **Cancel**.
-3. **Function libraries** filters the Hub catalogue. The other Block Diagram command, **Tools → Install Local Widget...**, opens an **Open** dialog filtered to **FROG widget packages (*.wfrog)**.
+Check the Hub version and the available buttons. With Studio **0.0.12.390**, Hub **0.3.0.42** cannot install a local library. These steps apply to the **0.3.0.46** test build of the Hub.
 
-The test stopped before Calculs could be installed. The two tiles and the caller's Run remain unverified on this distribution.
+1. On the Block Diagram, choose **Tools → Graiphic Hub...**.
+2. Next to **Choose kit…**, click **Install a local library…**. You can also press **Tab** from **Choose kit…** to reach this button. With the **Graiphic library (\*.frp)** filter, select **Calculs-1.0.0.frp** and click **Open**.
+3. In **Install local library**, check the name **Calculs**, version **1.0.0** and the SHA-256 digest. **No** is selected by default. Choose **Yes** if you trust the source.
+4. Wait for **Local library installed** and click **OK**. Calculs is now available offline for this Windows user. Click **Close** at the bottom of the Hub. To reproduce the test, restart Studio under the same account.
 
-**If you see Local Libraries…** — Choose **Tools → Local Libraries… → Install FROG Package…**. The steps and screenshots below were verified with this package manager.
+**Choose kit…** expects a distribution folder containing `Catalogue.cms` and `objects`. **Function libraries** filters the catalogue. **Tools → Install Local Widget...** opens `.wfrog` widget packages. None of these commands opens a `.frp` file.
 
-1. Extract the example ZIP to a working folder. Install **Calculs-1.0.0.frp**. The catalogue should list **Somme** and **Difference** under **Functions / Calculs**. **Init** is used by Somme and has no public tile.
-2. For a quick check, open **Consommateur.frog** from the ZIP and choose **Run**. With **x = 7** and **y = 5**, **Calcul A (+)** should read **12** and **Calcul B (−)** should read **2**.
-3. To build the caller yourself, create a blank FROG with two **DBL** numeric controls and two **DBL** indicators. On the Block Diagram, right-click and open **Functions → Calculs**. Place one **Somme** and one **Difference**. Wire each control to its corresponding input on **both** calls, then wire each output to its own indicator. That makes six connections.
-4. Run with the same two values. Save the caller, close it, reopen it and run again. Both results should be unchanged.
+### If Studio offers Local Libraries directly
+
+Choose **Tools → Local Libraries… → Install FROG Package…** and select **Calculs-1.0.0.frp**. The next screenshot shows this built-in manager.
 
 ![The Local Libraries catalogue lists Somme and Difference in Calculs 1.0.0](../../assets/screenshots/functions-palettes/installed.png)
+
+### Place the two calls and run the example
+
+1. Right-click a blank Block Diagram and open **Functions → Calculs**. Select **Somme** and place the call. Repeat for **Difference**. These are the two public tiles. The library includes **Init** so that Somme can call it. This private helper has no tile.
+2. Open **Consommateur.frog**, the wired example from the extracted folder. On the Front Panel, enter **x = 7** and **y = 5**. Click **Run**. Check **Calcul A (+) = 12** for Somme and **Calcul B (-) = 2** for Difference.
+3. Close Studio. If you only retyped the sample values and Studio asks whether to save changes, choose **Don't Save** to keep the original file. Reopen **Consommateur.frog** and run it again. You should see **12** and **2** without reinstalling Calculs.
+
+In the Windows 11 test, **Somme** showed a **+** in the palette and the generic Studio icon on the diagram. The two calls on the blank diagram need wiring before you can run them. The supplied caller is ready to run.
+
+To wire your own caller, add two **DBL** numeric controls and two **DBL** indicators to the diagram from step 1. Wire each control to its corresponding input on **both** calls. Wire each output to its own indicator. That makes six connections. Save this FROG separately.
 
 ![The wired example shows two inputs fanning out to two library calls and one indicator per output](../../assets/screenshots/functions-palettes/wired.png)
 
@@ -89,4 +99,4 @@ On the recipient's computer, install **Calculs-1.1.0.frp** alongside **1.0.0**. 
 | **Try this package** reports that the installed path is too long for Run | The build succeeded. The message shows the path that blocked the trial. Shorten the library's names or subfolders, or restart Studio with a shorter Windows temporary folder for this session and try again. The same **Calculs** package opened with a shorter temporary path. |
 | An older diagram no longer resolves a call | Check the exact package version it used. Reinstall that version and its dependencies, then reopen the caller. |
 
-Screenshots are from signed Windows Studio **0.0.12.390**. The author and recipient used separate profiles on one PC, with the original library directory offline during installation. All three Runs returned 12 and 2, including after reopening the saved caller and installing 1.1 alongside 1.0. The downloadable packages and saved caller were created with **0.0.12.384**. [Project and library basics](projects.md) · [Function Navigator](../interface/function-navigator.md) · [Connectors and the Interface Map](../interface/interface-map.md)
+The screenshots show the built-in manager workflow in signed Windows Studio **0.0.12.390**. The author and recipient used separate profiles on one PC, with the original library directory offline during installation. All three Runs returned 12 and 2, including after reopening the saved caller and installing 1.1 alongside 1.0. The downloadable packages and saved caller were created with **0.0.12.384**. [Project and library basics](projects.md) · [Function Navigator](../interface/function-navigator.md) · [Connectors and the Interface Map](../interface/interface-map.md)
