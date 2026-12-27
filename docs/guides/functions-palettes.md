@@ -56,7 +56,7 @@ Check the Hub version and the available buttons. With Studio **0.0.12.390**, Hub
 1. On the Block Diagram, choose **Tools → Graiphic Hub...**.
 2. Next to **Choose kit…**, click **Install a local library…**. You can also press **Tab** from **Choose kit…** to reach this button. With the **Graiphic library (\*.frp)** filter, select **Calculs-1.0.0.frp** and click **Open**.
 3. In **Install local library**, check the name **Calculs**, version **1.0.0** and the SHA-256 digest. **No** is selected by default. Choose **Yes** if you trust the source.
-4. Wait for **Local library installed** and click **OK**. Calculs is now available offline for this Windows user. Click **Close** at the bottom of the Hub. To reproduce the test, restart Studio under the same account.
+4. Wait for **Local library installed** and click **OK**. Calculs is now available offline for this Windows user. Click **Close** at the bottom of the Hub. Keep Studio open. In the same Block Diagram, reopen **Functions → Calculs**. **Somme** and **Difference** appear as soon as the palette reopens.
 
 **Choose kit…** expects a distribution folder containing `Catalogue.cms` and `objects`. **Function libraries** filters the catalogue. **Tools → Install Local Widget...** opens `.wfrog` widget packages. None of these commands opens a `.frp` file.
 
