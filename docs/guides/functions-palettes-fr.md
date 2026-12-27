@@ -54,7 +54,7 @@ Le bouton dépend de la version du Hub. Avec Studio **0.0.12.390**, le Hub **0.3
 1. Depuis le diagramme, ouvre **Outils → Graiphic Hub…** (**Tools → Graiphic Hub...** en anglais).
 2. À côté de **Choose kit…**, clique sur **Installer une bibliothèque locale…**. Au clavier, appuie sur **Tab** depuis **Choose kit…** pour atteindre ce bouton. Avec le filtre **Bibliothèque Graiphic (\*.frp)**, sélectionne **Calculs-1.0.0.frp** et clique sur **Ouvrir**.
 3. Dans **Installer la bibliothèque locale**, vérifie le nom **Calculs**, la version **1.0.0** et l’empreinte SHA-256 du fichier. **Non** est présélectionné. Si tu reconnais la provenance du paquet, clique sur **Oui**.
-4. Attends **Bibliothèque locale installée** puis clique sur **OK**. La bibliothèque est maintenant disponible hors ligne pour cet utilisateur Windows. Clique sur **Close** en bas du Hub. Pour reproduire le test, ferme et relance Studio avec le même compte.
+4. Attends **Bibliothèque locale installée** puis clique sur **OK**. La bibliothèque est maintenant disponible hors ligne pour cet utilisateur Windows. Clique sur **Close** en bas du Hub. Laisse Studio ouvert. Dans le même diagramme, rouvre **Fonctions → Calculs**. **Somme** et **Difference** apparaissent dès la réouverture de la palette.
 
 **Choose kit…** demande le dossier d’un kit contenant `Catalogue.cms` et `objects`. **Function libraries** filtre le catalogue. **Outils → Installer un widget local...** accepte les widgets `.wfrog`. Ces trois commandes ne permettent pas d’ouvrir un fichier `.frp`.
 
