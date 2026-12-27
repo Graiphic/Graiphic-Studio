@@ -2,7 +2,7 @@
 
 [English guide](functions-palettes.md)
 
-Une palette personnelle donne accès aux FROG sur ton poste. Pour la partager, prépare tes fonctions dans une bibliothèque Studio (`.frlib`) et construis un paquet versionné (`.frp`). Le destinataire installe ce paquet et pose les fonctions depuis le diagramme. Ton dossier de développement peut ensuite être hors ligne.
+Une palette personnelle donne accès aux FROG sur ton poste. Pour la partager, prépare tes fonctions dans une bibliothèque Studio (`.frlib`) et construis un paquet versionné (`.frp`). Sur un poste équipé du gestionnaire **Bibliothèques locales**, le destinataire peut installer ce paquet et poser les fonctions depuis le diagramme. Ton dossier de développement peut ensuite être hors ligne.
 
 Ce tutoriel crée une palette **Calculs**. Le client voit **Somme** et **Difference**. Somme appelle aussi **Init**, qui reste privé. Deux téléchargements permettent de suivre le parcours de ton choix.
 
@@ -45,7 +45,17 @@ Confirme l’éditeur et enregistre la bibliothèque. Retirer une tuile agit sur
 
 ## 5. Installer et câbler chez le client
 
-Dans une édition Windows qui propose le gestionnaire local, ouvre un diagramme, puis **Outils → Bibliothèques locales… → Installer un paquet FROG…**. Sélectionne **Calculs-1.0.0.frp**. Le catalogue doit afficher **Somme** et **Difference** sous **Calculs**. Vérifie que le client peut les utiliser quand il n’a plus accès au dossier de l’auteur.
+Ouvre le menu **Outils** du diagramme. La suite dépend de la commande affichée.
+
+**Si tu vois Graiphic Hub…** — Ce parcours a été vérifié hors réseau sous Windows 11 avec Studio **0.0.12.390** et le Hub **0.3.0.42** installés depuis le kit de base du lot 78. Les commandes ci-dessous portent les libellés affichés pendant l’essai.
+
+1. **Tools → Graiphic Hub...** ouvre le Hub. Le menu Tools de cette installation ne propose pas **Local Libraries...**.
+2. **Choose kit…** ouvre **Rechercher un dossier**. L’invite exacte est « Select the folder containing Catalogue.cms and objects ». Ce sélecteur attend le dossier d’un kit de distribution. Il est impossible d’y sélectionner le fichier `Calculs-1.0.0.frp`. Clique sur **Annuler**.
+3. **Function libraries** filtre le catalogue du Hub. L’autre commande du diagramme, **Tools → Install Local Widget...**, ouvre une boîte **Open** avec le filtre **FROG widget packages (*.wfrog)**, réservé aux widgets.
+
+L’essai s’est arrêté avant l’installation de Calculs. Les deux tuiles et le Run du consommateur restent à vérifier sur cette distribution.
+
+**Si tu vois Bibliothèques locales…** — Choisis **Outils → Bibliothèques locales… → Installer un paquet FROG…** et sélectionne **Calculs-1.0.0.frp**. Le catalogue doit afficher **Somme** et **Difference** sous **Calculs**. C’est dans cette configuration que les étapes et les captures ci-dessous ont été vérifiées.
 
 ![Le catalogue installé contient les deux fonctions et la version 1.0.0](../../assets/screenshots/functions-palettes/installed.png)
 
@@ -73,6 +83,5 @@ Côté client, installe **Calculs-1.1.0.frp** en conservant la **1.0.0**. Dans u
 | Une tuile manque chez le client | Compare la version installée, l’arbre enregistré, l’aperçu auteur et l’accès effectif du membre. |
 | **Essayer ce paquet** signale un chemin trop long pour Run | La construction a réussi. Le message indique le chemin qui bloque dans la copie d’essai. Raccourcis les noms ou les sous-dossiers de la bibliothèque, ou relance Studio avec un dossier temporaire Windows plus court pour cette session, puis réessaie. Le même paquet **Calculs** a été accepté avec un chemin temporaire plus court. |
 | Un ancien diagramme ne retrouve plus son appel | Vérifie la version exacte du paquet qu’il utilisait et réinstalle-la avec ses dépendances. |
-| **Outils** propose **Graiphic Hub…** à la place de **Bibliothèques locales…** | Dans le Hub, **Function libraries** filtre le catalogue. **Choose kit…** attend un dossier de distribution contenant `Catalogue.cms` et `objects`. Ces deux commandes ne permettent pas de sélectionner `Calculs-1.0.0.frp`. L’installation de l’exemple depuis un fichier local sur cette édition reste à confirmer. |
 
 Captures réalisées dans **Studio Windows 0.0.12.390 signé**, avec deux profils sur un même poste et le dossier auteur hors ligne pendant l’installation. Les trois Run ont donné 12 et 2, y compris après réouverture et installation de la 1.1 aux côtés de la 1.0. Les deux paquets à télécharger et le consommateur ont été créés dans **0.0.12.384**.

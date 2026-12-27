@@ -2,7 +2,7 @@
 
 [Lire le mode d’emploi en français](functions-palettes-fr.md)
 
-A personal palette gives you quick access to FROGs on your computer. To give other people the same functions, prepare the palette in a Studio library (`.frlib`) and build a versioned **FROG package** (`.frp`). Recipients install the package in their own profile and place calls from **Functions**. They can run those calls with your source folder offline.
+A personal palette gives you quick access to FROGs on your computer. To give other people the same functions, prepare the palette in a Studio library (`.frlib`) and build a versioned **FROG package** (`.frp`). Recipients with the **Local Libraries** manager can install the package in their own profile and place calls from **Functions**. They can run those calls with your source folder offline.
 
 The example below publishes two functions, **Somme** (addition) and **Difference** (subtraction). The addition calls **Init**, a private helper. <a href="../../assets/examples/projects/Calculs-Studio-384.zip" download>Download the two example packages and their saved caller</a> to follow the recipient steps. The example uses source packages on Windows.
 
@@ -47,7 +47,17 @@ Use **Choose icon…** for a custom tile. When choosing an SVG file, keep it in 
 
 ## 5. Install it and wire a call
 
-Use a Windows Studio installation that exposes **Tools → Local Libraries…** from the Block Diagram. Open the dialog and choose **Install FROG Package…**. If your installation instead shows **Graiphic Hub…** and has no **Local Libraries…** entry, see the installation note below.
+Open **Tools** from the Block Diagram. The next step depends on the command you see.
+
+**If you see Graiphic Hub…** — The following clicks were verified offline on Windows 11 with Studio **0.0.12.390** and Hub **0.3.0.42** installed from the release 78 base kit.
+
+1. **Tools → Graiphic Hub...** opens the Hub. This installation has no **Local Libraries...** entry in Tools.
+2. **Choose kit…** opens a folder picker, titled **Rechercher un dossier** on the French Windows test machine. Its exact prompt is “Select the folder containing Catalogue.cms and objects”. It expects a distribution kit folder. You cannot select the file `Calculs-1.0.0.frp` here. Choose **Cancel**.
+3. **Function libraries** filters the Hub catalogue. The other Block Diagram command, **Tools → Install Local Widget...**, opens an **Open** dialog filtered to **FROG widget packages (*.wfrog)**.
+
+The test stopped before Calculs could be installed. The two tiles and the caller's Run remain unverified on this distribution.
+
+**If you see Local Libraries…** — Choose **Tools → Local Libraries… → Install FROG Package…**. The steps and screenshots below were verified with this package manager.
 
 1. Extract the example ZIP to a working folder. Install **Calculs-1.0.0.frp**. The catalogue should list **Somme** and **Difference** under **Functions / Calculs**. **Init** is used by Somme and has no public tile.
 2. For a quick check, open **Consommateur.frog** from the ZIP and choose **Run**. With **x = 7** and **y = 5**, **Calcul A (+)** should read **12** and **Calcul B (−)** should read **2**.
@@ -78,7 +88,5 @@ On the recipient's computer, install **Calculs-1.1.0.frp** alongside **1.0.0**. 
 | A tile is missing after installation | Check the installed version, its folder, the saved palette and the member's effective access. Compare with **Preview…** on the author's machine. |
 | **Try this package** reports that the installed path is too long for Run | The build succeeded. The message shows the path that blocked the trial. Shorten the library's names or subfolders, or restart Studio with a shorter Windows temporary folder for this session and try again. The same **Calculs** package opened with a shorter temporary path. |
 | An older diagram no longer resolves a call | Check the exact package version it used. Reinstall that version and its dependencies, then reopen the caller. |
-
-**If Tools shows Graiphic Hub… instead of Local Libraries…**, **Function libraries** filters the Hub catalogue. **Choose kit…** expects a distribution folder containing `Catalogue.cms` and `objects`. Neither command selects `Calculs-1.0.0.frp`. Installation of this example from a local file on that edition still needs verification.
 
 Screenshots are from signed Windows Studio **0.0.12.390**. The author and recipient used separate profiles on one PC, with the original library directory offline during installation. All three Runs returned 12 and 2, including after reopening the saved caller and installing 1.1 alongside 1.0. The downloadable packages and saved caller were created with **0.0.12.384**. [Project and library basics](projects.md) · [Function Navigator](../interface/function-navigator.md) · [Connectors and the Interface Map](../interface/interface-map.md)
