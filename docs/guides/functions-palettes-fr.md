@@ -49,7 +49,9 @@ Extrais le <a href="../../assets/examples/projects/Calculs-Studio-384.zip" downl
 
 ### Depuis Graiphic Hub
 
-Le bouton dépend de la version du Hub. Avec Studio **0.0.12.390**, le Hub **0.3.0.42** ne permet pas d’installer une bibliothèque locale. La procédure ci-dessous concerne le Hub **0.3.0.46** de test. Vérifie que le bouton est présent avant de continuer.
+Avec Studio **0.0.12.390**, le Hub **0.3.0.47** installe les bibliothèques depuis un fichier local. Extrais d’abord le ZIP de l’exemple, en laissant les fichiers `.frp` intacts. Le Hub ne télécharge pas Calculs.
+
+**Si la commande est absente**, enregistre ton travail et ferme Studio et ses outils. Ouvre Graiphic Hub depuis le menu Démarrer. Sur une installation connectée avec le Hub **0.3.0.44** ou **0.3.0.45**, conserve les modules sélectionnés, clique sur **Apply** et vérifie que le Hub passe à **0.3.0.47** avant de confirmer. Depuis le Hub **0.3.0.42**, accepte d’abord la mise à jour intermédiaire vers **0.3.0.44**, ferme le Hub et rouvre-le pour la seconde mise à jour. Rouvre Studio pour installer la bibliothèque.
 
 1. Depuis le diagramme, ouvre **Outils → Graiphic Hub…** (**Tools → Graiphic Hub...** en anglais).
 2. À côté de **Choose kit…**, clique sur **Installer une bibliothèque locale…**. Au clavier, appuie sur **Tab** depuis **Choose kit…** pour atteindre ce bouton. Avec le filtre **Bibliothèque Graiphic (\*.frp)**, sélectionne **Calculs-1.0.0.frp** et clique sur **Ouvrir**.

@@ -56,7 +56,9 @@ Use **Choose icon…** for a custom tile. When choosing an SVG file, keep it in 
 
 ### From Graiphic Hub
 
-Check the Hub version and the available buttons. With Studio **0.0.12.390**, Hub **0.3.0.42** cannot install a local library. These steps apply to the **0.3.0.46** test build of the Hub.
+With Studio **0.0.12.390**, Hub **0.3.0.47** installs libraries from local files. Extract the example ZIP first and leave its `.frp` files intact. Download Calculs separately.
+
+**If the command is missing**, save your work and close Studio and its tools. Open Graiphic Hub from the Start menu. On a connected installation with Hub **0.3.0.44** or **0.3.0.45**, keep your modules selected, click **Apply** and check that Hub will update to **0.3.0.47** before confirming. From Hub **0.3.0.42**, accept the intermediate update to **0.3.0.44** first, then close and reopen Hub for the second update. Reopen Studio to install the library.
 
 1. On the Block Diagram, choose **Tools → Graiphic Hub...**.
 2. Next to **Choose kit…**, click **Install a local library…**. You can also press **Tab** from **Choose kit…** to reach this button. With the **Graiphic library (\*.frp)** filter, select **Calculs-1.0.0.frp** and click **Open**.
