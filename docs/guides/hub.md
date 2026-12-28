@@ -17,6 +17,14 @@ Use the installer provided for your distribution channel. Open **Graiphic Hub** 
 
 If you see both counters, open one window at a time. Close it before reviewing the other group.
 
+## Why is there an update if Studio is already current?
+
+The number on the arrow counts components with an available update. **GS Update** is a separate application that handles system updates from Studio. **Graiphic Hub** also lets you review installed modules, add or remove options and repair files.
+
+For example, Studio can stay at **0.0.12.390** while Hub changes from **0.3.0.47** to **0.3.0.48**. Check the component names and version numbers in the confirmation window. A single Hub row means only Hub will change.
+
+**Save your work and close all Studio windows and related tools before confirming.** If the update is waiting, check for another open front panel or block diagram. When the update finishes, reopen Hub and check the **Installed** column.
+
 ## Read the catalogue
 
 1. Wait for the catalogue check to finish. A blank list during **Checking the catalog…** on older clients is inconclusive. If a previous view is displayed while checking, wait for the refreshed plan before making decisions.
